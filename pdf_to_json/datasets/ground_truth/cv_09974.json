@@ -1,0 +1,329 @@
+{
+  "full_name": "Michael Gibson",
+  "email": "michael.gibson@protonmail.com",
+  "location": "North Danielle, UAE",
+  "years_of_experience": 9.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Gibson",
+    "email": "michael.gibson@protonmail.com",
+    "phone": "+1-855-304-8118x8130",
+    "location": "North Danielle, UAE",
+    "linkedin_url": "https://linkedin.com/in/michael-gibson",
+    "github_url": "https://github.com/michaelgibson",
+    "portfolio_url": "https://michaelgibson.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, Rust, CloudFormation. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Built disaster recovery solution using ArgoCD, achieving RTO of 279ms\nCreated self-service provisioning portal using Opsgenie, serving 100+ engineers\nBuilt disaster recovery solution using Bash, achieving RTO of 128ms",
+      "technologies": [
+        "Bash",
+        "Terraform",
+        "Opsgenie",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-04",
+      "end_date": "2024-12",
+      "duration": "2021-04 – 2024-12",
+      "duration_months": 44,
+      "description": "Implemented container orchestration using CircleCI, managing 500+ containers\nEstablished chaos engineering practices using CircleCI, improving system resilience\nImplemented security scanning using Kale, identifying 5000+ vulnerabilities\nOptimized cloud infrastructure using Chaos Engineering, reducing costs by 38%",
+      "technologies": [
+        "Helm",
+        "Kale",
+        "Docker",
+        "CircleCI",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-09",
+      "end_date": "2021-04",
+      "duration": "2020-09 – 2021-04",
+      "duration_months": 7,
+      "description": "Designed and implemented infrastructure as code using CDK, managing 10000+ servers\nEstablished GitOps workflows using PowerShell, improving deployment frequency by 65%\nEstablished chaos engineering practices using CDK, improving system resilience",
+      "technologies": [
+        "GCP",
+        "Istio",
+        "PowerShell",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-01",
+      "end_date": "2020-08",
+      "duration": "2017-01 – 2020-08",
+      "duration_months": 43,
+      "description": "Implemented security scanning using Infrastructure as Code, identifying 5000+ vulnerabilities\nImplemented security scanning using CircleCI, identifying 5000+ vulnerabilities\nEstablished chaos engineering practices using Opsgenie, improving system resilience",
+      "technologies": [
+        "CircleCI",
+        "Opsgenie",
+        "Infrastructure as Code",
+        "K3s",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2013",
+      "gpa": "2.87",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "CloudFormation",
+    "Crossplane",
+    "Podman",
+    "Istio",
+    "Argo Workflows",
+    "GitLab CI",
+    "Azure DevOps",
+    "Datadog",
+    "Grafana",
+    "Thanos",
+    "ELK Stack",
+    "AWS",
+    "Hetzner",
+    "DigitalOcean",
+    "Linode",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Seldon",
+    "Kale",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Nvidia",
+    "Supabase",
+    "Twilio",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9974,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:29:58.169586",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

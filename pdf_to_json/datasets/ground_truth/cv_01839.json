@@ -1,0 +1,296 @@
+{
+  "full_name": "Sarah Graham",
+  "email": "sarah.graham@outlook.com",
+  "location": "Austinmouth, USA",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Sarah Graham",
+    "email": "sarah.graham@outlook.com",
+    "phone": "996.370.4477",
+    "location": "Austinmouth, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/sarahgraham",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Node.js, Go, Kotlin.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Built automated CI/CD pipelines with Python, reducing deployment time by 60%\nOptimized database queries using C#, improving query performance by 36%",
+      "technologies": [
+        "Spring Boot",
+        "MySQL",
+        "Python",
+        "Jenkins",
+        "C#"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-09",
+      "end_date": "2025-04",
+      "duration": "2023-09 – 2025-04",
+      "duration_months": 19,
+      "description": "Designed and implemented microservices architecture using GCP, handling 5000+ concurrent users\nArchitected and built RESTful APIs serving 50000+ requests/day using MySQL, reducing response time by 57%\nMentored team of 4 junior developers on Go best practices",
+      "technologies": [
+        "GCP",
+        "DigitalOcean",
+        "Go",
+        "LangChain",
+        "MySQL"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-06",
+      "end_date": "2023-07",
+      "duration": "2020-06 – 2023-07",
+      "duration_months": 37,
+      "description": "Created authentication and authorization system using gRPC, securing 1000+ user accounts\nLed migration from monolithic to microservices using LangChain, improving system scalability by 51%\nLed migration from monolithic to microservices using Event-Driven Architecture, improving system scalability by 58%\nReduced infrastructure costs by 53% through optimization using Event-Driven Architecture",
+      "technologies": [
+        "Replicate",
+        "Event-Driven Architecture",
+        "gRPC",
+        "TypeScript",
+        "LangChain",
+        "C#"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.53",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Created Notification Service leveraging Go for core functionality and FastAPI for optimization",
+      "technologies": [
+        "Node.js",
+        "FastAPI",
+        "Go"
+      ],
+      "url": "https://github.com/sarahgraham/vector-search-api",
+      "date": "2023"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Designed GraphQL Server leveraging Node.js microservices architecture with FastAPI for caching",
+      "technologies": [
+        "Actix",
+        "Node.js",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Created REST API Framework leveraging Actix for core functionality and Go for optimization",
+      "technologies": [
+        "Kotlin",
+        "Actix",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "Go",
+    "Kotlin",
+    "Actix",
+    "FastAPI",
+    "PlanetScale",
+    "PostgreSQL",
+    "SQLite",
+    "CockroachDB",
+    "Helm",
+    "Docker",
+    "Git",
+    "gRPC",
+    "ArgoCD",
+    "GCP",
+    "Fly.io",
+    "DigitalOcean",
+    "OpenAI API",
+    "Azure OpenAI",
+    "CI/CD",
+    "GraphQL"
+  ],
+  "companies": [
+    "Airbnb",
+    "AgentForge",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "API Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1839,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:52:42.276914",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

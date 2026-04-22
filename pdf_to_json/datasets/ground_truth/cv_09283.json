@@ -1,0 +1,336 @@
+{
+  "full_name": "Jasmine Guerra",
+  "email": "jasmine.guerra@yahoo.com",
+  "location": "Davidtown, France",
+  "years_of_experience": 9.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jasmine Guerra",
+    "email": "jasmine.guerra@yahoo.com",
+    "phone": "+1-239-592-2884",
+    "location": "Davidtown, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/jasmineguerra",
+    "portfolio_url": "https://jasmineguerra.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Python, Bash, and YAML. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Implemented security scanning using Oracle Cloud, identifying 500+ vulnerabilities\nCreated monitoring and alerting system using Oracle Cloud, reducing MTTR by 39%\nCreated monitoring and alerting system using Envoy, reducing MTTR by 49%",
+      "technologies": [
+        "MLOps",
+        "Envoy",
+        "Oracle Cloud",
+        "Chaos Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-06",
+      "end_date": "2022-11",
+      "duration": "2020-06 – 2022-11",
+      "duration_months": 29,
+      "description": "Designed and implemented infrastructure as code using SRE Practices, managing 1000+ servers\nCreated self-service provisioning portal using  Triton Inference Server, serving 100+ engineers\nImplemented security scanning using  Triton Inference Server, identifying 50000+ vulnerabilities\nImplemented log aggregation using DigitalOcean, processing 10000+ logs/day",
+      "technologies": [
+        "SRE Practices",
+        "VictoriaMetrics",
+        "DigitalOcean",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-01",
+      "end_date": "2019-12",
+      "duration": "2016-01 – 2019-12",
+      "duration_months": 47,
+      "description": "Implemented log aggregation using Python, processing 50000+ logs/day\nBuilt CI/CD pipelines using Rust, reducing deployment time from 20s to 468ms\nImplemented security scanning using CDK, identifying 5000+ vulnerabilities\nBuilt CI/CD pipelines using CDK, reducing deployment time from 9s to 182ms",
+      "technologies": [
+        "Python",
+        "Rust",
+        "Crossplane",
+        "CDK",
+        "Grafana",
+        "TorchServe"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": "3.84",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented CI/CD Pipeline using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Thomas, Dalton and Harrison Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "YAML",
+    "Rust",
+    "Go",
+    "CDK",
+    "Terraform",
+    "ArgoCD",
+    "Helm",
+    "Ansible",
+    "Istio",
+    "Kubernetes",
+    "Skopeo",
+    "CircleCI",
+    "GitHub Actions",
+    "GitLab CI",
+    "Tekton",
+    "Azure DevOps",
+    "Opsgenie",
+    "Datadog",
+    "VictoriaMetrics",
+    "AWS",
+    "Alibaba Cloud",
+    " Triton Inference Server",
+    "Seldon",
+    "SRE Practices",
+    "Incident Management"
+  ],
+  "companies": [
+    "Tesla",
+    "TechFlow AI",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9283,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:23:25.254131",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

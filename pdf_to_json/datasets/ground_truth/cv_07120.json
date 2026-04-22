@@ -1,0 +1,278 @@
+{
+  "full_name": "Lori Williams",
+  "email": "lori.williams@williams.dev",
+  "location": "Lake Graceland, Germany",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lori Williams",
+    "email": "lori.williams@williams.dev",
+    "phone": "352.667.0709x18577",
+    "location": "Lake Graceland, Germany",
+    "linkedin_url": "https://linkedin.com/in/lori-williams",
+    "github_url": "https://github.com/loriwilliams",
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Rust, C#, PHP with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Created authentication and authorization system using LLM Integration, securing 5000+ user accounts\nReduced infrastructure costs by 35% through optimization using LLM Integration\nDeveloped real-time data processing pipeline using Railway, handling 50000+ logs/second",
+      "technologies": [
+        "LLM Integration",
+        "Agile",
+        "Railway"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2020-11",
+      "end_date": "2023-06",
+      "duration": "2020-11 – 2023-06",
+      "duration_months": 31,
+      "description": "Architected and built RESTful APIs serving 50000+ requests/day using Actix, reducing response time by 37%\nReduced infrastructure costs by 39% through optimization using Actix\nOptimized database queries using Actix, improving query performance by 67%",
+      "technologies": [
+        "LlamaIndex",
+        "Actix",
+        "OpenAI API"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.67",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Microservices Platform using PHP, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PHP",
+        "Rust",
+        "C#"
+      ],
+      "url": "https://github.com/loriwilliams/ml-model-registry",
+      "date": "2023"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Developed Cache Layer using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "C#",
+        "ASP.NET"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2025",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C#",
+    "PHP",
+    "ASP.NET",
+    "NestJS",
+    "Redis",
+    "DynamoDB",
+    "Docker",
+    "Jenkins",
+    "Helm",
+    "GitHub Actions",
+    "Git",
+    "Vercel",
+    "Azure",
+    "Replicate",
+    "Anthropic",
+    "CI/CD",
+    "Agile",
+    "Event-Driven Architecture",
+    "GraphQL"
+  ],
+  "companies": [
+    "PipelineIO",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7120,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:44:40.656152",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

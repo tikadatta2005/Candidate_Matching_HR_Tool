@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+venv/
+
+# Model folders (optional - only if you don’t want to push them)
+models/
+*/models/
+
+# OS junk
+.DS_Store
+Thumbs.db

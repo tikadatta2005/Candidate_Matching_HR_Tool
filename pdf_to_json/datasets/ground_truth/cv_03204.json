@@ -1,0 +1,269 @@
+{
+  "full_name": "Briana Cooper",
+  "email": "briana.cooper@cooper.dev",
+  "location": "Jillville, Germany",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Briana Cooper",
+    "email": "briana.cooper@cooper.dev",
+    "phone": "001-712-631-4142x1582",
+    "location": "Jillville, Germany",
+    "linkedin_url": "https://linkedin.com/in/briana-cooper",
+    "github_url": "https://github.com/brianacooper",
+    "portfolio_url": "https://brianacooper.dev"
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in TypeScript, PHP, Kotlin. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Implemented caching layer with Agile, reducing database load by 59%\nLed migration from monolithic to microservices using Anthropic, improving system scalability by 60%",
+      "technologies": [
+        "Kafka",
+        "Git",
+        "Anthropic",
+        "Node.js",
+        "Agile"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-07",
+      "end_date": "2021-08",
+      "duration": "2020-07 – 2021-08",
+      "duration_months": 13,
+      "description": "Built automated CI/CD pipelines with MongoDB, reducing deployment time by 56%\nMentored team of 5 junior developers on MongoDB best practices\nBuilt automated CI/CD pipelines with REST API Design, reducing deployment time by 38%\nBuilt event-driven architecture using Go, processing 100+ events daily",
+      "technologies": [
+        "Go",
+        "REST API Design",
+        "MongoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2016-06",
+      "end_date": "2020-03",
+      "duration": "2016-06 – 2020-03",
+      "duration_months": 45,
+      "description": "Reduced infrastructure costs by 56% through optimization using Neon\nMentored team of 4 junior developers on LangChain best practices\nBuilt automated CI/CD pipelines with Azure OpenAI, reducing deployment time by 55%",
+      "technologies": [
+        "LangChain",
+        "Azure OpenAI",
+        "C#",
+        "Neon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": "3.79",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed API Gateway leveraging TypeScript microservices architecture with Kotlin for caching",
+      "technologies": [
+        "TypeScript",
+        "Kotlin",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Data Sync Platform leveraging FastAPI microservices architecture with PHP for caching",
+      "technologies": [
+        "Kotlin",
+        "FastAPI",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "PHP",
+    "Kotlin",
+    "Django",
+    "FastAPI",
+    "DynamoDB",
+    "PlanetScale",
+    "PostgreSQL",
+    "Docker",
+    "Kafka",
+    "Render",
+    "Fly.io",
+    "AWS",
+    "Claude API",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Replicate",
+    "Microservices",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Spotify",
+    "Uber",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Platform Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3204,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:06:07.314091",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

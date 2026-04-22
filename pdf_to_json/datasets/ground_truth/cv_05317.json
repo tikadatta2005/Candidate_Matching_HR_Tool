@@ -1,0 +1,372 @@
+{
+  "full_name": "Caitlyn Guerrero",
+  "email": "caitlyn.guerrero@protonmail.com",
+  "location": "Bakerhaven, UK",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Caitlyn Guerrero",
+    "email": "caitlyn.guerrero@protonmail.com",
+    "phone": "+1-460-526-9763x667",
+    "location": "Bakerhaven, UK",
+    "linkedin_url": "https://linkedin.com/in/caitlyn-guerrero",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, HCL, YAML. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Built automated backup solution using Terraform, ensuring 50000% data protection\nBuilt disaster recovery solution using Terraform, achieving RTO of 405ms\nEstablished GitOps workflows using Terraform, improving deployment frequency by 15%\nCreated self-service provisioning portal using Opsgenie, serving 50000+ engineers",
+      "technologies": [
+        " Triton Inference Server",
+        "Terraform",
+        "Rust",
+        "CircleCI",
+        "Opsgenie",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-07",
+      "end_date": "2022-01",
+      "duration": "2021-07 – 2022-01",
+      "duration_months": 6,
+      "description": "Designed and implemented infrastructure as code using Bash, managing 10000+ servers\nEstablished chaos engineering practices using Linkerd, improving system resilience\nDesigned and implemented infrastructure as code using Azure, managing 10000+ servers\nImplemented log aggregation using Zero Trust, processing 10000+ logs/day",
+      "technologies": [
+        "Bash",
+        "Azure",
+        "Linkerd",
+        "Zero Trust"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-06",
+      "end_date": "2021-01",
+      "duration": "2018-06 – 2021-01",
+      "duration_months": 31,
+      "description": "Established GitOps workflows using K3s, improving deployment frequency by 47%\nDesigned and implemented infrastructure as code using K3s, managing 100000+ servers",
+      "technologies": [
+        "SRE Practices",
+        "MLOps",
+        "Incident Management",
+        "Platform Engineering",
+        "Kale",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-08",
+      "end_date": "2018-05",
+      "duration": "2016-08 – 2018-05",
+      "duration_months": 21,
+      "description": "Built disaster recovery solution using Prometheus, achieving RTO of 133ms\nImplemented security scanning using Prometheus, identifying 100+ vulnerabilities",
+      "technologies": [
+        "TorchServe",
+        "Ansible",
+        "Buildah",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"These they cell center material special western\" — ArXiv 2021",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Respond share use coach reveal crime include free series moment positive\" — EMNLP 2025",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "YAML",
+    "Pulumi",
+    "CloudFormation",
+    "Helm",
+    "ArgoCD",
+    "Skopeo",
+    "Buildah",
+    "Podman",
+    "Docker",
+    "Envoy",
+    "Jenkins",
+    "GitHub Actions",
+    "Tekton",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Prometheus",
+    "Grafana",
+    "Datadog",
+    "Thanos",
+    "Hetzner",
+    "AWS",
+    "Linode",
+    "GCP",
+    "Oracle Cloud",
+    "MLflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "Incident Management",
+    "GitOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Confluent",
+    "Cloudflare",
+    "PipelineIO",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "SRE",
+    "Infrastructure Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5317,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:28:43.890672",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

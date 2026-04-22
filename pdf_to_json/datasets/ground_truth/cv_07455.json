@@ -1,0 +1,297 @@
+{
+  "full_name": "Savannah Roach",
+  "email": "savannah.roach@roach.dev",
+  "location": "Bartonshire, Australia",
+  "years_of_experience": 9.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Savannah Roach",
+    "email": "savannah.roach@roach.dev",
+    "phone": "001-334-500-7037",
+    "location": "Bartonshire, Australia",
+    "linkedin_url": "https://linkedin.com/in/savannah-roach",
+    "github_url": "https://github.com/savannahroach",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 9 years driving technical strategy and team excellence. Expert in Bash, Go, PowerShell with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Built disaster recovery solution using Python, achieving RTO of 350ms\nImplemented log aggregation using Python, processing 100000+ logs/day\nCreated self-service provisioning portal using Grafana, serving 100+ engineers\nEstablished GitOps workflows using Grafana, improving deployment frequency by 63%",
+      "technologies": [
+        "Go",
+        "Python",
+        "Linkerd",
+        "Grafana"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-09",
+      "end_date": "2022-11",
+      "duration": "2018-09 – 2022-11",
+      "duration_months": 50,
+      "description": "Optimized cloud infrastructure using Kale, reducing costs by 29%\nDesigned and implemented infrastructure as code using Kale, managing 5000+ servers\nImplemented container orchestration using GitHub Actions, managing 100000+ containers\nImplemented log aggregation using Kale, processing 100+ logs/day",
+      "technologies": [
+        "GitHub Actions",
+        "Kale",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-02",
+      "end_date": "2018-05",
+      "duration": "2016-02 – 2018-05",
+      "duration_months": 27,
+      "description": "Built disaster recovery solution using Terraform, achieving RTO of 312ms\nBuilt automated backup solution using ELK Stack, ensuring 10000% data protection\nBuilt disaster recovery solution using Terraform, achieving RTO of 88ms\nOptimized cloud infrastructure using Terraform, reducing costs by 47%",
+      "technologies": [
+        "Zero Trust",
+        "ELK Stack",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": "3.80",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": "3.10",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "PowerShell",
+    "Terraform",
+    "CDK",
+    "Skopeo",
+    "Kubernetes",
+    "Linkerd",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Jenkins",
+    "Grafana",
+    "Opsgenie",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "GCP",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Azure",
+    "Linode",
+    "TensorFlow Serving",
+    "MLflow",
+    "GitOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Palantir",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "SRE",
+    "Release Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "NUS",
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7455,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:52:19.015362",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

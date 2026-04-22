@@ -1,0 +1,268 @@
+{
+  "full_name": "Andrew James",
+  "email": "andrew.james@gmail.com",
+  "location": "Shannonside, India",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Andrew James",
+    "email": "andrew.james@gmail.com",
+    "phone": "001-642-917-0001",
+    "location": "Shannonside, India",
+    "linkedin_url": null,
+    "github_url": "https://github.com/andrewjames",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in Scala, Go, OpenAI API. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Built end-to-end ML pipeline using Scikit-learn, processing 5000+ samples daily\nDeveloped ML models using OpenCV, improving prediction accuracy by 53%\nBuilt end-to-end ML pipeline using PostgreSQL, processing 100000+ samples daily",
+      "technologies": [
+        "Scikit-learn",
+        "AWS SageMaker",
+        "OpenCV",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-03",
+      "end_date": "2022-12",
+      "duration": "2022-03 – 2022-12",
+      "duration_months": 9,
+      "description": "Established MLOps practices using OpenCV, reducing model deployment time by 22%\nDeveloped computer vision models using Pinecone, achieving 22% accuracy",
+      "technologies": [
+        "OpenCV",
+        "Pinecone",
+        "LLM Evaluation",
+        "Computer Vision",
+        "Go",
+        "LightGBM"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2017-08",
+      "end_date": "2022-01",
+      "duration": "2017-08 – 2022-01",
+      "duration_months": 53,
+      "description": "Implemented A/B testing framework using DVC, running 500+ experiments\nImplemented A/B testing framework using Neo4j, running 500+ experiments\nDesigned data warehousing solution using Polars, enabling analytics on 10000+ records\nBuilt end-to-end ML pipeline using Polars, processing 1000+ samples daily",
+      "technologies": [
+        "Weaviate",
+        "Neo4j",
+        "Fine-tuning",
+        "Polars",
+        "DVC"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Kaggle Competition"
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented NLP Text Analyzer using Scala, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Scala",
+        "Go",
+        "ChromaDB"
+      ],
+      "url": "https://github.com/andrewjames/pdf-parser-toolkit",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Martin-Hunter Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "Go",
+    "OpenAI API",
+    "LightGBM",
+    "DVC",
+    "Airflow",
+    "Qdrant",
+    "Redshift",
+    "ChromaDB",
+    "GCP Vertex AI",
+    "Lambda Labs",
+    "MLOps",
+    "Computer Vision",
+    "Statistical Modeling",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "Figma",
+    "Block",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "AI Engineer",
+    "Data Scientist"
+  ],
+  "universities": [
+    "UT Austin",
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3885,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:13:47.189321",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

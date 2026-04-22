@@ -1,0 +1,281 @@
+{
+  "full_name": "Michael Jones",
+  "email": "michael.jones@outlook.com",
+  "location": "Blankenshipport, UK",
+  "years_of_experience": 3.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Jones",
+    "email": "michael.jones@outlook.com",
+    "phone": "8965729142",
+    "location": "Blankenshipport, UK",
+    "linkedin_url": "https://linkedin.com/in/michael-jones",
+    "github_url": "https://github.com/michaeljones",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in YAML, HCL, and PowerShell. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Implemented log aggregation using Thanos, processing 100000+ logs/day\nImplemented log aggregation using Kubeflow, processing 5000+ logs/day\nBuilt disaster recovery solution using GCP, achieving RTO of 419ms",
+      "technologies": [
+        "GCP",
+        "Bash",
+        "Kubeflow",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": "3.78",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": null
+    },
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "PowerShell",
+    "Terraform",
+    "Pulumi",
+    "ArgoCD",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions",
+    "Jenkins",
+    "Grafana",
+    "Thanos",
+    "Linode",
+    "AWS",
+    "Azure",
+    "Hetzner",
+    "Oracle Cloud",
+    "Kubeflow",
+    "TorchServe",
+    "MLflow",
+    "Kale",
+    " Triton Inference Server",
+    "MLOps",
+    "GitOps",
+    "Incident Management",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Netflix"
+  ],
+  "job_titles": [
+    "SRE"
+  ],
+  "universities": [
+    "NUS",
+    "TU Delft"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6134,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:10.259431",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

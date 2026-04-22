@@ -1,0 +1,330 @@
+{
+  "full_name": "Ryan Boyd",
+  "email": "ryan.boyd@boyd.dev",
+  "location": "Tinaport, Brazil",
+  "years_of_experience": 3.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ryan Boyd",
+    "email": "ryan.boyd@boyd.dev",
+    "phone": "932.627.6654x842",
+    "location": "Tinaport, Brazil",
+    "linkedin_url": "https://linkedin.com/in/ryan-boyd",
+    "github_url": "https://github.com/ryanboyd",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in YAML, HCL, ArgoCD with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Established chaos engineering practices using Buildah, improving system resilience\nEstablished chaos engineering practices using Buildah, improving system resilience\nCreated self-service provisioning portal using Buildah, serving 50000+ engineers\nBuilt disaster recovery solution using Thanos, achieving RTO of 212ms",
+      "technologies": [
+        "Buildah",
+        "Kubernetes",
+        "Thanos"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-03",
+      "end_date": "2025-04",
+      "duration": "2022-03 – 2025-04",
+      "duration_months": 37,
+      "description": "Created monitoring and alerting system using Istio, reducing MTTR by 26%\nImplemented security scanning using Istio, identifying 500+ vulnerabilities\nImplemented log aggregation using Zero Trust, processing 100000+ logs/day",
+      "technologies": [
+        "Helm",
+        "Istio",
+        "Prometheus",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": "3.15",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Burton-Holland Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "ArgoCD",
+    "CloudFormation",
+    "Pulumi",
+    "Ansible",
+    "Docker",
+    "K3s",
+    "Linkerd",
+    "Kubernetes",
+    "GitLab CI",
+    "Tekton",
+    "CircleCI",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Datadog",
+    "Opsgenie",
+    "ELK Stack",
+    "PagerDuty",
+    "Linode",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "GCP",
+    "MLflow",
+    "Seldon",
+    "Kubeflow",
+    "TorchServe",
+    " Triton Inference Server",
+    "Zero Trust",
+    "Chaos Engineering",
+    "MLOps",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "Confluent",
+    "Google"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2239,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:55:59.680702",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

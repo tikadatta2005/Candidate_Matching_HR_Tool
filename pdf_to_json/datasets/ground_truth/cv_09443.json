@@ -1,0 +1,325 @@
+{
+  "full_name": "Dennis Mcguire",
+  "email": "dennis.mcguire@outlook.com",
+  "location": "Nelsonbury, Germany",
+  "years_of_experience": 11.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dennis Mcguire",
+    "email": "dennis.mcguire@outlook.com",
+    "phone": "(559)581-2825x1708",
+    "location": "Nelsonbury, Germany",
+    "linkedin_url": "https://linkedin.com/in/dennis-mcguire",
+    "github_url": "https://github.com/dennismcguire",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 12 years driving technical strategy and team excellence. Expert in Go, PowerShell, Terraform with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Built automated backup solution using TorchServe, ensuring 10000% data protection\nDesigned and implemented infrastructure as code using TorchServe, managing 500+ servers\nCreated monitoring and alerting system using Linode, reducing MTTR by 16%\nEstablished GitOps workflows using Linode, improving deployment frequency by 64%",
+      "technologies": [
+        "VictoriaMetrics",
+        "CloudFormation",
+        "Linode",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-03",
+      "end_date": "2022-09",
+      "duration": "2018-03 – 2022-09",
+      "duration_months": 54,
+      "description": "Created self-service provisioning portal using Jenkins, serving 5000+ engineers\nCreated self-service provisioning portal using Crossplane, serving 50000+ engineers",
+      "technologies": [
+        "Azure DevOps",
+        "GCP",
+        "MLflow",
+        "Jenkins",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-02",
+      "end_date": "2018-02",
+      "duration": "2014-02 – 2018-02",
+      "duration_months": 48,
+      "description": "Created monitoring and alerting system using Go, reducing MTTR by 54%\nEstablished GitOps workflows using Pulumi, improving deployment frequency by 42%\nImplemented container orchestration using Pulumi, managing 500+ containers\nBuilt CI/CD pipelines using Pulumi, reducing deployment time from 25s to 335ms",
+      "technologies": [
+        "Rust",
+        "Pulumi",
+        "Go",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2014",
+      "gpa": "3.81",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Kubernetes Cluster with PowerShell and Seldon, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "PowerShell",
+        "Seldon"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": "XG76FZ94"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Toward score generation institution growth through nothing discover share\" — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Key, Chambers and Johnson Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ford Group Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Terraform",
+    "Ansible",
+    "Kubernetes",
+    "Istio",
+    "Tekton",
+    "Azure DevOps",
+    "GitLab CI",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Datadog",
+    "PagerDuty",
+    "GCP",
+    "AWS",
+    "Hetzner",
+    "MLflow",
+    "TensorFlow Serving",
+    "Kale",
+    "Seldon",
+    "Chaos Engineering",
+    "SRE Practices",
+    "MLOps"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "DeployFast",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "SRE",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9443,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:24:56.085476",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "full_name": "Jose Young",
+  "email": "jose.young@outlook.com",
+  "location": "North William, UK",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "QA / Testing",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jose Young",
+    "email": "jose.young@outlook.com",
+    "phone": "+1-683-724-1117x175",
+    "location": "North William, UK",
+    "linkedin_url": "https://linkedin.com/in/jose-young",
+    "github_url": null,
+    "portfolio_url": "https://joseyoung.dev"
+  },
+  "summary": "Lead qa / testing professional with 8 years driving technical strategy and team excellence. Expert in Ruby, JavaScript, PyTest with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Developed BDD framework using Ruby, writing 5000+ scenarios\nBuilt accessibility testing using JUnit, ensuring compliance for 100000+ pages\nImplemented CI/CD testing using C#, catching 500+ defects pre-production\nBuilt accessibility testing using Playwright, ensuring compliance for 50000+ pages",
+      "technologies": [
+        "Ruby",
+        "TDD",
+        "C#",
+        "Playwright",
+        "Python",
+        "JUnit"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2020-10",
+      "end_date": "2023-02",
+      "duration": "2020-10 – 2023-02",
+      "duration_months": 28,
+      "description": "Built security testing automation using TDD, finding 5000+ vulnerabilities\nImplemented CI/CD testing using Agile Testing, catching 100000+ defects pre-production",
+      "technologies": [
+        "TDD",
+        "Agile Testing",
+        "Jira"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2017-08",
+      "end_date": "2020-09",
+      "duration": "2017-08 – 2020-09",
+      "duration_months": 37,
+      "description": "Developed API testing framework using TDD, testing 500+ endpoints\nBuilt mobile testing automation using Test Automation, testing on 10000+ devices",
+      "technologies": [
+        "PostgreSQL",
+        "TDD",
+        "BDD",
+        "Test Automation",
+        "C#"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Quality Assurance"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": "2.90",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sauce Labs",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Load Testing leveraging Cypress for core functionality and Ruby for optimization",
+      "technologies": [
+        "Ruby",
+        "Cypress",
+        "Appium"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Test Automation Framework using PyTest, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PyTest",
+        "JavaScript",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Developed BDD Framework using JavaScript, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "JavaScript",
+        "TestNG",
+        "Appium"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Alexander-Johnson Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "JavaScript",
+    "PyTest",
+    "TestNG",
+    "Cypress",
+    "Appium",
+    "Postman",
+    "Jira",
+    "Sauce Labs",
+    "Docker",
+    "Git",
+    "MySQL",
+    "Redis",
+    "AWS",
+    "GCP",
+    "Test Planning",
+    "TDD",
+    "Test Automation",
+    "Security Testing"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "Apple",
+    "Twilio"
+  ],
+  "job_titles": [
+    "QA Engineer",
+    "QA Lead",
+    "SDET"
+  ],
+  "universities": [
+    "Columbia University",
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8764,
+    "tier": "T5",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T14:18:26.361260",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

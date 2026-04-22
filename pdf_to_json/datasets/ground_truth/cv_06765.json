@@ -1,0 +1,293 @@
+{
+  "full_name": "Melissa Richards",
+  "email": "melissa.richards@gmail.com",
+  "location": "Chadport, Brazil",
+  "years_of_experience": 7.6,
+  "seniority_level": "senior",
+  "primary_domain": "Mobile Development",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Melissa Richards",
+    "email": "melissa.richards@gmail.com",
+    "phone": "289.879.6381x9486",
+    "location": "Chadport, Brazil",
+    "linkedin_url": null,
+    "github_url": "https://github.com/melissarichards",
+    "portfolio_url": "https://melissarichards.dev"
+  },
+  "summary": "Technical leader in mobile development with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Dart, TypeScript, UIKit.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Flutter Developer",
+      "title": "Flutter Developer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Created app analytics tracking using MVVM, providing insights on 100000+ users\nCreated in-app purchase integration using Java, generating 50000+ in revenue",
+      "technologies": [
+        "TypeScript",
+        "Java",
+        "TestFlight",
+        "MVVM",
+        "UIKit"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Android Developer",
+      "title": "Android Developer",
+      "start_date": "2020-10",
+      "end_date": "2023-06",
+      "duration": "2020-10 – 2023-06",
+      "duration_months": 32,
+      "description": "Implemented app streaming using Gradle, reducing download size by 39%\nImplemented app streaming using Flutter, reducing download size by 42%",
+      "technologies": [
+        "TestFlight",
+        "Gradle",
+        "App Center",
+        "KMP",
+        "Flutter"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Mobile Developer",
+      "title": "Mobile Developer",
+      "start_date": "2017-09",
+      "end_date": "2020-04",
+      "duration": "2017-09 – 2020-04",
+      "duration_months": 31,
+      "description": "Implemented biometric authentication using React Native, securing 50000+ user accounts\nImplemented app streaming using Supabase, reducing download size by 24%\nCreated app analytics tracking using Supabase, providing insights on 100+ users",
+      "technologies": [
+        "React Native",
+        "Xcode",
+        "Supabase"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Flutter Community"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "UIKit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React Native",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flutter",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fastlane",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CocoaPods",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Realm",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase Firestore",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Core Data",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hive",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RevenueCat",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Clean Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Offline-First",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MVVM",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD for Mobile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Xcode",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TestFlight",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Mobile CI/CD using TypeScript and React Native, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "TypeScript",
+        "Flutter",
+        "React Native"
+      ],
+      "url": "https://github.com/melissarichards/datapipe-cli",
+      "date": "2019"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created Mobile Backend API leveraging React Native for core functionality and UIKit for optimization",
+      "technologies": [
+        "UIKit",
+        "Flutter",
+        "React Native"
+      ],
+      "url": "https://github.com/melissarichards/schema-validator",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Church-Rivera Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "TypeScript",
+    "UIKit",
+    "React Native",
+    "Flutter",
+    "Firebase",
+    "Fastlane",
+    "CocoaPods",
+    "Realm",
+    "Firebase Firestore",
+    "Core Data",
+    "SQLite",
+    "Hive",
+    "RevenueCat",
+    "Supabase",
+    "Firebase",
+    "AWS Amplify",
+    "Clean Architecture",
+    "Offline-First",
+    "MVVM",
+    "CI/CD for Mobile",
+    "App Store Optimization"
+  ],
+  "companies": [
+    "Palantir",
+    "Spotify",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Flutter Developer",
+    "Android Developer",
+    "Mobile Developer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6765,
+    "tier": "T3",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T13:40:07.679662",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

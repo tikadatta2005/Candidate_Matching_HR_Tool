@@ -1,0 +1,349 @@
+{
+  "full_name": "Katie Mcdonald",
+  "email": "katie.mcdonald@outlook.com",
+  "location": "Bradberg, USA",
+  "years_of_experience": 13.0,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Katie Mcdonald",
+    "email": "katie.mcdonald@outlook.com",
+    "phone": "(502)499-2238x72434",
+    "location": "Bradberg, USA",
+    "linkedin_url": "https://linkedin.com/in/katie-mcdonald",
+    "github_url": "https://github.com/katiemcdonald",
+    "portfolio_url": "https://katiemcdonald.dev"
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Rust, Bash, Go with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Established GitOps workflows using Alibaba Cloud, improving deployment frequency by 26%\nBuilt disaster recovery solution using Rust, achieving RTO of 379ms",
+      "technologies": [
+        "Zero Trust",
+        "Rust",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-09",
+      "end_date": "2021-11",
+      "duration": "2019-09 – 2021-11",
+      "duration_months": 26,
+      "description": "Built CI/CD pipelines using Pulumi, reducing deployment time from 2s to 203ms\nCreated monitoring and alerting system using Tekton, reducing MTTR by 22%\nOptimized cloud infrastructure using AWS, reducing costs by 56%",
+      "technologies": [
+        "Tekton",
+        "Pulumi",
+        "AWS",
+        "SRE Practices",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-05",
+      "end_date": "2019-04",
+      "duration": "2016-05 – 2019-04",
+      "duration_months": 35,
+      "description": "Established chaos engineering practices using Argo Workflows, improving system resilience\nBuilt CI/CD pipelines using Kale, reducing deployment time from 7s to 172ms",
+      "technologies": [
+        "Argo Workflows",
+        "Kale",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2012-03",
+      "end_date": "2015-11",
+      "duration": "2012-03 – 2015-11",
+      "duration_months": 44,
+      "description": "Established chaos engineering practices using TorchServe, improving system resilience\nEstablished GitOps workflows using Bash, improving deployment frequency by 70%",
+      "technologies": [
+        "ELK Stack",
+        "Bash",
+        "TorchServe",
+        "HCL",
+        "GitLab CI",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Built GitOps Workflow using Rust and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Rust",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/katiemcdonald/task-scheduler",
+      "date": "2025"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built CI/CD Pipeline using Go and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Bash"
+      ],
+      "url": "https://github.com/katiemcdonald/resume-parser",
+      "date": "2024"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Built Log Aggregation Platform using Rust and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Go"
+      ],
+      "url": "https://github.com/katiemcdonald/prompt-playground",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Go",
+    "Pulumi",
+    "Crossplane",
+    "ArgoCD",
+    "Terraform",
+    "Skopeo",
+    "Buildah",
+    "Podman",
+    "Envoy",
+    "Linkerd",
+    "Argo Workflows",
+    "GitLab CI",
+    "Prometheus",
+    "Thanos",
+    "Opsgenie",
+    "ELK Stack",
+    "Linode",
+    "GCP",
+    "TensorFlow Serving",
+    "MLflow",
+    "Seldon",
+    "GitOps",
+    "Infrastructure as Code",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "AgentForge",
+    "HashiCorp",
+    "Netflix",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8297,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:11:21.455394",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

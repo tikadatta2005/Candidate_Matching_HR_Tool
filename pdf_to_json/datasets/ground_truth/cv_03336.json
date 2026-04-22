@@ -1,0 +1,273 @@
+{
+  "full_name": "Haley Green",
+  "email": "haley.green@gmail.com",
+  "location": "Ortiztown, USA",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Haley Green",
+    "email": "haley.green@gmail.com",
+    "phone": "754.676.5848",
+    "location": "Ortiztown, USA",
+    "linkedin_url": "https://linkedin.com/in/haley-green",
+    "github_url": "https://github.com/haleygreen",
+    "portfolio_url": "https://haleygreen.dev"
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 4 years building production systems. Skilled in Julia, SQL, PyTorch with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Implemented NLP solution using Fine-tuning, processing 100000+ text documents daily\nCreated recommendation system using Azure ML, increasing user engagement by 20%\nDesigned data warehousing solution using BigQuery, enabling analytics on 5000+ records\nImplemented NLP solution using BigQuery, processing 100000+ text documents daily",
+      "technologies": [
+        "Scala",
+        "GCP Vertex AI",
+        "Fine-tuning",
+        "PyTorch",
+        "BigQuery",
+        "Azure ML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-08",
+      "end_date": "2022-02",
+      "duration": "2021-08 – 2022-02",
+      "duration_months": 6,
+      "description": "Built ML model serving infrastructure using LLM Evaluation, handling 100000+ predictions/day\nImplemented NLP solution using LLM Evaluation, processing 100+ text documents daily\nImplemented A/B testing framework using Airflow, running 50000+ experiments",
+      "technologies": [
+        "Neptune",
+        "Airflow",
+        "R",
+        "A/B Testing",
+        "LLM Evaluation",
+        "Hugging Face"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2021",
+      "gpa": "3.34",
+      "activities": "AI Research"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.02",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Implemented Data Warehouse using Lambda Labs, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "Lambda Labs"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented Predictive Analytics Platform with Julia, integrating with SQL for seamless data flow",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "Snowflake"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed A/B Testing Framework leveraging Julia microservices architecture with SQL for caching",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "Airflow"
+      ],
+      "url": "https://github.com/haleygreen/health-check-service",
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": "XG69YF34"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "SQL",
+    "PyTorch",
+    "Claude API",
+    "Dagster",
+    "Dask",
+    "MLflow",
+    "Snowflake",
+    "Databricks",
+    "Redshift",
+    "Neo4j",
+    "GCP Vertex AI",
+    "Lambda Labs",
+    "Vector Databases",
+    "A/B Testing",
+    "MLOps"
+  ],
+  "companies": [
+    "AgentForge",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Data Scientist",
+    "AI Engineer"
+  ],
+  "universities": [
+    "TU Delft",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3336,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:07:34.568466",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

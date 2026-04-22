@@ -1,0 +1,278 @@
+{
+  "full_name": "Brittany Cook",
+  "email": "brittany.cook@cook.dev",
+  "location": "Lake Mary, Brazil",
+  "years_of_experience": 2.2,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brittany Cook",
+    "email": "brittany.cook@cook.dev",
+    "phone": "(243)616-3254",
+    "location": "Lake Mary, Brazil",
+    "linkedin_url": "https://linkedin.com/in/brittany-cook",
+    "github_url": "https://github.com/brittanycook",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in SQL, Julia, and LightGBM. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Built real-time analytics dashboard using Databricks, used by 100000+ stakeholders\nDeveloped ML models using PostgreSQL, improving prediction accuracy by 55%\nBuilt end-to-end ML pipeline using Databricks, processing 100+ samples daily\nImplemented NLP solution using PostgreSQL, processing 500+ text documents daily",
+      "technologies": [
+        "Databricks",
+        "RAG",
+        "PostgreSQL",
+        "MATLAB",
+        "Neo4j"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-12",
+      "end_date": "2025-05",
+      "duration": "2023-12 – 2025-05",
+      "duration_months": 17,
+      "description": "Implemented NLP solution using Computer Vision, processing 500+ text documents daily\nCreated feature engineering pipeline using JAX, reducing preprocessing time by 59%\nBuilt real-time analytics dashboard using JAX, used by 5000+ stakeholders\nImplemented A/B testing framework using Qdrant, running 50000+ experiments",
+      "technologies": [
+        "Vector Databases",
+        "MLflow",
+        "Qdrant",
+        "JAX",
+        "Polars",
+        "Computer Vision"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "AI Research"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2023",
+      "gpa": "3.62",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created A/B Testing Framework leveraging SQL for core functionality and Julia for optimization",
+      "technologies": [
+        "SQL",
+        "Julia",
+        "Fine-tuning"
+      ],
+      "url": "https://github.com/brittanycook/pdf-parser-toolkit",
+      "date": "2021"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Built Data Warehouse using SQL and Hugging Face, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "SQL",
+        "Julia",
+        "Hugging Face"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed and implemented NLP Text Analyzer with Julia, integrating with SQL for seamless data flow",
+      "technologies": [
+        "SQL",
+        "Julia",
+        "Computer Vision"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Garcia-Davidson Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Julia",
+    "LightGBM",
+    "OpenCV",
+    "TensorFlow",
+    "Hugging Face",
+    "DVC",
+    "Airflow",
+    "Kubeflow",
+    "Pinecone",
+    "MongoDB",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "GCP Vertex AI",
+    "Vector Databases",
+    "Fine-tuning",
+    "MLOps",
+    "Computer Vision"
+  ],
+  "companies": [
+    "Microsoft",
+    "Spotify"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5359,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:29:03.612753",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

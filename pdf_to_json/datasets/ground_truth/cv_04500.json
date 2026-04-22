@@ -1,0 +1,378 @@
+{
+  "full_name": "Cheryl Smith",
+  "email": "cheryl.smith@smith.dev",
+  "location": "Stevetown, France",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Cheryl Smith",
+    "email": "cheryl.smith@smith.dev",
+    "phone": "8243263632",
+    "location": "Stevetown, France",
+    "linkedin_url": "https://linkedin.com/in/cheryl-smith",
+    "github_url": null,
+    "portfolio_url": "https://cherylsmith.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Bash, Python, and CDK. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Built disaster recovery solution using Envoy, achieving RTO of 227ms\nImplemented log aggregation using Incident Management, processing 1000+ logs/day\nBuilt disaster recovery solution using Incident Management, achieving RTO of 498ms\nImplemented security scanning using Incident Management, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "Incident Management",
+        "Envoy",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-09",
+      "end_date": "2022-12",
+      "duration": "2020-09 – 2022-12",
+      "duration_months": 27,
+      "description": "Implemented log aggregation using Prometheus, processing 10000+ logs/day\nBuilt automated backup solution using K3s, ensuring 100000% data protection",
+      "technologies": [
+        "Prometheus",
+        "K3s",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-08",
+      "end_date": "2020-04",
+      "duration": "2019-08 – 2020-04",
+      "duration_months": 8,
+      "description": "Optimized cloud infrastructure using Oracle Cloud, reducing costs by 60%\nBuilt disaster recovery solution using Grafana, achieving RTO of 407ms\nEstablished chaos engineering practices using Grafana, improving system resilience\nImplemented container orchestration using Oracle Cloud, managing 100+ containers",
+      "technologies": [
+        "Grafana",
+        "Python",
+        "Tekton",
+        "MLflow",
+        "Oracle Cloud",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-06",
+      "end_date": "2019-05",
+      "duration": "2016-06 – 2019-05",
+      "duration_months": 35,
+      "description": "Established chaos engineering practices using Kubernetes, improving system resilience\nImplemented security scanning using Seldon, identifying 5000+ vulnerabilities\nEstablished GitOps workflows using GitHub Actions, improving deployment frequency by 28%\nBuilt automated backup solution using Kubernetes, ensuring 1000% data protection",
+      "technologies": [
+        "YAML",
+        "Seldon",
+        "GitHub Actions",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Monitoring System leveraging Bash microservices architecture with Python for caching",
+      "technologies": [
+        "Bash",
+        "Python",
+        "Platform Engineering"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Built Infrastructure as Code with GitHub Actions and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Bash",
+        "Python",
+        "GitHub Actions"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created CI/CD Pipeline leveraging Python for core functionality and Bash for optimization",
+      "technologies": [
+        "Bash",
+        "Python",
+        "MLflow"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2024",
+      "credential_id": null
+    },
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Larson-Barrett Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "CDK",
+    "Terraform",
+    "ArgoCD",
+    "Buildah",
+    "Skopeo",
+    "Kubernetes",
+    "Argo Workflows",
+    "Tekton",
+    "CircleCI",
+    "Azure DevOps",
+    "GitHub Actions",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Grafana",
+    "Prometheus",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Azure",
+    "GCP",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Seldon",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "Datadog",
+    "PipelineIO",
+    "Confluent",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "SRE",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4500,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:20:37.671597",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

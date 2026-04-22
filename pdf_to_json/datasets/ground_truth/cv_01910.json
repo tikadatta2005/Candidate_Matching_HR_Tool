@@ -1,0 +1,348 @@
+{
+  "full_name": "Anthony Logan",
+  "email": "anthony.logan@outlook.com",
+  "location": "Fredericktown, Australia",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Anthony Logan",
+    "email": "anthony.logan@outlook.com",
+    "phone": "(721)547-0616x53730",
+    "location": "Fredericktown, Australia",
+    "linkedin_url": "https://linkedin.com/in/anthony-logan",
+    "github_url": "https://github.com/anthonylogan",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Python, PowerShell, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Optimized cloud infrastructure using Hetzner, reducing costs by 23%\nImplemented container orchestration using AWS, managing 1000+ containers\nDesigned and implemented infrastructure as code using Kubernetes, managing 500+ servers\nCreated self-service provisioning portal using Kubernetes, serving 5000+ engineers",
+      "technologies": [
+        "AWS",
+        "VictoriaMetrics",
+        "Hetzner",
+        "GitHub Actions",
+        "GitOps",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-01",
+      "end_date": "2021-12",
+      "duration": "2019-01 – 2021-12",
+      "duration_months": 35,
+      "description": "Built CI/CD pipelines using Zero Trust, reducing deployment time from 9s to 395ms\nEstablished chaos engineering practices using Zero Trust, improving system resilience",
+      "technologies": [
+        "Azure DevOps",
+        "Oracle Cloud",
+        "Python",
+        "DigitalOcean",
+        "Docker",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-12",
+      "end_date": "2018-07",
+      "duration": "2016-12 – 2018-07",
+      "duration_months": 19,
+      "description": "Built disaster recovery solution using GCP, achieving RTO of 224ms\nImplemented container orchestration using Chaos Engineering, managing 10000+ containers\nCreated self-service provisioning portal using TensorFlow Serving, serving 500+ engineers\nEstablished chaos engineering practices using GitLab CI, improving system resilience",
+      "technologies": [
+        "TensorFlow Serving",
+        "GCP",
+        "GitLab CI",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.18",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Developed Secrets Management using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Go",
+        "PowerShell"
+      ],
+      "url": "https://github.com/anthonylogan/log-aggregator",
+      "date": "2025"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Container Registry with Go and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Go",
+        "PowerShell"
+      ],
+      "url": "https://github.com/anthonylogan/health-check-service",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Rust",
+    "Go",
+    "Bash",
+    "CloudFormation",
+    "Crossplane",
+    "Pulumi",
+    "Terraform",
+    "Helm",
+    "Docker",
+    "Skopeo",
+    "Envoy",
+    "Linkerd",
+    "CircleCI",
+    "Tekton",
+    "Argo Workflows",
+    "VictoriaMetrics",
+    "Grafana",
+    "Prometheus",
+    "Datadog",
+    "Azure",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Seldon",
+    "Kale",
+    " Triton Inference Server",
+    "MLOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Microsoft",
+    "Meta",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1910,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:16.982109",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

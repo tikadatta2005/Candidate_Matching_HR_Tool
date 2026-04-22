@@ -1,0 +1,318 @@
+{
+  "full_name": "Caleb Bennett",
+  "email": "caleb.bennett@outlook.com",
+  "location": "Erikaborough, Canada",
+  "years_of_experience": 5.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Caleb Bennett",
+    "email": "caleb.bennett@outlook.com",
+    "phone": "001-529-360-5865",
+    "location": "Erikaborough, Canada",
+    "linkedin_url": "https://linkedin.com/in/caleb-bennett",
+    "github_url": "https://github.com/calebbennett",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, Bash, CDK.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Built automated backup solution using TensorFlow Serving, ensuring 10000% data protection\nBuilt CI/CD pipelines using GCP, reducing deployment time from 13s to 155ms\nDesigned and implemented infrastructure as code using Rust, managing 50000+ servers\nOptimized cloud infrastructure using TensorFlow Serving, reducing costs by 33%",
+      "technologies": [
+        "PagerDuty",
+        "TensorFlow Serving",
+        "TorchServe",
+        "Rust",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-08",
+      "end_date": "2022-07",
+      "duration": "2021-08 – 2022-07",
+      "duration_months": 11,
+      "description": "Built automated backup solution using Tekton, ensuring 50000% data protection\nEstablished chaos engineering practices using Ansible, improving system resilience",
+      "technologies": [
+        "Tekton",
+        "PagerDuty",
+        "Grafana",
+        "SRE Practices",
+        "Ansible",
+        "ELK Stack"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-06",
+      "end_date": "2021-04",
+      "duration": "2020-06 – 2021-04",
+      "duration_months": 10,
+      "description": "Built automated backup solution using Podman, ensuring 1000% data protection\nImplemented log aggregation using Linkerd, processing 10000+ logs/day",
+      "technologies": [
+        "Linkerd",
+        "ArgoCD",
+        "MLflow",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.37",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Google DevFest 2020",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "CDK",
+    "Ansible",
+    "Crossplane",
+    "CloudFormation",
+    "K3s",
+    "Skopeo",
+    "Buildah",
+    "Istio",
+    "Linkerd",
+    "Argo Workflows",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "Tekton",
+    "Opsgenie",
+    "Grafana",
+    "Prometheus",
+    "Hetzner",
+    "Alibaba Cloud",
+    "AWS",
+    "Azure",
+    " Triton Inference Server",
+    "TorchServe",
+    "MLflow",
+    "SRE Practices",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Supabase",
+    "Uber",
+    "Amazon"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2143,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:55:11.216027",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

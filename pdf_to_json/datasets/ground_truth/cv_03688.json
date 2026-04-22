@@ -1,0 +1,284 @@
+{
+  "full_name": "Felicia Gray",
+  "email": "felicia.gray@yahoo.com",
+  "location": "New Christopher, Japan",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Felicia Gray",
+    "email": "felicia.gray@yahoo.com",
+    "phone": "(482)536-0835",
+    "location": "New Christopher, Japan",
+    "linkedin_url": "https://linkedin.com/in/felicia-gray",
+    "github_url": "https://github.com/feliciagray",
+    "portfolio_url": "https://feliciagray.dev"
+  },
+  "summary": "Experienced software engineer with expertise in R, Go, and SQL. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Developed computer vision models using PyTorch, achieving 59% accuracy\nBuilt ML model serving infrastructure using Prompt Engineering, handling 1000+ predictions/day\nBuilt real-time analytics dashboard using PyTorch, used by 100+ stakeholders\nEstablished MLOps practices using AWS SageMaker, reducing model deployment time by 69%",
+      "technologies": [
+        "PyTorch",
+        "Prompt Engineering",
+        "AWS SageMaker"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-09",
+      "end_date": "2024-11",
+      "duration": "2021-09 – 2024-11",
+      "duration_months": 38,
+      "description": "Implemented A/B testing framework using A/B Testing, running 100000+ experiments\nDeveloped data visualization tools using Computer Vision, used by 5000+ analysts\nBuilt ML model serving infrastructure using A/B Testing, handling 1000+ predictions/day",
+      "technologies": [
+        "A/B Testing",
+        "LangChain",
+        "Computer Vision"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.00",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Created Data Quality Monitor leveraging R for core functionality and SQL for optimization",
+      "technologies": [
+        "Go",
+        "R",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Built A/B Testing Framework with R and SQL, serving 10,000+ daily active users",
+      "technologies": [
+        "Scala",
+        "R",
+        "SQL"
+      ],
+      "url": "https://github.com/feliciagray/graph-query-builder",
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed A/B Testing Framework using Scala, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "SQL",
+        "Scala",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Go",
+    "SQL",
+    "Scala",
+    "TensorFlow",
+    "LightGBM",
+    "Dask",
+    "DVC",
+    "PostgreSQL",
+    "Redshift",
+    "ChromaDB",
+    "Neo4j",
+    "Databricks",
+    "Lambda Labs",
+    "Databricks",
+    "Hugging Face Endpoints",
+    "AWS SageMaker",
+    "Computer Vision",
+    "Vector Databases",
+    "Statistical Modeling"
+  ],
+  "companies": [
+    "Confluent",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "MIT"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3688,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:11:30.688649",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

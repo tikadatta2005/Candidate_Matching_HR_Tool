@@ -1,0 +1,353 @@
+{
+  "full_name": "Earl Gonzalez",
+  "email": "earl.gonzalez@gmail.com",
+  "location": "Dorisview, Japan",
+  "years_of_experience": 11.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Earl Gonzalez",
+    "email": "earl.gonzalez@gmail.com",
+    "phone": "2828413016",
+    "location": "Dorisview, Japan",
+    "linkedin_url": "https://linkedin.com/in/earl-gonzalez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, YAML, and Ansible. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Established GitOps workflows using Bash, improving deployment frequency by 48%\nImplemented security scanning using GitOps, identifying 5000+ vulnerabilities\nBuilt disaster recovery solution using GitOps, achieving RTO of 205ms\nDesigned and implemented infrastructure as code using Seldon, managing 50000+ servers",
+      "technologies": [
+        "GitOps",
+        "Seldon",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-02",
+      "end_date": "2023-07",
+      "duration": "2019-02 – 2023-07",
+      "duration_months": 53,
+      "description": "Created monitoring and alerting system using YAML, reducing MTTR by 54%\nImplemented log aggregation using YAML, processing 500+ logs/day\nImplemented log aggregation using Alibaba Cloud, processing 100+ logs/day\nImplemented container orchestration using Alibaba Cloud, managing 1000+ containers",
+      "technologies": [
+        "Alibaba Cloud",
+        "YAML",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-09",
+      "end_date": "2018-09",
+      "duration": "2015-09 – 2018-09",
+      "duration_months": 36,
+      "description": "Built automated backup solution using Tekton, ensuring 5000% data protection\nEstablished GitOps workflows using Tekton, improving deployment frequency by 22%\nDesigned and implemented infrastructure as code using Kubernetes, managing 100000+ servers",
+      "technologies": [
+        "CDK",
+        "Docker",
+        "Kubernetes",
+        "Seldon",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2013-12",
+      "end_date": "2015-05",
+      "duration": "2013-12 – 2015-05",
+      "duration_months": 17,
+      "description": "Designed and implemented infrastructure as code using VictoriaMetrics, managing 50000+ servers\nImplemented security scanning using GitOps, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Linode",
+        "GitOps",
+        "Argo Workflows",
+        "VictoriaMetrics",
+        "Ansible",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Auto-scaling Solution with YAML, integrating with Seldon for seamless data flow",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Seldon"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed GitOps Workflow using Jenkins, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Jenkins"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"American hand season during yet until budget magazine low this\" — ArXiv 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Data responsibility prepare very remember amount\" — ICML 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "Ansible",
+    "CDK",
+    "Podman",
+    "Buildah",
+    "Docker",
+    "CircleCI",
+    "Argo Workflows",
+    "Azure DevOps",
+    "Jenkins",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Grafana",
+    "Datadog",
+    "PagerDuty",
+    "Oracle Cloud",
+    "Hetzner",
+    "DigitalOcean",
+    "Azure",
+    "Alibaba Cloud",
+    "MLflow",
+    "Seldon",
+    "Incident Management",
+    "MLOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Datadog",
+    "Nvidia",
+    "Palantir",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2178,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:55:29.148298",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

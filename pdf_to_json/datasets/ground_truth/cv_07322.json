@@ -1,0 +1,399 @@
+{
+  "full_name": "Sheila Wise",
+  "email": "sheila.wise@protonmail.com",
+  "location": "Lake James, Brazil",
+  "years_of_experience": 12.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sheila Wise",
+    "email": "sheila.wise@protonmail.com",
+    "phone": "606.305.8734x875",
+    "location": "Lake James, Brazil",
+    "linkedin_url": "https://linkedin.com/in/sheila-wise",
+    "github_url": "https://github.com/sheilawise",
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 12+ years defining technical strategy for enterprise transformations. Subject matter expert in Python, Go, Rust.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Implemented container orchestration using Rust, managing 100+ containers\nCreated monitoring and alerting system using GitLab CI, reducing MTTR by 56%",
+      "technologies": [
+        "Rust",
+        "GitLab CI",
+        "Thanos",
+        "Argo Workflows",
+        "GitHub Actions",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2021-04",
+      "duration": "2019-03 – 2021-04",
+      "duration_months": 25,
+      "description": "Created monitoring and alerting system using AWS, reducing MTTR by 16%\nDesigned and implemented infrastructure as code using AWS, managing 5000+ servers\nImplemented security scanning using Zero Trust, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "AWS",
+        "Linkerd",
+        "Zero Trust",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-07",
+      "end_date": "2018-10",
+      "duration": "2017-07 – 2018-10",
+      "duration_months": 15,
+      "description": "Implemented security scanning using Datadog, identifying 100000+ vulnerabilities\nOptimized cloud infrastructure using MLOps, reducing costs by 20%",
+      "technologies": [
+        "PowerShell",
+        "SRE Practices",
+        "Ansible",
+        "MLOps",
+        "Datadog",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-12",
+      "end_date": "2017-07",
+      "duration": "2015-12 – 2017-07",
+      "duration_months": 19,
+      "description": "Built CI/CD pipelines using K3s, reducing deployment time from 20s to 195ms\nBuilt automated backup solution using CloudFormation, ensuring 100000% data protection",
+      "technologies": [
+        "K3s",
+        "CloudFormation",
+        "YAML",
+        "Buildah",
+        "Prometheus"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2012-12",
+      "end_date": "2015-10",
+      "duration": "2012-12 – 2015-10",
+      "duration_months": 34,
+      "description": "Created monitoring and alerting system using DigitalOcean, reducing MTTR by 20%\nBuilt automated backup solution using DigitalOcean, ensuring 100000% data protection\nImplemented container orchestration using DigitalOcean, managing 500+ containers",
+      "technologies": [
+        "GitHub Actions",
+        "DigitalOcean",
+        "Alibaba Cloud",
+        "Azure DevOps",
+        "Crossplane",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2013",
+      "gpa": "2.81",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Built Secrets Management using Rust and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "Python",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Wear happy still artist letter\" — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Rust",
+    "YAML",
+    "CDK",
+    "Pulumi",
+    "CloudFormation",
+    "Helm",
+    "Crossplane",
+    "Linkerd",
+    "Kubernetes",
+    "CircleCI",
+    "Argo Workflows",
+    "Tekton",
+    "Jenkins",
+    "Datadog",
+    "Prometheus",
+    "ELK Stack",
+    "PagerDuty",
+    "Grafana",
+    "GCP",
+    "Oracle Cloud",
+    "Seldon",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kale",
+    "Zero Trust",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "GitOps",
+    "MLOps"
+  ],
+  "companies": [
+    "Figma",
+    "Twilio",
+    "PipelineIO",
+    "NeuroLink Labs",
+    "Google"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7322,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:49:12.458444",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

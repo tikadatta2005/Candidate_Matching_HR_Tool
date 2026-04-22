@@ -1,0 +1,301 @@
+{
+  "full_name": "Albert Christian",
+  "email": "albert.christian@protonmail.com",
+  "location": "South Victoriaport, Australia",
+  "years_of_experience": 5.6,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Albert Christian",
+    "email": "albert.christian@protonmail.com",
+    "phone": "001-737-518-9327x66526",
+    "location": "South Victoriaport, Australia",
+    "linkedin_url": "https://linkedin.com/in/albert-christian",
+    "github_url": "https://github.com/albertchristian",
+    "portfolio_url": "https://albertchristian.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in HCL, Go, and Bash. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Implemented container orchestration using SRE Practices, managing 100000+ containers\nBuilt disaster recovery solution using K3s, achieving RTO of 238ms\nBuilt disaster recovery solution using Crossplane, achieving RTO of 188ms\nImplemented log aggregation using SRE Practices, processing 500+ logs/day",
+      "technologies": [
+        "K3s",
+        "CDK",
+        "SRE Practices",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-08",
+      "end_date": "2023-01",
+      "duration": "2020-08 – 2023-01",
+      "duration_months": 29,
+      "description": "Built disaster recovery solution using Thanos, achieving RTO of 63ms\nBuilt automated backup solution using Istio, ensuring 50000% data protection\nBuilt disaster recovery solution using Istio, achieving RTO of 444ms\nCreated self-service provisioning portal using Datadog, serving 100000+ engineers",
+      "technologies": [
+        "Datadog",
+        "Thanos",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": "3.17",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "Bash",
+    "Python",
+    "Rust",
+    "Pulumi",
+    "Helm",
+    "Docker",
+    "Podman",
+    "Tekton",
+    "Jenkins",
+    "Datadog",
+    "Grafana",
+    "ELK Stack",
+    "Thanos",
+    "Prometheus",
+    "Azure",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Kale",
+    "TorchServe",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Seldon",
+    "Platform Engineering",
+    "SRE Practices",
+    "Incident Management",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Airbnb",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4157,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:16:50.761901",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

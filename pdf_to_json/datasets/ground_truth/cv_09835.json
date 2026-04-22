@@ -1,0 +1,306 @@
+{
+  "full_name": "Yvonne Martin",
+  "email": "yvonne.martin@gmail.com",
+  "location": "New Jason, Netherlands",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Yvonne Martin",
+    "email": "yvonne.martin@gmail.com",
+    "phone": "+1-692-864-3524x1776",
+    "location": "New Jason, Netherlands",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in TypeScript, Java, and Express.js. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Developed real-time data processing pipeline using Go, handling 100+ logs/second\nOptimized database queries using Kubernetes, improving query performance by 63%",
+      "technologies": [
+        "Go",
+        "Terraform",
+        "Helm",
+        "Kubernetes",
+        "Heroku",
+        "Neon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-03",
+      "end_date": "2023-06",
+      "duration": "2022-03 – 2023-06",
+      "duration_months": 15,
+      "description": "Mentored team of 5 junior developers on NestJS best practices\nReduced infrastructure costs by 55% through optimization using MySQL\nArchitected and built RESTful APIs serving 500+ requests/day using Google Gemini, reducing response time by 55%\nMentored team of 8 junior developers on NestJS best practices",
+      "technologies": [
+        "Ruby",
+        "NestJS",
+        "Google Gemini",
+        "MySQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": "3.49",
+      "activities": "Open Source Contributor"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Implemented Database Proxy using Express.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Express.js",
+        "Gin",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Designed Message Queue System leveraging Java microservices architecture with Gin for caching",
+      "technologies": [
+        "Express.js",
+        "Gin",
+        "Java"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Developed Payment Processing System using Gin, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Gin",
+        "TypeScript",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2020",
+      "credential_id": "BB48XO97"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Burton, Mitchell and Smith Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Man such hit various stage tough\" — ICML 2023",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Java",
+    "Express.js",
+    "Gin",
+    "PlanetScale",
+    "Cassandra",
+    "MongoDB",
+    "ArgoCD",
+    "gRPC",
+    "Jenkins",
+    "Nginx",
+    "Docker",
+    "Heroku",
+    "Vercel",
+    "Railway",
+    "AWS",
+    "Anthropic",
+    "Claude API",
+    "GraphQL",
+    "RAG Architecture",
+    "CI/CD"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Confluent"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "TU Munich",
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9835,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:28:38.827412",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "full_name": "Pamela Green",
+  "email": "pamela.green@outlook.com",
+  "location": "West Dianeport, UAE",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Pamela Green",
+    "email": "pamela.green@outlook.com",
+    "phone": "572-778-1219x657",
+    "location": "West Dianeport, UAE",
+    "linkedin_url": "https://linkedin.com/in/pamela-green",
+    "github_url": "https://github.com/pamelagreen",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in HCL, Rust, Bash.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Built disaster recovery solution using VictoriaMetrics, achieving RTO of 203ms\nDesigned and implemented infrastructure as code using Datadog, managing 500+ servers",
+      "technologies": [
+        "Datadog",
+        "YAML",
+        "Jenkins",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-07",
+      "end_date": "2022-12",
+      "duration": "2021-07 – 2022-12",
+      "duration_months": 17,
+      "description": "Optimized cloud infrastructure using CloudFormation, reducing costs by 32%\nBuilt automated backup solution using Pulumi, ensuring 100% data protection\nBuilt disaster recovery solution using Python, achieving RTO of 211ms",
+      "technologies": [
+        "Pulumi",
+        "CloudFormation",
+        "VictoriaMetrics",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-08",
+      "end_date": "2021-05",
+      "duration": "2019-08 – 2021-05",
+      "duration_months": 21,
+      "description": "Created self-service provisioning portal using Docker, serving 100000+ engineers\nImplemented container orchestration using Docker, managing 100000+ containers",
+      "technologies": [
+        "PagerDuty",
+        "Docker",
+        "Datadog"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Log Aggregation Platform leveraging Python for core functionality and HCL for optimization",
+      "technologies": [
+        "Python",
+        "Rust",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Created Secrets Management leveraging YAML for core functionality and Bash for optimization",
+      "technologies": [
+        "YAML",
+        "Rust",
+        "Bash"
+      ],
+      "url": "https://github.com/pamelagreen/token-bucket-limiter",
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2019",
+      "credential_id": "BD96CT06"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ortiz-Washington Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "Bash",
+    "YAML",
+    "Python",
+    "Pulumi",
+    "Crossplane",
+    "Ansible",
+    "Podman",
+    "K3s",
+    "Skopeo",
+    "Docker",
+    "Tekton",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Thanos",
+    "Grafana",
+    "PagerDuty",
+    "Hetzner",
+    "Alibaba Cloud",
+    "GCP",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Seldon",
+    "MLflow",
+    " Triton Inference Server",
+    "Chaos Engineering",
+    "Zero Trust",
+    "SRE Practices",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Amazon",
+    "DeployFast",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3518,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:09:37.155662",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

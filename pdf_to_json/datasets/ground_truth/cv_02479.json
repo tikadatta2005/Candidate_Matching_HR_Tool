@@ -1,0 +1,320 @@
+{
+  "full_name": "Rachael Ray",
+  "email": "rachael.ray@gmail.com",
+  "location": "South Cynthiamouth, USA",
+  "years_of_experience": 10.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Rachael Ray",
+    "email": "rachael.ray@gmail.com",
+    "phone": "001-228-386-6898",
+    "location": "South Cynthiamouth, USA",
+    "linkedin_url": "https://linkedin.com/in/rachael-ray",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Python, and HCL. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Created self-service provisioning portal using Chaos Engineering, serving 100000+ engineers\nBuilt CI/CD pipelines using Hetzner, reducing deployment time from 3s to 175ms\nBuilt CI/CD pipelines using Ansible, reducing deployment time from 6s to 112ms",
+      "technologies": [
+        "Helm",
+        "Seldon",
+        "Ansible",
+        "Chaos Engineering",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-08",
+      "end_date": "2021-12",
+      "duration": "2018-08 – 2021-12",
+      "duration_months": 40,
+      "description": "Built CI/CD pipelines using Terraform, reducing deployment time from 23s to 112ms\nImplemented security scanning using Terraform, identifying 1000+ vulnerabilities\nBuilt automated backup solution using Infrastructure as Code, ensuring 100000% data protection",
+      "technologies": [
+        "Bash",
+        "SRE Practices",
+        "Terraform",
+        "Infrastructure as Code",
+        "Podman",
+        "CDK"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-02",
+      "end_date": "2018-05",
+      "duration": "2015-02 – 2018-05",
+      "duration_months": 39,
+      "description": "Created self-service provisioning portal using Linkerd, serving 50000+ engineers\nBuilt CI/CD pipelines using Kubernetes, reducing deployment time from 16s to 237ms",
+      "technologies": [
+        "Kubernetes",
+        "Linkerd",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Disaster Recovery System with Rust, integrating with Python for seamless data flow",
+      "technologies": [
+        "Python",
+        "HCL",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at White, Cooper and Friedman Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "HCL",
+    "YAML",
+    "Bash",
+    "Pulumi",
+    "Ansible",
+    "ArgoCD",
+    "Linkerd",
+    "Docker",
+    "Azure DevOps",
+    "CircleCI",
+    "GitHub Actions",
+    "PagerDuty",
+    "Prometheus",
+    "Grafana",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Linode",
+    "GCP",
+    "Hetzner",
+    "Kale",
+    "Seldon",
+    "MLflow",
+    "Zero Trust",
+    "Incident Management",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "PipelineIO",
+    "ModelShip",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2479,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:58:00.040703",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

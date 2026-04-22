@@ -1,0 +1,307 @@
+{
+  "full_name": "Emily Andrade",
+  "email": "emily.andrade@andrade.dev",
+  "location": "Lawrencehaven, UK",
+  "years_of_experience": 3.3,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Emily Andrade",
+    "email": "emily.andrade@andrade.dev",
+    "phone": "(800)243-0878x61030",
+    "location": "Lawrencehaven, UK",
+    "linkedin_url": "https://linkedin.com/in/emily-andrade",
+    "github_url": "https://github.com/emilyandrade",
+    "portfolio_url": "https://emilyandrade.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Rust, Node.js, and NestJS. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Developed real-time data processing pipeline using ArgoCD, handling 1000+ events/second\nDeveloped real-time data processing pipeline using CI/CD, handling 5000+ queries/second\nMentored team of 4 junior developers on Event-Driven Architecture best practices",
+      "technologies": [
+        "Helm",
+        "ArgoCD",
+        "CI/CD",
+        "Event-Driven Architecture",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-07",
+      "end_date": "2024-05",
+      "duration": "2022-07 – 2024-05",
+      "duration_months": 22,
+      "description": "Designed and implemented message queue system using Terraform, processing 1000+ messages/hour\nImplemented caching layer with Express.js, reducing database load by 38%\nMentored team of 4 junior developers on PHP best practices",
+      "technologies": [
+        "Express.js",
+        "CockroachDB",
+        "PHP",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": "3.50",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Event Streaming Service using Node.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rails",
+        "Node.js",
+        "Django"
+      ],
+      "url": "https://github.com/emilyandrade/prompt-playground",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Certified Professional Java SE",
+      "issuer": "Oracle",
+      "date": "2022",
+      "credential_id": "XP74TG99"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2019",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Node.js",
+    "NestJS",
+    "LlamaIndex",
+    "Rails",
+    "Django",
+    "CockroachDB",
+    "Cassandra",
+    "Elasticsearch",
+    "Neon",
+    "RabbitMQ",
+    "ArgoCD",
+    "Ansible",
+    "Azure",
+    "Vercel",
+    "DigitalOcean",
+    "OpenAI API",
+    "Claude API",
+    "Anthropic",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "REST API Design",
+    "LLM Integration",
+    "GraphQL"
+  ],
+  "companies": [
+    "Apple",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7784,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:59:39.550716",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

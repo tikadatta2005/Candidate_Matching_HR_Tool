@@ -1,0 +1,389 @@
+{
+  "full_name": "Nathaniel Perry",
+  "email": "nathaniel.perry@yahoo.com",
+  "location": "Port Davidhaven, India",
+  "years_of_experience": 12.0,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Nathaniel Perry",
+    "email": "nathaniel.perry@yahoo.com",
+    "phone": "3936659520",
+    "location": "Port Davidhaven, India",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://nathanielperry.dev"
+  },
+  "summary": "Distinguished technologist with 12 years shaping devops / sre / mlops practice. Deep expertise in YAML, Bash, CloudFormation and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Implemented container orchestration using Grafana, managing 500+ containers\nDesigned and implemented infrastructure as code using Grafana, managing 100+ servers\nImplemented log aggregation using Infrastructure as Code, processing 10000+ logs/day",
+      "technologies": [
+        "Skopeo",
+        "Infrastructure as Code",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-12",
+      "end_date": "2022-04",
+      "duration": "2020-12 – 2022-04",
+      "duration_months": 16,
+      "description": "Created monitoring and alerting system using HCL, reducing MTTR by 48%\nDesigned and implemented infrastructure as code using Hetzner, managing 5000+ servers\nBuilt CI/CD pipelines using HCL, reducing deployment time from 10s to 302ms",
+      "technologies": [
+        "CloudFormation",
+        "Envoy",
+        "HCL",
+        "Hetzner"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-07",
+      "end_date": "2020-10",
+      "duration": "2018-07 – 2020-10",
+      "duration_months": 27,
+      "description": "Created self-service provisioning portal using TensorFlow Serving, serving 50000+ engineers\nBuilt CI/CD pipelines using Azure, reducing deployment time from 21s to 220ms\nImplemented container orchestration using PagerDuty, managing 50000+ containers",
+      "technologies": [
+        "TensorFlow Serving",
+        "Datadog",
+        "Azure",
+        "PagerDuty",
+        "CloudFormation"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-08",
+      "end_date": "2018-04",
+      "duration": "2017-08 – 2018-04",
+      "duration_months": 8,
+      "description": "Created self-service provisioning portal using Pulumi, serving 100+ engineers\nImplemented container orchestration using Pulumi, managing 100000+ containers\nImplemented security scanning using MLOps, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Pulumi",
+        "Python",
+        "Terraform",
+        "MLOps",
+        "Kubeflow",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2012-11",
+      "end_date": "2017-02",
+      "duration": "2012-11 – 2017-02",
+      "duration_months": 51,
+      "description": "Built disaster recovery solution using Envoy, achieving RTO of 454ms\nBuilt CI/CD pipelines using Opsgenie, reducing deployment time from 13s to 122ms",
+      "technologies": [
+        "Opsgenie",
+        "Platform Engineering",
+        "Envoy",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Developed Kubernetes Cluster using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "TorchServe"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Auto-scaling Solution leveraging Envoy microservices architecture with YAML for caching",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Envoy"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Infrastructure as Code with YAML, integrating with Bash for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Terraform"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "CloudFormation",
+    "Ansible",
+    "Terraform",
+    "Crossplane",
+    "CDK",
+    "K3s",
+    "Linkerd",
+    "Podman",
+    "Envoy",
+    "GitLab CI",
+    "Tekton",
+    "Azure DevOps",
+    "CircleCI",
+    "GitHub Actions",
+    "Grafana",
+    "Opsgenie",
+    "Prometheus",
+    "Hetzner",
+    "AWS",
+    "Oracle Cloud",
+    " Triton Inference Server",
+    "TorchServe",
+    "GitOps",
+    "Chaos Engineering",
+    "SRE Practices",
+    "Zero Trust",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Anthropic",
+    "DeployFast",
+    "HashiCorp",
+    "ResumeAI",
+    "Netflix"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer",
+    "MLOps Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 708,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:43:13.156909",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

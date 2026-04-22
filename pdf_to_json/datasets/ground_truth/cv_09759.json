@@ -1,0 +1,340 @@
+{
+  "full_name": "Patrick Stevenson",
+  "email": "patrick.stevenson@gmail.com",
+  "location": "Jamesmouth, Netherlands",
+  "years_of_experience": 11.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patrick Stevenson",
+    "email": "patrick.stevenson@gmail.com",
+    "phone": "974-975-5206x2163",
+    "location": "Jamesmouth, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/patrick-stevenson",
+    "github_url": "https://github.com/patrickstevenson",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Bash, YAML, and Crossplane. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Designed and implemented infrastructure as code using Azure DevOps, managing 5000+ servers\nBuilt CI/CD pipelines using Bash, reducing deployment time from 17s to 259ms",
+      "technologies": [
+        "Chaos Engineering",
+        "Pulumi",
+        "Azure DevOps",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-09",
+      "end_date": "2022-04",
+      "duration": "2018-09 – 2022-04",
+      "duration_months": 43,
+      "description": "Built disaster recovery solution using GitOps, achieving RTO of 495ms\nEstablished chaos engineering practices using GitOps, improving system resilience\nEstablished chaos engineering practices using GitOps, improving system resilience\nBuilt disaster recovery solution using GitOps, achieving RTO of 383ms",
+      "technologies": [
+        "Hetzner",
+        "Datadog",
+        "GitOps",
+        "CircleCI",
+        "HCL",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-04",
+      "end_date": "2018-06",
+      "duration": "2014-04 – 2018-06",
+      "duration_months": 50,
+      "description": "Implemented log aggregation using Helm, processing 500+ logs/day\nImplemented log aggregation using Helm, processing 50000+ logs/day\nImplemented security scanning using Podman, identifying 100+ vulnerabilities\nImplemented security scanning using Helm, identifying 100+ vulnerabilities",
+      "technologies": [
+        "Podman",
+        "Oracle Cloud",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented Chaos Engineering Framework using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Jenkins"
+      ],
+      "url": "https://github.com/patrickstevenson/autoscale-monitor",
+      "date": "2021"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created GitOps Workflow leveraging YAML for core functionality and Bash for optimization",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Kubernetes"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed Log Aggregation Platform using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Bash"
+      ],
+      "url": "https://github.com/patrickstevenson/deployment-dashboard",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Hiking",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Bad government worker me street\" — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Gomez-Anderson Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Rasmussen, Gilbert and Schneider Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "YAML",
+    "Crossplane",
+    "ArgoCD",
+    "CloudFormation",
+    "CDK",
+    "Helm",
+    "Kubernetes",
+    "K3s",
+    "Azure DevOps",
+    "Jenkins",
+    "Grafana",
+    "PagerDuty",
+    "DigitalOcean",
+    "AWS",
+    "Kubeflow",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "Incident Management",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Google",
+    "Palantir",
+    "Stripe"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Release Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9759,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:27:55.756639",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

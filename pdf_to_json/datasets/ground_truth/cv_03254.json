@@ -1,0 +1,347 @@
+{
+  "full_name": "Sharon Sellers",
+  "email": "sharon.sellers@sellers.dev",
+  "location": "Helenland, Netherlands",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sharon Sellers",
+    "email": "sharon.sellers@sellers.dev",
+    "phone": "622-427-6158",
+    "location": "Helenland, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/sharon-sellers",
+    "github_url": "https://github.com/sharonsellers",
+    "portfolio_url": "https://sharonsellers.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, PowerShell, Bash.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Built automated backup solution using Envoy, ensuring 10000% data protection\nOptimized cloud infrastructure using Envoy, reducing costs by 39%\nCreated monitoring and alerting system using Incident Management, reducing MTTR by 54%",
+      "technologies": [
+        " Triton Inference Server",
+        "Incident Management",
+        "Envoy",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-11",
+      "end_date": "2022-06",
+      "duration": "2018-11 – 2022-06",
+      "duration_months": 43,
+      "description": "Implemented log aggregation using CloudFormation, processing 100000+ logs/day\nEstablished GitOps workflows using Jenkins, improving deployment frequency by 15%\nDesigned and implemented infrastructure as code using Zero Trust, managing 50000+ servers",
+      "technologies": [
+        "Jenkins",
+        "CloudFormation",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-03",
+      "end_date": "2018-10",
+      "duration": "2018-03 – 2018-10",
+      "duration_months": 7,
+      "description": "Created self-service provisioning portal using Prometheus, serving 5000+ engineers\nImplemented container orchestration using Ansible, managing 1000+ containers",
+      "technologies": [
+        "Ansible",
+        "Kubeflow",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Seem listen fast Congress draw night medical with watch series\" — ArXiv 2021",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Bash",
+    "YAML",
+    "Python",
+    "Terraform",
+    "Ansible",
+    "Helm",
+    "K3s",
+    "Envoy",
+    "Docker",
+    "Istio",
+    "Azure DevOps",
+    "CircleCI",
+    "Argo Workflows",
+    "GitLab CI",
+    "Prometheus",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Datadog",
+    "Grafana",
+    "GCP",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "AWS",
+    "Kubeflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "GitOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Google",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "SRE",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "UIUC",
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3254,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:06:40.186162",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

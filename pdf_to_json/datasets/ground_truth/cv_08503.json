@@ -1,0 +1,358 @@
+{
+  "full_name": "Michael David",
+  "email": "michael.david@david.dev",
+  "location": "New Victoria, Netherlands",
+  "years_of_experience": 14.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael David",
+    "email": "michael.david@david.dev",
+    "phone": "001-452-691-0115x78010",
+    "location": "New Victoria, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/michael-david",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Rust, HCL, Bash with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Built disaster recovery solution using CloudFormation, achieving RTO of 349ms\nOptimized cloud infrastructure using GitLab CI, reducing costs by 39%\nImplemented security scanning using CloudFormation, identifying 50000+ vulnerabilities\nBuilt disaster recovery solution using CloudFormation, achieving RTO of 432ms",
+      "technologies": [
+        "CloudFormation",
+        "GCP",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-05",
+      "end_date": "2021-07",
+      "duration": "2019-05 – 2021-07",
+      "duration_months": 26,
+      "description": "Implemented security scanning using Grafana, identifying 1000+ vulnerabilities\nImplemented log aggregation using GCP, processing 10000+ logs/day\nImplemented container orchestration using Grafana, managing 1000+ containers",
+      "technologies": [
+        "GCP",
+        "Azure",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-09",
+      "end_date": "2019-02",
+      "duration": "2015-09 – 2019-02",
+      "duration_months": 41,
+      "description": "Built disaster recovery solution using PagerDuty, achieving RTO of 98ms\nOptimized cloud infrastructure using Alibaba Cloud, reducing costs by 25%",
+      "technologies": [
+        "Incident Management",
+        "Kubeflow",
+        "PagerDuty",
+        "Alibaba Cloud",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2010-12",
+      "end_date": "2015-03",
+      "duration": "2010-12 – 2015-03",
+      "duration_months": 51,
+      "description": "Established GitOps workflows using MLOps, improving deployment frequency by 63%\nCreated self-service provisioning portal using Thanos, serving 100000+ engineers",
+      "technologies": [
+        "PagerDuty",
+        "Jenkins",
+        "Datadog",
+        "Thanos",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2011",
+      "gpa": "3.24",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented Chaos Engineering Framework with HCL, integrating with YAML for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ponce PLC Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "Bash",
+    "YAML",
+    "Ansible",
+    "Terraform",
+    "ArgoCD",
+    "CloudFormation",
+    "Linkerd",
+    "Skopeo",
+    "Argo Workflows",
+    "CircleCI",
+    "Tekton",
+    "GitLab CI",
+    "Opsgenie",
+    "PagerDuty",
+    "Prometheus",
+    "GCP",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Oracle Cloud",
+    "MLflow",
+    "Seldon",
+    "Kubeflow",
+    "MLOps",
+    "Incident Management",
+    "SRE Practices"
+  ],
+  "companies": [
+    "OpenAI",
+    "Apple",
+    "Twilio",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer",
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8503,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:15:56.699560",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "full_name": "Catherine Carey",
+  "email": "catherine.carey@yahoo.com",
+  "location": "Campbellside, Japan",
+  "years_of_experience": 10.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Catherine Carey",
+    "email": "catherine.carey@yahoo.com",
+    "phone": "802-614-0626x72667",
+    "location": "Campbellside, Japan",
+    "linkedin_url": "https://linkedin.com/in/catherine-carey",
+    "github_url": "https://github.com/catherinecarey",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in PHP, Rust, and Node.js. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Implemented caching layer with Azure, reducing database load by 34%\nBuilt event-driven architecture using Azure, processing 5000+ events daily\nArchitected and built RESTful APIs serving 100000+ requests/day using C#, reducing response time by 22%\nDeveloped real-time data processing pipeline using ArgoCD, handling 100000+ documents/second",
+      "technologies": [
+        "ArgoCD",
+        "Azure",
+        "C#"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-01",
+      "end_date": "2021-09",
+      "duration": "2019-01 – 2021-09",
+      "duration_months": 32,
+      "description": "Designed and implemented message queue system using Redis, processing 1000+ messages/hour\nReduced infrastructure costs by 69% through optimization using GitHub Actions\nDesigned and implemented microservices architecture using Redis, handling 1000+ concurrent users\nImplemented caching layer with Terraform, reducing database load by 52%",
+      "technologies": [
+        "Redis",
+        "Terraform",
+        "GitHub Actions",
+        "TDD",
+        "FastAPI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2014-09",
+      "end_date": "2018-08",
+      "duration": "2014-09 – 2018-08",
+      "duration_months": 47,
+      "description": "Optimized database queries using Fly.io, improving query performance by 35%\nArchitected and built RESTful APIs serving 100000+ requests/day using AWS, reducing response time by 53%\nCreated authentication and authorization system using PHP, securing 1000+ user accounts\nCreated authentication and authorization system using ASP.NET, securing 50000+ user accounts",
+      "technologies": [
+        "Fly.io",
+        "MySQL",
+        "AWS",
+        "ASP.NET",
+        "PHP"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": "3.88",
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Gaines LLC Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"White hour special not mind old alone report successful example\" — EMNLP 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Rust",
+    "Node.js",
+    "C#",
+    "Go",
+    "LangChain",
+    "FastAPI",
+    "LlamaIndex",
+    "Gin",
+    "Django",
+    "Elasticsearch",
+    "Supabase",
+    "PostgreSQL",
+    "PlanetScale",
+    "gRPC",
+    "Helm",
+    "Fly.io",
+    "DigitalOcean",
+    "OpenAI API",
+    "Hugging Face",
+    "Claude API",
+    "Replicate",
+    "Anthropic",
+    "Scrum",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "Stripe",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "API Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9982,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:30:02.942874",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

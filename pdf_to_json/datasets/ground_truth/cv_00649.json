@@ -1,0 +1,313 @@
+{
+  "full_name": "Michael Burke",
+  "email": "michael.burke@yahoo.com",
+  "location": "Yushire, Brazil",
+  "years_of_experience": 3.4,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Burke",
+    "email": "michael.burke@yahoo.com",
+    "phone": "001-562-863-3556x434",
+    "location": "Yushire, Brazil",
+    "linkedin_url": "https://linkedin.com/in/michael-burke",
+    "github_url": "https://github.com/michaelburke",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 3 years building production systems. Skilled in Python, TypeScript, Rust with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Built event-driven architecture using Redis, processing 50000+ events daily\nMentored team of 4 junior developers on DynamoDB best practices\nDesigned and implemented message queue system using Redis, processing 50000+ messages/hour\nBuilt automated CI/CD pipelines with DynamoDB, reducing deployment time by 48%",
+      "technologies": [
+        "Redis",
+        "Heroku",
+        "DynamoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Developed Data Sync Platform using NestJS, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "LangChain",
+        "NestJS",
+        "Rust"
+      ],
+      "url": "https://github.com/michaelburke/pdf-parser-toolkit",
+      "date": "2025"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created Database Proxy leveraging FastAPI for core functionality and LangChain for optimization",
+      "technologies": [
+        "LangChain",
+        "FastAPI",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "TypeScript",
+    "Rust",
+    "FastAPI",
+    "ASP.NET",
+    "NestJS",
+    "Express.js",
+    "LangChain",
+    "Cassandra",
+    "CockroachDB",
+    "Neon",
+    "SQLite",
+    "MySQL",
+    "gRPC",
+    "Git",
+    "Docker",
+    "Terraform",
+    "Jenkins",
+    "Fly.io",
+    "Azure",
+    "DigitalOcean",
+    "Vercel",
+    "Claude API",
+    "Hugging Face",
+    "Google Gemini",
+    "RAG Architecture",
+    "Scrum",
+    "CI/CD",
+    "Microservices",
+    "GraphQL"
+  ],
+  "companies": [
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Backend Developer"
+  ],
+  "universities": [
+    "NUS",
+    "Technion"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 649,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:42:43.671555",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

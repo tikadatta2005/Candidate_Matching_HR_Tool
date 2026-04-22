@@ -1,0 +1,290 @@
+{
+  "full_name": "Brian Travis",
+  "email": "brian.travis@protonmail.com",
+  "location": "Floresfurt, Germany",
+  "years_of_experience": 0.9,
+  "seniority_level": "intern",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brian Travis",
+    "email": "brian.travis@protonmail.com",
+    "phone": "+1-258-327-2181",
+    "location": "Floresfurt, Germany",
+    "linkedin_url": "https://linkedin.com/in/brian-travis",
+    "github_url": null,
+    "portfolio_url": "https://briantravis.dev"
+  },
+  "summary": "Recent graduate with coursework in C# and passion for learning. Ready to bring fresh perspective to Backend Engineering challenges.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Developed real-time data processing pipeline using Kafka, handling 100000+ events/second\nBuilt automated CI/CD pipelines with PHP, reducing deployment time by 43%\nArchitected and built RESTful APIs serving 5000+ requests/day using Rust, reducing response time by 33%\nMentored team of 7 junior developers on Rust best practices",
+      "technologies": [
+        "Rust",
+        "PHP",
+        "Kafka"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2024",
+      "gpa": null,
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed API Gateway leveraging LlamaIndex microservices architecture with C# for caching",
+      "technologies": [
+        "Rust",
+        "LlamaIndex",
+        "C#"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Payment Processing System with LlamaIndex and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "LlamaIndex",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Message Queue System leveraging Rust microservices architecture with LlamaIndex for caching",
+      "technologies": [
+        "Rust",
+        "C#",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Go",
+    "Rust",
+    "Gin",
+    "Rails",
+    "FastAPI",
+    "Actix",
+    "LlamaIndex",
+    "Neon",
+    "Elasticsearch",
+    "Cassandra",
+    "RabbitMQ",
+    "ArgoCD",
+    "Kubernetes",
+    "Helm",
+    "GCP",
+    "Heroku",
+    "Cloudflare",
+    "Azure",
+    "Render",
+    "Anthropic",
+    "Replicate",
+    "Hugging Face",
+    "Scrum",
+    "GraphQL"
+  ],
+  "companies": [
+    "Shopify"
+  ],
+  "job_titles": [
+    "Software Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7151,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:45:21.865253",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

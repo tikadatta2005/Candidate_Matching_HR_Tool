@@ -1,0 +1,265 @@
+{
+  "full_name": "Eric Webb",
+  "email": "eric.webb@gmail.com",
+  "location": "Matthewside, France",
+  "years_of_experience": 3.4,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Webb",
+    "email": "eric.webb@gmail.com",
+    "phone": "5484307627",
+    "location": "Matthewside, France",
+    "linkedin_url": "https://linkedin.com/in/eric-webb",
+    "github_url": null,
+    "portfolio_url": "https://ericwebb.dev"
+  },
+  "summary": "Results-driven cybersecurity professional with 3 years of experience designing and implementing scalable solutions using PowerShell, Go, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Created vulnerability management program using SonarQube, reducing CVEs by 28%\nImplemented identity management using Snort, securing 100000+ user identities",
+      "technologies": [
+        "Elasticsearch",
+        "Snort",
+        "SonarQube",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2022-08",
+      "end_date": "2024-09",
+      "duration": "2022-08 – 2024-09",
+      "duration_months": 25,
+      "description": "Developed threat intelligence platform using PowerShell, tracking 1000+ threats\nBuilt incident response automation using PostgreSQL, reducing recovery time by 51%\nCreated security awareness training using PowerShell, reducing phishing clicks by 58%\nDesigned zero-trust architecture using PowerShell, securing 10000+ endpoints",
+      "technologies": [
+        "PostgreSQL",
+        "Python",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": "2.87",
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented Malware Detection using OWASP ZAP, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Metasploit",
+        "OWASP ZAP",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Access Control System with Metasploit and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "Metasploit"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed and implemented Encryption Utility with C, integrating with Metasploit for seamless data flow",
+      "technologies": [
+        "C",
+        "PowerShell",
+        "Metasploit"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Python",
+    "Rust",
+    "C",
+    "Sigma",
+    "Metasploit",
+    "OWASP ZAP",
+    "Trivy",
+    "Nessus",
+    "MongoDB",
+    "PostgreSQL",
+    "Redis",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "SOC2 Compliance",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2540,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:58:38.302196",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

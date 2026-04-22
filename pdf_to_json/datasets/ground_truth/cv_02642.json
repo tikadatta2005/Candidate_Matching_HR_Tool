@@ -1,0 +1,275 @@
+{
+  "full_name": "Brian Reyes",
+  "email": "brian.reyes@protonmail.com",
+  "location": "West Garyborough, Australia",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Brian Reyes",
+    "email": "brian.reyes@protonmail.com",
+    "phone": "(478)359-7134x1129",
+    "location": "West Garyborough, Australia",
+    "linkedin_url": null,
+    "github_url": "https://github.com/brianreyes",
+    "portfolio_url": "https://brianreyes.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Go, Rust, ArgoCD with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Implemented log aggregation using Argo Workflows, processing 1000+ logs/day\nBuilt disaster recovery solution using Bash, achieving RTO of 349ms\nImplemented container orchestration using MLflow, managing 5000+ containers\nEstablished chaos engineering practices using MLflow, improving system resilience",
+      "technologies": [
+        "Bash",
+        "Argo Workflows",
+        "MLflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-05",
+      "end_date": "2023-02",
+      "duration": "2021-05 – 2023-02",
+      "duration_months": 21,
+      "description": "Built automated backup solution using Istio, ensuring 10000% data protection\nBuilt automated backup solution using Azure, ensuring 500% data protection",
+      "technologies": [
+        "Istio",
+        "Opsgenie",
+        "Azure",
+        "GitHub Actions",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-09",
+      "end_date": "2020-11",
+      "duration": "2019-09 – 2020-11",
+      "duration_months": 14,
+      "description": "Established GitOps workflows using Buildah, improving deployment frequency by 16%\nBuilt automated backup solution using Terraform, ensuring 100000% data protection\nImplemented log aggregation using Buildah, processing 5000+ logs/day",
+      "technologies": [
+        "Seldon",
+        "Buildah",
+        "Terraform",
+        "Prometheus"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "ArgoCD",
+    "Ansible",
+    "Helm",
+    "CloudFormation",
+    "CDK",
+    "K3s",
+    "Envoy",
+    "GitLab CI",
+    "CircleCI",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "GCP",
+    "TorchServe",
+    "Kubeflow",
+    "Kale",
+    "GitOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Tesla",
+    "TechFlow AI",
+    "Figma"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2642,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:59:47.312422",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

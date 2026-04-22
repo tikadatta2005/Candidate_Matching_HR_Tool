@@ -1,0 +1,365 @@
+{
+  "full_name": "Jason Ellis",
+  "email": "jason.ellis@yahoo.com",
+  "location": "Cunninghammouth, UAE",
+  "years_of_experience": 9.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jason Ellis",
+    "email": "jason.ellis@yahoo.com",
+    "phone": "555.591.9815x439",
+    "location": "Cunninghammouth, UAE",
+    "linkedin_url": "https://linkedin.com/in/jason-ellis",
+    "github_url": "https://github.com/jasonellis",
+    "portfolio_url": "https://jasonellis.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in PowerShell, Rust, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Established chaos engineering practices using Alibaba Cloud, improving system resilience\nCreated monitoring and alerting system using Alibaba Cloud, reducing MTTR by 36%\nEstablished chaos engineering practices using TorchServe, improving system resilience",
+      "technologies": [
+        "TorchServe",
+        "Crossplane",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-09",
+      "duration": "2022-05 – 2023-09",
+      "duration_months": 16,
+      "description": "Implemented container orchestration using YAML, managing 5000+ containers\nImplemented security scanning using Platform Engineering, identifying 1000+ vulnerabilities\nCreated monitoring and alerting system using Tekton, reducing MTTR by 16%\nImplemented container orchestration using Seldon, managing 50000+ containers",
+      "technologies": [
+        "Tekton",
+        "Platform Engineering",
+        "Seldon",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-12",
+      "end_date": "2022-03",
+      "duration": "2017-12 – 2022-03",
+      "duration_months": 51,
+      "description": "Designed and implemented infrastructure as code using VictoriaMetrics, managing 50000+ servers\nImplemented security scanning using Podman, identifying 50000+ vulnerabilities\nCreated monitoring and alerting system using Podman, reducing MTTR by 54%",
+      "technologies": [
+        "VictoriaMetrics",
+        "Podman",
+        "Buildah",
+        "Helm",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2015-12",
+      "end_date": "2017-08",
+      "duration": "2015-12 – 2017-08",
+      "duration_months": 20,
+      "description": "Built automated backup solution using GCP, ensuring 1000% data protection\nOptimized cloud infrastructure using Oracle Cloud, reducing costs by 65%\nImplemented log aggregation using SRE Practices, processing 100000+ logs/day",
+      "technologies": [
+        "Oracle Cloud",
+        "TorchServe",
+        "MLOps",
+        "SRE Practices",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "2.84",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Google DevFest 2025",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Go",
+    "Helm",
+    "Terraform",
+    "CDK",
+    "ArgoCD",
+    "Podman",
+    "Envoy",
+    "Linkerd",
+    "Skopeo",
+    "K3s",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Argo Workflows",
+    "PagerDuty",
+    "ELK Stack",
+    "Thanos",
+    "Datadog",
+    "Grafana",
+    "DigitalOcean",
+    "Hetzner",
+    "Oracle Cloud",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    "MLOps",
+    "GitOps",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Stripe",
+    "Airbnb",
+    "DataPulse",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "DevOps Engineer",
+    "Platform Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9275,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:23:20.909311",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

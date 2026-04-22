@@ -1,0 +1,274 @@
+{
+  "full_name": "Caitlin Roberson",
+  "email": "caitlin.roberson@protonmail.com",
+  "location": "East Mark, Germany",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Caitlin Roberson",
+    "email": "caitlin.roberson@protonmail.com",
+    "phone": "001-803-953-7981",
+    "location": "East Mark, Germany",
+    "linkedin_url": "https://linkedin.com/in/caitlin-roberson",
+    "github_url": "https://github.com/caitlinroberson",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in PowerShell, Bash, and C. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Created vulnerability management program using Trivy, reducing CVEs by 49%\nBuilt security automation using Burp Suite, reducing incident response time by 55%\nImplemented encryption solution using Figma, protecting 1000+ records\nDesigned zero-trust architecture using OWASP Top 10, securing 100000+ endpoints",
+      "technologies": [
+        "CrowdStrike",
+        "Threat Modeling",
+        "Trivy",
+        "OWASP Top 10",
+        "Wireshark",
+        "Burp Suite"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-08",
+      "duration": "2022-05 – 2023-08",
+      "duration_months": 15,
+      "description": "Created security awareness training using Python, reducing phishing clicks by 54%\nBuilt incident response automation using Incident Response, reducing recovery time by 36%",
+      "technologies": [
+        "Splunk",
+        "Python",
+        "Incident Response",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2019-08",
+      "end_date": "2022-05",
+      "duration": "2019-08 – 2022-05",
+      "duration_months": 33,
+      "description": "Designed zero-trust architecture using Nmap, securing 500+ endpoints\nDesigned zero-trust architecture using Nessus, securing 1000+ endpoints\nBuilt security automation using Nessus, reducing incident response time by 67%\nImplemented security monitoring using Nmap, detecting 1000+ threats",
+      "technologies": [
+        "Nessus",
+        "AWS Security Hub",
+        "Nmap"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Created Access Control System leveraging Snort for core functionality and Burp Suite for optimization",
+      "technologies": [
+        "Snort",
+        "C",
+        "Burp Suite"
+      ],
+      "url": "https://github.com/caitlinroberson/prompt-playground",
+      "date": "2020"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed and implemented Threat Intelligence Feed with Metasploit, integrating with Burp Suite for seamless data flow",
+      "technologies": [
+        "Burp Suite",
+        "Metasploit",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "C",
+    "Burp Suite",
+    "Metasploit",
+    "Sigma",
+    "OWASP ZAP",
+    "Snort",
+    "CrowdStrike",
+    "SonarQube",
+    "Redis",
+    "MongoDB",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "SOC2 Compliance",
+    "OWASP Top 10",
+    "Incident Response"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "CloudNova",
+    "Twilio"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Engineer",
+    "Security Engineer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7970,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:04:00.644817",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "full_name": "Alexis Wright",
+  "email": "alexis.wright@outlook.com",
+  "location": "New John, Singapore",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alexis Wright",
+    "email": "alexis.wright@outlook.com",
+    "phone": "+1-626-594-0881x251",
+    "location": "New John, Singapore",
+    "linkedin_url": "https://linkedin.com/in/alexis-wright",
+    "github_url": null,
+    "portfolio_url": "https://alexiswright.dev"
+  },
+  "summary": "Senior cybersecurity engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Go, Bash, PowerShell with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Developed threat intelligence platform using Nessus, tracking 5000+ threats\nBuilt incident response automation using Metasploit, reducing recovery time by 32%\nBuilt secure CI/CD pipeline using MongoDB, preventing 10000+ security issues",
+      "technologies": [
+        "GCP Security Command Center",
+        "Nmap",
+        "MongoDB",
+        "Wireshark",
+        "Metasploit",
+        "Nessus"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2021-01",
+      "end_date": "2022-03",
+      "duration": "2021-01 – 2022-03",
+      "duration_months": 14,
+      "description": "Implemented encryption solution using Angular, protecting 500+ records\nImplemented SIEM solution using Hashicorp Vault, processing 100+ logs/day\nCreated security awareness training using Python, reducing phishing clicks by 42%\nImplemented SIEM solution using Hashicorp Vault, processing 10000+ logs/day",
+      "technologies": [
+        "Nessus",
+        "Python",
+        "Hashicorp Vault"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.27",
+      "activities": null
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Designed SIEM Integration leveraging Bash microservices architecture with OWASP ZAP for caching",
+      "technologies": [
+        "PowerShell",
+        "OWASP ZAP",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Created Security Compliance Tool leveraging OWASP ZAP for core functionality and Bash for optimization",
+      "technologies": [
+        "Go",
+        "Bash",
+        "OWASP ZAP"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Davis PLC Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "PowerShell",
+    "Metasploit",
+    "OWASP ZAP",
+    "Nmap",
+    "Trivy",
+    "Nessus",
+    "Hashicorp Vault",
+    "Redis",
+    "Elasticsearch",
+    "MongoDB",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "Threat Modeling",
+    "OWASP Top 10",
+    "SAST/DAST",
+    "Incident Response"
+  ],
+  "companies": [
+    "Tesla",
+    "Datadog"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5618,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:31:06.972462",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "full_name": "Joseph Jackson",
+  "email": "joseph.jackson@jackson.dev",
+  "location": "Port Aaronhaven, UAE",
+  "years_of_experience": 8.9,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Joseph Jackson",
+    "email": "joseph.jackson@jackson.dev",
+    "phone": "+1-962-445-2761x0650",
+    "location": "Port Aaronhaven, UAE",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://josephjackson.dev"
+  },
+  "summary": "Lead cybersecurity professional with 9 years driving technical strategy and team excellence. Expert in Go, Python, Burp Suite with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Implemented security monitoring using Sigma, detecting 5000+ threats\nCreated vulnerability management program using Snort, reducing CVEs by 40%\nDesigned zero-trust architecture using Snort, securing 100+ endpoints\nBuilt incident response automation using Nessus, reducing recovery time by 21%",
+      "technologies": [
+        "Nessus",
+        "Snort",
+        "Burp Suite",
+        "Sigma"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-09",
+      "end_date": "2025-03",
+      "duration": "2021-09 – 2025-03",
+      "duration_months": 42,
+      "description": "Built incident response automation using Incident Response, reducing recovery time by 27%\nConducted penetration testing using Hashicorp Vault, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "SAST/DAST",
+        "Incident Response",
+        "Metasploit",
+        "Zero Trust Architecture",
+        "CrowdStrike",
+        "Hashicorp Vault"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2017-02",
+      "end_date": "2021-07",
+      "duration": "2017-02 – 2021-07",
+      "duration_months": 53,
+      "description": "Designed zero-trust architecture using Sigma, securing 1000+ endpoints\nConducted penetration testing using Redis, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Metasploit",
+        "Zero Trust Architecture",
+        "Nessus",
+        "Redis",
+        "Python",
+        "Sigma"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.24",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Developed Security Awareness Training using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Burp Suite",
+        "Suricata"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Developed SIEM Integration using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Burp Suite",
+        "Python",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Threat Intelligence Feed with Python and Burp Suite, serving 10,000+ daily active users",
+      "technologies": [
+        "Burp Suite",
+        "Suricata",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Clark, Whitaker and Weber Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Burp Suite",
+    "Suricata",
+    "Nmap",
+    "Nessus",
+    "Redis",
+    "PostgreSQL",
+    "MongoDB",
+    "Elasticsearch",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "Zero Trust Architecture",
+    "Incident Response",
+    "SOC2 Compliance",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Palantir",
+    "Palantir",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Security Architect",
+    "Penetration Tester",
+    "Security Architect"
+  ],
+  "universities": [
+    "IIT Bombay",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4664,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:22:27.157793",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

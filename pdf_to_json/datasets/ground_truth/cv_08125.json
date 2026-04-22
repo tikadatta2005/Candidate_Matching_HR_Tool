@@ -1,0 +1,312 @@
+{
+  "full_name": "Megan Grant",
+  "email": "megan.grant@yahoo.com",
+  "location": "South Nicole, Germany",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Megan Grant",
+    "email": "megan.grant@yahoo.com",
+    "phone": "001-285-241-4157x70446",
+    "location": "South Nicole, Germany",
+    "linkedin_url": "https://linkedin.com/in/megan-grant",
+    "github_url": "https://github.com/megangrant",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in PowerShell, HCL, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Built disaster recovery solution using CircleCI, achieving RTO of 229ms\nCreated self-service provisioning portal using Pulumi, serving 500+ engineers\nDesigned and implemented infrastructure as code using Pulumi, managing 500+ servers\nEstablished chaos engineering practices using Pulumi, improving system resilience",
+      "technologies": [
+        "TorchServe",
+        "CircleCI",
+        "Pulumi",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-03",
+      "end_date": "2022-11",
+      "duration": "2022-03 – 2022-11",
+      "duration_months": 8,
+      "description": "Created monitoring and alerting system using Envoy, reducing MTTR by 44%\nImplemented log aggregation using Ansible, processing 50000+ logs/day\nImplemented security scanning using Helm, identifying 500+ vulnerabilities\nCreated self-service provisioning portal using Envoy, serving 10000+ engineers",
+      "technologies": [
+        "Ansible",
+        "Helm",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-07",
+      "end_date": "2021-11",
+      "duration": "2017-07 – 2021-11",
+      "duration_months": 52,
+      "description": "Created monitoring and alerting system using Python, reducing MTTR by 37%\nCreated self-service provisioning portal using Python, serving 50000+ engineers\nImplemented security scanning using GitHub Actions, identifying 50000+ vulnerabilities\nBuilt CI/CD pipelines using Zero Trust, reducing deployment time from 23s to 127ms",
+      "technologies": [
+        "Platform Engineering",
+        "Zero Trust",
+        "Azure DevOps",
+        "GitHub Actions",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "HCL",
+    "Go",
+    "Pulumi",
+    "ArgoCD",
+    "Terraform",
+    "K3s",
+    "Podman",
+    "Docker",
+    "Envoy",
+    "Buildah",
+    "Tekton",
+    "Jenkins",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Opsgenie",
+    "DigitalOcean",
+    "AWS",
+    "Oracle Cloud",
+    "Hetzner",
+    "Kale",
+    "Seldon",
+    "TensorFlow Serving",
+    "Kubeflow",
+    " Triton Inference Server",
+    "SRE Practices",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "DataPulse",
+    "CodeCraft Studios",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8125,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:07:26.871826",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

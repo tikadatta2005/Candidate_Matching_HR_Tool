@@ -1,0 +1,330 @@
+{
+  "full_name": "David Jones",
+  "email": "david.jones@yahoo.com",
+  "location": "Port Jack, Germany",
+  "years_of_experience": 11.7,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Jones",
+    "email": "david.jones@yahoo.com",
+    "phone": "634-507-6109",
+    "location": "Port Jack, Germany",
+    "linkedin_url": "https://linkedin.com/in/david-jones",
+    "github_url": null,
+    "portfolio_url": "https://davidjones.dev"
+  },
+  "summary": "Lead data science / ml / ai professional with 12 years driving technical strategy and team excellence. Expert in Julia, Go, Hugging Face with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Developed ML models using DVC, improving prediction accuracy by 59%\nBuilt ML model serving infrastructure using Bedrock, handling 5000+ predictions/day\nBuilt ML model serving infrastructure using Go, handling 100+ predictions/day\nDesigned data warehousing solution using DVC, enabling analytics on 5000+ records",
+      "technologies": [
+        "Go",
+        "Weaviate",
+        "DVC",
+        "JAX",
+        "Bedrock",
+        "Hugging Face"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2018-05",
+      "end_date": "2021-12",
+      "duration": "2018-05 – 2021-12",
+      "duration_months": 43,
+      "description": "Developed computer vision models using Hugging Face, achieving 45% accuracy\nEstablished MLOps practices using Azure ML, reducing model deployment time by 47%\nImplemented NLP solution using XGBoost, processing 1000+ text documents daily\nDeveloped ML models using Hugging Face, improving prediction accuracy by 29%",
+      "technologies": [
+        "XGBoost",
+        "Azure ML",
+        "Fine-tuning",
+        "LangChain",
+        "Hugging Face",
+        "JAX"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-02",
+      "end_date": "2018-01",
+      "duration": "2017-02 – 2018-01",
+      "duration_months": 11,
+      "description": "Developed computer vision models using PyTorch, achieving 34% accuracy\nBuilt end-to-end ML pipeline using OpenCV, processing 1000+ samples daily",
+      "technologies": [
+        "Airflow",
+        "OpenCV",
+        "PyTorch",
+        "Feature Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2013-10",
+      "end_date": "2017-02",
+      "duration": "2013-10 – 2017-02",
+      "duration_months": 40,
+      "description": "Built end-to-end ML pipeline using OpenAI API, processing 100000+ samples daily\nCreated recommendation system using SQL, increasing user engagement by 60%",
+      "technologies": [
+        "Azure ML",
+        "OpenAI API",
+        "MLflow",
+        "Julia",
+        "SQL",
+        "Computer Vision"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented MLOps Platform using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "Go",
+        "OpenAI API"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created A/B Testing Framework leveraging Go for core functionality and Julia for optimization",
+      "technologies": [
+        "Julia",
+        "Go",
+        "Go"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jacobson-Macdonald Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Go",
+    "Hugging Face",
+    "TensorFlow",
+    "Scikit-learn",
+    "OpenAI API",
+    "Neptune",
+    "Kubeflow",
+    "MLflow",
+    "Pandas",
+    "Dask",
+    "Qdrant",
+    "Neo4j",
+    "GCP Vertex AI",
+    "AWS SageMaker",
+    "Hugging Face Endpoints",
+    "Lambda Labs",
+    "Databricks",
+    "Statistical Modeling",
+    "Computer Vision",
+    "Prompt Engineering",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "Airbnb",
+    "Block",
+    "DataPulse",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "AI Product Engineer",
+    "AI Engineer",
+    "Data Scientist"
+  ],
+  "universities": [
+    "UT Austin",
+    "NUS"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6249,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:36:05.770110",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

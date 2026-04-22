@@ -1,0 +1,357 @@
+{
+  "full_name": "Jeremy Fleming",
+  "email": "jeremy.fleming@outlook.com",
+  "location": "Port Richardport, Netherlands",
+  "years_of_experience": 10.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jeremy Fleming",
+    "email": "jeremy.fleming@outlook.com",
+    "phone": "769-213-9521",
+    "location": "Port Richardport, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/jeremy-fleming",
+    "github_url": "https://github.com/jeremyfleming",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Bash, PowerShell, and Rust. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Built disaster recovery solution using CDK, achieving RTO of 152ms\nBuilt CI/CD pipelines using Kubernetes, reducing deployment time from 6s to 433ms\nBuilt disaster recovery solution using Opsgenie, achieving RTO of 187ms",
+      "technologies": [
+        "Opsgenie",
+        "GitHub Actions",
+        "Kubernetes",
+        "CircleCI",
+        "CDK",
+        "Oracle Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-09",
+      "end_date": "2022-08",
+      "duration": "2018-09 – 2022-08",
+      "duration_months": 47,
+      "description": "Built CI/CD pipelines using VictoriaMetrics, reducing deployment time from 8s to 321ms\nImplemented log aggregation using Docker, processing 500+ logs/day",
+      "technologies": [
+        "Helm",
+        "DigitalOcean",
+        "VictoriaMetrics",
+        "Oracle Cloud",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2014-12",
+      "end_date": "2018-09",
+      "duration": "2014-12 – 2018-09",
+      "duration_months": 45,
+      "description": "Implemented container orchestration using VictoriaMetrics, managing 100000+ containers\nImplemented security scanning using Zero Trust, identifying 50000+ vulnerabilities\nBuilt disaster recovery solution using CircleCI, achieving RTO of 152ms",
+      "technologies": [
+        "CircleCI",
+        "VictoriaMetrics",
+        "Incident Management",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2014",
+      "gpa": "3.54",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Rust",
+    "HCL",
+    "Ansible",
+    "CloudFormation",
+    "ArgoCD",
+    "Crossplane",
+    "Pulumi",
+    "Kubernetes",
+    "Linkerd",
+    "Skopeo",
+    "Tekton",
+    "CircleCI",
+    "Azure DevOps",
+    "GitLab CI",
+    "GitHub Actions",
+    "Opsgenie",
+    "PagerDuty",
+    "Thanos",
+    "Grafana",
+    "Prometheus",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "GCP",
+    "Azure",
+    "Hetzner",
+    "Kubeflow",
+    "Seldon",
+    "TorchServe",
+    "Kale",
+    "MLflow",
+    "MLOps",
+    "GitOps",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "Block",
+    "NeuroLink Labs",
+    "Notion"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Release Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 946,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:12.046807",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

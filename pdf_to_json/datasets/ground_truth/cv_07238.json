@@ -1,0 +1,382 @@
+{
+  "full_name": "Justin Edwards",
+  "email": "justin.edwards@gmail.com",
+  "location": "Lake Robertberg, Canada",
+  "years_of_experience": 11.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Justin Edwards",
+    "email": "justin.edwards@gmail.com",
+    "phone": "+1-896-261-7923x3537",
+    "location": "Lake Robertberg, Canada",
+    "linkedin_url": "https://linkedin.com/in/justin-edwards",
+    "github_url": "https://github.com/justinedwards",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in HCL, YAML, and PowerShell. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Created monitoring and alerting system using Pulumi, reducing MTTR by 40%\nDesigned and implemented infrastructure as code using Pulumi, managing 100+ servers\nOptimized cloud infrastructure using SRE Practices, reducing costs by 69%",
+      "technologies": [
+        "SRE Practices",
+        "Istio",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-05",
+      "end_date": "2023-06",
+      "duration": "2021-05 – 2023-06",
+      "duration_months": 25,
+      "description": "Built CI/CD pipelines using Buildah, reducing deployment time from 30s to 54ms\nCreated monitoring and alerting system using Bash, reducing MTTR by 44%",
+      "technologies": [
+        "Grafana",
+        "Bash",
+        "TorchServe",
+        "GitOps",
+        "Buildah",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-08",
+      "end_date": "2021-02",
+      "duration": "2017-08 – 2021-02",
+      "duration_months": 42,
+      "description": "Established chaos engineering practices using GitHub Actions, improving system resilience\nImplemented log aggregation using  Triton Inference Server, processing 10000+ logs/day",
+      "technologies": [
+        "GitHub Actions",
+        " Triton Inference Server",
+        "MLflow",
+        "Istio"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-04",
+      "end_date": "2017-08",
+      "duration": "2014-04 – 2017-08",
+      "duration_months": 40,
+      "description": "Optimized cloud infrastructure using Python, reducing costs by 47%\nCreated self-service provisioning portal using Python, serving 50000+ engineers",
+      "technologies": [
+        "Python",
+        "GitHub Actions",
+        "SRE Practices"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Built Observability Dashboard with YAML and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "HCL"
+      ],
+      "url": "https://github.com/justinedwards/code-review-bot",
+      "date": "2019"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented Disaster Recovery System with HCL, integrating with PowerShell for seamless data flow",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "YAML"
+      ],
+      "url": "https://github.com/justinedwards/config-manager",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "PowerShell",
+    "Terraform",
+    "CloudFormation",
+    "Ansible",
+    "CDK",
+    "Linkerd",
+    "Docker",
+    "Kubernetes",
+    "Skopeo",
+    "Envoy",
+    "Jenkins",
+    "Argo Workflows",
+    "GitHub Actions",
+    "ELK Stack",
+    "Datadog",
+    "GCP",
+    "Azure",
+    "DigitalOcean",
+    "AWS",
+    "Alibaba Cloud",
+    "Seldon",
+    "Kale",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "GitOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Salesforce",
+    "Twilio",
+    "Meta",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Platform Engineer",
+    "SRE",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7238,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:47:18.736141",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

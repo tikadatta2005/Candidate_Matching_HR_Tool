@@ -1,0 +1,291 @@
+{
+  "full_name": "Amy Anderson",
+  "email": "amy.anderson@protonmail.com",
+  "location": "North Taraville, UK",
+  "years_of_experience": 3.6,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Amy Anderson",
+    "email": "amy.anderson@protonmail.com",
+    "phone": "(486)715-0153x534",
+    "location": "North Taraville, UK",
+    "linkedin_url": "https://linkedin.com/in/amy-anderson",
+    "github_url": "https://github.com/amyanderson",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 4 years building production systems. Skilled in Julia, MATLAB, R with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Implemented A/B testing framework using Kubeflow, running 10000+ experiments\nDeveloped computer vision models using ChromaDB, achieving 69% accuracy\nDesigned data warehousing solution using RAG, enabling analytics on 500+ records\nBuilt ML model serving infrastructure using LLM Evaluation, handling 10000+ predictions/day",
+      "technologies": [
+        "Go",
+        "LLM Evaluation",
+        "BigQuery",
+        "Kubeflow",
+        "ChromaDB",
+        "RAG"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Research Assistant - ML Lab"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created Feature Store leveraging Julia for core functionality and R for optimization",
+      "technologies": [
+        "R",
+        "Julia",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Developed BI Dashboard using MATLAB, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "MATLAB",
+        "Go",
+        "R"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed Computer Vision System leveraging MATLAB microservices architecture with Go for caching",
+      "technologies": [
+        "Julia",
+        "Go",
+        "MATLAB"
+      ],
+      "url": "https://github.com/amyanderson/api-gateway",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": "AT11BZ68"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "MATLAB",
+    "R",
+    "Go",
+    "Scikit-learn",
+    "OpenAI API",
+    "Polars",
+    "Neptune",
+    "Spark",
+    "Pinecone",
+    "Qdrant",
+    "Weaviate",
+    "Hugging Face Endpoints",
+    "AWS SageMaker",
+    "Azure ML",
+    "Bedrock",
+    "Databricks",
+    "RAG",
+    "Vector Databases",
+    "Statistical Modeling",
+    "Prompt Engineering",
+    "Feature Engineering"
+  ],
+  "companies": [
+    "Uber"
+  ],
+  "job_titles": [
+    "Data Scientist"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "NUS"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6837,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:40:41.473580",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

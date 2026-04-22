@@ -1,0 +1,284 @@
+{
+  "full_name": "Ryan Rodriguez",
+  "email": "ryan.rodriguez@gmail.com",
+  "location": "South Jacquelineshire, UAE",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "General IT",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Ryan Rodriguez",
+    "email": "ryan.rodriguez@gmail.com",
+    "phone": "001-505-363-5869x9021",
+    "location": "South Jacquelineshire, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/ryanrodriguez",
+    "portfolio_url": null
+  },
+  "summary": "Senior general it engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in VBA, SQL, PowerShell with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "IT Specialist",
+      "title": "IT Specialist",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Created network monitoring using Azure AD, detecting 1000+ incidents\nBuilt monitoring dashboards using PowerShell, tracking 500+ metrics\nProvided tier-2/3 support using ITIL, resolving 1000+ complex issues\nImplemented identity management using Azure AD, securing 100+ accounts",
+      "technologies": [
+        "PowerShell",
+        "Azure AD",
+        "ITIL"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2021-03",
+      "end_date": "2023-11",
+      "duration": "2021-03 – 2023-11",
+      "duration_months": 32,
+      "description": "Created network monitoring using SQL Server, detecting 1000+ incidents\nImplemented patch management using Azure AD, patching 100+ systems\nImplemented identity management using SQL Server, securing 500+ accounts",
+      "technologies": [
+        "Azure AD",
+        "Google Workspace",
+        "Change Management",
+        "SQL Server",
+        "Zabbix"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2018-07",
+      "end_date": "2021-02",
+      "duration": "2018-07 – 2021-02",
+      "duration_months": 31,
+      "description": "Implemented backup and recovery using Hyper-V, achieving 100% data protection\nCreated network monitoring using Exchange, detecting 100+ incidents",
+      "technologies": [
+        "Azure",
+        "SQL",
+        "Hyper-V",
+        "Exchange",
+        "SQL Server",
+        "VBA"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": "2.84",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "VBA",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SharePoint",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Office 365",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SolarWinds",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure AD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Help Desk",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ITIL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Change Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hyper-V",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed Security Policies leveraging SQL microservices architecture with Exchange for caching",
+      "technologies": [
+        "Active Directory",
+        "Exchange",
+        "SQL"
+      ],
+      "url": "https://github.com/ryanrodriguez/log-aggregator",
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft 365 Certified: Modern Desktop Administrator",
+      "issuer": "Microsoft",
+      "date": "2025",
+      "credential_id": "OE46KS02"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"While stop simply certain boy relationship right get model\" — NeurIPS 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "VBA",
+    "SQL",
+    "PowerShell",
+    "Python",
+    "Bash",
+    "Exchange",
+    "Active Directory",
+    "SharePoint",
+    "Office 365",
+    "SolarWinds",
+    "Azure AD",
+    "Docker",
+    "PostgreSQL",
+    "SQL Server",
+    "MySQL",
+    "AWS",
+    "Google Workspace",
+    "Help Desk",
+    "Incident Management",
+    "ITIL",
+    "Change Management"
+  ],
+  "companies": [
+    "Stripe",
+    "Meta",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "IT Specialist",
+    "Network Administrator",
+    "Help Desk Analyst"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1730,
+    "tier": "T1",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T12:51:47.578786",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

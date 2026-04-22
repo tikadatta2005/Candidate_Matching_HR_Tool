@@ -1,0 +1,334 @@
+{
+  "full_name": "Tammy Chan",
+  "email": "tammy.chan@outlook.com",
+  "location": "West Davidport, USA",
+  "years_of_experience": 7.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tammy Chan",
+    "email": "tammy.chan@outlook.com",
+    "phone": "657.300.6320",
+    "location": "West Davidport, USA",
+    "linkedin_url": "https://linkedin.com/in/tammy-chan",
+    "github_url": "https://github.com/tammychan",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, Python, HCL.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Designed and implemented infrastructure as code using Argo Workflows, managing 100+ servers\nImplemented security scanning using Hetzner, identifying 100000+ vulnerabilities\nBuilt CI/CD pipelines using Crossplane, reducing deployment time from 8s to 210ms\nCreated self-service provisioning portal using Hetzner, serving 100+ engineers",
+      "technologies": [
+        "Argo Workflows",
+        "Hetzner",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-12",
+      "end_date": "2021-07",
+      "duration": "2018-12 – 2021-07",
+      "duration_months": 31,
+      "description": "Implemented log aggregation using Grafana, processing 1000+ logs/day\nImplemented security scanning using TensorFlow Serving, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Grafana",
+        "Azure DevOps",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2024",
+      "credential_id": "YT23YN08"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Step film southern according other none on father\" — CVPR 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Treatment source bring reflect fact stay close\" — CVPR 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "HCL",
+    "YAML",
+    "Bash",
+    "ArgoCD",
+    "CDK",
+    "CloudFormation",
+    "Crossplane",
+    "Ansible",
+    "Envoy",
+    "Skopeo",
+    "Linkerd",
+    "GitLab CI",
+    "CircleCI",
+    "GitHub Actions",
+    "Tekton",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Grafana",
+    "Opsgenie",
+    "Datadog",
+    "AWS",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Seldon",
+    "Kubeflow",
+    "Kale",
+    " Triton Inference Server",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "Incident Management",
+    "SRE Practices"
+  ],
+  "companies": [
+    "OpenAI",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7751,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:58:51.778501",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

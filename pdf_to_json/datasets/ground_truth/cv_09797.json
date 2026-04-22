@@ -1,0 +1,321 @@
+{
+  "full_name": "Raymond Hill",
+  "email": "raymond.hill@outlook.com",
+  "location": "Stevenberg, France",
+  "years_of_experience": 2.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Raymond Hill",
+    "email": "raymond.hill@outlook.com",
+    "phone": "437-952-4767x7050",
+    "location": "Stevenberg, France",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://raymondhill.dev"
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 2 years building production systems. Skilled in Rust, PowerShell, Go with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-10",
+      "end_date": "Present",
+      "duration": "2024-10 – Present",
+      "duration_months": 17,
+      "description": "Created self-service provisioning portal using Azure, serving 5000+ engineers\nBuilt automated backup solution using Infrastructure as Code, ensuring 100% data protection\nEstablished GitOps workflows using Infrastructure as Code, improving deployment frequency by 24%\nCreated monitoring and alerting system using Azure, reducing MTTR by 43%",
+      "technologies": [
+        "Azure",
+        "GitHub Actions",
+        "Datadog",
+        "Kale",
+        "Infrastructure as Code"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-02",
+      "end_date": "2024-09",
+      "duration": "2024-02 – 2024-09",
+      "duration_months": 7,
+      "description": "Implemented log aggregation using Pulumi, processing 5000+ logs/day\nEstablished chaos engineering practices using MLflow, improving system resilience",
+      "technologies": [
+        "Pulumi",
+        "MLflow",
+        "Datadog",
+        "Argo Workflows",
+        "Python",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2022",
+      "gpa": "3.54",
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2019",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "PowerShell",
+    "Go",
+    "HCL",
+    "Terraform",
+    "Ansible",
+    "Helm",
+    "Buildah",
+    "Podman",
+    "Linkerd",
+    "Kubernetes",
+    "Jenkins",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitLab CI",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Prometheus",
+    "ELK Stack",
+    "Opsgenie",
+    "Thanos",
+    "DigitalOcean",
+    "AWS",
+    "Azure",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Kale",
+    "TensorFlow Serving",
+    "GitOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "Snowflake",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9797,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:28:17.704030",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

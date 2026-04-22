@@ -1,0 +1,356 @@
+{
+  "full_name": "Stacy Roberts",
+  "email": "stacy.roberts@yahoo.com",
+  "location": "North April, Netherlands",
+  "years_of_experience": 15.8,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stacy Roberts",
+    "email": "stacy.roberts@yahoo.com",
+    "phone": "(786)205-2573x4998",
+    "location": "North April, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/stacy-roberts",
+    "github_url": "https://github.com/stacyroberts",
+    "portfolio_url": null
+  },
+  "summary": "Distinguished technologist with 16 years shaping backend engineering practice. Deep expertise in C#, Kotlin, Java and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Led migration from monolithic to microservices using SQLite, improving system scalability by 31%\nDeveloped real-time data processing pipeline using TDD, handling 100000+ documents/second\nOptimized database queries using Render, improving query performance by 23%\nImplemented caching layer with TDD, reducing database load by 43%",
+      "technologies": [
+        "PostgreSQL",
+        "SQLite",
+        "TDD",
+        "Render"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-06",
+      "end_date": "2021-04",
+      "duration": "2018-06 – 2021-04",
+      "duration_months": 34,
+      "description": "Implemented caching layer with Rust, reducing database load by 22%\nReduced infrastructure costs by 60% through optimization using Vercel\nOptimized database queries using Rust, improving query performance by 58%",
+      "technologies": [
+        "gRPC",
+        "Rust",
+        "Vercel"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2016-01",
+      "end_date": "2018-01",
+      "duration": "2016-01 – 2018-01",
+      "duration_months": 24,
+      "description": "Developed real-time data processing pipeline using CI/CD, handling 100000+ transactions/second\nBuilt event-driven architecture using Google Gemini, processing 50000+ events daily",
+      "technologies": [
+        "CI/CD",
+        "AWS",
+        "Google Gemini",
+        "RabbitMQ"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2014-01",
+      "end_date": "2016-01",
+      "duration": "2014-01 – 2016-01",
+      "duration_months": 24,
+      "description": "Reduced infrastructure costs by 26% through optimization using Ansible\nBuilt automated CI/CD pipelines with Hugging Face, reducing deployment time by 66%\nImplemented caching layer with Hugging Face, reducing database load by 45%",
+      "technologies": [
+        "gRPC",
+        "Ansible",
+        "Hugging Face",
+        "AWS Bedrock"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2009-06",
+      "end_date": "2013-12",
+      "duration": "2009-06 – 2013-12",
+      "duration_months": 54,
+      "description": "Created authentication and authorization system using ASP.NET, securing 50000+ user accounts\nArchitected and built RESTful APIs serving 50000+ requests/day using Cassandra, reducing response time by 29%",
+      "technologies": [
+        "Vercel",
+        "ASP.NET",
+        "Claude API",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2011",
+      "gpa": "3.07",
+      "activities": "API Design Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Oracle Certified Professional Java SE",
+      "issuer": "Oracle",
+      "date": "2020",
+      "credential_id": "RT89LV24"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Smith Inc Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Kotlin",
+    "Java",
+    "Rust",
+    "FastAPI",
+    "Flask",
+    "Actix",
+    "SQLite",
+    "CockroachDB",
+    "Cassandra",
+    "DynamoDB",
+    "Supabase",
+    "Kubernetes",
+    "GitHub Actions",
+    "Helm",
+    "Kafka",
+    "RabbitMQ",
+    "Azure",
+    "AWS",
+    "DigitalOcean",
+    "AWS Bedrock",
+    "Anthropic",
+    "Replicate",
+    "Azure OpenAI",
+    "Agile",
+    "REST API Design"
+  ],
+  "companies": [
+    "Notion",
+    "Stripe",
+    "DataPulse",
+    "NeuroLink Labs",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "Server-Side Developer",
+    "Server-Side Developer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3702,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:11:40.158985",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "full_name": "Michael Griffin",
+  "email": "michael.griffin@griffin.dev",
+  "location": "Christopherport, UK",
+  "years_of_experience": 3.7,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Griffin",
+    "email": "michael.griffin@griffin.dev",
+    "phone": "001-764-371-7332x368",
+    "location": "Christopherport, UK",
+    "linkedin_url": "https://linkedin.com/in/michael-griffin",
+    "github_url": "https://github.com/michaelgriffin",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using Ruby, Rust, Django. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Architected and built RESTful APIs serving 100000+ requests/day using GCP, reducing response time by 68%\nLed migration from monolithic to microservices using GCP, improving system scalability by 31%\nLed migration from monolithic to microservices using GCP, improving system scalability by 33%",
+      "technologies": [
+        "Google Gemini",
+        "LangChain",
+        "Azure OpenAI",
+        "gRPC",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-04",
+      "duration": "2022-06 – 2023-04",
+      "duration_months": 10,
+      "description": "Implemented caching layer with Ruby, reducing database load by 38%\nLed migration from monolithic to microservices using Ruby, improving system scalability by 15%\nDeveloped real-time data processing pipeline using OpenAI API, handling 100+ messages/second\nLed migration from monolithic to microservices using Rails, improving system scalability by 19%",
+      "technologies": [
+        "Agile",
+        "OpenAI API",
+        "Rails",
+        "Ruby",
+        "CI/CD",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented Payment Processing System with Ruby, integrating with Gin for seamless data flow",
+      "technologies": [
+        "Gin",
+        "Django",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Event Streaming Service using Rust and Gin, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Gin",
+        "Ruby",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Built Auth Service using Gin and Django, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Gin",
+        "Ruby",
+        "Django"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Rust",
+    "Django",
+    "Gin",
+    "PostgreSQL",
+    "PlanetScale",
+    "Elasticsearch",
+    "GitHub Actions",
+    "gRPC",
+    "Docker",
+    "Kafka",
+    "Terraform",
+    "Railway",
+    "Cloudflare",
+    "Heroku",
+    "Anthropic",
+    "OpenAI API",
+    "Claude API",
+    "Azure OpenAI",
+    "TDD",
+    "Agile",
+    "Microservices",
+    "REST API Design"
+  ],
+  "companies": [
+    "Twilio",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5356,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:29:02.126630",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

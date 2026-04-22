@@ -1,0 +1,336 @@
+{
+  "full_name": "Keith Spencer",
+  "email": "keith.spencer@spencer.dev",
+  "location": "Lake Sherry, Germany",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Keith Spencer",
+    "email": "keith.spencer@spencer.dev",
+    "phone": "4643342522",
+    "location": "Lake Sherry, Germany",
+    "linkedin_url": "https://linkedin.com/in/keith-spencer",
+    "github_url": "https://github.com/keithspencer",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in YAML, Go, Rust.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Implemented security scanning using Platform Engineering, identifying 1000+ vulnerabilities\nImplemented container orchestration using Platform Engineering, managing 5000+ containers\nImplemented security scanning using Platform Engineering, identifying 1000+ vulnerabilities\nBuilt disaster recovery solution using Oracle Cloud, achieving RTO of 125ms",
+      "technologies": [
+        "Platform Engineering",
+        "MLOps",
+        "Oracle Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-12",
+      "end_date": "2023-03",
+      "duration": "2019-12 – 2023-03",
+      "duration_months": 39,
+      "description": "Built automated backup solution using Infrastructure as Code, ensuring 100% data protection\nOptimized cloud infrastructure using Python, reducing costs by 46%",
+      "technologies": [
+        "Python",
+        " Triton Inference Server",
+        "Azure DevOps",
+        "Infrastructure as Code",
+        "Zero Trust",
+        "Chaos Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-04",
+      "end_date": "2019-07",
+      "duration": "2018-04 – 2019-07",
+      "duration_months": 15,
+      "description": "Implemented log aggregation using GitOps, processing 100+ logs/day\nEstablished GitOps workflows using CircleCI, improving deployment frequency by 22%\nDesigned and implemented infrastructure as code using Azure, managing 500+ servers",
+      "technologies": [
+        "GitOps",
+        "Terraform",
+        "Kubeflow",
+        "CircleCI",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Created Auto-scaling Solution leveraging HCL for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Rust"
+      ],
+      "url": "https://github.com/keithspencer/health-check-service",
+      "date": "2020"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Created Disaster Recovery System leveraging Go for core functionality and HCL for optimization",
+      "technologies": [
+        "Go",
+        "YAML",
+        "HCL"
+      ],
+      "url": "https://github.com/keithspencer/code-review-bot",
+      "date": "2023"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Designed and implemented Infrastructure as Code with HCL, integrating with Rust for seamless data flow",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Go",
+    "Rust",
+    "HCL",
+    "Ansible",
+    "Terraform",
+    "Crossplane",
+    "Helm",
+    "Istio",
+    "K3s",
+    "Docker",
+    "Jenkins",
+    "Argo Workflows",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Opsgenie",
+    "ELK Stack",
+    "Linode",
+    "AWS",
+    "Seldon",
+    "Kubeflow",
+    " Triton Inference Server",
+    "Kale",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "MLOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Confluent",
+    "SkillBridge",
+    "Notion"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8474,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:15:18.133086",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

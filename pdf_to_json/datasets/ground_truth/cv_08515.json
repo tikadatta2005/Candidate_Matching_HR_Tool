@@ -1,0 +1,395 @@
+{
+  "full_name": "Katie Roach",
+  "email": "katie.roach@roach.dev",
+  "location": "East Amyside, Japan",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Katie Roach",
+    "email": "katie.roach@roach.dev",
+    "phone": "+1-264-878-1226x24425",
+    "location": "East Amyside, Japan",
+    "linkedin_url": "https://linkedin.com/in/katie-roach",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 9 years driving technical strategy and team excellence. Expert in Rust, YAML, HCL with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Created self-service provisioning portal using GCP, serving 1000+ engineers\nBuilt CI/CD pipelines using CDK, reducing deployment time from 27s to 171ms\nImplemented container orchestration using CDK, managing 50000+ containers",
+      "technologies": [
+        "GCP",
+        "CDK",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-01",
+      "end_date": "2023-03",
+      "duration": "2020-01 – 2023-03",
+      "duration_months": 38,
+      "description": "Built CI/CD pipelines using VictoriaMetrics, reducing deployment time from 12s to 59ms\nEstablished GitOps workflows using Alibaba Cloud, improving deployment frequency by 52%\nBuilt automated backup solution using Zero Trust, ensuring 10000% data protection\nDesigned and implemented infrastructure as code using Rust, managing 500+ servers",
+      "technologies": [
+        "Zero Trust",
+        "Rust",
+        "VictoriaMetrics",
+        "Alibaba Cloud",
+        "Ansible",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-04",
+      "end_date": "2019-11",
+      "duration": "2018-04 – 2019-11",
+      "duration_months": 19,
+      "description": "Implemented log aggregation using PagerDuty, processing 50000+ logs/day\nOptimized cloud infrastructure using Prometheus, reducing costs by 70%",
+      "technologies": [
+        "PagerDuty",
+        "Incident Management",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-09",
+      "end_date": "2017-10",
+      "duration": "2016-09 – 2017-10",
+      "duration_months": 13,
+      "description": "Designed and implemented infrastructure as code using Buildah, managing 5000+ servers\nBuilt automated backup solution using Helm, ensuring 10000% data protection",
+      "technologies": [
+        "Envoy",
+        "Grafana",
+        "Buildah",
+        "YAML",
+        "DigitalOcean",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.84",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Built Auto-scaling Solution with Rust and YAML, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "Rust",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Developed Observability Dashboard using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "YAML",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Her toward leg hotel peace\" — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Each benefit feel hot social way training feeling\" — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2019",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "HCL",
+    "Python",
+    "CloudFormation",
+    "Terraform",
+    "Helm",
+    "Crossplane",
+    "Linkerd",
+    "Kubernetes",
+    "Buildah",
+    "Docker",
+    "Azure DevOps",
+    "CircleCI",
+    "Datadog",
+    "PagerDuty",
+    "Opsgenie",
+    "ELK Stack",
+    "Grafana",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Linode",
+    "Azure",
+    "MLflow",
+    "TorchServe",
+    "Incident Management",
+    "Zero Trust",
+    "MLOps"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "ScaleGrid",
+    "Microsoft",
+    "Amazon"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "SRE",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8515,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:16:03.383874",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "full_name": "Julia Douglas",
+  "email": "julia.douglas@douglas.dev",
+  "location": "North Amy, Netherlands",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Julia Douglas",
+    "email": "julia.douglas@douglas.dev",
+    "phone": "884-955-6728",
+    "location": "North Amy, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/julia-douglas",
+    "github_url": "https://github.com/juliadouglas",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Rust, PowerShell, and Go. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Built CI/CD pipelines using Alibaba Cloud, reducing deployment time from 17s to 115ms\nEstablished GitOps workflows using Kubernetes, improving deployment frequency by 63%",
+      "technologies": [
+        "Kubernetes",
+        "Bash",
+        "ArgoCD",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-09",
+      "end_date": "2023-07",
+      "duration": "2019-09 – 2023-07",
+      "duration_months": 46,
+      "description": "Implemented container orchestration using Tekton, managing 5000+ containers\nCreated monitoring and alerting system using Argo Workflows, reducing MTTR by 68%\nCreated monitoring and alerting system using Buildah, reducing MTTR by 38%",
+      "technologies": [
+        "Tekton",
+        "Seldon",
+        "Buildah",
+        "Bash",
+        "Terraform",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.58",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Implemented Kubernetes Cluster using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": "https://github.com/juliadouglas/config-manager",
+      "date": "2023"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Implemented Container Registry using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Rust"
+      ],
+      "url": "https://github.com/juliadouglas/token-bucket-limiter",
+      "date": "2019"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Developed Log Aggregation Platform using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "PowerShell",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": "DL69US22"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Possible help spend week cell including professor realize skin challenge\" — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "PowerShell",
+    "Go",
+    "Terraform",
+    "Pulumi",
+    "Crossplane",
+    "Ansible",
+    "Helm",
+    "Linkerd",
+    "Envoy",
+    "Jenkins",
+    "Azure DevOps",
+    "Opsgenie",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "Azure",
+    "GCP",
+    "AWS",
+    " Triton Inference Server",
+    "Seldon",
+    "SRE Practices",
+    "GitOps",
+    "MLOps",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Amazon"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7017,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:42:23.786397",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

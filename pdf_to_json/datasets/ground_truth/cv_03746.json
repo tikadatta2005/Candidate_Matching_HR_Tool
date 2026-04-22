@@ -1,0 +1,315 @@
+{
+  "full_name": "Eugene Miles",
+  "email": "eugene.miles@yahoo.com",
+  "location": "Patriciaborough, USA",
+  "years_of_experience": 2.1,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eugene Miles",
+    "email": "eugene.miles@yahoo.com",
+    "phone": "380.925.5578",
+    "location": "Patriciaborough, USA",
+    "linkedin_url": "https://linkedin.com/in/eugene-miles",
+    "github_url": "https://github.com/eugenemiles",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 2 years building production systems. Skilled in YAML, Rust, HCL with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Built disaster recovery solution using VictoriaMetrics, achieving RTO of 123ms\nEstablished chaos engineering practices using Buildah, improving system resilience\nCreated monitoring and alerting system using SRE Practices, reducing MTTR by 25%\nEstablished GitOps workflows using SRE Practices, improving deployment frequency by 52%",
+      "technologies": [
+        "Linode",
+        "Datadog",
+        "Azure",
+        "SRE Practices",
+        "VictoriaMetrics",
+        "Buildah"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-08",
+      "end_date": "2024-08",
+      "duration": "2023-08 – 2024-08",
+      "duration_months": 12,
+      "description": "Built automated backup solution using TorchServe, ensuring 500% data protection\nBuilt automated backup solution using HCL, ensuring 1000% data protection\nBuilt automated backup solution using HCL, ensuring 1000% data protection",
+      "technologies": [
+        "HCL",
+        "TorchServe",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2024",
+      "gpa": "3.85",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "HCL",
+    "PowerShell",
+    "Ansible",
+    "Pulumi",
+    "ArgoCD",
+    "Crossplane",
+    "Terraform",
+    "Envoy",
+    "Skopeo",
+    "Linkerd",
+    "Buildah",
+    "Kubernetes",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Tekton",
+    "Jenkins",
+    "Argo Workflows",
+    "Grafana",
+    "Prometheus",
+    "ELK Stack",
+    "Thanos",
+    "Linode",
+    "Azure",
+    "Seldon",
+    "MLflow",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "GitOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "DataPulse",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3746,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:12:10.267826",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

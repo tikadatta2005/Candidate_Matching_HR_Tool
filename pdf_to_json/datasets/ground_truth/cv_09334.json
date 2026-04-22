@@ -1,0 +1,323 @@
+{
+  "full_name": "Dylan Horton",
+  "email": "dylan.horton@yahoo.com",
+  "location": "Williamsland, Netherlands",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dylan Horton",
+    "email": "dylan.horton@yahoo.com",
+    "phone": "(648)843-1998",
+    "location": "Williamsland, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/dylan-horton",
+    "github_url": "https://github.com/dylanhorton",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 4 years building production systems. Skilled in C#, Node.js, Kotlin with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Implemented caching layer with Cloudflare, reducing database load by 60%\nDeveloped real-time data processing pipeline using Claude API, handling 100000+ requests/second\nDesigned and implemented message queue system using Claude API, processing 100000+ messages/hour\nCreated authentication and authorization system using Cloudflare, securing 100000+ user accounts",
+      "technologies": [
+        "Kubernetes",
+        "MySQL",
+        "Claude API",
+        "PHP",
+        "Cloudflare"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-11",
+      "end_date": "2023-11",
+      "duration": "2021-11 – 2023-11",
+      "duration_months": 24,
+      "description": "Reduced infrastructure costs by 35% through optimization using Python\nReduced infrastructure costs by 40% through optimization using GCP",
+      "technologies": [
+        "OpenAI API",
+        "Python",
+        "Google Gemini",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Created File Processing Service leveraging ASP.NET for core functionality and C# for optimization",
+      "technologies": [
+        "Actix",
+        "C#",
+        "ASP.NET"
+      ],
+      "url": "https://github.com/dylanhorton/graph-query-builder",
+      "date": "2024"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented GraphQL Server using FastAPI, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Kotlin",
+        "FastAPI",
+        "Django"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Message Queue System using Gin and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Node.js",
+        "Gin",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Child because almost beat partner relationship down project grow space poor\" — ICML 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Firm power garden send while sell big sing\" — EMNLP 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Node.js",
+    "Kotlin",
+    "Python",
+    "TypeScript",
+    "FastAPI",
+    "ASP.NET",
+    "Django",
+    "Actix",
+    "Gin",
+    "MongoDB",
+    "SQLite",
+    "Neon",
+    "Kafka",
+    "GitHub Actions",
+    "GCP",
+    "Railway",
+    "AWS",
+    "DigitalOcean",
+    "Azure",
+    "Replicate",
+    "Claude API",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Event-Driven Architecture",
+    "RAG Architecture",
+    "TDD"
+  ],
+  "companies": [
+    "OpenAI",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9334,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:23:53.539770",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

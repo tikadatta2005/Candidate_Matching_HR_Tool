@@ -1,0 +1,326 @@
+{
+  "full_name": "Suzanne Lynch",
+  "email": "suzanne.lynch@yahoo.com",
+  "location": "Adambury, UAE",
+  "years_of_experience": 4.9,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Suzanne Lynch",
+    "email": "suzanne.lynch@yahoo.com",
+    "phone": "659.837.4403",
+    "location": "Adambury, UAE",
+    "linkedin_url": "https://linkedin.com/in/suzanne-lynch",
+    "github_url": "https://github.com/suzannelynch",
+    "portfolio_url": "https://suzannelynch.dev"
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 5 years of experience designing and implementing scalable solutions using YAML, HCL, Rust. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Created monitoring and alerting system using  Triton Inference Server, reducing MTTR by 64%\nImplemented container orchestration using GitHub Actions, managing 10000+ containers",
+      "technologies": [
+        "Skopeo",
+        " Triton Inference Server",
+        "GitHub Actions",
+        "GitOps",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-11",
+      "end_date": "2024-12",
+      "duration": "2020-11 – 2024-12",
+      "duration_months": 49,
+      "description": "Optimized cloud infrastructure using Platform Engineering, reducing costs by 64%\nEstablished GitOps workflows using Envoy, improving deployment frequency by 49%\nBuilt CI/CD pipelines using Ansible, reducing deployment time from 23s to 281ms\nImplemented container orchestration using Platform Engineering, managing 100000+ containers",
+      "technologies": [
+        "Platform Engineering",
+        "Oracle Cloud",
+        "Ansible",
+        "Pulumi",
+        "Envoy",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "2.98",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": "2.89",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Built Auto-scaling Solution with Bash and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Cooking",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "Rust",
+    "Bash",
+    "CloudFormation",
+    "Crossplane",
+    "Helm",
+    "CDK",
+    "Terraform",
+    "Istio",
+    "Docker",
+    "Kubernetes",
+    "Tekton",
+    "Argo Workflows",
+    "GitHub Actions",
+    "GitLab CI",
+    "Grafana",
+    "ELK Stack",
+    "GCP",
+    "Alibaba Cloud",
+    "Linode",
+    "Oracle Cloud",
+    "Hetzner",
+    "Kubeflow",
+    "TorchServe",
+    "MLflow",
+    "MLOps",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Google",
+    "Uber"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Technion",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 673,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:42:55.390867",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

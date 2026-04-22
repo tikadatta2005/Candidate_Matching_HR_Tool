@@ -1,0 +1,322 @@
+{
+  "full_name": "Benjamin Pugh",
+  "email": "benjamin.pugh@yahoo.com",
+  "location": "Charlestown, UAE",
+  "years_of_experience": 3.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Benjamin Pugh",
+    "email": "benjamin.pugh@yahoo.com",
+    "phone": "+1-554-744-4104x54348",
+    "location": "Charlestown, UAE",
+    "linkedin_url": "https://linkedin.com/in/benjamin-pugh",
+    "github_url": "https://github.com/benjaminpugh",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in YAML, PowerShell, Bash with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Created self-service provisioning portal using Linode, serving 50000+ engineers\nOptimized cloud infrastructure using Linode, reducing costs by 38%\nEstablished GitOps workflows using YAML, improving deployment frequency by 22%",
+      "technologies": [
+        "YAML",
+        "Linode",
+        "CloudFormation",
+        "ELK Stack",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-09",
+      "end_date": "2024-05",
+      "duration": "2023-09 – 2024-05",
+      "duration_months": 8,
+      "description": "Built automated backup solution using Oracle Cloud, ensuring 10000% data protection\nBuilt CI/CD pipelines using Helm, reducing deployment time from 25s to 198ms\nImplemented container orchestration using Helm, managing 1000+ containers\nBuilt disaster recovery solution using Helm, achieving RTO of 369ms",
+      "technologies": [
+        "Rust",
+        "Oracle Cloud",
+        "GitLab CI",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-01",
+      "end_date": "2023-05",
+      "duration": "2022-01 – 2023-05",
+      "duration_months": 16,
+      "description": "Created monitoring and alerting system using Ansible, reducing MTTR by 17%\nImplemented log aggregation using Pulumi, processing 1000+ logs/day\nEstablished GitOps workflows using Ansible, improving deployment frequency by 42%",
+      "technologies": [
+        "Pulumi",
+        "Podman",
+        "Rust",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "2.88",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "Bash",
+    "Go",
+    "Python",
+    "CDK",
+    "Crossplane",
+    "Envoy",
+    "Docker",
+    "Linkerd",
+    "Buildah",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "GitLab CI",
+    "ELK Stack",
+    "Grafana",
+    "VictoriaMetrics",
+    "Prometheus",
+    "AWS",
+    "Azure",
+    "Seldon",
+    "TorchServe",
+    "MLflow",
+    "Zero Trust",
+    "GitOps",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Block",
+    "Snowflake",
+    "Figma"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Columbia University",
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8481,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:15:28.402829",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

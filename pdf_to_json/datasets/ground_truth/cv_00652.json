@@ -1,0 +1,286 @@
+{
+  "full_name": "Rachel Wiggins",
+  "email": "rachel.wiggins@wiggins.dev",
+  "location": "New David, Brazil",
+  "years_of_experience": 3.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Rachel Wiggins",
+    "email": "rachel.wiggins@wiggins.dev",
+    "phone": "001-324-687-6230x3911",
+    "location": "New David, Brazil",
+    "linkedin_url": "https://linkedin.com/in/rachel-wiggins",
+    "github_url": "https://github.com/rachelwiggins",
+    "portfolio_url": "https://rachelwiggins.dev"
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Bash, PowerShell, Go with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Implemented log aggregation using SRE Practices, processing 50000+ logs/day\nImplemented container orchestration using Kale, managing 1000+ containers\nEstablished GitOps workflows using ArgoCD, improving deployment frequency by 66%\nEstablished chaos engineering practices using Kale, improving system resilience",
+      "technologies": [
+        "Istio",
+        "Kale",
+        "ArgoCD",
+        "Zero Trust",
+        "SRE Practices"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-05",
+      "end_date": "2025-03",
+      "duration": "2022-05 – 2025-03",
+      "duration_months": 34,
+      "description": "Implemented container orchestration using Python, managing 10000+ containers\nCreated monitoring and alerting system using MLflow, reducing MTTR by 38%\nCreated self-service provisioning portal using Ansible, serving 50000+ engineers",
+      "technologies": [
+        "MLflow",
+        "Infrastructure as Code",
+        "Prometheus",
+        "Docker",
+        "Ansible",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented Infrastructure as Code using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Designed Container Registry leveraging PowerShell microservices architecture with Bash for caching",
+      "technologies": [
+        "Go",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Google DevFest 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Tran-Wood Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Go",
+    "Helm",
+    "Ansible",
+    "Terraform",
+    "ArgoCD",
+    "Istio",
+    "Buildah",
+    "Kubernetes",
+    "K3s",
+    "Azure DevOps",
+    "GitLab CI",
+    "Opsgenie",
+    "PagerDuty",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Grafana",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "SRE Practices",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Airbnb",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 652,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:42:44.985547",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

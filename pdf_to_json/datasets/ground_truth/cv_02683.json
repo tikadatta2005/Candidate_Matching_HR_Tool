@@ -1,0 +1,349 @@
+{
+  "full_name": "Tyler Diaz",
+  "email": "tyler.diaz@gmail.com",
+  "location": "Henryburgh, UAE",
+  "years_of_experience": 12.8,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tyler Diaz",
+    "email": "tyler.diaz@gmail.com",
+    "phone": "8527731187",
+    "location": "Henryburgh, UAE",
+    "linkedin_url": "https://linkedin.com/in/tyler-diaz",
+    "github_url": null,
+    "portfolio_url": "https://tylerdiaz.dev"
+  },
+  "summary": "Principal devops / sre / mlops architect with 13+ years defining technical strategy for enterprise transformations. Subject matter expert in HCL, Rust, Bash.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Created self-service provisioning portal using Bash, serving 100000+ engineers\nBuilt CI/CD pipelines using Linode, reducing deployment time from 9s to 116ms\nEstablished GitOps workflows using Linode, improving deployment frequency by 47%",
+      "technologies": [
+        "Bash",
+        "GCP",
+        "YAML",
+        "Linode"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-05",
+      "end_date": "2021-10",
+      "duration": "2018-05 – 2021-10",
+      "duration_months": 41,
+      "description": "Built CI/CD pipelines using Kubeflow, reducing deployment time from 19s to 212ms\nBuilt CI/CD pipelines using Kubeflow, reducing deployment time from 23s to 262ms\nEstablished GitOps workflows using Kubeflow, improving deployment frequency by 52%\nCreated self-service provisioning portal using Kubeflow, serving 50000+ engineers",
+      "technologies": [
+        "PowerShell",
+        "K3s",
+        "ArgoCD",
+        "Kubeflow",
+        "HCL",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2015-11",
+      "end_date": "2018-01",
+      "duration": "2015-11 – 2018-01",
+      "duration_months": 26,
+      "description": "Built CI/CD pipelines using Linkerd, reducing deployment time from 18s to 297ms\nCreated monitoring and alerting system using Skopeo, reducing MTTR by 27%\nCreated self-service provisioning portal using Zero Trust, serving 50000+ engineers",
+      "technologies": [
+        "Linkerd",
+        "Hetzner",
+        "Datadog",
+        "Skopeo",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2012-11",
+      "end_date": "2015-08",
+      "duration": "2012-11 – 2015-08",
+      "duration_months": 33,
+      "description": "Established GitOps workflows using Python, improving deployment frequency by 47%\nImplemented log aggregation using Datadog, processing 5000+ logs/day\nOptimized cloud infrastructure using Datadog, reducing costs by 42%",
+      "technologies": [
+        "Buildah",
+        "Datadog",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2010",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Implemented GitOps Workflow using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Created Infrastructure as Code leveraging HCL for core functionality and Rust for optimization",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hill and Sons Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "Bash",
+    "Pulumi",
+    "Crossplane",
+    "Envoy",
+    "Istio",
+    "Kubernetes",
+    "Buildah",
+    "Argo Workflows",
+    "GitLab CI",
+    "GitHub Actions",
+    "Datadog",
+    "PagerDuty",
+    "Opsgenie",
+    "Grafana",
+    "AWS",
+    "Oracle Cloud",
+    "Linode",
+    " Triton Inference Server",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Platform Engineering",
+    "MLOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Airbnb",
+    "Anthropic",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "SRE",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2683,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:00:14.767279",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

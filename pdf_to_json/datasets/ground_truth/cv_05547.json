@@ -1,0 +1,288 @@
+{
+  "full_name": "Nathaniel Vasquez",
+  "email": "nathaniel.vasquez@yahoo.com",
+  "location": "Hooverberg, India",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nathaniel Vasquez",
+    "email": "nathaniel.vasquez@yahoo.com",
+    "phone": "(719)223-4763x238",
+    "location": "Hooverberg, India",
+    "linkedin_url": "https://linkedin.com/in/nathaniel-vasquez",
+    "github_url": "https://github.com/nathanielvasquez",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in TypeScript, HTML, and Dart. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Built interactive data visualizations using Figma, serving 500+ daily users\nDeveloped design system using Svelte, standardizing UI across 100000+ applications\nImplemented state management solution using Figma, reducing API calls by 38%\nBuilt interactive data visualizations using Material UI, serving 500+ daily users",
+      "technologies": [
+        "Svelte",
+        "Figma",
+        "Material UI",
+        "Accessibility (WCAG)"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2022-06",
+      "end_date": "2023-01",
+      "duration": "2022-06 – 2023-01",
+      "duration_months": 7,
+      "description": "Improved website accessibility score to 70% using Render\nIntegrated third-party APIs using AWS Amplify, reducing integration time by 49%",
+      "technologies": [
+        "Angular",
+        "AWS Amplify",
+        "Figma",
+        "Storybook",
+        "Render",
+        "Next.js"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2022",
+      "gpa": "2.82",
+      "activities": null
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.52",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HTML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Next.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Astro",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Svelte",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Figma",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vite",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "IndexedDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Progressive Web Apps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Angular",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Material UI",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Accessibility (WCAG)",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Implemented React Component Library using HTML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Astro",
+        "Svelte",
+        "HTML"
+      ],
+      "url": "https://github.com/nathanielvasquez/resume-parser",
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built E-commerce Platform with Svelte and HTML, serving 10,000+ daily active users",
+      "technologies": [
+        "Next.js",
+        "Svelte",
+        "HTML"
+      ],
+      "url": "https://github.com/nathanielvasquez/deployment-dashboard",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Address present skin bring out use know consumer wall report\" — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Rosario PLC Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "HTML",
+    "Dart",
+    "Next.js",
+    "Astro",
+    "Tailwind CSS",
+    "Svelte",
+    "Figma",
+    "Jest",
+    "Cypress",
+    "Vite",
+    "Supabase",
+    "Firebase",
+    "PostgreSQL",
+    "IndexedDB",
+    "AWS Amplify",
+    "Netlify",
+    "Component-Driven Development",
+    "Responsive Design",
+    "Progressive Web Apps",
+    "Agile"
+  ],
+  "companies": [
+    "Uber",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Frontend Developer",
+    "Frontend Developer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5547,
+    "tier": "T3",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:30:33.211635",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

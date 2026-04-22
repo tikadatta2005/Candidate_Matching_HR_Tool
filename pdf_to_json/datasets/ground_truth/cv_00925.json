@@ -1,0 +1,321 @@
+{
+  "full_name": "Jennifer Hill",
+  "email": "jennifer.hill@hill.dev",
+  "location": "Aaronborough, Singapore",
+  "years_of_experience": 7.7,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Hill",
+    "email": "jennifer.hill@hill.dev",
+    "phone": "(220)721-2372",
+    "location": "Aaronborough, Singapore",
+    "linkedin_url": "https://linkedin.com/in/jennifer-hill",
+    "github_url": "https://github.com/jenniferhill",
+    "portfolio_url": "https://jenniferhill.dev"
+  },
+  "summary": "Senior backend engineering engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in TypeScript, Rust, Actix with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Created authentication and authorization system using NestJS, securing 5000+ user accounts\nArchitected and built RESTful APIs serving 5000+ requests/day using FastAPI, reducing response time by 34%",
+      "technologies": [
+        "FastAPI",
+        "Cassandra",
+        "NestJS",
+        "Google Gemini",
+        "Supabase",
+        "Gin"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-01",
+      "end_date": "2022-02",
+      "duration": "2020-01 – 2022-02",
+      "duration_months": 25,
+      "description": "Created authentication and authorization system using LangChain, securing 5000+ user accounts\nImplemented caching layer with LangChain, reducing database load by 34%",
+      "technologies": [
+        "LangChain",
+        "Elasticsearch",
+        "AWS",
+        "SQLite",
+        "Google Gemini",
+        "PlanetScale"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2017-11",
+      "end_date": "2019-10",
+      "duration": "2017-11 – 2019-10",
+      "duration_months": 23,
+      "description": "Optimized database queries using TDD, improving query performance by 63%\nBuilt event-driven architecture using TypeScript, processing 100+ events daily\nLed migration from monolithic to microservices using Claude API, improving system scalability by 19%\nDesigned and implemented microservices architecture using TypeScript, handling 1000+ concurrent users",
+      "technologies": [
+        "RabbitMQ",
+        "Vercel",
+        "Azure OpenAI",
+        "Claude API",
+        "TypeScript",
+        "TDD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.13",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Payment Processing System using FastAPI, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Django",
+        "TypeScript",
+        "FastAPI"
+      ],
+      "url": "https://github.com/jenniferhill/datapipe-cli",
+      "date": "2021"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Designed and implemented File Processing Service with Django, integrating with Spring Boot for seamless data flow",
+      "technologies": [
+        "Django",
+        "Spring Boot",
+        "Rust"
+      ],
+      "url": "https://github.com/jenniferhill/smartcache",
+      "date": "2023"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built API Gateway with Django and Actix, serving 10,000+ daily active users",
+      "technologies": [
+        "Django",
+        "Actix",
+        "Spring Boot"
+      ],
+      "url": "https://github.com/jenniferhill/resume-parser",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Rust",
+    "Actix",
+    "Spring Boot",
+    "FastAPI",
+    "Django",
+    "DynamoDB",
+    "SQLite",
+    "PlanetScale",
+    "Supabase",
+    "PostgreSQL",
+    "Kafka",
+    "Jenkins",
+    "Docker",
+    "Kubernetes",
+    "Nginx",
+    "Heroku",
+    "Cloudflare",
+    "Render",
+    "Google Gemini",
+    "Claude API",
+    "Anthropic",
+    "Scrum",
+    "REST API Design"
+  ],
+  "companies": [
+    "Airbnb",
+    "AgentForge",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Platform Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 925,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:45:01.257375",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

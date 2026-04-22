@@ -1,0 +1,338 @@
+{
+  "full_name": "Amy Larsen",
+  "email": "amy.larsen@gmail.com",
+  "location": "Timothyside, India",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Amy Larsen",
+    "email": "amy.larsen@gmail.com",
+    "phone": "(548)245-8130",
+    "location": "Timothyside, India",
+    "linkedin_url": "https://linkedin.com/in/amy-larsen",
+    "github_url": "https://github.com/amylarsen",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Kotlin, and Ruby. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Architected and built RESTful APIs serving 10000+ requests/day using Actix, reducing response time by 32%\nReduced infrastructure costs by 32% through optimization using Scrum\nReduced infrastructure costs by 17% through optimization using Actix\nLed migration from monolithic to microservices using TDD, improving system scalability by 63%",
+      "technologies": [
+        "TDD",
+        "Flask",
+        "Scrum",
+        "Actix",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2020-06",
+      "end_date": "2021-12",
+      "duration": "2020-06 – 2021-12",
+      "duration_months": 18,
+      "description": "Built automated CI/CD pipelines with DigitalOcean, reducing deployment time by 61%\nOptimized database queries using Event-Driven Architecture, improving query performance by 28%\nDeveloped real-time data processing pipeline using ASP.NET, handling 10000+ transactions/second",
+      "technologies": [
+        "ASP.NET",
+        "DigitalOcean",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2015-11",
+      "end_date": "2020-01",
+      "duration": "2015-11 – 2020-01",
+      "duration_months": 50,
+      "description": "Designed and implemented message queue system using Python, processing 500+ messages/hour\nDeveloped real-time data processing pipeline using GCP, handling 50000+ documents/second\nBuilt event-driven architecture using GCP, processing 5000+ events daily\nMentored team of 4 junior developers on Go best practices",
+      "technologies": [
+        "GCP",
+        "Go",
+        "TDD",
+        "Actix",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.11",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Developed API Gateway using Rails, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rails",
+        "Rust",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built Payment Processing System with Kotlin and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Rails",
+        "Kotlin",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created User Management API leveraging Rails for core functionality and Rust for optimization",
+      "technologies": [
+        "Rails",
+        "FastAPI",
+        "Rust"
+      ],
+      "url": "https://github.com/amylarsen/health-check-service",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Down organization list street sea black girl worker door change\" — NeurIPS 2024",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Kotlin",
+    "Ruby",
+    "PHP",
+    "Rails",
+    "FastAPI",
+    "SQLite",
+    "Redis",
+    "DynamoDB",
+    "Neon",
+    "GitHub Actions",
+    "Kubernetes",
+    "Jenkins",
+    "Git",
+    "gRPC",
+    "GCP",
+    "DigitalOcean",
+    "Vercel",
+    "Anthropic",
+    "Google Gemini",
+    "Replicate",
+    "OpenAI API",
+    "Microservices",
+    "Event-Driven Architecture",
+    "LLM Integration",
+    "CI/CD"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Quantum Edge",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "LLM Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 886,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:44:42.285226",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

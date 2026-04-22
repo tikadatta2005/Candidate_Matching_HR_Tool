@@ -1,0 +1,291 @@
+{
+  "full_name": "Benjamin Lee",
+  "email": "benjamin.lee@lee.dev",
+  "location": "Port Melissa, Japan",
+  "years_of_experience": 5.1,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Benjamin Lee",
+    "email": "benjamin.lee@lee.dev",
+    "phone": "+1-908-952-4719x53530",
+    "location": "Port Melissa, Japan",
+    "linkedin_url": "https://linkedin.com/in/benjamin-lee",
+    "github_url": null,
+    "portfolio_url": "https://benjaminlee.dev"
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Node.js, Go, Kotlin.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Optimized database queries using Scrum, improving query performance by 58%\nOptimized database queries using RabbitMQ, improving query performance by 17%",
+      "technologies": [
+        "Scrum",
+        "OpenAI API",
+        "PlanetScale",
+        "RabbitMQ",
+        "Railway"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-12",
+      "end_date": "2022-08",
+      "duration": "2021-12 – 2022-08",
+      "duration_months": 8,
+      "description": "Created authentication and authorization system using FastAPI, securing 500+ user accounts\nDesigned and implemented message queue system using FastAPI, processing 100+ messages/hour\nImplemented caching layer with Kubernetes, reducing database load by 48%\nDesigned and implemented microservices architecture using gRPC, handling 5000+ concurrent users",
+      "technologies": [
+        "Kubernetes",
+        "PlanetScale",
+        "Cloudflare",
+        "gRPC",
+        "FastAPI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2020-08",
+      "end_date": "2021-07",
+      "duration": "2020-08 – 2021-07",
+      "duration_months": 11,
+      "description": "Designed and implemented microservices architecture using Ansible, handling 100000+ concurrent users\nLed migration from monolithic to microservices using Event-Driven Architecture, improving system scalability by 66%",
+      "technologies": [
+        "Ansible",
+        "Git",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": "3.78",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Owens, Gray and Gonzalez Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "Go",
+    "Kotlin",
+    "FastAPI",
+    "Actix",
+    "Flask",
+    "LangChain",
+    "MySQL",
+    "Supabase",
+    "Terraform",
+    "Kubernetes",
+    "Helm",
+    "Kafka",
+    "GitHub Actions",
+    "Cloudflare",
+    "Azure",
+    "OpenAI API",
+    "Google Gemini",
+    "LLM Integration",
+    "GraphQL",
+    "REST API Design",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Figma",
+    "Figma",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Server-Side Developer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "Technion",
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3724,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:11:55.513694",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "full_name": "Tiffany Reed",
+  "email": "tiffany.reed@reed.dev",
+  "location": "Fordmouth, USA",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Tiffany Reed",
+    "email": "tiffany.reed@reed.dev",
+    "phone": "719.572.5123x433",
+    "location": "Fordmouth, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/tiffanyreed",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Go, HCL, and Ansible. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Implemented security scanning using YAML, identifying 10000+ vulnerabilities\nEstablished GitOps workflows using YAML, improving deployment frequency by 57%\nBuilt CI/CD pipelines using Buildah, reducing deployment time from 2s to 205ms\nEstablished chaos engineering practices using Buildah, improving system resilience",
+      "technologies": [
+        "PowerShell",
+        "YAML",
+        "Buildah",
+        "Hetzner",
+        "CloudFormation"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Created Monitoring System leveraging Go for core functionality and Prometheus for optimization",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Prometheus"
+      ],
+      "url": "https://github.com/tiffanyreed/event-sourcing-engine",
+      "date": "2019"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Designed Infrastructure as Code leveraging Go microservices architecture with Seldon for caching",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Seldon"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "Ansible",
+    "CDK",
+    "Pulumi",
+    "Envoy",
+    "K3s",
+    "Docker",
+    "Istio",
+    "Podman",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Jenkins",
+    "Argo Workflows",
+    "Prometheus",
+    "Datadog",
+    "GCP",
+    "Azure",
+    "Seldon",
+    " Triton Inference Server",
+    "Kubeflow",
+    "MLOps",
+    "Incident Management",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Uber"
+  ],
+  "job_titles": [
+    "SRE"
+  ],
+  "universities": [
+    "TU Munich",
+    "NUS"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1747,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:51:56.153871",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

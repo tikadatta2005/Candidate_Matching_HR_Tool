@@ -1,0 +1,254 @@
+{
+  "full_name": "Eric Cook",
+  "email": "eric.cook@outlook.com",
+  "location": "Ballside, India",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Cook",
+    "email": "eric.cook@outlook.com",
+    "phone": "821-212-7258",
+    "location": "Ballside, India",
+    "linkedin_url": "https://linkedin.com/in/eric-cook",
+    "github_url": "https://github.com/ericcook",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in MATLAB, Go, OpenCV.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Created feature engineering pipeline using Bedrock, reducing preprocessing time by 46%\nDesigned data warehousing solution using Dagster, enabling analytics on 100+ records\nDeveloped computer vision models using Dagster, achieving 46% accuracy\nDeveloped data visualization tools using LightGBM, used by 5000+ analysts",
+      "technologies": [
+        "Bedrock",
+        "LightGBM",
+        "Dagster"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2023-05",
+      "end_date": "2023-12",
+      "duration": "2023-05 – 2023-12",
+      "duration_months": 7,
+      "description": "Created feature engineering pipeline using Julia, reducing preprocessing time by 47%\nDeveloped computer vision models using Dask, achieving 19% accuracy\nCreated recommendation system using Dask, increasing user engagement by 49%\nEstablished MLOps practices using JAX, reducing model deployment time by 67%",
+      "technologies": [
+        "JAX",
+        "Dask",
+        "Julia"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2020-02",
+      "end_date": "2023-03",
+      "duration": "2020-02 – 2023-03",
+      "duration_months": 37,
+      "description": "Established MLOps practices using Computer Vision, reducing model deployment time by 48%\nBuilt ML model serving infrastructure using Bedrock, handling 10000+ predictions/day",
+      "technologies": [
+        "OpenAI API",
+        "Airflow",
+        "A/B Testing",
+        "Computer Vision",
+        "Bedrock"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": "3.59",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Created ML Model Training Pipeline leveraging Go for core functionality and Weights & Biases for optimization",
+      "technologies": [
+        "MATLAB",
+        "Go",
+        "Weights & Biases"
+      ],
+      "url": "https://github.com/ericcook/event-sourcing-engine",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Six deep man writer eat somebody back since find\" — CVPR 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Go",
+    "OpenCV",
+    "Claude API",
+    "Dagster",
+    "NumPy",
+    "Weights & Biases",
+    "Neo4j",
+    "PostgreSQL",
+    "Bedrock",
+    "Databricks",
+    "Lambda Labs",
+    "GCP Vertex AI",
+    "NLP",
+    "Prompt Engineering",
+    "Deep Learning"
+  ],
+  "companies": [
+    "Airbnb",
+    "AgentForge",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "NLP Engineer",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6524,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:38:13.715820",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

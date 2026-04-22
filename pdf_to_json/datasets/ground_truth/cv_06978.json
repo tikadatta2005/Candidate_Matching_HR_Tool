@@ -1,0 +1,270 @@
+{
+  "full_name": "Albert Clark",
+  "email": "albert.clark@protonmail.com",
+  "location": "Flemingbury, Australia",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Albert Clark",
+    "email": "albert.clark@protonmail.com",
+    "phone": "+1-247-989-2737x741",
+    "location": "Flemingbury, Australia",
+    "linkedin_url": "https://linkedin.com/in/albert-clark",
+    "github_url": "https://github.com/albertclark",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in YAML, Go, and Pulumi. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Built disaster recovery solution using Azure, achieving RTO of 452ms\nDesigned and implemented infrastructure as code using Ansible, managing 100000+ servers\nDesigned and implemented infrastructure as code using CloudFormation, managing 5000+ servers",
+      "technologies": [
+        "CloudFormation",
+        "PagerDuty",
+        "Azure",
+        "Prometheus",
+        "MLflow",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-09",
+      "end_date": "2024-05",
+      "duration": "2022-09 – 2024-05",
+      "duration_months": 20,
+      "description": "Built CI/CD pipelines using PowerShell, reducing deployment time from 22s to 211ms\nCreated self-service provisioning portal using Ansible, serving 500+ engineers\nDesigned and implemented infrastructure as code using PowerShell, managing 50000+ servers\nEstablished GitOps workflows using Grafana, improving deployment frequency by 34%",
+      "technologies": [
+        "PowerShell",
+        "Grafana",
+        "Ansible",
+        "Terraform",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2022-04",
+      "duration": "2019-03 – 2022-04",
+      "duration_months": 37,
+      "description": "Implemented security scanning using Bash, identifying 50000+ vulnerabilities\nCreated self-service provisioning portal using Bash, serving 100000+ engineers",
+      "technologies": [
+        "Chaos Engineering",
+        "Bash",
+        "Terraform",
+        "Python",
+        "YAML",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.05",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Brown PLC Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Go",
+    "Pulumi",
+    "Terraform",
+    "Linkerd",
+    "Kubernetes",
+    "CircleCI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Jenkins",
+    "VictoriaMetrics",
+    "Datadog",
+    "Oracle Cloud",
+    "GCP",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "MLOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "Uber",
+    "ModelShip",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6978,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:41:47.691380",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

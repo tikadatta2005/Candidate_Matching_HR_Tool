@@ -1,0 +1,269 @@
+{
+  "full_name": "James Kline",
+  "email": "james.kline@protonmail.com",
+  "location": "Tammyton, France",
+  "years_of_experience": 3.0,
+  "seniority_level": "mid",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Kline",
+    "email": "james.kline@protonmail.com",
+    "phone": "+1-293-794-4012x792",
+    "location": "Tammyton, France",
+    "linkedin_url": "https://linkedin.com/in/james-kline",
+    "github_url": "https://github.com/jameskline",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Java, Python, and TestNG. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Built security testing automation using MongoDB, finding 100000+ vulnerabilities\nCreated performance testing suite using MongoDB, identifying 500+ bottlenecks",
+      "technologies": [
+        "Java",
+        "MongoDB",
+        "Redis",
+        "Jira",
+        "Test Planning"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2023-07",
+      "end_date": "2024-07",
+      "duration": "2023-07 – 2024-07",
+      "duration_months": 12,
+      "description": "Developed test automation framework using PyTest, achieving 30% automation coverage\nDeveloped API testing framework using Agile Testing, testing 5000+ endpoints\nCreated test reporting dashboard using Agile Testing, tracking 100+ test metrics\nCreated test reporting dashboard using PyTest, tracking 1000+ test metrics",
+      "technologies": [
+        "Git",
+        "Playwright",
+        "PyTest",
+        "Agile Testing"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2022-03",
+      "end_date": "2023-01",
+      "duration": "2022-03 – 2023-01",
+      "duration_months": 10,
+      "description": "Developed API testing framework using Java, testing 50000+ endpoints\nCreated performance testing suite using TDD, identifying 500+ bottlenecks",
+      "technologies": [
+        "GCP",
+        "TDD",
+        "Java",
+        "JavaScript",
+        "BrowserStack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "Test Automation"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": "3.09",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JMeter",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented CI/CD Testing with Java, integrating with TestNG for seamless data flow",
+      "technologies": [
+        "Java",
+        "Cypress",
+        "TestNG"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Test Reporting with Python, integrating with Java for seamless data flow",
+      "technologies": [
+        "Java",
+        "Python",
+        "TestNG"
+      ],
+      "url": "https://github.com/jameskline/feature-store",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Could body success local dark face\" — ArXiv 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Python",
+    "TestNG",
+    "PyTest",
+    "Cypress",
+    "Postman",
+    "Git",
+    "JMeter",
+    "MongoDB",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "GCP",
+    "Azure",
+    "BDD",
+    "Agile Testing"
+  ],
+  "companies": [
+    "Notion",
+    "PipelineIO",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "QA Engineer",
+    "Test Automation Engineer",
+    "Software QA Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5687,
+    "tier": "T3",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:31:40.198883",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

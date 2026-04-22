@@ -1,0 +1,289 @@
+{
+  "full_name": "Theresa Booth",
+  "email": "theresa.booth@gmail.com",
+  "location": "Port Dawnport, Germany",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Theresa Booth",
+    "email": "theresa.booth@gmail.com",
+    "phone": "+1-224-883-7516",
+    "location": "Port Dawnport, Germany",
+    "linkedin_url": "https://linkedin.com/in/theresa-booth",
+    "github_url": "https://github.com/theresabooth",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in frontend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Python, Dart, JavaScript.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Developed responsive web applications using Responsive Design, improving page load time by 52%\nBuilt reusable component library using Firebase, used by 10000+ developers\nImplemented automated testing framework using Firebase, achieving 57% code coverage\nIntegrated third-party APIs using Jest, reducing integration time by 46%",
+      "technologies": [
+        "Storybook",
+        "Firebase",
+        "Jest",
+        "Responsive Design",
+        "HTML"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "UI Engineer",
+      "title": "UI Engineer",
+      "start_date": "2019-07",
+      "end_date": "2021-08",
+      "duration": "2019-07 – 2021-08",
+      "duration_months": 25,
+      "description": "Built interactive data visualizations using Cloudflare Pages, serving 500+ daily users\nDeveloped design system using CSS, standardizing UI across 50000+ applications",
+      "technologies": [
+        "Cloudflare Pages",
+        "Prettier",
+        "CSS",
+        "Firebase"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Web Development Club"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CSS",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vue.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Next.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Remix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Webpack",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Storybook",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "IndexedDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Accessibility (WCAG)",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Progressive Web Apps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HTML",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Created Dashboard Application leveraging Next.js for core functionality and TypeScript for optimization",
+      "technologies": [
+        "Python",
+        "TypeScript",
+        "Next.js"
+      ],
+      "url": "https://github.com/theresabooth/event-sourcing-engine",
+      "date": "2021"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented UI Design System with Dart, integrating with Python for seamless data flow",
+      "technologies": [
+        "Dart",
+        "Tailwind CSS",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Thank price technology foreign onto\" — NeurIPS 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Dart",
+    "JavaScript",
+    "CSS",
+    "TypeScript",
+    "Vue.js",
+    "Next.js",
+    "Tailwind CSS",
+    "Remix",
+    "Webpack",
+    "Storybook",
+    "Firebase",
+    "MongoDB",
+    "IndexedDB",
+    "PostgreSQL",
+    "Supabase",
+    "Vercel",
+    "Netlify",
+    "AWS Amplify",
+    "Responsive Design",
+    "Accessibility (WCAG)",
+    "Progressive Web Apps",
+    "Agile"
+  ],
+  "companies": [
+    "Microsoft",
+    "Amazon"
+  ],
+  "job_titles": [
+    "Frontend Developer",
+    "UI Engineer"
+  ],
+  "universities": [
+    "NUS",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3675,
+    "tier": "T2",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:11:21.686279",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

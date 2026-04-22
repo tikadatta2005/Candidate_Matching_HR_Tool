@@ -1,0 +1,357 @@
+{
+  "full_name": "Peggy Bell",
+  "email": "peggy.bell@outlook.com",
+  "location": "East Justintown, Australia",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Peggy Bell",
+    "email": "peggy.bell@outlook.com",
+    "phone": "457-693-5852x03559",
+    "location": "East Justintown, Australia",
+    "linkedin_url": "https://linkedin.com/in/peggy-bell",
+    "github_url": "https://github.com/peggybell",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in C#, Java, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Designed and implemented message queue system using ASP.NET, processing 50000+ messages/hour\nLed migration from monolithic to microservices using DigitalOcean, improving system scalability by 15%\nMentored team of 3 junior developers on Azure best practices",
+      "technologies": [
+        "GCP",
+        "Ansible",
+        "Supabase",
+        "ASP.NET",
+        "DigitalOcean",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-05",
+      "end_date": "2023-01",
+      "duration": "2021-05 – 2023-01",
+      "duration_months": 20,
+      "description": "Implemented caching layer with Cassandra, reducing database load by 57%\nReduced infrastructure costs by 52% through optimization using Flask",
+      "technologies": [
+        "Cassandra",
+        "Flask",
+        "Google Gemini"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2018-11",
+      "end_date": "2021-01",
+      "duration": "2018-11 – 2021-01",
+      "duration_months": 26,
+      "description": "Built automated CI/CD pipelines with Java, reducing deployment time by 40%\nMentored team of 8 junior developers on Ruby best practices\nArchitected and built RESTful APIs serving 10000+ requests/day using AWS, reducing response time by 49%\nOptimized database queries using AWS, improving query performance by 19%",
+      "technologies": [
+        "Java",
+        "AWS",
+        "Heroku",
+        "Rust",
+        "Ruby"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2015-02",
+      "end_date": "2018-06",
+      "duration": "2015-02 – 2018-06",
+      "duration_months": 40,
+      "description": "Reduced infrastructure costs by 69% through optimization using Claude API\nDesigned and implemented microservices architecture using Render, handling 500+ concurrent users",
+      "technologies": [
+        "C#",
+        "GraphQL",
+        "Go",
+        "Render",
+        "Claude API",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "2.99",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Developed File Processing Service using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Java",
+        "Rust",
+        "Flask"
+      ],
+      "url": "https://github.com/peggybell/prompt-playground",
+      "date": "2023"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Payment Processing System leveraging Rust microservices architecture with Go for caching",
+      "technologies": [
+        "Rust",
+        "FastAPI",
+        "Go"
+      ],
+      "url": "https://github.com/peggybell/task-scheduler",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Machine song example affect American\" — CVPR 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Java",
+    "Go",
+    "Rust",
+    "Flask",
+    "FastAPI",
+    "Cassandra",
+    "Redis",
+    "Elasticsearch",
+    "MySQL",
+    "Kafka",
+    "ArgoCD",
+    "Render",
+    "Azure",
+    "AWS",
+    "Fly.io",
+    "GCP",
+    "Replicate",
+    "Azure OpenAI",
+    "Anthropic",
+    "Hugging Face",
+    "GraphQL",
+    "CI/CD",
+    "REST API Design",
+    "TDD",
+    "Agile"
+  ],
+  "companies": [
+    "Notion",
+    "Netflix",
+    "Block",
+    "Uber"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Server-Side Developer",
+    "Backend Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "IIT Bombay",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6927,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:41:24.067258",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

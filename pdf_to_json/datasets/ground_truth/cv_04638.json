@@ -1,0 +1,317 @@
+{
+  "full_name": "James Harvey",
+  "email": "james.harvey@gmail.com",
+  "location": "Lisaside, Netherlands",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Harvey",
+    "email": "james.harvey@gmail.com",
+    "phone": "816.338.1288",
+    "location": "Lisaside, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/james-harvey",
+    "github_url": "https://github.com/jamesharvey",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 9 years driving technical strategy and team excellence. Expert in PowerShell, HCL, Bash with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Established GitOps workflows using GitOps, improving deployment frequency by 20%\nImplemented security scanning using Azure, identifying 100+ vulnerabilities\nEstablished GitOps workflows using Thanos, improving deployment frequency by 41%",
+      "technologies": [
+        "MLflow",
+        "Hetzner",
+        "Thanos",
+        "ArgoCD",
+        "Azure",
+        "GitOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-09",
+      "end_date": "2023-11",
+      "duration": "2021-09 – 2023-11",
+      "duration_months": 26,
+      "description": "Created monitoring and alerting system using Hetzner, reducing MTTR by 37%\nImplemented security scanning using Hetzner, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Helm",
+        "Skopeo",
+        "Hetzner"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-02",
+      "end_date": "2021-06",
+      "duration": "2017-02 – 2021-06",
+      "duration_months": 52,
+      "description": "Built disaster recovery solution using Pulumi, achieving RTO of 190ms\nBuilt CI/CD pipelines using Zero Trust, reducing deployment time from 19s to 337ms",
+      "technologies": [
+        "Zero Trust",
+        "Go",
+        "Argo Workflows",
+        "Ansible",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": "3.02",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Created Container Registry leveraging YAML for core functionality and HCL for optimization",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Built Monitoring System using YAML and PowerShell, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": "https://github.com/jamesharvey/task-scheduler",
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented GitOps Workflow with Bash, integrating with PowerShell for seamless data flow",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Bash"
+      ],
+      "url": "https://github.com/jamesharvey/code-review-bot",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "HCL",
+    "Bash",
+    "Rust",
+    "YAML",
+    "ArgoCD",
+    "Terraform",
+    "Ansible",
+    "Pulumi",
+    "Podman",
+    "Buildah",
+    "Envoy",
+    "Linkerd",
+    "CircleCI",
+    "Tekton",
+    "Thanos",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "AWS",
+    "Seldon",
+    "MLflow",
+    "TorchServe",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Block",
+    "Confluent"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "SRE",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4638,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:22:09.315838",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

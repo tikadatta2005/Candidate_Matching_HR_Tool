@@ -1,0 +1,302 @@
+{
+  "full_name": "Justin Lin",
+  "email": "justin.lin@gmail.com",
+  "location": "New Jefferybury, Australia",
+  "years_of_experience": 6.6,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Justin Lin",
+    "email": "justin.lin@gmail.com",
+    "phone": "001-486-286-5629x25822",
+    "location": "New Jefferybury, Australia",
+    "linkedin_url": "https://linkedin.com/in/justin-lin",
+    "github_url": "https://github.com/justinlin",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in YAML, Go, Crossplane with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Implemented security scanning using Jenkins, identifying 10000+ vulnerabilities\nOptimized cloud infrastructure using Jenkins, reducing costs by 66%\nBuilt automated backup solution using Bash, ensuring 50000% data protection\nBuilt CI/CD pipelines using Bash, reducing deployment time from 28s to 215ms",
+      "technologies": [
+        "Argo Workflows",
+        "Jenkins",
+        "Zero Trust",
+        "Kubeflow",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-07",
+      "end_date": "2023-03",
+      "duration": "2021-07 – 2023-03",
+      "duration_months": 20,
+      "description": "Created self-service provisioning portal using TensorFlow Serving, serving 5000+ engineers\nImplemented log aggregation using Podman, processing 1000+ logs/day\nBuilt CI/CD pipelines using CDK, reducing deployment time from 5s to 419ms\nBuilt automated backup solution using Python, ensuring 5000% data protection",
+      "technologies": [
+        "CDK",
+        "Python",
+        "Podman",
+        "TensorFlow Serving",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-02",
+      "end_date": "2021-07",
+      "duration": "2019-02 – 2021-07",
+      "duration_months": 29,
+      "description": "Established GitOps workflows using Linode, improving deployment frequency by 32%\nBuilt CI/CD pipelines using Docker, reducing deployment time from 14s to 125ms",
+      "technologies": [
+        "Ansible",
+        "Docker",
+        "Linode",
+        "GitLab CI",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.64",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Go",
+    "Crossplane",
+    "Pulumi",
+    "CDK",
+    "Linkerd",
+    "Docker",
+    "Podman",
+    "GitLab CI",
+    "GitHub Actions",
+    "Opsgenie",
+    "Thanos",
+    "Grafana",
+    "Datadog",
+    "VictoriaMetrics",
+    "Azure",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "TorchServe",
+    "TensorFlow Serving",
+    "MLflow",
+    "GitOps",
+    "Platform Engineering",
+    "SRE Practices",
+    "Incident Management"
+  ],
+  "companies": [
+    "Apple",
+    "Vercel",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1216,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:47:27.663495",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

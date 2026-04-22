@@ -1,0 +1,391 @@
+{
+  "full_name": "Joseph Haney",
+  "email": "joseph.haney@protonmail.com",
+  "location": "Kimberlyfort, Germany",
+  "years_of_experience": 12.1,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joseph Haney",
+    "email": "joseph.haney@protonmail.com",
+    "phone": "+1-619-629-1775",
+    "location": "Kimberlyfort, Germany",
+    "linkedin_url": "https://linkedin.com/in/joseph-haney",
+    "github_url": "https://github.com/josephhaney",
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Go, PowerShell, Bash with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Implemented container orchestration using Grafana, managing 100+ containers\nCreated monitoring and alerting system using Crossplane, reducing MTTR by 42%\nImplemented log aggregation using ArgoCD, processing 1000+ logs/day",
+      "technologies": [
+        "Grafana",
+        "Kubeflow",
+        "Kale",
+        "Crossplane",
+        "CDK",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-12",
+      "end_date": "2023-09",
+      "duration": "2022-12 – 2023-09",
+      "duration_months": 9,
+      "description": "Implemented security scanning using AWS, identifying 5000+ vulnerabilities\nEstablished GitOps workflows using Linkerd, improving deployment frequency by 17%",
+      "technologies": [
+        "AWS",
+        "Azure",
+        "Linkerd",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-08",
+      "end_date": "2022-10",
+      "duration": "2020-08 – 2022-10",
+      "duration_months": 26,
+      "description": "Implemented log aggregation using HCL, processing 100000+ logs/day\nEstablished GitOps workflows using Terraform, improving deployment frequency by 63%",
+      "technologies": [
+        "Skopeo",
+        "Terraform",
+        "CircleCI",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2016-07",
+      "end_date": "2020-06",
+      "duration": "2016-07 – 2020-06",
+      "duration_months": 47,
+      "description": "Implemented security scanning using Linode, identifying 100000+ vulnerabilities\nImplemented log aggregation using Datadog, processing 10000+ logs/day",
+      "technologies": [
+        "Thanos",
+        "Linode",
+        "Chaos Engineering",
+        "HCL",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2013-03",
+      "end_date": "2016-03",
+      "duration": "2013-03 – 2016-03",
+      "duration_months": 36,
+      "description": "Implemented container orchestration using Istio, managing 10000+ containers\nCreated monitoring and alerting system using  Triton Inference Server, reducing MTTR by 32%\nImplemented container orchestration using Istio, managing 50000+ containers",
+      "technologies": [
+        "Opsgenie",
+        "Istio",
+        "Tekton",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Built Infrastructure as Code using PowerShell and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Built Auto-scaling Solution using PowerShell and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/josephhaney/prompt-playground",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Bash",
+    "Crossplane",
+    "Helm",
+    "Skopeo",
+    "K3s",
+    "Podman",
+    "Docker",
+    "Istio",
+    "Argo Workflows",
+    "Tekton",
+    "CircleCI",
+    "GitLab CI",
+    "VictoriaMetrics",
+    "Datadog",
+    "Grafana",
+    "ELK Stack",
+    "AWS",
+    "Azure",
+    "Alibaba Cloud",
+    "TensorFlow Serving",
+    "TorchServe",
+    " Triton Inference Server",
+    "MLflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "Incident Management",
+    "GitOps",
+    "MLOps"
+  ],
+  "companies": [
+    "Netflix",
+    "ParseLab",
+    "Nvidia",
+    "Vercel",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Release Engineer",
+    "SRE",
+    "MLOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7332,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:49:24.721232",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

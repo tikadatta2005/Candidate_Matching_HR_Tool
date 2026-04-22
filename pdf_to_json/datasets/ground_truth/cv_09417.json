@@ -1,0 +1,310 @@
+{
+  "full_name": "Christopher Gonzalez",
+  "email": "christopher.gonzalez@protonmail.com",
+  "location": "East Michelleport, Germany",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christopher Gonzalez",
+    "email": "christopher.gonzalez@protonmail.com",
+    "phone": "894.546.4003x78481",
+    "location": "East Michelleport, Germany",
+    "linkedin_url": "https://linkedin.com/in/christopher-gonzalez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 5 years building production systems. Skilled in PHP, Java, Go with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Developed real-time data processing pipeline using LlamaIndex, handling 50000+ logs/second\nDesigned and implemented message queue system using REST API Design, processing 100000+ messages/hour",
+      "technologies": [
+        "Supabase",
+        "REST API Design",
+        "LlamaIndex",
+        "Ruby"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-06",
+      "end_date": "2022-02",
+      "duration": "2021-06 – 2022-02",
+      "duration_months": 8,
+      "description": "Built automated CI/CD pipelines with C#, reducing deployment time by 55%\nMentored team of 5 junior developers on CockroachDB best practices",
+      "technologies": [
+        "Kotlin",
+        "C#",
+        "CockroachDB"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Implemented GraphQL Server using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "ASP.NET",
+        "PHP",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed gRPC Services leveraging Node.js microservices architecture with FastAPI for caching",
+      "technologies": [
+        "LangChain",
+        "FastAPI",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Election study often up machine\" — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2025",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Java",
+    "Go",
+    "Ruby",
+    "Node.js",
+    "ASP.NET",
+    "Express.js",
+    "LangChain",
+    "FastAPI",
+    "Gin",
+    "MongoDB",
+    "PostgreSQL",
+    "Neon",
+    "Cassandra",
+    "ArgoCD",
+    "Kubernetes",
+    "Cloudflare",
+    "Railway",
+    "Vercel",
+    "Heroku",
+    "Anthropic",
+    "AWS Bedrock",
+    "GraphQL",
+    "Event-Driven Architecture",
+    "LLM Integration",
+    "REST API Design",
+    "Scrum"
+  ],
+  "companies": [
+    "InfraCore",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9417,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:24:41.260251",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

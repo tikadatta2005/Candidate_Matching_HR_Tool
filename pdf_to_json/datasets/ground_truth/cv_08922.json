@@ -1,0 +1,357 @@
+{
+  "full_name": "Anthony Johnson",
+  "email": "anthony.johnson@outlook.com",
+  "location": "Reyesfort, UAE",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Anthony Johnson",
+    "email": "anthony.johnson@outlook.com",
+    "phone": "001-967-855-2814",
+    "location": "Reyesfort, UAE",
+    "linkedin_url": "https://linkedin.com/in/anthony-johnson",
+    "github_url": "https://github.com/anthonyjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Rust, Go, PowerShell with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Optimized cloud infrastructure using Hetzner, reducing costs by 25%\nDesigned and implemented infrastructure as code using GitHub Actions, managing 5000+ servers\nCreated self-service provisioning portal using Envoy, serving 100000+ engineers",
+      "technologies": [
+        "Azure",
+        "PowerShell",
+        "Envoy",
+        "GitHub Actions",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-03",
+      "end_date": "2023-05",
+      "duration": "2019-03 – 2023-05",
+      "duration_months": 50,
+      "description": "Designed and implemented infrastructure as code using GitLab CI, managing 100+ servers\nOptimized cloud infrastructure using Seldon, reducing costs by 16%\nBuilt CI/CD pipelines using ArgoCD, reducing deployment time from 30s to 52ms",
+      "technologies": [
+        "GitOps",
+        "ArgoCD",
+        "Grafana",
+        "Linkerd",
+        "Seldon",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-04",
+      "end_date": "2018-12",
+      "duration": "2018-04 – 2018-12",
+      "duration_months": 8,
+      "description": "Created monitoring and alerting system using Buildah, reducing MTTR by 52%\nBuilt disaster recovery solution using Incident Management, achieving RTO of 420ms",
+      "technologies": [
+        "Python",
+        " Triton Inference Server",
+        "Prometheus",
+        "Incident Management",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "2.89",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hopkins PLC Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Design radio lawyer commercial discuss thing\" — ICML 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Spring sometimes friend detail realize\" — ArXiv 2024",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "PowerShell",
+    "Bash",
+    "Terraform",
+    "CloudFormation",
+    "Pulumi",
+    "Helm",
+    "Buildah",
+    "Envoy",
+    "Docker",
+    "Skopeo",
+    "GitLab CI",
+    "Tekton",
+    "Azure DevOps",
+    "Prometheus",
+    "Thanos",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Azure",
+    "GCP",
+    "Linode",
+    "Kale",
+    "TorchServe",
+    "Seldon",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "MLOps",
+    "GitOps"
+  ],
+  "companies": [
+    "ModelShip",
+    "AgentForge",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8922,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:19:56.850754",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "full_name": "Keith Price",
+  "email": "keith.price@gmail.com",
+  "location": "Natalieport, France",
+  "years_of_experience": 3.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Keith Price",
+    "email": "keith.price@gmail.com",
+    "phone": "505.803.5335x4308",
+    "location": "Natalieport, France",
+    "linkedin_url": "https://linkedin.com/in/keith-price",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in YAML, HCL, and CloudFormation. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Implemented log aggregation using CloudFormation, processing 1000+ logs/day\nBuilt disaster recovery solution using CloudFormation, achieving RTO of 132ms\nImplemented container orchestration using CloudFormation, managing 10000+ containers",
+      "technologies": [
+        " Triton Inference Server",
+        "CDK",
+        "Infrastructure as Code",
+        "CloudFormation",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-03",
+      "end_date": "2023-09",
+      "duration": "2023-03 – 2023-09",
+      "duration_months": 6,
+      "description": "Built CI/CD pipelines using HCL, reducing deployment time from 18s to 239ms\nEstablished chaos engineering practices using CircleCI, improving system resilience\nBuilt disaster recovery solution using CircleCI, achieving RTO of 303ms",
+      "technologies": [
+        "CircleCI",
+        "HCL",
+        "Kubernetes",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Built Disaster Recovery System with YAML and Tekton, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Tekton"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Choice resource foreign nation write data idea affect west born eat\" — EMNLP 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "CloudFormation",
+    "Helm",
+    "Docker",
+    "Podman",
+    "K3s",
+    "Skopeo",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Tekton",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "GCP",
+    "Hetzner",
+    "Kale",
+    "Seldon",
+    "Kubeflow",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "ModelShip",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6786,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:40:17.297276",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

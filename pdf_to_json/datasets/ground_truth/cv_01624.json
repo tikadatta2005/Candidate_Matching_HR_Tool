@@ -1,0 +1,266 @@
+{
+  "full_name": "Neil Dunn",
+  "email": "neil.dunn@gmail.com",
+  "location": "Port Jamestown, France",
+  "years_of_experience": 6.7,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Neil Dunn",
+    "email": "neil.dunn@gmail.com",
+    "phone": "001-301-483-2051",
+    "location": "Port Jamestown, France",
+    "linkedin_url": "https://linkedin.com/in/neil-dunn",
+    "github_url": "https://github.com/neildunn",
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Rust, Python, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Developed threat intelligence platform using Splunk, tracking 10000+ threats\nImplemented identity management using Splunk, securing 100000+ user identities\nBuilt incident response automation using Burp Suite, reducing recovery time by 55%",
+      "technologies": [
+        "AWS Security Hub",
+        "Splunk",
+        "Burp Suite",
+        "SAST/DAST",
+        "MongoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-03",
+      "end_date": "2022-05",
+      "duration": "2021-03 – 2022-05",
+      "duration_months": 14,
+      "description": "Implemented SIEM solution using SOC2 Compliance, processing 1000+ logs/day\nDeveloped threat intelligence platform using Zero Trust Architecture, tracking 50000+ threats",
+      "technologies": [
+        "SOC2 Compliance",
+        "Go",
+        "Zero Trust Architecture",
+        "Azure Sentinel",
+        "PostgreSQL",
+        "Snort"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2018-10",
+      "end_date": "2020-11",
+      "duration": "2018-10 – 2020-11",
+      "duration_months": 25,
+      "description": "Designed zero-trust architecture using SOC2 Compliance, securing 10000+ endpoints\nBuilt incident response automation using Splunk, reducing recovery time by 66%",
+      "technologies": [
+        "Incident Response",
+        "Splunk",
+        "Burp Suite",
+        "Sigma",
+        "Nmap",
+        "SOC2 Compliance"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.26",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed Security Compliance Tool leveraging Bash microservices architecture with Python for caching",
+      "technologies": [
+        "OWASP ZAP",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "Bash",
+    "Suricata",
+    "Sigma",
+    "OWASP ZAP",
+    "SonarQube",
+    "Splunk",
+    "MongoDB",
+    "Elasticsearch",
+    "PostgreSQL",
+    "Redis",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "SOC2 Compliance",
+    "Incident Response",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Block",
+    "DeployFast",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Penetration Tester",
+    "Security Architect"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1624,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:50:54.886183",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

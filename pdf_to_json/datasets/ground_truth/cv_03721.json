@@ -1,0 +1,340 @@
+{
+  "full_name": "Susan Black",
+  "email": "susan.black@outlook.com",
+  "location": "West Jimmy, India",
+  "years_of_experience": 17.3,
+  "seniority_level": "principal",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Susan Black",
+    "email": "susan.black@outlook.com",
+    "phone": "479-611-5987",
+    "location": "West Jimmy, India",
+    "linkedin_url": "https://linkedin.com/in/susan-black",
+    "github_url": "https://github.com/susanblack",
+    "portfolio_url": null
+  },
+  "summary": "Principal cybersecurity architect with 17+ years defining technical strategy for enterprise transformations. Subject matter expert in Python, PowerShell, Go.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Implemented identity management using Suricata, securing 500+ user identities\nCreated vulnerability management program using Suricata, reducing CVEs by 58%\nImplemented SIEM solution using Redis, processing 10000+ logs/day\nImplemented SIEM solution using Trivy, processing 5000+ logs/day",
+      "technologies": [
+        "Redis",
+        "Suricata",
+        "Trivy",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2019-03",
+      "end_date": "2023-09",
+      "duration": "2019-03 – 2023-09",
+      "duration_months": 54,
+      "description": "Built incident response automation using Hashicorp Vault, reducing recovery time by 59%\nCreated vulnerability management program using Hashicorp Vault, reducing CVEs by 24%",
+      "technologies": [
+        "Redis",
+        "Wireshark",
+        "Go",
+        "Hashicorp Vault"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2015-02",
+      "end_date": "2019-01",
+      "duration": "2015-02 – 2019-01",
+      "duration_months": 47,
+      "description": "Built security automation using MongoDB, reducing incident response time by 64%\nBuilt security automation using MongoDB, reducing incident response time by 15%",
+      "technologies": [
+        "SonarQube",
+        "Wireshark",
+        "MongoDB",
+        "Bash",
+        "AWS Security Hub",
+        "OWASP Top 10"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2012-06",
+      "end_date": "2015-02",
+      "duration": "2012-06 – 2015-02",
+      "duration_months": 32,
+      "description": "Conducted penetration testing using Nmap, identifying 10000+ vulnerabilities\nImplemented identity management using MongoDB, securing 100+ user identities",
+      "technologies": [
+        "Nessus",
+        "MongoDB",
+        "Nmap",
+        "Snort",
+        "Incident Response",
+        "C"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2008-09",
+      "end_date": "2012-06",
+      "duration": "2008-09 – 2012-06",
+      "duration_months": 45,
+      "description": "Implemented security monitoring using MongoDB, detecting 10000+ threats\nCreated security awareness training using C, reducing phishing clicks by 66%",
+      "technologies": [
+        "C",
+        "MongoDB",
+        "Hashicorp Vault"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2008",
+      "gpa": "3.69",
+      "activities": "Cyber Defense Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2005",
+      "gpa": "3.78",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Developed Penetration Testing Framework using PowerShell, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Python",
+        "PowerShell"
+      ],
+      "url": "https://github.com/susanblack/graph-query-builder",
+      "date": "2023"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Designed Security Audit System leveraging Python microservices architecture with Go for caching",
+      "technologies": [
+        "Python",
+        "Go",
+        "OWASP ZAP"
+      ],
+      "url": "https://github.com/susanblack/ml-model-registry",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Anthony Ltd Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Marathon running",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Go",
+    "OWASP ZAP",
+    "Burp Suite",
+    "SonarQube",
+    "Splunk",
+    "CrowdStrike",
+    "Nmap",
+    "Trivy",
+    "Redis",
+    "PostgreSQL",
+    "Elasticsearch",
+    "MongoDB",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "OWASP Top 10",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "Stripe",
+    "Snowflake",
+    "OpenAI",
+    "Confluent",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "AppSec Engineer",
+    "SOC Analyst",
+    "SOC Analyst",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "TU Delft",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3721,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:11:53.507527",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

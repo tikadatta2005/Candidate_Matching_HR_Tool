@@ -1,0 +1,320 @@
+{
+  "full_name": "Paul Adams",
+  "email": "paul.adams@gmail.com",
+  "location": "Ryanville, UAE",
+  "years_of_experience": 4.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Paul Adams",
+    "email": "paul.adams@gmail.com",
+    "phone": "357-328-1436",
+    "location": "Ryanville, UAE",
+    "linkedin_url": "https://linkedin.com/in/paul-adams",
+    "github_url": "https://github.com/pauladams",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Rust, HCL, and YAML. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Implemented log aggregation using Kubernetes, processing 50000+ logs/day\nEstablished GitOps workflows using Kubeflow, improving deployment frequency by 66%\nOptimized cloud infrastructure using Kubernetes, reducing costs by 29%\nEstablished GitOps workflows using YAML, improving deployment frequency by 53%",
+      "technologies": [
+        "YAML",
+        "Azure",
+        "Kubeflow",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-03",
+      "end_date": "2024-11",
+      "duration": "2021-03 – 2024-11",
+      "duration_months": 44,
+      "description": "Built CI/CD pipelines using DigitalOcean, reducing deployment time from 20s to 78ms\nDesigned and implemented infrastructure as code using Tekton, managing 10000+ servers\nCreated monitoring and alerting system using DigitalOcean, reducing MTTR by 46%",
+      "technologies": [
+        "GitOps",
+        "DigitalOcean",
+        "Seldon",
+        "Tekton",
+        "Azure",
+        "TorchServe"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed Log Aggregation Platform leveraging Bash microservices architecture with YAML for caching",
+      "technologies": [
+        "YAML",
+        "Rust",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Parker Inc Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "YAML",
+    "Bash",
+    "CloudFormation",
+    "ArgoCD",
+    "Helm",
+    "Kubernetes",
+    "Docker",
+    "Envoy",
+    "Tekton",
+    "Jenkins",
+    "Prometheus",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Thanos",
+    "Linode",
+    "Oracle Cloud",
+    "Azure",
+    "Alibaba Cloud",
+    "AWS",
+    "Kale",
+    "TorchServe",
+    "MLflow",
+    "Seldon",
+    "Incident Management",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "SRE",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1393,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:48:56.102233",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

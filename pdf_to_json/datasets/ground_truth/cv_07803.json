@@ -1,0 +1,400 @@
+{
+  "full_name": "Samuel Andrews",
+  "email": "samuel.andrews@gmail.com",
+  "location": "Port Monique, UAE",
+  "years_of_experience": 16.2,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Samuel Andrews",
+    "email": "samuel.andrews@gmail.com",
+    "phone": "952-588-7312x654",
+    "location": "Port Monique, UAE",
+    "linkedin_url": "https://linkedin.com/in/samuel-andrews",
+    "github_url": "https://github.com/samuelandrews",
+    "portfolio_url": "https://samuelandrews.dev"
+  },
+  "summary": "Principal backend engineering architect with 16+ years defining technical strategy for enterprise transformations. Subject matter expert in Kotlin, Go, Rust.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Reduced infrastructure costs by 68% through optimization using SQLite\nDesigned and implemented message queue system using Rust, processing 10000+ messages/hour\nMentored team of 7 junior developers on MySQL best practices\nBuilt automated CI/CD pipelines with Rust, reducing deployment time by 63%",
+      "technologies": [
+        "SQLite",
+        "MySQL",
+        "gRPC",
+        "Node.js",
+        "Heroku",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2019-03",
+      "end_date": "2023-01",
+      "duration": "2019-03 – 2023-01",
+      "duration_months": 46,
+      "description": "Optimized database queries using PHP, improving query performance by 61%\nCreated authentication and authorization system using PHP, securing 50000+ user accounts",
+      "technologies": [
+        "PHP",
+        "OpenAI API",
+        "Kubernetes",
+        "Vercel"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2018-06",
+      "end_date": "2018-12",
+      "duration": "2018-06 – 2018-12",
+      "duration_months": 6,
+      "description": "Developed real-time data processing pipeline using Cassandra, handling 50000+ events/second\nBuilt automated CI/CD pipelines with Cassandra, reducing deployment time by 15%",
+      "technologies": [
+        "Ruby",
+        "Cassandra",
+        "Anthropic"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2013-12",
+      "end_date": "2018-04",
+      "duration": "2013-12 – 2018-04",
+      "duration_months": 52,
+      "description": "Reduced infrastructure costs by 47% through optimization using Django\nDesigned and implemented microservices architecture using Django, handling 100000+ concurrent users\nBuilt automated CI/CD pipelines with RAG Architecture, reducing deployment time by 43%",
+      "technologies": [
+        "Django",
+        "Nginx",
+        "RAG Architecture",
+        "Railway"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2009-06",
+      "end_date": "2013-10",
+      "duration": "2009-06 – 2013-10",
+      "duration_months": 52,
+      "description": "Designed and implemented message queue system using DigitalOcean, processing 5000+ messages/hour\nReduced infrastructure costs by 36% through optimization using DigitalOcean\nImplemented caching layer with Terraform, reducing database load by 45%\nDesigned and implemented microservices architecture using Terraform, handling 100+ concurrent users",
+      "technologies": [
+        "Terraform",
+        "AWS",
+        "DigitalOcean",
+        "Kafka"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2007",
+      "gpa": "2.82",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed Event Streaming Service using FastAPI, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "TypeScript",
+        "Kotlin",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed Microservices Platform leveraging Actix microservices architecture with FastAPI for caching",
+      "technologies": [
+        "FastAPI",
+        "Rust",
+        "Actix"
+      ],
+      "url": "https://github.com/samuelandrews/config-manager",
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Rodgers, Martin and Young Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Go",
+    "Rust",
+    "TypeScript",
+    "Ruby",
+    "LlamaIndex",
+    "Actix",
+    "Django",
+    "FastAPI",
+    "Supabase",
+    "Elasticsearch",
+    "PlanetScale",
+    "MongoDB",
+    "PostgreSQL",
+    "gRPC",
+    "Jenkins",
+    "Helm",
+    "Kafka",
+    "Git",
+    "Render",
+    "Azure",
+    "AWS",
+    "Railway",
+    "Fly.io",
+    "Anthropic",
+    "Replicate",
+    "OpenAI API",
+    "Claude API",
+    "LLM Integration",
+    "TDD"
+  ],
+  "companies": [
+    "Figma",
+    "Shopify",
+    "Cloudflare",
+    "Confluent",
+    "Netflix"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Server-Side Developer",
+    "API Developer",
+    "Server-Side Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7803,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:00:04.548016",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "full_name": "Colin Calderon",
+  "email": "colin.calderon@calderon.dev",
+  "location": "West Jonathanhaven, UAE",
+  "years_of_experience": 7.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Colin Calderon",
+    "email": "colin.calderon@calderon.dev",
+    "phone": "268.839.4291",
+    "location": "West Jonathanhaven, UAE",
+    "linkedin_url": "https://linkedin.com/in/colin-calderon",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Rust, HCL, and Bash. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Implemented security scanning using VictoriaMetrics, identifying 500+ vulnerabilities\nEstablished GitOps workflows using AWS, improving deployment frequency by 50%\nImplemented log aggregation using Rust, processing 500+ logs/day\nBuilt disaster recovery solution using MLOps, achieving RTO of 378ms",
+      "technologies": [
+        "AWS",
+        "VictoriaMetrics",
+        "Go",
+        "MLOps",
+        "Prometheus",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-12",
+      "end_date": "2023-08",
+      "duration": "2022-12 – 2023-08",
+      "duration_months": 8,
+      "description": "Built automated backup solution using SRE Practices, ensuring 10000% data protection\nImplemented container orchestration using Chaos Engineering, managing 500+ containers",
+      "technologies": [
+        "TensorFlow Serving",
+        "Zero Trust",
+        "Chaos Engineering",
+        "Platform Engineering",
+        "SRE Practices",
+        "Tekton"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-06",
+      "duration": "2018-06 – 2022-06",
+      "duration_months": 48,
+      "description": "Built CI/CD pipelines using Skopeo, reducing deployment time from 22s to 257ms\nCreated self-service provisioning portal using Ansible, serving 1000+ engineers",
+      "technologies": [
+        "Ansible",
+        "Kale",
+        "Skopeo",
+        "Hetzner",
+        "Podman",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "Bash",
+    "YAML",
+    "PowerShell",
+    "Helm",
+    "Crossplane",
+    "CDK",
+    "Buildah",
+    "Podman",
+    "Istio",
+    "Linkerd",
+    "CircleCI",
+    "Azure DevOps",
+    "GitLab CI",
+    "Jenkins",
+    "PagerDuty",
+    "Prometheus",
+    "Datadog",
+    "AWS",
+    "DigitalOcean",
+    "Linode",
+    "Hetzner",
+    "MLflow",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TorchServe",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "CloudNova",
+    "TechFlow AI",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Platform Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7836,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:00:48.836313",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

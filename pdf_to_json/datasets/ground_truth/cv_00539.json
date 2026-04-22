@@ -1,0 +1,345 @@
+{
+  "full_name": "Shannon Jones MD",
+  "email": "shannon.jones.md@gmail.com",
+  "location": "Pattersonville, India",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Shannon Jones MD",
+    "email": "shannon.jones.md@gmail.com",
+    "phone": "781-898-0770x460",
+    "location": "Pattersonville, India",
+    "linkedin_url": "https://linkedin.com/in/shannon-jones-md",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Go, CDK. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Implemented security scanning using  Triton Inference Server, identifying 10000+ vulnerabilities\nCreated monitoring and alerting system using DigitalOcean, reducing MTTR by 23%\nCreated self-service provisioning portal using DigitalOcean, serving 100000+ engineers",
+      "technologies": [
+        "Opsgenie",
+        " Triton Inference Server",
+        "TensorFlow Serving",
+        "DigitalOcean",
+        "Ansible",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-09",
+      "end_date": "2024-10",
+      "duration": "2020-09 – 2024-10",
+      "duration_months": 49,
+      "description": "Implemented container orchestration using Prometheus, managing 500+ containers\nImplemented log aggregation using Incident Management, processing 100000+ logs/day\nImplemented log aggregation using GitHub Actions, processing 1000+ logs/day\nCreated self-service provisioning portal using Seldon, serving 1000+ engineers",
+      "technologies": [
+        "Chaos Engineering",
+        "Incident Management",
+        "Prometheus",
+        "Seldon",
+        "ArgoCD",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-04",
+      "end_date": "2020-09",
+      "duration": "2017-04 – 2020-09",
+      "duration_months": 41,
+      "description": "Created monitoring and alerting system using  Triton Inference Server, reducing MTTR by 36%\nBuilt automated backup solution using Buildah, ensuring 100% data protection\nImplemented container orchestration using  Triton Inference Server, managing 100+ containers",
+      "technologies": [
+        "CloudFormation",
+        "Kale",
+        "Platform Engineering",
+        "GitHub Actions",
+        " Triton Inference Server",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-08",
+      "end_date": "2017-03",
+      "duration": "2015-08 – 2017-03",
+      "duration_months": 19,
+      "description": "Implemented container orchestration using Azure DevOps, managing 10000+ containers\nCreated self-service provisioning portal using Jenkins, serving 5000+ engineers",
+      "technologies": [
+        "MLflow",
+        "Jenkins",
+        "ELK Stack",
+        "Infrastructure as Code",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "CDK",
+    "Ansible",
+    "Terraform",
+    "ArgoCD",
+    "Crossplane",
+    "Skopeo",
+    "Podman",
+    "Docker",
+    "Tekton",
+    "GitHub Actions",
+    "GitLab CI",
+    "CircleCI",
+    "Argo Workflows",
+    "Datadog",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Oracle Cloud",
+    "Hetzner",
+    "GCP",
+    "AWS",
+    "Linode",
+    "MLflow",
+    "Kale",
+    "MLOps",
+    "Incident Management",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Palantir",
+    "Meta",
+    "Snowflake",
+    "Apple"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 539,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:41:48.151599",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

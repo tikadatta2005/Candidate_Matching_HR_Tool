@@ -1,0 +1,309 @@
+{
+  "full_name": "Michelle Ramirez",
+  "email": "michelle.ramirez@outlook.com",
+  "location": "Tapiaville, Netherlands",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michelle Ramirez",
+    "email": "michelle.ramirez@outlook.com",
+    "phone": "3456883114",
+    "location": "Tapiaville, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/michelle-ramirez",
+    "github_url": "https://github.com/michelleramirez",
+    "portfolio_url": "https://michelleramirez.dev"
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Python, Go, Rust with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Implemented security scanning using AWS, identifying 1000+ vulnerabilities\nEstablished GitOps workflows using AWS, improving deployment frequency by 24%\nEstablished chaos engineering practices using Zero Trust, improving system resilience\nCreated monitoring and alerting system using AWS, reducing MTTR by 24%",
+      "technologies": [
+        "TorchServe",
+        "Zero Trust",
+        "AWS"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-08",
+      "end_date": "2023-04",
+      "duration": "2021-08 – 2023-04",
+      "duration_months": 20,
+      "description": "Optimized cloud infrastructure using Incident Management, reducing costs by 21%\nCreated monitoring and alerting system using HCL, reducing MTTR by 60%\nEstablished chaos engineering practices using Incident Management, improving system resilience",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "Incident Management",
+        "MLOps",
+        "TensorFlow Serving",
+        "SRE Practices"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.37",
+      "activities": null
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Rust",
+    "Bash",
+    "CDK",
+    "Ansible",
+    "Pulumi",
+    "ArgoCD",
+    "Terraform",
+    "Buildah",
+    "Envoy",
+    "Istio",
+    "Linkerd",
+    "Kubernetes",
+    "GitHub Actions",
+    "Argo Workflows",
+    "CircleCI",
+    "Thanos",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Hetzner",
+    "Linode",
+    "TensorFlow Serving",
+    "MLflow",
+    "Kale",
+    "Kubeflow",
+    "SRE Practices",
+    "Incident Management",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Stripe",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1056,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:46:06.340033",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

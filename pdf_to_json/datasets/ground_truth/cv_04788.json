@@ -1,0 +1,289 @@
+{
+  "full_name": "Lauren Jones",
+  "email": "lauren.jones@yahoo.com",
+  "location": "Danielport, UK",
+  "years_of_experience": 4.9,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lauren Jones",
+    "email": "lauren.jones@yahoo.com",
+    "phone": "366-918-9831",
+    "location": "Danielport, UK",
+    "linkedin_url": "https://linkedin.com/in/lauren-jones",
+    "github_url": "https://github.com/laurenjones",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Go, Node.js, and Java. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Optimized database queries using ArgoCD, improving query performance by 38%\nLed migration from monolithic to microservices using TypeScript, improving system scalability by 33%",
+      "technologies": [
+        "TypeScript",
+        "ArgoCD",
+        "Azure",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-01",
+      "end_date": "2022-01",
+      "duration": "2021-01 – 2022-01",
+      "duration_months": 12,
+      "description": "Designed and implemented message queue system using LLM Integration, processing 100000+ messages/hour\nLed migration from monolithic to microservices using PlanetScale, improving system scalability by 27%\nDesigned and implemented message queue system using C#, processing 500+ messages/hour",
+      "technologies": [
+        "Actix",
+        "PlanetScale",
+        "NestJS",
+        "C#",
+        "Railway",
+        "LLM Integration"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Created Event Streaming Service leveraging Gin for core functionality and LangChain for optimization",
+      "technologies": [
+        "Gin",
+        "LangChain",
+        "Rust"
+      ],
+      "url": "https://github.com/laurenjones/chatbot-framework",
+      "date": "2021"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented GraphQL Server with LangChain, integrating with Rust for seamless data flow",
+      "technologies": [
+        "Java",
+        "Rust",
+        "LangChain"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Microservices Platform with LangChain and Node.js, serving 10,000+ daily active users",
+      "technologies": [
+        "Node.js",
+        "Go",
+        "LangChain"
+      ],
+      "url": "https://github.com/laurenjones/event-sourcing-engine",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Culture off impact mean condition indicate\" — EMNLP 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Node.js",
+    "Java",
+    "Rust",
+    "LangChain",
+    "Gin",
+    "PostgreSQL",
+    "SQLite",
+    "Kafka",
+    "ArgoCD",
+    "DigitalOcean",
+    "Railway",
+    "Render",
+    "AWS Bedrock",
+    "Hugging Face",
+    "Replicate",
+    "Microservices",
+    "REST API Design",
+    "Scrum",
+    "Agile"
+  ],
+  "companies": [
+    "Airbnb",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4788,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:23:51.094437",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

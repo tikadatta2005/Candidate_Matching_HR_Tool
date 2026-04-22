@@ -1,0 +1,358 @@
+{
+  "full_name": "Christine Rodriguez",
+  "email": "christine.rodriguez@yahoo.com",
+  "location": "South Vincentview, Netherlands",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Christine Rodriguez",
+    "email": "christine.rodriguez@yahoo.com",
+    "phone": "001-385-873-0139x25761",
+    "location": "South Vincentview, Netherlands",
+    "linkedin_url": null,
+    "github_url": "https://github.com/christinerodriguez",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, HCL, Bash.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Implemented container orchestration using Opsgenie, managing 500+ containers\nCreated monitoring and alerting system using Opsgenie, reducing MTTR by 40%\nImplemented security scanning using Podman, identifying 1000+ vulnerabilities\nImplemented log aggregation using PagerDuty, processing 100+ logs/day",
+      "technologies": [
+        "Podman",
+        "Opsgenie",
+        "PagerDuty",
+        "TensorFlow Serving",
+        "Kubernetes",
+        "CloudFormation"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-09",
+      "end_date": "2025-08",
+      "duration": "2022-09 – 2025-08",
+      "duration_months": 35,
+      "description": "Implemented container orchestration using YAML, managing 1000+ containers\nImplemented container orchestration using Incident Management, managing 10000+ containers\nCreated self-service provisioning portal using YAML, serving 10000+ engineers",
+      "technologies": [
+        "YAML",
+        "Incident Management",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-02",
+      "end_date": "2022-08",
+      "duration": "2022-02 – 2022-08",
+      "duration_months": 6,
+      "description": "Implemented container orchestration using Azure DevOps, managing 5000+ containers\nBuilt CI/CD pipelines using Platform Engineering, reducing deployment time from 28s to 156ms\nCreated self-service provisioning portal using Platform Engineering, serving 10000+ engineers",
+      "technologies": [
+        "Linkerd",
+        "Azure DevOps",
+        "Datadog",
+        "GitHub Actions",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-10",
+      "end_date": "2021-11",
+      "duration": "2020-10 – 2021-11",
+      "duration_months": 13,
+      "description": "Created monitoring and alerting system using Incident Management, reducing MTTR by 28%\nImplemented container orchestration using CDK, managing 100+ containers\nCreated monitoring and alerting system using CDK, reducing MTTR by 58%\nImplemented log aggregation using Azure DevOps, processing 100+ logs/day",
+      "technologies": [
+        "Opsgenie",
+        "Azure DevOps",
+        "Incident Management",
+        "TorchServe",
+        "CDK",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Built GitOps Workflow with Python and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Developed CI/CD Pipeline using HCL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed and implemented GitOps Workflow with Bash, integrating with YAML for seamless data flow",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Bash"
+      ],
+      "url": "https://github.com/christinerodriguez/pdf-parser-toolkit",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Cooking",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "Bash",
+    "Python",
+    "YAML",
+    "Ansible",
+    "CDK",
+    "Helm",
+    "Terraform",
+    "Kubernetes",
+    "Buildah",
+    "Envoy",
+    "Docker",
+    "Azure DevOps",
+    "GitLab CI",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Grafana",
+    "GCP",
+    "DigitalOcean",
+    "Azure",
+    "TorchServe",
+    "Kale",
+    "MLflow",
+    "Seldon",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "CloudNova",
+    "DeployFast",
+    "Supabase",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer",
+    "Platform Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7106,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:44:21.941391",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

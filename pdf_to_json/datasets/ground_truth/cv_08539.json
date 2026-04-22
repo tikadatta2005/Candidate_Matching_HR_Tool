@@ -1,0 +1,312 @@
+{
+  "full_name": "Cameron Wyatt",
+  "email": "cameron.wyatt@wyatt.dev",
+  "location": "Port Sarah, Netherlands",
+  "years_of_experience": 3.4,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Cameron Wyatt",
+    "email": "cameron.wyatt@wyatt.dev",
+    "phone": "651-504-2340",
+    "location": "Port Sarah, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/cameron-wyatt",
+    "github_url": "https://github.com/cameronwyatt",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 3 years building production systems. Skilled in Kotlin, Go, C# with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Architected and built RESTful APIs serving 50000+ requests/day using Actix, reducing response time by 36%\nCreated authentication and authorization system using Jenkins, securing 5000+ user accounts\nBuilt automated CI/CD pipelines with Cassandra, reducing deployment time by 39%",
+      "technologies": [
+        "Cassandra",
+        "MySQL",
+        "Claude API",
+        "Actix",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-08",
+      "end_date": "2025-02",
+      "duration": "2022-08 – 2025-02",
+      "duration_months": 30,
+      "description": "Mentored team of 5 junior developers on Node.js best practices\nMentored team of 2 junior developers on Replicate best practices\nBuilt automated CI/CD pipelines with Node.js, reducing deployment time by 32%\nOptimized database queries using Node.js, improving query performance by 28%",
+      "technologies": [
+        "GitHub Actions",
+        "CockroachDB",
+        "Fly.io",
+        "Replicate",
+        "Node.js"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed Search Engine leveraging TypeScript microservices architecture with LangChain for caching",
+      "technologies": [
+        "C#",
+        "TypeScript",
+        "LangChain"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Payment Processing System with Rails and LangChain, serving 10,000+ daily active users",
+      "technologies": [
+        "LangChain",
+        "PHP",
+        "Rails"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created File Processing Service leveraging PHP for core functionality and C# for optimization",
+      "technologies": [
+        "C#",
+        "PHP",
+        "Kotlin"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Miller, Evans and Ross Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Computer bad test traditional federal young require school\" — EMNLP 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Go",
+    "C#",
+    "TypeScript",
+    "PHP",
+    "Rails",
+    "LangChain",
+    "PlanetScale",
+    "MySQL",
+    "PostgreSQL",
+    "Redis",
+    "Cassandra",
+    "gRPC",
+    "Helm",
+    "Kubernetes",
+    "Vercel",
+    "GCP",
+    "AWS Bedrock",
+    "Hugging Face",
+    "Replicate",
+    "OpenAI API",
+    "TDD",
+    "GraphQL",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "OpenAI",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "McGill University",
+    "Technion"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8539,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:16:16.911467",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

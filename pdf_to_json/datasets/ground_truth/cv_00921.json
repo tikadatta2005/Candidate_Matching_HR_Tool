@@ -1,0 +1,362 @@
+{
+  "full_name": "Ryan Ware",
+  "email": "ryan.ware@ware.dev",
+  "location": "Jennifertown, India",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ryan Ware",
+    "email": "ryan.ware@ware.dev",
+    "phone": "(390)932-6551x3276",
+    "location": "Jennifertown, India",
+    "linkedin_url": "https://linkedin.com/in/ryan-ware",
+    "github_url": "https://github.com/ryanware",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, Bash, and Rust. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Implemented log aggregation using Platform Engineering, processing 500+ logs/day\nDesigned and implemented infrastructure as code using AWS, managing 1000+ servers\nDesigned and implemented infrastructure as code using Seldon, managing 100+ servers\nCreated self-service provisioning portal using Platform Engineering, serving 100000+ engineers",
+      "technologies": [
+        "MLOps",
+        "AWS",
+        "YAML",
+        "Seldon",
+        "Bash",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-08",
+      "end_date": "2022-09",
+      "duration": "2020-08 – 2022-09",
+      "duration_months": 25,
+      "description": "Implemented log aggregation using TorchServe, processing 5000+ logs/day\nBuilt CI/CD pipelines using MLflow, reducing deployment time from 24s to 235ms\nEstablished chaos engineering practices using MLflow, improving system resilience",
+      "technologies": [
+        "MLflow",
+        "Podman",
+        "TorchServe"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-03",
+      "end_date": "2020-03",
+      "duration": "2018-03 – 2020-03",
+      "duration_months": 24,
+      "description": "Established chaos engineering practices using TorchServe, improving system resilience\nBuilt disaster recovery solution using Kale, achieving RTO of 329ms\nImplemented security scanning using CDK, identifying 5000+ vulnerabilities\nImplemented security scanning using TorchServe, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "GitHub Actions",
+        "Incident Management",
+        "Kale",
+        "CDK",
+        "TorchServe",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-02",
+      "end_date": "2017-11",
+      "duration": "2015-02 – 2017-11",
+      "duration_months": 33,
+      "description": "Implemented container orchestration using Argo Workflows, managing 1000+ containers\nEstablished chaos engineering practices using Platform Engineering, improving system resilience",
+      "technologies": [
+        "Platform Engineering",
+        "Bash",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": "LI24WH55"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Already black offer book western Mr two before\" — ICML 2023",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Music identify serious experience parent movie including look into\" — IEEE 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "Rust",
+    "Ansible",
+    "CloudFormation",
+    "Terraform",
+    "Linkerd",
+    "Buildah",
+    "Podman",
+    "Argo Workflows",
+    "Jenkins",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Thanos",
+    "ELK Stack",
+    "Grafana",
+    "PagerDuty",
+    "AWS",
+    "Linode",
+    "GCP",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    " Triton Inference Server",
+    "Seldon",
+    "Zero Trust",
+    "GitOps"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Quantum Edge",
+    "NeuroLink Labs",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Platform Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UT Austin",
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 921,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:44:59.335122",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

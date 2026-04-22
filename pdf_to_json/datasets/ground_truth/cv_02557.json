@@ -1,0 +1,367 @@
+{
+  "full_name": "Shelly Martinez",
+  "email": "shelly.martinez@gmail.com",
+  "location": "Burnsberg, Australia",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Shelly Martinez",
+    "email": "shelly.martinez@gmail.com",
+    "phone": "(279)834-4451",
+    "location": "Burnsberg, Australia",
+    "linkedin_url": "https://linkedin.com/in/shelly-martinez",
+    "github_url": "https://github.com/shellymartinez",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 8 years driving technical strategy and team excellence. Expert in Rust, Bash, Python with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using Platform Engineering, serving 500+ engineers\nImplemented log aggregation using Chaos Engineering, processing 5000+ logs/day\nEstablished chaos engineering practices using Platform Engineering, improving system resilience\nEstablished GitOps workflows using Docker, improving deployment frequency by 22%",
+      "technologies": [
+        "Docker",
+        "PowerShell",
+        "CDK",
+        "Platform Engineering",
+        "Chaos Engineering",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-07",
+      "duration": "2018-06 – 2022-07",
+      "duration_months": 49,
+      "description": "Implemented security scanning using YAML, identifying 1000+ vulnerabilities\nOptimized cloud infrastructure using GCP, reducing costs by 33%",
+      "technologies": [
+        "Buildah",
+        "Crossplane",
+        "YAML",
+        "MLOps",
+        "GCP",
+        "Oracle Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-04",
+      "end_date": "2018-03",
+      "duration": "2017-04 – 2018-03",
+      "duration_months": 11,
+      "description": "Implemented security scanning using MLflow, identifying 50000+ vulnerabilities\nEstablished GitOps workflows using Docker, improving deployment frequency by 28%",
+      "technologies": [
+        "Docker",
+        "MLflow",
+        "Kale",
+        "Terraform",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Disaster Recovery System with PowerShell and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented Chaos Engineering Framework using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "PowerShell",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Python",
+    "PowerShell",
+    "CDK",
+    "Ansible",
+    "CloudFormation",
+    "Istio",
+    "Podman",
+    "Buildah",
+    "K3s",
+    "Docker",
+    "Argo Workflows",
+    "GitLab CI",
+    "Tekton",
+    "CircleCI",
+    "PagerDuty",
+    "Thanos",
+    "Hetzner",
+    "Linode",
+    "GCP",
+    "Alibaba Cloud",
+    "Azure",
+    "MLflow",
+    "TensorFlow Serving",
+    "Seldon",
+    "TorchServe",
+    "Platform Engineering",
+    "Incident Management",
+    "MLOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Figma",
+    "Notion",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Release Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2557,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:58:49.811022",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

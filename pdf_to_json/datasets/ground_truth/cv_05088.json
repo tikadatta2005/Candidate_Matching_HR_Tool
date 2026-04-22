@@ -1,0 +1,292 @@
+{
+  "full_name": "Rachel York",
+  "email": "rachel.york@outlook.com",
+  "location": "Scottmouth, France",
+  "years_of_experience": 7.4,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Rachel York",
+    "email": "rachel.york@outlook.com",
+    "phone": "239-383-8853x4263",
+    "location": "Scottmouth, France",
+    "linkedin_url": "https://linkedin.com/in/rachel-york",
+    "github_url": "https://github.com/rachelyork",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in JavaScript, Java, and C#. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Built accessibility testing using AWS, ensuring compliance for 500+ pages\nImplemented CI/CD testing using AWS, catching 10000+ defects pre-production\nBuilt mobile testing automation using JUnit, testing on 5000+ devices",
+      "technologies": [
+        "Security Testing",
+        "JUnit",
+        "AWS",
+        "MySQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2020-04",
+      "end_date": "2023-10",
+      "duration": "2020-04 – 2023-10",
+      "duration_months": 42,
+      "description": "Developed API testing framework using Sauce Labs, testing 1000+ endpoints\nDeveloped test automation framework using Jira, achieving 36% automation coverage\nImplemented shift-left testing using Test Automation, reducing bug escape rate by 29%",
+      "technologies": [
+        "Sauce Labs",
+        "JUnit",
+        "GCP",
+        "Jira",
+        "Test Automation"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2018-03",
+      "end_date": "2019-12",
+      "duration": "2018-03 – 2019-12",
+      "duration_months": 21,
+      "description": "Created test data management using Sauce Labs, generating 1000+ test records\nDeveloped BDD framework using Sauce Labs, writing 50000+ scenarios",
+      "technologies": [
+        "Playwright",
+        "TDD",
+        "PyTest",
+        "Postman",
+        "Appium",
+        "Sauce Labs"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Testing Community"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sauce Labs",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BrowserStack",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Developed Test Data Generator using JUnit, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "TestNG",
+        "JUnit",
+        "Java"
+      ],
+      "url": "https://github.com/rachelyork/smartcache",
+      "date": "2024"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Designed and implemented Security Testing with C#, integrating with TestNG for seamless data flow",
+      "technologies": [
+        "TestNG",
+        "C#",
+        "JavaScript"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2021",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "JavaScript",
+    "Java",
+    "C#",
+    "PyTest",
+    "TestNG",
+    "JUnit",
+    "Sauce Labs",
+    "Jira",
+    "BrowserStack",
+    "PostgreSQL",
+    "MySQL",
+    "GCP",
+    "Azure",
+    "AWS",
+    "TDD",
+    "Performance Testing",
+    "Test Planning",
+    "CI/CD Testing"
+  ],
+  "companies": [
+    "ModelShip",
+    "AgentForge",
+    "Palantir"
+  ],
+  "job_titles": [
+    "SDET",
+    "QA Lead",
+    "Software QA Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5088,
+    "tier": "T3",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:26:56.196525",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

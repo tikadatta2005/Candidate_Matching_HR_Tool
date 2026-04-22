@@ -1,0 +1,275 @@
+{
+  "full_name": "Scott Norton",
+  "email": "scott.norton@protonmail.com",
+  "location": "New Meghan, Singapore",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Scott Norton",
+    "email": "scott.norton@protonmail.com",
+    "phone": "722.943.0259x58885",
+    "location": "New Meghan, Singapore",
+    "linkedin_url": "https://linkedin.com/in/scott-norton",
+    "github_url": "https://github.com/scottnorton",
+    "portfolio_url": null
+  },
+  "summary": "Lead data science / ml / ai professional with 8 years driving technical strategy and team excellence. Expert in Go, SQL, MATLAB with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Designed data warehousing solution using Snowflake, enabling analytics on 1000+ records\nBuilt real-time analytics dashboard using Scala, used by 100+ stakeholders\nCreated recommendation system using Snowflake, increasing user engagement by 62%\nImplemented A/B testing framework using MongoDB, running 1000+ experiments",
+      "technologies": [
+        "Scala",
+        "Snowflake",
+        "Keras",
+        "MongoDB",
+        "XGBoost",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2017-10",
+      "end_date": "2021-12",
+      "duration": "2017-10 – 2021-12",
+      "duration_months": 50,
+      "description": "Built ML model serving infrastructure using Scikit-learn, handling 5000+ predictions/day\nCreated recommendation system using Julia, increasing user engagement by 31%\nBuilt end-to-end ML pipeline using Scikit-learn, processing 100000+ samples daily",
+      "technologies": [
+        "Azure ML",
+        "LangChain",
+        "Julia",
+        "Scikit-learn",
+        "DVC",
+        "MATLAB"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": "2.84",
+      "activities": "Analytics Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Developed NLP Text Analyzer using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "R",
+        "Go",
+        "MATLAB"
+      ],
+      "url": "https://github.com/scottnorton/datapipe-cli",
+      "date": "2025"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented Data Warehouse with SQL, integrating with Go for seamless data flow",
+      "technologies": [
+        "R",
+        "SQL",
+        "Go"
+      ],
+      "url": "https://github.com/scottnorton/log-aggregator",
+      "date": "2023"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Developed Anomaly Detection System using MATLAB, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "R",
+        "MATLAB",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "SQL",
+    "MATLAB",
+    "R",
+    "PyTorch",
+    "Claude API",
+    "OpenCV",
+    "Hugging Face",
+    "Neptune",
+    "DVC",
+    "Neo4j",
+    "Databricks",
+    "Snowflake",
+    "Qdrant",
+    "AWS SageMaker",
+    "GCP Vertex AI",
+    "Prompt Engineering",
+    "Fine-tuning",
+    "NLP",
+    "A/B Testing",
+    "RAG"
+  ],
+  "companies": [
+    "DeployFast",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3226,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:06:21.964546",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

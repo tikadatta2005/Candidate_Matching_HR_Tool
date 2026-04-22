@@ -1,0 +1,279 @@
+{
+  "full_name": "Maria Smith",
+  "email": "maria.smith@protonmail.com",
+  "location": "East Kenneth, Japan",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Maria Smith",
+    "email": "maria.smith@protonmail.com",
+    "phone": "591.401.9335",
+    "location": "East Kenneth, Japan",
+    "linkedin_url": "https://linkedin.com/in/maria-smith",
+    "github_url": "https://github.com/mariasmith",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Julia, Python, JAX.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Created feature engineering pipeline using JAX, reducing preprocessing time by 54%\nBuilt end-to-end ML pipeline using ChromaDB, processing 50000+ samples daily\nEstablished MLOps practices using OpenCV, reducing model deployment time by 67%",
+      "technologies": [
+        "OpenCV",
+        "ChromaDB",
+        "Go",
+        "NLP",
+        "Neo4j",
+        "JAX"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2018-02",
+      "end_date": "2022-08",
+      "duration": "2018-02 – 2022-08",
+      "duration_months": 54,
+      "description": "Implemented A/B testing framework using Neptune, running 10000+ experiments\nCreated feature engineering pipeline using Scala, reducing preprocessing time by 64%\nImplemented NLP solution using Scala, processing 500+ text documents daily\nEstablished MLOps practices using Pandas, reducing model deployment time by 24%",
+      "technologies": [
+        "Pandas",
+        "BigQuery",
+        "Scala",
+        "Neptune",
+        "Fine-tuning"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": "2.91",
+      "activities": null
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built Data Quality Monitor using Julia and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Julia",
+        "Python",
+        "Lambda Labs"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    },
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2022",
+      "credential_id": "OY71AS19"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Barnes Inc Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Python",
+    "JAX",
+    "TensorFlow",
+    "OpenAI API",
+    "LlamaIndex",
+    "Scikit-learn",
+    "DVC",
+    "Polars",
+    "Spark",
+    "Neo4j",
+    "PostgreSQL",
+    "Pinecone",
+    "ChromaDB",
+    "Lambda Labs",
+    "Databricks",
+    "GCP Vertex AI",
+    "Statistical Modeling",
+    "Feature Engineering"
+  ],
+  "companies": [
+    "ParseLab",
+    "Datadog"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "Technion",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 976,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:45:26.611255",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

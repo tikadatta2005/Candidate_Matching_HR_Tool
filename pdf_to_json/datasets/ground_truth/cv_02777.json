@@ -1,0 +1,409 @@
+{
+  "full_name": "Robert Cox",
+  "email": "robert.cox@gmail.com",
+  "location": "Buchananburgh, Brazil",
+  "years_of_experience": 17.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Robert Cox",
+    "email": "robert.cox@gmail.com",
+    "phone": "499-988-5522",
+    "location": "Buchananburgh, Brazil",
+    "linkedin_url": "https://linkedin.com/in/robert-cox",
+    "github_url": "https://github.com/robertcox",
+    "portfolio_url": "https://robertcox.dev"
+  },
+  "summary": "Principal devops / sre / mlops architect with 17+ years defining technical strategy for enterprise transformations. Subject matter expert in PowerShell, Bash, Go.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Created self-service provisioning portal using Oracle Cloud, serving 500+ engineers\nDesigned and implemented infrastructure as code using GitOps, managing 500+ servers",
+      "technologies": [
+        "Istio",
+        "PagerDuty",
+        "PowerShell",
+        "DigitalOcean",
+        "Oracle Cloud",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-11",
+      "end_date": "2023-07",
+      "duration": "2020-11 – 2023-07",
+      "duration_months": 32,
+      "description": "Established GitOps workflows using K3s, improving deployment frequency by 64%\nBuilt automated backup solution using Oracle Cloud, ensuring 500% data protection\nCreated self-service provisioning portal using VictoriaMetrics, serving 5000+ engineers\nBuilt CI/CD pipelines using K3s, reducing deployment time from 17s to 91ms",
+      "technologies": [
+        "PagerDuty",
+        "VictoriaMetrics",
+        "Oracle Cloud",
+        "K3s",
+        "Skopeo",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-04",
+      "end_date": "2020-09",
+      "duration": "2016-04 – 2020-09",
+      "duration_months": 53,
+      "description": "Designed and implemented infrastructure as code using GitLab CI, managing 500+ servers\nCreated monitoring and alerting system using TensorFlow Serving, reducing MTTR by 15%",
+      "technologies": [
+        "GitLab CI",
+        "GitHub Actions",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2012-10",
+      "end_date": "2016-02",
+      "duration": "2012-10 – 2016-02",
+      "duration_months": 40,
+      "description": "Created self-service provisioning portal using CloudFormation, serving 50000+ engineers\nEstablished GitOps workflows using CloudFormation, improving deployment frequency by 60%",
+      "technologies": [
+        "CDK",
+        "CloudFormation",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2007-11",
+      "end_date": "2012-05",
+      "duration": "2007-11 – 2012-05",
+      "duration_months": 54,
+      "description": "Implemented security scanning using ELK Stack, identifying 1000+ vulnerabilities\nCreated monitoring and alerting system using SRE Practices, reducing MTTR by 37%\nEstablished chaos engineering practices using Jenkins, improving system resilience",
+      "technologies": [
+        "ArgoCD",
+        "Jenkins",
+        "SRE Practices",
+        "MLflow",
+        "Argo Workflows",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2008",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Developed Observability Dashboard using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Secrets Management with YAML and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "YAML"
+      ],
+      "url": "https://github.com/robertcox/datapipe-cli",
+      "date": "2019"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented Monitoring System with PowerShell, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Bash",
+        "Go",
+        "PowerShell"
+      ],
+      "url": "https://github.com/robertcox/code-review-bot",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "Go",
+    "Rust",
+    "YAML",
+    "ArgoCD",
+    "Crossplane",
+    "Terraform",
+    "Pulumi",
+    "CDK",
+    "Envoy",
+    "Buildah",
+    "Docker",
+    "GitLab CI",
+    "GitHub Actions",
+    "CircleCI",
+    "Argo Workflows",
+    "Thanos",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Datadog",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Kale",
+    "MLflow",
+    "TorchServe",
+    "Seldon",
+    " Triton Inference Server",
+    "GitOps",
+    "Incident Management",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Google",
+    "Confluent",
+    "AgentForge",
+    "VectorDB Inc",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2777,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:01:18.254620",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

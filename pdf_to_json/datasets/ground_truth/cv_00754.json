@@ -1,0 +1,306 @@
+{
+  "full_name": "Anthony Hernandez",
+  "email": "anthony.hernandez@protonmail.com",
+  "location": "North Danielfurt, USA",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Anthony Hernandez",
+    "email": "anthony.hernandez@protonmail.com",
+    "phone": "(213)321-7672",
+    "location": "North Danielfurt, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/anthonyhernandez",
+    "portfolio_url": "https://anthonyhernandez.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in YAML, Bash, and Go. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Built CI/CD pipelines using Buildah, reducing deployment time from 12s to 488ms\nDesigned and implemented infrastructure as code using Buildah, managing 10000+ servers",
+      "technologies": [
+        "Datadog",
+        "Buildah",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-11",
+      "end_date": "2022-01",
+      "duration": "2019-11 – 2022-01",
+      "duration_months": 26,
+      "description": "Established GitOps workflows using Kubernetes, improving deployment frequency by 39%\nEstablished chaos engineering practices using MLOps, improving system resilience\nImplemented security scanning using Kale, identifying 50000+ vulnerabilities\nCreated monitoring and alerting system using Kubernetes, reducing MTTR by 60%",
+      "technologies": [
+        "Kale",
+        "Kubernetes",
+        " Triton Inference Server",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Created Log Aggregation Platform leveraging YAML for core functionality and Python for optimization",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Bash"
+      ],
+      "url": "https://github.com/anthonyhernandez/code-review-bot",
+      "date": "2020"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented GitOps Workflow with Python, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Bash",
+        "Python",
+        "YAML"
+      ],
+      "url": "https://github.com/anthonyhernandez/health-check-service",
+      "date": "2024"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Container Registry leveraging Python microservices architecture with Bash for caching",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Company Internal 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "Go",
+    "Python",
+    "Pulumi",
+    "ArgoCD",
+    "Terraform",
+    "Linkerd",
+    "Docker",
+    "GitLab CI",
+    "GitHub Actions",
+    "CircleCI",
+    "Jenkins",
+    "Tekton",
+    "Datadog",
+    "Grafana",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "GCP",
+    "Azure",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "Kubeflow",
+    " Triton Inference Server",
+    "TorchServe",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Notion"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 754,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:43:36.874559",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

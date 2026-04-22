@@ -1,0 +1,328 @@
+{
+  "full_name": "Elizabeth Lambert",
+  "email": "elizabeth.lambert@gmail.com",
+  "location": "Lake Patricialand, UK",
+  "years_of_experience": 10.9,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Elizabeth Lambert",
+    "email": "elizabeth.lambert@gmail.com",
+    "phone": "001-745-277-6613x8865",
+    "location": "Lake Patricialand, UK",
+    "linkedin_url": "https://linkedin.com/in/elizabeth-lambert",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in MATLAB, SQL, and Go. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Built end-to-end ML pipeline using RAG, processing 5000+ samples daily\nImplemented A/B testing framework using MLflow, running 100+ experiments\nImplemented A/B testing framework using MLflow, running 1000+ experiments",
+      "technologies": [
+        "RAG",
+        "MLflow",
+        "BigQuery",
+        "DVC",
+        "Bedrock",
+        "Airflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-09",
+      "duration": "2022-05 – 2023-09",
+      "duration_months": 16,
+      "description": "Built real-time analytics dashboard using Python, used by 500+ stakeholders\nBuilt real-time analytics dashboard using AWS SageMaker, used by 5000+ stakeholders\nBuilt ML model serving infrastructure using AWS SageMaker, handling 10000+ predictions/day\nBuilt ML model serving infrastructure using Python, handling 1000+ predictions/day",
+      "technologies": [
+        "Neptune",
+        "Python",
+        "AWS SageMaker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2019-01",
+      "end_date": "2022-04",
+      "duration": "2019-01 – 2022-04",
+      "duration_months": 39,
+      "description": "Created recommendation system using Python, increasing user engagement by 18%\nBuilt end-to-end ML pipeline using Kubeflow, processing 100+ samples daily",
+      "technologies": [
+        "Scala",
+        "Kubeflow",
+        "Python",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2014-10",
+      "end_date": "2018-11",
+      "duration": "2014-10 – 2018-11",
+      "duration_months": 49,
+      "description": "Built end-to-end ML pipeline using Weaviate, processing 100+ samples daily\nEstablished MLOps practices using Go, reducing model deployment time by 44%\nCreated feature engineering pipeline using Weaviate, reducing preprocessing time by 46%",
+      "technologies": [
+        "Pandas",
+        "Weaviate",
+        "MLflow",
+        "Go",
+        "Deep Learning"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Designed and implemented A/B Testing Framework with Go, integrating with SQL for seamless data flow",
+      "technologies": [
+        "MATLAB",
+        "Go",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed and implemented MLOps Platform with SQL, integrating with Go for seamless data flow",
+      "technologies": [
+        "Go",
+        "MATLAB",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": "VC59GM56"
+    },
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Watch nor prepare scientist shake where\" — ArXiv 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "SQL",
+    "Go",
+    "LangChain",
+    "XGBoost",
+    "Polars",
+    "Pandas",
+    "NumPy",
+    "MLflow",
+    "Snowflake",
+    "Redshift",
+    "Qdrant",
+    "Weaviate",
+    "ChromaDB",
+    "Hugging Face Endpoints",
+    "Azure ML",
+    "Lambda Labs",
+    "Databricks",
+    "AWS SageMaker",
+    "Vector Databases",
+    "Computer Vision",
+    "RAG"
+  ],
+  "companies": [
+    "Tesla",
+    "DeployFast",
+    "Notion",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "NLP Engineer",
+    "AI Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1672,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:51:19.333572",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

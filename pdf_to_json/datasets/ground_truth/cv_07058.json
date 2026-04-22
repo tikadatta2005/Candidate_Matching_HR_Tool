@@ -1,0 +1,285 @@
+{
+  "full_name": "Dr. Christopher Hernandez",
+  "email": "dr..christopher.hernandez@gmail.com",
+  "location": "Port Heidi, Canada",
+  "years_of_experience": 2.6,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dr. Christopher Hernandez",
+    "email": "dr..christopher.hernandez@gmail.com",
+    "phone": "364.552.0323",
+    "location": "Port Heidi, Canada",
+    "linkedin_url": "https://linkedin.com/in/dr.-christopher-hernandez",
+    "github_url": "https://github.com/drchristopherhernandez",
+    "portfolio_url": "https://drchristopherhernandez.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Scala, SQL, and Julia. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Developed data visualization tools using MongoDB, used by 1000+ analysts\nCreated feature engineering pipeline using Deep Learning, reducing preprocessing time by 57%",
+      "technologies": [
+        "NLP",
+        "MLflow",
+        "MongoDB",
+        "Databricks",
+        "Deep Learning",
+        "Pandas"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-07",
+      "end_date": "2024-11",
+      "duration": "2023-07 – 2024-11",
+      "duration_months": 16,
+      "description": "Built ML model serving infrastructure using Statistical Modeling, handling 100000+ predictions/day\nCreated feature engineering pipeline using R, reducing preprocessing time by 31%",
+      "technologies": [
+        "R",
+        "XGBoost",
+        "Neo4j",
+        "MongoDB",
+        "Statistical Modeling",
+        "PostgreSQL"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Data Science Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Anomaly Detection System leveraging SQL microservices architecture with R for caching",
+      "technologies": [
+        "Julia",
+        "R",
+        "SQL"
+      ],
+      "url": "https://github.com/drchristopherhernandez/code-review-bot",
+      "date": "2021"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed and implemented BI Dashboard with Scala, integrating with R for seamless data flow",
+      "technologies": [
+        "Scala",
+        "R",
+        "SQL"
+      ],
+      "url": "https://github.com/drchristopherhernandez/datapipe-cli",
+      "date": "2019"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Created Feature Store leveraging SQL for core functionality and R for optimization",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "R"
+      ],
+      "url": "https://github.com/drchristopherhernandez/prompt-playground",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Le-Parker Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "SQL",
+    "Julia",
+    "R",
+    "Claude API",
+    "LlamaIndex",
+    "PyTorch",
+    "Keras",
+    "Weights & Biases",
+    "Neptune",
+    "PostgreSQL",
+    "Redshift",
+    "MongoDB",
+    "Qdrant",
+    "BigQuery",
+    "AWS SageMaker",
+    "Lambda Labs",
+    "Databricks",
+    "Statistical Modeling",
+    "Vector Databases",
+    "MLOps"
+  ],
+  "companies": [
+    "DeployFast",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7058,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:43:16.309284",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

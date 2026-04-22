@@ -1,0 +1,393 @@
+{
+  "full_name": "Jeff Alexander",
+  "email": "jeff.alexander@alexander.dev",
+  "location": "Rodneyfort, Singapore",
+  "years_of_experience": 11.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jeff Alexander",
+    "email": "jeff.alexander@alexander.dev",
+    "phone": "222-400-4574x0442",
+    "location": "Rodneyfort, Singapore",
+    "linkedin_url": "https://linkedin.com/in/jeff-alexander",
+    "github_url": "https://github.com/jeffalexander",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, Bash, and Crossplane. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Created monitoring and alerting system using Infrastructure as Code, reducing MTTR by 54%\nEstablished GitOps workflows using Opsgenie, improving deployment frequency by 29%",
+      "technologies": [
+        "Python",
+        "Infrastructure as Code",
+        "Opsgenie"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-11",
+      "end_date": "2025-03",
+      "duration": "2021-11 – 2025-03",
+      "duration_months": 40,
+      "description": "Designed and implemented infrastructure as code using Alibaba Cloud, managing 5000+ servers\nImplemented security scanning using GitOps, identifying 500+ vulnerabilities\nBuilt automated backup solution using Rust, ensuring 50000% data protection\nCreated monitoring and alerting system using Prometheus, reducing MTTR by 36%",
+      "technologies": [
+        "Pulumi",
+        "Rust",
+        "Prometheus",
+        "Alibaba Cloud",
+        "GitOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-09",
+      "end_date": "2021-05",
+      "duration": "2017-09 – 2021-05",
+      "duration_months": 44,
+      "description": "Built automated backup solution using VictoriaMetrics, ensuring 10000% data protection\nBuilt disaster recovery solution using DigitalOcean, achieving RTO of 452ms\nImplemented security scanning using VictoriaMetrics, identifying 50000+ vulnerabilities\nBuilt automated backup solution using AWS, ensuring 100% data protection",
+      "technologies": [
+        "VictoriaMetrics",
+        "Opsgenie",
+        "AWS",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2013-07",
+      "end_date": "2017-07",
+      "duration": "2013-07 – 2017-07",
+      "duration_months": 48,
+      "description": "Designed and implemented infrastructure as code using Grafana, managing 100+ servers\nBuilt automated backup solution using PagerDuty, ensuring 100000% data protection\nBuilt CI/CD pipelines using Terraform, reducing deployment time from 11s to 358ms\nCreated monitoring and alerting system using Rust, reducing MTTR by 21%",
+      "technologies": [
+        "Rust",
+        "PagerDuty",
+        "Kubeflow",
+        "Grafana",
+        "Terraform",
+        "Chaos Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented Auto-scaling Solution with GCP, integrating with Python for seamless data flow",
+      "technologies": [
+        "Python",
+        "Bash",
+        "GCP"
+      ],
+      "url": "https://github.com/jeffalexander/vector-search-api",
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Developed Auto-scaling Solution using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Podman"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Developed Secrets Management using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Podman"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "Crossplane",
+    "Terraform",
+    "CDK",
+    "CloudFormation",
+    "Helm",
+    "Istio",
+    "Podman",
+    "Buildah",
+    "K3s",
+    "Envoy",
+    "GitLab CI",
+    "GitHub Actions",
+    "Argo Workflows",
+    "CircleCI",
+    "PagerDuty",
+    "ELK Stack",
+    "Thanos",
+    "Prometheus",
+    "Hetzner",
+    "Linode",
+    "AWS",
+    "GCP",
+    " Triton Inference Server",
+    "Kale",
+    "TensorFlow Serving",
+    "Zero Trust",
+    "Incident Management",
+    "MLOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Figma",
+    "Figma",
+    "Vercel",
+    "Meta"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7085,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:43:52.437467",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

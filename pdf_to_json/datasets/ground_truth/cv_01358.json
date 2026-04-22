@@ -1,0 +1,314 @@
+{
+  "full_name": "Gregory Faulkner",
+  "email": "gregory.faulkner@yahoo.com",
+  "location": "Thomasview, USA",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gregory Faulkner",
+    "email": "gregory.faulkner@yahoo.com",
+    "phone": "420.355.4829x8781",
+    "location": "Thomasview, USA",
+    "linkedin_url": "https://linkedin.com/in/gregory-faulkner",
+    "github_url": "https://github.com/gregoryfaulkner",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in PowerShell, YAML, and Bash. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built CI/CD pipelines using Argo Workflows, reducing deployment time from 5s to 428ms\nBuilt automated backup solution using Argo Workflows, ensuring 50000% data protection\nEstablished GitOps workflows using Linkerd, improving deployment frequency by 53%\nCreated self-service provisioning portal using Opsgenie, serving 1000+ engineers",
+      "technologies": [
+        "Argo Workflows",
+        "Opsgenie",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-07",
+      "end_date": "2023-07",
+      "duration": "2021-07 – 2023-07",
+      "duration_months": 24,
+      "description": "Implemented security scanning using YAML, identifying 1000+ vulnerabilities\nBuilt CI/CD pipelines using YAML, reducing deployment time from 30s to 144ms\nCreated monitoring and alerting system using Grafana, reducing MTTR by 66%",
+      "technologies": [
+        "YAML",
+        "Jenkins",
+        "Hetzner",
+        "Grafana"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": "3.82",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2019",
+      "credential_id": "TY98AS47"
+    },
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "YAML",
+    "Bash",
+    "Rust",
+    "HCL",
+    "ArgoCD",
+    "Pulumi",
+    "Terraform",
+    "Crossplane",
+    "CloudFormation",
+    "Docker",
+    "Istio",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Jenkins",
+    "GitLab CI",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Thanos",
+    "ELK Stack",
+    "Grafana",
+    "Oracle Cloud",
+    "Hetzner",
+    "Alibaba Cloud",
+    "Seldon",
+    "Kale",
+    "TorchServe",
+    "Zero Trust",
+    "Platform Engineering",
+    "MLOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Netflix",
+    "Tesla"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1358,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:48:39.394846",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

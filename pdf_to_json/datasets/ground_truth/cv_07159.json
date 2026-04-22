@@ -1,0 +1,288 @@
+{
+  "full_name": "Anthony Harmon",
+  "email": "anthony.harmon@outlook.com",
+  "location": "Port Jennamouth, Canada",
+  "years_of_experience": 2.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Anthony Harmon",
+    "email": "anthony.harmon@outlook.com",
+    "phone": "001-373-206-5102x376",
+    "location": "Port Jennamouth, Canada",
+    "linkedin_url": "https://linkedin.com/in/anthony-harmon",
+    "github_url": "https://github.com/anthonyharmon",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 3 years of experience designing and implementing scalable solutions using Python, MATLAB, LangChain. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Built ML model serving infrastructure using BigQuery, handling 10000+ predictions/day\nDeveloped data visualization tools using LangChain, used by 500+ analysts\nEstablished MLOps practices using JAX, reducing model deployment time by 66%\nDeveloped data visualization tools using Databricks, used by 1000+ analysts",
+      "technologies": [
+        "A/B Testing",
+        "DVC",
+        "BigQuery",
+        "LangChain",
+        "Databricks",
+        "JAX"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-02",
+      "end_date": "2025-02",
+      "duration": "2023-02 – 2025-02",
+      "duration_months": 24,
+      "description": "Implemented A/B testing framework using Computer Vision, running 100+ experiments\nDeveloped computer vision models using Computer Vision, achieving 52% accuracy\nImplemented NLP solution using Computer Vision, processing 100+ text documents daily",
+      "technologies": [
+        "OpenCV",
+        "Computer Vision",
+        "Pandas",
+        "Pinecone"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Data Warehouse with MATLAB and Redshift, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "MATLAB",
+        "Redshift"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created BI Dashboard leveraging MATLAB for core functionality and Python for optimization",
+      "technologies": [
+        "Python",
+        "MATLAB",
+        "Hugging Face Endpoints"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed MLOps Platform using MATLAB, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "MATLAB",
+        "Hugging Face"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Method newspaper issue cultural decide word win base\" — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "MATLAB",
+    "LangChain",
+    "Hugging Face",
+    "OpenAI API",
+    "Keras",
+    "Neptune",
+    "Polars",
+    "Pandas",
+    "Dask",
+    "Snowflake",
+    "Qdrant",
+    "Redshift",
+    "ChromaDB",
+    "GCP Vertex AI",
+    "Databricks",
+    "Hugging Face Endpoints",
+    "Prompt Engineering",
+    "Deep Learning",
+    "Vector Databases",
+    "RAG"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7159,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:45:31.828022",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "full_name": "Tina Long",
+  "email": "tina.long@long.dev",
+  "location": "Johnburgh, Netherlands",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Tina Long",
+    "email": "tina.long@long.dev",
+    "phone": "001-581-241-0888x6872",
+    "location": "Johnburgh, Netherlands",
+    "linkedin_url": null,
+    "github_url": "https://github.com/tinalong",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, PowerShell, Terraform. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Designed and implemented infrastructure as code using ELK Stack, managing 100+ servers\nImplemented container orchestration using ELK Stack, managing 500+ containers",
+      "technologies": [
+        "ELK Stack",
+        "K3s",
+        "Chaos Engineering",
+        "Thanos",
+        "Tekton",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-08",
+      "end_date": "2023-05",
+      "duration": "2019-08 – 2023-05",
+      "duration_months": 45,
+      "description": "Created self-service provisioning portal using Infrastructure as Code, serving 50000+ engineers\nDesigned and implemented infrastructure as code using Ansible, managing 50000+ servers\nCreated monitoring and alerting system using Infrastructure as Code, reducing MTTR by 29%\nBuilt automated backup solution using Azure DevOps, ensuring 5000% data protection",
+      "technologies": [
+        "Azure DevOps",
+        "Ansible",
+        "GitHub Actions",
+        "Terraform",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-04",
+      "end_date": "2019-03",
+      "duration": "2015-04 – 2019-03",
+      "duration_months": 47,
+      "description": "Built disaster recovery solution using VictoriaMetrics, achieving RTO of 327ms\nEstablished GitOps workflows using VictoriaMetrics, improving deployment frequency by 32%\nImplemented container orchestration using Seldon, managing 5000+ containers",
+      "technologies": [
+        "PagerDuty",
+        "Seldon",
+        "Infrastructure as Code",
+        "VictoriaMetrics",
+        "K3s",
+        "Oracle Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Terraform",
+    "Ansible",
+    "Pulumi",
+    "Buildah",
+    "Envoy",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Jenkins",
+    "GitLab CI",
+    "Tekton",
+    "PagerDuty",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Datadog",
+    "Hetzner",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "AWS",
+    "Linode",
+    "TorchServe",
+    "Kubeflow",
+    "Kale",
+    " Triton Inference Server",
+    "MLflow",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "Zero Trust",
+    "SRE Practices",
+    "MLOps"
+  ],
+  "companies": [
+    "Vercel",
+    "Anthropic",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "SRE",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6733,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:39:52.509153",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

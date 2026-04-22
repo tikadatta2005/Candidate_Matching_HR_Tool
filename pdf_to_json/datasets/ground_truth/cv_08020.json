@@ -1,0 +1,321 @@
+{
+  "full_name": "Michael Salinas",
+  "email": "michael.salinas@outlook.com",
+  "location": "North Robert, Canada",
+  "years_of_experience": 5.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Salinas",
+    "email": "michael.salinas@outlook.com",
+    "phone": "001-292-742-3380",
+    "location": "North Robert, Canada",
+    "linkedin_url": "https://linkedin.com/in/michael-salinas",
+    "github_url": "https://github.com/michaelsalinas",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Python, Rust.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Optimized cloud infrastructure using PagerDuty, reducing costs by 33%\nImplemented log aggregation using Incident Management, processing 10000+ logs/day\nCreated self-service provisioning portal using Jenkins, serving 5000+ engineers",
+      "technologies": [
+        "PagerDuty",
+        "Rust",
+        "MLflow",
+        "Jenkins",
+        "Incident Management",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-09",
+      "end_date": "2023-01",
+      "duration": "2020-09 – 2023-01",
+      "duration_months": 28,
+      "description": "Designed and implemented infrastructure as code using Python, managing 5000+ servers\nEstablished chaos engineering practices using Python, improving system resilience\nBuilt automated backup solution using TorchServe, ensuring 50000% data protection\nDesigned and implemented infrastructure as code using Kubernetes, managing 50000+ servers",
+      "technologies": [
+        "TorchServe",
+        "Python",
+        "AWS",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Created Container Registry leveraging Rust for core functionality and Python for optimization",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Python"
+      ],
+      "url": "https://github.com/michaelsalinas/resume-parser",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Anything about feeling fast moment\" — CVPR 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Rust",
+    "HCL",
+    "Bash",
+    "ArgoCD",
+    "Ansible",
+    "Skopeo",
+    "Linkerd",
+    "Azure DevOps",
+    "Tekton",
+    "Jenkins",
+    "GitLab CI",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "PagerDuty",
+    "Prometheus",
+    "Thanos",
+    "Azure",
+    "AWS",
+    "DigitalOcean",
+    "Kale",
+    "Seldon",
+    "TorchServe",
+    "Kubeflow",
+    " Triton Inference Server",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Incident Management"
+  ],
+  "companies": [
+    "HashiCorp",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8020,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:05:05.810741",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

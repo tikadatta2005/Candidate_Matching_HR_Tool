@@ -1,0 +1,325 @@
+{
+  "full_name": "Mitchell Velez",
+  "email": "mitchell.velez@velez.dev",
+  "location": "Lopezstad, Singapore",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mitchell Velez",
+    "email": "mitchell.velez@velez.dev",
+    "phone": "542-614-0209x2102",
+    "location": "Lopezstad, Singapore",
+    "linkedin_url": "https://linkedin.com/in/mitchell-velez",
+    "github_url": "https://github.com/mitchellvelez",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in YAML, PowerShell, Helm with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Created self-service provisioning portal using Datadog, serving 10000+ engineers\nBuilt automated backup solution using VictoriaMetrics, ensuring 5000% data protection\nBuilt disaster recovery solution using Helm, achieving RTO of 441ms\nImplemented security scanning using Datadog, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "Datadog",
+        "VictoriaMetrics",
+        "Helm",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-10",
+      "duration": "2018-06 – 2022-10",
+      "duration_months": 52,
+      "description": "Built automated backup solution using CloudFormation, ensuring 100% data protection\nEstablished GitOps workflows using Helm, improving deployment frequency by 43%",
+      "technologies": [
+        "Terraform",
+        "Argo Workflows",
+        "CloudFormation",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2015-08",
+      "end_date": "2018-06",
+      "duration": "2015-08 – 2018-06",
+      "duration_months": 34,
+      "description": "Optimized cloud infrastructure using PowerShell, reducing costs by 40%\nImplemented container orchestration using Pulumi, managing 10000+ containers",
+      "technologies": [
+        "TorchServe",
+        "Alibaba Cloud",
+        "PowerShell",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed Infrastructure as Code leveraging YAML microservices architecture with PowerShell for caching",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "PowerShell"
+      ],
+      "url": "https://github.com/mitchellvelez/health-check-service",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "Helm",
+    "CDK",
+    "ArgoCD",
+    "Skopeo",
+    "Docker",
+    "GitLab CI",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Jenkins",
+    "Datadog",
+    "Prometheus",
+    "PagerDuty",
+    "Thanos",
+    "DigitalOcean",
+    "Azure",
+    "Oracle Cloud",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "Zero Trust",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "ResumeAI",
+    "ParseLab",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4334,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:18:48.577286",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

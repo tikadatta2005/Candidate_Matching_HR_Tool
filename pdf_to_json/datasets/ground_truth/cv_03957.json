@@ -1,0 +1,294 @@
+{
+  "full_name": "Gabriel Jordan",
+  "email": "gabriel.jordan@jordan.dev",
+  "location": "North Kristinville, Brazil",
+  "years_of_experience": 7.0,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gabriel Jordan",
+    "email": "gabriel.jordan@jordan.dev",
+    "phone": "6533625665",
+    "location": "North Kristinville, Brazil",
+    "linkedin_url": "https://linkedin.com/in/gabriel-jordan",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Kotlin, PHP, Rust.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Created authentication and authorization system using Microservices, securing 50000+ user accounts\nCreated authentication and authorization system using Node.js, securing 100+ user accounts\nDeveloped real-time data processing pipeline using Railway, handling 10000+ transactions/second",
+      "technologies": [
+        "Microservices",
+        "Railway",
+        "Node.js",
+        "Rails"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2019-01",
+      "end_date": "2021-12",
+      "duration": "2019-01 – 2021-12",
+      "duration_months": 35,
+      "description": "Built automated CI/CD pipelines with Rust, reducing deployment time by 21%\nLed migration from monolithic to microservices using Rust, improving system scalability by 65%\nBuilt automated CI/CD pipelines with Rust, reducing deployment time by 22%\nBuilt event-driven architecture using Rust, processing 10000+ events daily",
+      "technologies": [
+        "gRPC",
+        "Replicate",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Designed gRPC Services leveraging Express.js microservices architecture with Kotlin for caching",
+      "technologies": [
+        "Rust",
+        "Kotlin",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Certified Professional Java SE",
+      "issuer": "Oracle",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Williams-Ashley Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Top pull voice wide inside drive see reason order allow\" — CVPR 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Ground enough reality guess lose practice company land story\" — IEEE 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "PHP",
+    "Rust",
+    "Node.js",
+    "Flask",
+    "FastAPI",
+    "Express.js",
+    "Spring Boot",
+    "MySQL",
+    "MongoDB",
+    "Elasticsearch",
+    "PlanetScale",
+    "Supabase",
+    "RabbitMQ",
+    "Jenkins",
+    "Docker",
+    "DigitalOcean",
+    "Heroku",
+    "GCP",
+    "Azure",
+    "Hugging Face",
+    "Anthropic",
+    "AWS Bedrock",
+    "REST API Design",
+    "Scrum"
+  ],
+  "companies": [
+    "Confluent",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3957,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:14:34.955832",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

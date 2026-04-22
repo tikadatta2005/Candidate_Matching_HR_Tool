@@ -1,0 +1,308 @@
+{
+  "full_name": "Tamara Santiago",
+  "email": "tamara.santiago@santiago.dev",
+  "location": "Thomaston, USA",
+  "years_of_experience": 10.1,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tamara Santiago",
+    "email": "tamara.santiago@santiago.dev",
+    "phone": "466.365.0527x6120",
+    "location": "Thomaston, USA",
+    "linkedin_url": "https://linkedin.com/in/tamara-santiago",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in TypeScript, C#, Flask. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Designed and implemented message queue system using NestJS, processing 1000+ messages/hour\nDeveloped real-time data processing pipeline using NestJS, handling 100000+ queries/second\nDeveloped real-time data processing pipeline using AWS Bedrock, handling 1000+ users/second\nReduced infrastructure costs by 51% through optimization using Anthropic",
+      "technologies": [
+        "NestJS",
+        "Anthropic",
+        "Ruby",
+        "TDD",
+        "Event-Driven Architecture",
+        "AWS Bedrock"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-06",
+      "end_date": "2023-11",
+      "duration": "2022-06 – 2023-11",
+      "duration_months": 17,
+      "description": "Implemented caching layer with Nginx, reducing database load by 64%\nImplemented caching layer with ASP.NET, reducing database load by 68%\nOptimized database queries using ASP.NET, improving query performance by 52%\nDesigned and implemented message queue system using Nginx, processing 500+ messages/hour",
+      "technologies": [
+        "ASP.NET",
+        "Java",
+        "CI/CD",
+        "Nginx"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-08",
+      "end_date": "2022-04",
+      "duration": "2019-08 – 2022-04",
+      "duration_months": 32,
+      "description": "Designed and implemented microservices architecture using NestJS, handling 100+ concurrent users\nArchitected and built RESTful APIs serving 10000+ requests/day using Kubernetes, reducing response time by 69%",
+      "technologies": [
+        "DynamoDB",
+        "Redis",
+        "NestJS",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2015-02",
+      "end_date": "2019-04",
+      "duration": "2015-02 – 2019-04",
+      "duration_months": 50,
+      "description": "Designed and implemented microservices architecture using Nginx, handling 10000+ concurrent users\nBuilt event-driven architecture using Nginx, processing 5000+ events daily\nLed migration from monolithic to microservices using Nginx, improving system scalability by 60%",
+      "technologies": [
+        "NestJS",
+        "Nginx",
+        "LlamaIndex"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2014",
+      "gpa": "3.66",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Java",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "C#",
+    "Flask",
+    "Gin",
+    "FastAPI",
+    "LangChain",
+    "Actix",
+    "PlanetScale",
+    "Cassandra",
+    "Redis",
+    "Supabase",
+    "Kafka",
+    "Kubernetes",
+    "Terraform",
+    "GCP",
+    "Vercel",
+    "AWS Bedrock",
+    "Google Gemini",
+    "Hugging Face",
+    "RAG Architecture",
+    "Event-Driven Architecture",
+    "TDD",
+    "Agile",
+    "REST API Design"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Stripe",
+    "TechFlow AI",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Backend Developer",
+    "API Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1110,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:46:33.305130",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

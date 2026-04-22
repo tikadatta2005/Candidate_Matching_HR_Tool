@@ -1,0 +1,266 @@
+{
+  "full_name": "Julie Jones",
+  "email": "julie.jones@gmail.com",
+  "location": "East Kimberly, Australia",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Julie Jones",
+    "email": "julie.jones@gmail.com",
+    "phone": "+1-734-911-7027x2935",
+    "location": "East Kimberly, Australia",
+    "linkedin_url": "https://linkedin.com/in/julie-jones",
+    "github_url": "https://github.com/juliejones",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 5 years of experience designing and implementing scalable solutions using Python, R, Scala. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Built real-time analytics dashboard using RAG, used by 10000+ stakeholders\nBuilt end-to-end ML pipeline using DVC, processing 1000+ samples daily",
+      "technologies": [
+        "RAG",
+        "DVC",
+        "Weaviate",
+        "A/B Testing",
+        "Weights & Biases"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2020-11",
+      "end_date": "2021-06",
+      "duration": "2020-11 – 2021-06",
+      "duration_months": 7,
+      "description": "Implemented A/B testing framework using Fine-tuning, running 5000+ experiments\nCreated recommendation system using PyTorch, increasing user engagement by 69%",
+      "technologies": [
+        "Neo4j",
+        "Pinecone",
+        "Fine-tuning",
+        "PyTorch",
+        "LightGBM"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": "3.91",
+      "activities": null
+    },
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Designed and implemented Anomaly Detection System with Scala, integrating with R for seamless data flow",
+      "technologies": [
+        "Scala",
+        "R",
+        "Python"
+      ],
+      "url": "https://github.com/juliejones/schema-validator",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "R",
+    "Scala",
+    "LightGBM",
+    "OpenAI API",
+    "Keras",
+    "Weights & Biases",
+    "MLflow",
+    "Neo4j",
+    "Snowflake",
+    "ChromaDB",
+    "Qdrant",
+    "BigQuery",
+    "Hugging Face Endpoints",
+    "GCP Vertex AI",
+    "Bedrock",
+    "AWS SageMaker",
+    "Databricks",
+    "Fine-tuning",
+    "Statistical Modeling"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4088,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:16:04.472357",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

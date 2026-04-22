@@ -1,0 +1,342 @@
+{
+  "full_name": "Erin Fleming",
+  "email": "erin.fleming@outlook.com",
+  "location": "Fisherburgh, Germany",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Erin Fleming",
+    "email": "erin.fleming@outlook.com",
+    "phone": "8196991624",
+    "location": "Fisherburgh, Germany",
+    "linkedin_url": null,
+    "github_url": "https://github.com/erinfleming",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in PowerShell, HCL, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Created self-service provisioning portal using Buildah, serving 500+ engineers\nImplemented log aggregation using Bash, processing 100000+ logs/day",
+      "technologies": [
+        "Rust",
+        "Terraform",
+        "ArgoCD",
+        "Buildah",
+        "Bash",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-03",
+      "end_date": "2022-02",
+      "duration": "2021-03 – 2022-02",
+      "duration_months": 11,
+      "description": "Implemented container orchestration using Ansible, managing 10000+ containers\nEstablished GitOps workflows using Istio, improving deployment frequency by 32%\nEstablished chaos engineering practices using Chaos Engineering, improving system resilience",
+      "technologies": [
+        "Thanos",
+        "Istio",
+        "Envoy",
+        "Ansible",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-04",
+      "end_date": "2021-01",
+      "duration": "2019-04 – 2021-01",
+      "duration_months": 21,
+      "description": "Implemented container orchestration using SRE Practices, managing 50000+ containers\nDesigned and implemented infrastructure as code using SRE Practices, managing 50000+ servers\nImplemented log aggregation using K3s, processing 5000+ logs/day\nDesigned and implemented infrastructure as code using SRE Practices, managing 500+ servers",
+      "technologies": [
+        "SRE Practices",
+        "Podman",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-06",
+      "end_date": "2018-12",
+      "duration": "2015-06 – 2018-12",
+      "duration_months": 42,
+      "description": "Implemented security scanning using Datadog, identifying 1000+ vulnerabilities\nImplemented security scanning using Jenkins, identifying 500+ vulnerabilities\nImplemented log aggregation using PowerShell, processing 10000+ logs/day",
+      "technologies": [
+        "GitLab CI",
+        "Skopeo",
+        "Datadog",
+        "Tekton",
+        "PowerShell",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Implemented Kubernetes Cluster using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": "https://github.com/erinfleming/token-bucket-limiter",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "HCL",
+    "Go",
+    "Pulumi",
+    "Terraform",
+    "K3s",
+    "Linkerd",
+    "Argo Workflows",
+    "Jenkins",
+    "Thanos",
+    "ELK Stack",
+    "PagerDuty",
+    "Datadog",
+    "VictoriaMetrics",
+    "Linode",
+    "Oracle Cloud",
+    "Hetzner",
+    "AWS",
+    "GCP",
+    "Seldon",
+    " Triton Inference Server",
+    "TorchServe",
+    "MLflow",
+    "Kubeflow",
+    "GitOps",
+    "SRE Practices",
+    "Zero Trust"
+  ],
+  "companies": [
+    "OpenAI",
+    "Uber",
+    "InfraCore",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "SRE",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Tsinghua University",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1591,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:50:37.434276",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

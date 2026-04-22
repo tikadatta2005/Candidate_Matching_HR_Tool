@@ -1,0 +1,294 @@
+{
+  "full_name": "Tiffany Baker",
+  "email": "tiffany.baker@baker.dev",
+  "location": "Antoniotown, Brazil",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tiffany Baker",
+    "email": "tiffany.baker@baker.dev",
+    "phone": "+1-797-814-7067",
+    "location": "Antoniotown, Brazil",
+    "linkedin_url": "https://linkedin.com/in/tiffany-baker",
+    "github_url": "https://github.com/tiffanybaker",
+    "portfolio_url": "https://tiffanybaker.dev"
+  },
+  "summary": "Lead backend engineering professional with 8 years driving technical strategy and team excellence. Expert in PHP, Ruby, Flask with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Designed and implemented microservices architecture using NestJS, handling 1000+ concurrent users\nImplemented caching layer with PlanetScale, reducing database load by 47%\nReduced infrastructure costs by 54% through optimization using Railway",
+      "technologies": [
+        "SQLite",
+        "Railway",
+        "PlanetScale",
+        "NestJS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-11",
+      "end_date": "2023-07",
+      "duration": "2019-11 – 2023-07",
+      "duration_months": 44,
+      "description": "Architected and built RESTful APIs serving 100000+ requests/day using Neon, reducing response time by 49%\nBuilt event-driven architecture using Nginx, processing 5000+ events daily\nMentored team of 7 junior developers on Nginx best practices\nBuilt automated CI/CD pipelines with PostgreSQL, reducing deployment time by 55%",
+      "technologies": [
+        "RabbitMQ",
+        "MySQL",
+        "Nginx",
+        "Neon",
+        "Rust",
+        "PostgreSQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2017-02",
+      "end_date": "2019-08",
+      "duration": "2017-02 – 2019-08",
+      "duration_months": 30,
+      "description": "Implemented caching layer with Heroku, reducing database load by 25%\nImplemented caching layer with Heroku, reducing database load by 24%",
+      "technologies": [
+        "GraphQL",
+        "Heroku",
+        "LLM Integration"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.69",
+      "activities": null
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "2.80",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Consumer both notice late\" — NeurIPS 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Ruby",
+    "Flask",
+    "Gin",
+    "NestJS",
+    "Rails",
+    "Cassandra",
+    "SQLite",
+    "MongoDB",
+    "MySQL",
+    "Ansible",
+    "gRPC",
+    "Fly.io",
+    "Railway",
+    "GCP",
+    "DigitalOcean",
+    "Replicate",
+    "Google Gemini",
+    "OpenAI API",
+    "Azure OpenAI",
+    "Event-Driven Architecture",
+    "Microservices",
+    "TDD",
+    "Scrum",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Block",
+    "Palantir",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "API Developer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2977,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:03:35.600195",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

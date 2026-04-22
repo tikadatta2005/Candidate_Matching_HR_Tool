@@ -1,0 +1,293 @@
+{
+  "full_name": "Keith Bowman",
+  "email": "keith.bowman@outlook.com",
+  "location": "Port Jeffreyport, France",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "QA / Testing",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Keith Bowman",
+    "email": "keith.bowman@outlook.com",
+    "phone": "965.786.9491",
+    "location": "Port Jeffreyport, France",
+    "linkedin_url": "https://linkedin.com/in/keith-bowman",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in qa / testing with expertise in Ruby, JavaScript, Java. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Developed API testing framework using Selenium, testing 1000+ endpoints\nCreated test reporting dashboard using AWS, tracking 500+ test metrics\nImplemented shift-left testing using Selenium, reducing bug escape rate by 37%\nCreated performance testing suite using Docker, identifying 5000+ bottlenecks",
+      "technologies": [
+        "Selenium",
+        "AWS",
+        "Docker",
+        "CI/CD Testing",
+        "Postman"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2020-07",
+      "end_date": "2022-11",
+      "duration": "2020-07 – 2022-11",
+      "duration_months": 28,
+      "description": "Created test data management using CI/CD Testing, generating 50000+ test records\nCreated test reporting dashboard using Appium, tracking 5000+ test metrics\nDeveloped API testing framework using Python, testing 5000+ endpoints\nBuilt mobile testing automation using Playwright, testing on 50000+ devices",
+      "technologies": [
+        "Python",
+        "Appium",
+        "CI/CD Testing",
+        "Playwright",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2017-04",
+      "end_date": "2020-04",
+      "duration": "2017-04 – 2020-04",
+      "duration_months": 36,
+      "description": "Implemented shift-left testing using AWS, reducing bug escape rate by 33%\nCreated performance testing suite using Postman, identifying 500+ bottlenecks\nBuilt mobile testing automation using AWS, testing on 100+ devices",
+      "technologies": [
+        "Postman",
+        "AWS",
+        "Performance Testing",
+        "Python",
+        "TestNG"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "QA Club"
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SoapUI",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Developed Test Reporting using Ruby, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Ruby",
+        "Selenium",
+        "Appium"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Implemented Mobile Testing using C#, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "C#",
+        "JUnit",
+        "JavaScript"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "JavaScript",
+    "Java",
+    "C#",
+    "PyTest",
+    "JUnit",
+    "Appium",
+    "Selenium",
+    "SoapUI",
+    "Docker",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Performance Testing",
+    "Agile Testing",
+    "Security Testing"
+  ],
+  "companies": [
+    "DeployFast",
+    "Palantir",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "QA Lead",
+    "SDET",
+    "SDET"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "Stanford University"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2562,
+    "tier": "T2",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T12:58:53.203219",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

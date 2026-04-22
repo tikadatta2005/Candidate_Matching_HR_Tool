@@ -1,0 +1,334 @@
+{
+  "full_name": "William Suarez",
+  "email": "william.suarez@gmail.com",
+  "location": "Whiteview, UK",
+  "years_of_experience": 8.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "William Suarez",
+    "email": "william.suarez@gmail.com",
+    "phone": "(353)483-0775x582",
+    "location": "Whiteview, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/williamsuarez",
+    "portfolio_url": "https://williamsuarez.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in YAML, Bash, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Created self-service provisioning portal using Skopeo, serving 5000+ engineers\nBuilt automated backup solution using Envoy, ensuring 10000% data protection",
+      "technologies": [
+        "Envoy",
+        "Chaos Engineering",
+        "Skopeo",
+        "Grafana"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-05",
+      "end_date": "2023-10",
+      "duration": "2021-05 – 2023-10",
+      "duration_months": 29,
+      "description": "Implemented log aggregation using Azure, processing 50000+ logs/day\nOptimized cloud infrastructure using Linode, reducing costs by 33%\nBuilt disaster recovery solution using Linode, achieving RTO of 427ms",
+      "technologies": [
+        "Azure",
+        "Podman",
+        "Linode",
+        "Bash",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2017-01",
+      "end_date": "2021-01",
+      "duration": "2017-01 – 2021-01",
+      "duration_months": 48,
+      "description": "Optimized cloud infrastructure using Go, reducing costs by 36%\nImplemented log aggregation using Azure, processing 100000+ logs/day",
+      "technologies": [
+        "Rust",
+        "Azure",
+        "Go",
+        "Jenkins",
+        "YAML",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented Log Aggregation Platform using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Go",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Developed Auto-scaling Solution using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "YAML",
+        "Bash"
+      ],
+      "url": "https://github.com/williamsuarez/vector-search-api",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Dunlap LLC Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "Go",
+    "Terraform",
+    "Crossplane",
+    "ArgoCD",
+    "Ansible",
+    "Envoy",
+    "Buildah",
+    "Tekton",
+    "Argo Workflows",
+    "GitHub Actions",
+    "PagerDuty",
+    "Datadog",
+    "Thanos",
+    "Opsgenie",
+    "GCP",
+    "Oracle Cloud",
+    "Linode",
+    " Triton Inference Server",
+    "MLflow",
+    "Kale",
+    "Seldon",
+    "TorchServe",
+    "Incident Management",
+    "GitOps"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Shopify",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1224,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:47:31.686457",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

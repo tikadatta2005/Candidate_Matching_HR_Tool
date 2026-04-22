@@ -1,0 +1,340 @@
+{
+  "full_name": "Shannon Bauer",
+  "email": "shannon.bauer@bauer.dev",
+  "location": "Randyborough, Germany",
+  "years_of_experience": 18.2,
+  "seniority_level": "executive",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Shannon Bauer",
+    "email": "shannon.bauer@bauer.dev",
+    "phone": "001-488-204-7982x12429",
+    "location": "Randyborough, Germany",
+    "linkedin_url": null,
+    "github_url": "https://github.com/shannonbauer",
+    "portfolio_url": "https://shannonbauer.dev"
+  },
+  "summary": "Distinguished technologist with 18 years shaping cybersecurity practice. Deep expertise in Go, Rust, Suricata and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Built secure CI/CD pipeline using Bash, preventing 5000+ security issues\nBuilt incident response automation using Bash, reducing recovery time by 48%\nImplemented identity management using Zero Trust Architecture, securing 100000+ user identities\nConducted penetration testing using Zero Trust Architecture, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Bash",
+        "Zero Trust Architecture",
+        "OWASP ZAP"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2019-09",
+      "end_date": "2022-11",
+      "duration": "2019-09 – 2022-11",
+      "duration_months": 38,
+      "description": "Built incident response automation using SAST/DAST, reducing recovery time by 53%\nBuilt secure CI/CD pipeline using SonarQube, preventing 100000+ security issues",
+      "technologies": [
+        "SAST/DAST",
+        "Snort",
+        "SonarQube"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2015-04",
+      "end_date": "2019-07",
+      "duration": "2015-04 – 2019-07",
+      "duration_months": 51,
+      "description": "Implemented security monitoring using Metasploit, detecting 10000+ threats\nDeveloped threat intelligence platform using Hashicorp Vault, tracking 10000+ threats",
+      "technologies": [
+        "Python",
+        "Hashicorp Vault",
+        "MongoDB",
+        "Metasploit"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2011-05",
+      "end_date": "2014-10",
+      "duration": "2011-05 – 2014-10",
+      "duration_months": 41,
+      "description": "Built incident response automation using Snort, reducing recovery time by 24%\nDeveloped threat intelligence platform using Suricata, tracking 100+ threats",
+      "technologies": [
+        "Suricata",
+        "Hashicorp Vault",
+        "Snort",
+        "Python",
+        "Threat Modeling",
+        "SAST/DAST"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2007-01",
+      "end_date": "2011-05",
+      "duration": "2007-01 – 2011-05",
+      "duration_months": 52,
+      "description": "Created vulnerability management program using Nessus, reducing CVEs by 28%\nConducted penetration testing using Nessus, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "SOC2 Compliance",
+        "Nessus",
+        "AWS Security Hub",
+        "SonarQube"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2008",
+      "gpa": "3.50",
+      "activities": "Security Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Created Incident Response Platform leveraging Burp Suite for core functionality and Metasploit for optimization",
+      "technologies": [
+        "Burp Suite",
+        "Rust",
+        "Metasploit"
+      ],
+      "url": "https://github.com/shannonbauer/feature-store",
+      "date": "2022"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented Security Dashboard with Rust, integrating with Go for seamless data flow",
+      "technologies": [
+        "Go",
+        "Sigma",
+        "Rust"
+      ],
+      "url": "https://github.com/shannonbauer/task-scheduler",
+      "date": "2020"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented Malware Detection with Suricata, integrating with Sigma for seamless data flow",
+      "technologies": [
+        "Sigma",
+        "Rust",
+        "Suricata"
+      ],
+      "url": "https://github.com/shannonbauer/token-bucket-limiter",
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Security Specialty",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": null
+    },
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2023",
+      "credential_id": "VX88HF55"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Exactly contain resource staff listen member choose\" — EMNLP 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "Suricata",
+    "OWASP ZAP",
+    "Sigma",
+    "Burp Suite",
+    "Metasploit",
+    "CrowdStrike",
+    "Nessus",
+    "Wireshark",
+    "SonarQube",
+    "Redis",
+    "Elasticsearch",
+    "MongoDB",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "Zero Trust Architecture",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "PromptStack",
+    "Vercel",
+    "Palantir",
+    "Tesla",
+    "Netflix"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Architect",
+    "Penetration Tester",
+    "Security Architect",
+    "Security Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8356,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:12:42.552174",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "full_name": "Jennifer Swanson",
+  "email": "jennifer.swanson@gmail.com",
+  "location": "Lake Kevin, USA",
+  "years_of_experience": 13.4,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Swanson",
+    "email": "jennifer.swanson@gmail.com",
+    "phone": "351.866.6303x1721",
+    "location": "Lake Kevin, USA",
+    "linkedin_url": "https://linkedin.com/in/jennifer-swanson",
+    "github_url": "https://github.com/jenniferswanson",
+    "portfolio_url": null
+  },
+  "summary": "Distinguished technologist with 13 years shaping devops / sre / mlops practice. Deep expertise in Bash, Go, PowerShell and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Built disaster recovery solution using CDK, achieving RTO of 318ms\nOptimized cloud infrastructure using CDK, reducing costs by 32%\nBuilt automated backup solution using  Triton Inference Server, ensuring 1000% data protection\nOptimized cloud infrastructure using PowerShell, reducing costs by 61%",
+      "technologies": [
+        " Triton Inference Server",
+        "CDK",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-03",
+      "end_date": "2021-06",
+      "duration": "2019-03 – 2021-06",
+      "duration_months": 27,
+      "description": "Implemented security scanning using Infrastructure as Code, identifying 50000+ vulnerabilities\nOptimized cloud infrastructure using PowerShell, reducing costs by 59%\nImplemented log aggregation using GCP, processing 5000+ logs/day",
+      "technologies": [
+        "GCP",
+        "Infrastructure as Code",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2016-07",
+      "end_date": "2019-01",
+      "duration": "2016-07 – 2019-01",
+      "duration_months": 30,
+      "description": "Implemented container orchestration using ELK Stack, managing 50000+ containers\nOptimized cloud infrastructure using ELK Stack, reducing costs by 22%\nEstablished chaos engineering practices using ELK Stack, improving system resilience\nEstablished GitOps workflows using Ansible, improving deployment frequency by 40%",
+      "technologies": [
+        "K3s",
+        "Terraform",
+        "Ansible",
+        "ELK Stack"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2012-01",
+      "end_date": "2016-03",
+      "duration": "2012-01 – 2016-03",
+      "duration_months": 50,
+      "description": "Established chaos engineering practices using Ansible, improving system resilience\nCreated self-service provisioning portal using Ansible, serving 500+ engineers",
+      "technologies": [
+        "Tekton",
+        "MLOps",
+        "Bash",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "PowerShell",
+    "Python",
+    "Rust",
+    "CDK",
+    "Ansible",
+    "Crossplane",
+    "Helm",
+    "Linkerd",
+    "Istio",
+    "Buildah",
+    "K3s",
+    "Docker",
+    "CircleCI",
+    "GitHub Actions",
+    "Opsgenie",
+    "Thanos",
+    "ELK Stack",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "GCP",
+    "TorchServe",
+    "Kale",
+    "MLflow",
+    "TensorFlow Serving",
+    "Seldon",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Incident Management"
+  ],
+  "companies": [
+    "Supabase",
+    "Spotify",
+    "Vercel",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4290,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:18:18.692778",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

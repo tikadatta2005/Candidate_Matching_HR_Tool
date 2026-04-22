@@ -1,0 +1,284 @@
+{
+  "full_name": "William Jones",
+  "email": "william.jones@outlook.com",
+  "location": "Lake Angelica, Canada",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "William Jones",
+    "email": "william.jones@outlook.com",
+    "phone": "001-480-670-2729",
+    "location": "Lake Angelica, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/williamjones",
+    "portfolio_url": "https://williamjones.dev"
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Ruby, Python, Java.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Implemented caching layer with GCP, reducing database load by 20%\nLed migration from monolithic to microservices using MongoDB, improving system scalability by 47%",
+      "technologies": [
+        "Cassandra",
+        "Jenkins",
+        "GCP",
+        "Anthropic",
+        "MongoDB",
+        "Claude API"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2018-09",
+      "end_date": "2022-12",
+      "duration": "2018-09 – 2022-12",
+      "duration_months": 51,
+      "description": "Architected and built RESTful APIs serving 500+ requests/day using Rails, reducing response time by 61%\nCreated authentication and authorization system using CockroachDB, securing 5000+ user accounts\nMentored team of 7 junior developers on CockroachDB best practices",
+      "technologies": [
+        "CockroachDB",
+        "Rails",
+        "REST API Design"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed File Processing Service leveraging FastAPI microservices architecture with Django for caching",
+      "technologies": [
+        "Python",
+        "Django",
+        "FastAPI"
+      ],
+      "url": "https://github.com/williamjones/ml-model-registry",
+      "date": "2019"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented GraphQL Server with Python, integrating with Java for seamless data flow",
+      "technologies": [
+        "Ruby",
+        "Java",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": "TL35KT83"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Python",
+    "Java",
+    "Django",
+    "Flask",
+    "FastAPI",
+    "MongoDB",
+    "Supabase",
+    "PlanetScale",
+    "DynamoDB",
+    "RabbitMQ",
+    "Helm",
+    "AWS",
+    "Render",
+    "DigitalOcean",
+    "Vercel",
+    "AWS Bedrock",
+    "Google Gemini",
+    "Scrum",
+    "Event-Driven Architecture",
+    "TDD"
+  ],
+  "companies": [
+    "ParseLab",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2029,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:54:15.573682",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

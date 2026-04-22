@@ -1,0 +1,301 @@
+{
+  "full_name": "Kelly Owens",
+  "email": "kelly.owens@yahoo.com",
+  "location": "West Stevenview, Singapore",
+  "years_of_experience": 9.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kelly Owens",
+    "email": "kelly.owens@yahoo.com",
+    "phone": "322-671-8518x61957",
+    "location": "West Stevenview, Singapore",
+    "linkedin_url": "https://linkedin.com/in/kelly-owens",
+    "github_url": "https://github.com/kellyowens",
+    "portfolio_url": "https://kellyowens.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Python, Go, and Bash. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Built CI/CD pipelines using GCP, reducing deployment time from 27s to 302ms\nEstablished chaos engineering practices using Prometheus, improving system resilience\nOptimized cloud infrastructure using GCP, reducing costs by 65%",
+      "technologies": [
+        "GCP",
+        "Platform Engineering",
+        "K3s",
+        "Prometheus",
+        "Podman",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-05",
+      "end_date": "2021-09",
+      "duration": "2020-05 – 2021-09",
+      "duration_months": 16,
+      "description": "Built disaster recovery solution using Chaos Engineering, achieving RTO of 324ms\nEstablished GitOps workflows using Chaos Engineering, improving deployment frequency by 30%",
+      "technologies": [
+        "Bash",
+        "Chaos Engineering",
+        "GitLab CI",
+        "Kubeflow",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2016-07",
+      "end_date": "2019-11",
+      "duration": "2016-07 – 2019-11",
+      "duration_months": 40,
+      "description": "Implemented container orchestration using Kale, managing 1000+ containers\nImplemented log aggregation using Linode, processing 10000+ logs/day\nBuilt disaster recovery solution using Linode, achieving RTO of 323ms",
+      "technologies": [
+        "Linode",
+        "HCL",
+        "Kale",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": "3.63",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed Log Aggregation Platform leveraging YAML microservices architecture with Bash for caching",
+      "technologies": [
+        "Go",
+        "YAML",
+        "Bash"
+      ],
+      "url": "https://github.com/kellyowens/feature-store",
+      "date": "2022"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Built GitOps Workflow with Go and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Bash",
+    "YAML",
+    "Crossplane",
+    "Terraform",
+    "Docker",
+    "Istio",
+    "Skopeo",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Opsgenie",
+    "ELK Stack",
+    "PagerDuty",
+    "AWS",
+    "DigitalOcean",
+    "Hetzner",
+    "TorchServe",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "MLflow",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Datadog",
+    "CloudNova",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5384,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:29:15.440482",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

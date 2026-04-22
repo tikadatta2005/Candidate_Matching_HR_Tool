@@ -1,0 +1,313 @@
+{
+  "full_name": "Jeffrey Lawrence",
+  "email": "jeffrey.lawrence@yahoo.com",
+  "location": "North Stacy, Germany",
+  "years_of_experience": 1.2,
+  "seniority_level": "junior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jeffrey Lawrence",
+    "email": "jeffrey.lawrence@yahoo.com",
+    "phone": "836-489-0784x4803",
+    "location": "North Stacy, Germany",
+    "linkedin_url": "https://linkedin.com/in/jeffrey-lawrence",
+    "github_url": "https://github.com/jeffreylawrence",
+    "portfolio_url": null
+  },
+  "summary": "Junior backend engineering developer with 1 years of experience building applications using TypeScript, Python, Rust. Committed to writing clean, maintainable code.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Mentored team of 6 junior developers on GCP best practices\nLed migration from monolithic to microservices using Ruby, improving system scalability by 62%\nBuilt event-driven architecture using Cloudflare, processing 100+ events daily\nBuilt automated CI/CD pipelines with REST API Design, reducing deployment time by 45%",
+      "technologies": [
+        "Cloudflare",
+        "Ruby",
+        "Hugging Face",
+        "GCP",
+        "REST API Design"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed File Processing Service leveraging LangChain microservices architecture with TypeScript for caching",
+      "technologies": [
+        "Rails",
+        "TypeScript",
+        "LangChain"
+      ],
+      "url": "https://github.com/jeffreylawrence/vector-search-api",
+      "date": "2021"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created Auth Service leveraging TypeScript for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "Python",
+        "TypeScript"
+      ],
+      "url": "https://github.com/jeffreylawrence/health-check-service",
+      "date": "2025"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented gRPC Services using FastAPI, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "LangChain",
+        "FastAPI"
+      ],
+      "url": "https://github.com/jeffreylawrence/chatbot-framework",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Python",
+    "Rust",
+    "Go",
+    "Rails",
+    "LangChain",
+    "Gin",
+    "FastAPI",
+    "PlanetScale",
+    "Elasticsearch",
+    "DynamoDB",
+    "MySQL",
+    "Kubernetes",
+    "Jenkins",
+    "DigitalOcean",
+    "Cloudflare",
+    "AWS",
+    "GCP",
+    "Vercel",
+    "Claude API",
+    "Replicate",
+    "Google Gemini",
+    "LLM Integration",
+    "Scrum",
+    "REST API Design",
+    "TDD",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "API Developer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9140,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:22:03.614710",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

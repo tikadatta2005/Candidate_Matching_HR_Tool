@@ -1,0 +1,284 @@
+{
+  "full_name": "Jordan Webb",
+  "email": "jordan.webb@gmail.com",
+  "location": "Lake Cynthia, France",
+  "years_of_experience": 2.9,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jordan Webb",
+    "email": "jordan.webb@gmail.com",
+    "phone": "(884)967-7576x018",
+    "location": "Lake Cynthia, France",
+    "linkedin_url": "https://linkedin.com/in/jordan-webb",
+    "github_url": "https://github.com/jordanwebb",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 3 years building production systems. Skilled in C#, TypeScript, Kotlin with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Optimized database queries using Microservices, improving query performance by 60%\nBuilt automated CI/CD pipelines with REST API Design, reducing deployment time by 33%\nBuilt automated CI/CD pipelines with REST API Design, reducing deployment time by 21%\nLed migration from monolithic to microservices using Flask, improving system scalability by 38%",
+      "technologies": [
+        "REST API Design",
+        "Microservices",
+        "Flask",
+        "FastAPI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-10",
+      "end_date": "2023-06",
+      "duration": "2022-10 – 2023-06",
+      "duration_months": 8,
+      "description": "Designed and implemented message queue system using Kotlin, processing 1000+ messages/hour\nBuilt automated CI/CD pipelines with REST API Design, reducing deployment time by 35%",
+      "technologies": [
+        "Replicate",
+        "REST API Design",
+        "LlamaIndex",
+        "Kotlin"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": "2.91",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Implemented API Gateway using Gin, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Kotlin",
+        "Actix",
+        "Gin"
+      ],
+      "url": "https://github.com/jordanwebb/event-sourcing-engine",
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": "AP65WG15"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "TypeScript",
+    "Kotlin",
+    "Actix",
+    "Flask",
+    "Gin",
+    "Rails",
+    "Cassandra",
+    "Redis",
+    "Elasticsearch",
+    "MongoDB",
+    "ArgoCD",
+    "Kafka",
+    "Vercel",
+    "DigitalOcean",
+    "Fly.io",
+    "Google Gemini",
+    "Claude API",
+    "Replicate",
+    "Azure OpenAI",
+    "Hugging Face",
+    "Event-Driven Architecture",
+    "REST API Design"
+  ],
+  "companies": [
+    "DeployFast",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4685,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:22:40.931164",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

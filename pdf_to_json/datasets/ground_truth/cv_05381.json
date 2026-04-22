@@ -1,0 +1,286 @@
+{
+  "full_name": "Lisa Sanchez",
+  "email": "lisa.sanchez@protonmail.com",
+  "location": "West Catherine, UK",
+  "years_of_experience": 3.5,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Sanchez",
+    "email": "lisa.sanchez@protonmail.com",
+    "phone": "300.850.6826",
+    "location": "West Catherine, UK",
+    "linkedin_url": "https://linkedin.com/in/lisa-sanchez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in MATLAB, Python, and R. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Created recommendation system using Databricks, increasing user engagement by 58%\nBuilt real-time analytics dashboard using Polars, used by 1000+ stakeholders\nCreated feature engineering pipeline using LightGBM, reducing preprocessing time by 45%",
+      "technologies": [
+        "Databricks",
+        "LightGBM",
+        "Polars",
+        "XGBoost",
+        "DVC"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-01",
+      "end_date": "2024-10",
+      "duration": "2023-01 – 2024-10",
+      "duration_months": 21,
+      "description": "Established MLOps practices using Scala, reducing model deployment time by 60%\nCreated feature engineering pipeline using Fine-tuning, reducing preprocessing time by 52%",
+      "technologies": [
+        "Databricks",
+        "Fine-tuning",
+        "Scala"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-01",
+      "duration": "2022-06 – 2023-01",
+      "duration_months": 7,
+      "description": "Developed computer vision models using Kubeflow, achieving 65% accuracy\nCreated recommendation system using Dask, increasing user engagement by 61%",
+      "technologies": [
+        "Kubeflow",
+        "Dask",
+        "TensorFlow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.37",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Implemented BI Dashboard using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "Python",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed Recommendation Engine leveraging Julia microservices architecture with R for caching",
+      "technologies": [
+        "R",
+        "Python",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Smile market wall matter follow if\" — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Python",
+    "R",
+    "Julia",
+    "PyTorch",
+    "Claude API",
+    "TensorFlow",
+    "JAX",
+    "LightGBM",
+    "Neptune",
+    "Airflow",
+    "Polars",
+    "NumPy",
+    "BigQuery",
+    "Weaviate",
+    "MongoDB",
+    "Neo4j",
+    "PostgreSQL",
+    "Lambda Labs",
+    "AWS SageMaker",
+    "Prompt Engineering",
+    "Statistical Modeling"
+  ],
+  "companies": [
+    "Notion",
+    "Shopify",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "ML Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5381,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:29:14.121000",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

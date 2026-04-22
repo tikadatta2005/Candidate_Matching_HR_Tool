@@ -1,0 +1,297 @@
+{
+  "full_name": "Harold Allen",
+  "email": "harold.allen@gmail.com",
+  "location": "Aliciaborough, UK",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Harold Allen",
+    "email": "harold.allen@gmail.com",
+    "phone": "431-829-7855",
+    "location": "Aliciaborough, UK",
+    "linkedin_url": "https://linkedin.com/in/harold-allen",
+    "github_url": "https://github.com/haroldallen",
+    "portfolio_url": "https://haroldallen.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Rust, YAML, and Go. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Created monitoring and alerting system using Linkerd, reducing MTTR by 58%\nBuilt automated backup solution using Kubernetes, ensuring 1000% data protection\nOptimized cloud infrastructure using Linkerd, reducing costs by 68%\nEstablished GitOps workflows using DigitalOcean, improving deployment frequency by 25%",
+      "technologies": [
+        "DigitalOcean",
+        "Kubernetes",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-05",
+      "end_date": "2024-06",
+      "duration": "2021-05 – 2024-06",
+      "duration_months": 37,
+      "description": "Established chaos engineering practices using Go, improving system resilience\nEstablished GitOps workflows using Go, improving deployment frequency by 40%\nImplemented security scanning using Rust, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Incident Management",
+        "Thanos",
+        "Helm",
+        "Rust",
+        "Go",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed Container Registry leveraging Rust microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "Rust",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Created GitOps Workflow leveraging YAML for core functionality and PowerShell for optimization",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Observability Dashboard using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2022",
+      "credential_id": null
+    },
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2020",
+      "credential_id": "HT98HN86"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "Go",
+    "PowerShell",
+    "CloudFormation",
+    "Crossplane",
+    "Buildah",
+    "Linkerd",
+    "GitHub Actions",
+    "Azure DevOps",
+    "PagerDuty",
+    "Opsgenie",
+    "Azure",
+    "GCP",
+    "Alibaba Cloud",
+    "Hetzner",
+    "TorchServe",
+    "Kubeflow",
+    "Kale",
+    "Chaos Engineering",
+    "MLOps",
+    "Incident Management",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "DeployFast",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3834,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:13:11.204247",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

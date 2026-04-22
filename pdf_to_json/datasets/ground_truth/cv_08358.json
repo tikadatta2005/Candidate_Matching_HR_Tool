@@ -1,0 +1,349 @@
+{
+  "full_name": "Jacob Coleman",
+  "email": "jacob.coleman@coleman.dev",
+  "location": "North Amyton, Germany",
+  "years_of_experience": 9.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jacob Coleman",
+    "email": "jacob.coleman@coleman.dev",
+    "phone": "(877)255-6835",
+    "location": "North Amyton, Germany",
+    "linkedin_url": "https://linkedin.com/in/jacob-coleman",
+    "github_url": "https://github.com/jacobcoleman",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Go, PowerShell. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Built CI/CD pipelines using GitOps, reducing deployment time from 4s to 441ms\nBuilt disaster recovery solution using GitOps, achieving RTO of 294ms\nCreated monitoring and alerting system using Hetzner, reducing MTTR by 42%",
+      "technologies": [
+        "Hetzner",
+        "Istio",
+        "GitOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-03",
+      "end_date": "2024-05",
+      "duration": "2022-03 – 2024-05",
+      "duration_months": 26,
+      "description": "Implemented security scanning using TensorFlow Serving, identifying 100+ vulnerabilities\nEstablished GitOps workflows using TensorFlow Serving, improving deployment frequency by 46%\nBuilt CI/CD pipelines using VictoriaMetrics, reducing deployment time from 25s to 257ms\nImplemented container orchestration using TensorFlow Serving, managing 10000+ containers",
+      "technologies": [
+        "TensorFlow Serving",
+        "VictoriaMetrics",
+        "Envoy"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-04",
+      "end_date": "2022-01",
+      "duration": "2018-04 – 2022-01",
+      "duration_months": 45,
+      "description": "Established chaos engineering practices using MLOps, improving system resilience\nDesigned and implemented infrastructure as code using DigitalOcean, managing 50000+ servers\nBuilt disaster recovery solution using Rust, achieving RTO of 324ms",
+      "technologies": [
+        "DigitalOcean",
+        "Rust",
+        "CircleCI",
+        "MLOps",
+        "Argo Workflows",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-11",
+      "end_date": "2017-12",
+      "duration": "2015-11 – 2017-12",
+      "duration_months": 25,
+      "description": "Created monitoring and alerting system using Jenkins, reducing MTTR by 33%\nImplemented log aggregation using YAML, processing 10000+ logs/day\nCreated monitoring and alerting system using TorchServe, reducing MTTR by 46%\nDesigned and implemented infrastructure as code using TorchServe, managing 50000+ servers",
+      "technologies": [
+        "Crossplane",
+        "Jenkins",
+        "TorchServe",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "PowerShell",
+    "Rust",
+    "Crossplane",
+    "ArgoCD",
+    "CDK",
+    "Pulumi",
+    "Docker",
+    "Linkerd",
+    "Podman",
+    "K3s",
+    "GitHub Actions",
+    "Argo Workflows",
+    "GitLab CI",
+    "Thanos",
+    "Datadog",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Linode",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Seldon",
+    "TorchServe",
+    "MLflow",
+    "Infrastructure as Code",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "DataPulse",
+    "Notion",
+    "Stripe",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "SRE",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8358,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:12:45.720692",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

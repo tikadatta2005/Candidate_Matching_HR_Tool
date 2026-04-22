@@ -1,0 +1,290 @@
+{
+  "full_name": "John Jenkins",
+  "email": "john.jenkins@jenkins.dev",
+  "location": "Dunnberg, Canada",
+  "years_of_experience": 9.9,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Jenkins",
+    "email": "john.jenkins@jenkins.dev",
+    "phone": "4423467247",
+    "location": "Dunnberg, Canada",
+    "linkedin_url": "https://linkedin.com/in/john-jenkins",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in PHP, Python, Django. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Architected and built RESTful APIs serving 10000+ requests/day using Railway, reducing response time by 40%\nDesigned and implemented microservices architecture using Railway, handling 10000+ concurrent users\nDeveloped real-time data processing pipeline using Event-Driven Architecture, handling 100+ messages/second",
+      "technologies": [
+        "Express.js",
+        "Railway",
+        "Docker",
+        "AWS",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-03",
+      "end_date": "2021-10",
+      "duration": "2020-03 – 2021-10",
+      "duration_months": 19,
+      "description": "Implemented caching layer with Rust, reducing database load by 50%\nReduced infrastructure costs by 20% through optimization using Django",
+      "technologies": [
+        "Kafka",
+        "Azure",
+        "Rust",
+        "Django"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-12",
+      "end_date": "2019-11",
+      "duration": "2015-12 – 2019-11",
+      "duration_months": 47,
+      "description": "Built event-driven architecture using Helm, processing 1000+ events daily\nBuilt automated CI/CD pipelines with FastAPI, reducing deployment time by 32%\nOptimized database queries using FastAPI, improving query performance by 62%",
+      "technologies": [
+        "FastAPI",
+        "AWS",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hurley, Bailey and Green Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Python",
+    "Django",
+    "Rails",
+    "Flask",
+    "FastAPI",
+    "MongoDB",
+    "CockroachDB",
+    "Neon",
+    "Ansible",
+    "Nginx",
+    "GitHub Actions",
+    "Render",
+    "Fly.io",
+    "Vercel",
+    "DigitalOcean",
+    "Cloudflare",
+    "OpenAI API",
+    "Azure OpenAI",
+    "GraphQL",
+    "TDD",
+    "Event-Driven Architecture",
+    "REST API Design"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "Datadog",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "API Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8072,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:06:14.334670",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

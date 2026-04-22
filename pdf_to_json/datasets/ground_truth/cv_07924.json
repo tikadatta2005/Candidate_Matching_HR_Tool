@@ -1,0 +1,310 @@
+{
+  "full_name": "Michael Watkins",
+  "email": "michael.watkins@protonmail.com",
+  "location": "North Katherineborough, India",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Watkins",
+    "email": "michael.watkins@protonmail.com",
+    "phone": "001-832-598-4353x88254",
+    "location": "North Katherineborough, India",
+    "linkedin_url": "https://linkedin.com/in/michael-watkins",
+    "github_url": "https://github.com/michaelwatkins",
+    "portfolio_url": "https://michaelwatkins.dev"
+  },
+  "summary": "Experienced software engineer with expertise in PHP, C#, and Django. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Designed and implemented microservices architecture using Agile, handling 10000+ concurrent users\nArchitected and built RESTful APIs serving 100+ requests/day using Neon, reducing response time by 22%",
+      "technologies": [
+        "Cassandra",
+        "Neon",
+        "C#",
+        "Kubernetes",
+        "Agile",
+        "Express.js"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-08",
+      "end_date": "2025-05",
+      "duration": "2021-08 – 2025-05",
+      "duration_months": 45,
+      "description": "Designed and implemented message queue system using PHP, processing 5000+ messages/hour\nDeveloped real-time data processing pipeline using Replicate, handling 100000+ users/second\nBuilt event-driven architecture using SQLite, processing 500+ events daily",
+      "technologies": [
+        "Elasticsearch",
+        "Replicate",
+        "PHP",
+        "PostgreSQL",
+        "AWS Bedrock",
+        "SQLite"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented User Management API using Express.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Actix",
+        "Flask",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Cache Layer leveraging Express.js microservices architecture with Flask for caching",
+      "technologies": [
+        "Express.js",
+        "Flask",
+        "Django"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Auth Service with Django and Flask, serving 10,000+ daily active users",
+      "technologies": [
+        "Flask",
+        "Express.js",
+        "Django"
+      ],
+      "url": "https://github.com/michaelwatkins/event-sourcing-engine",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "C#",
+    "Django",
+    "Express.js",
+    "Flask",
+    "Actix",
+    "Cassandra",
+    "Elasticsearch",
+    "CockroachDB",
+    "Supabase",
+    "MySQL",
+    "Nginx",
+    "Ansible",
+    "Git",
+    "Helm",
+    "DigitalOcean",
+    "Heroku",
+    "Render",
+    "Railway",
+    "OpenAI API",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "GraphQL",
+    "REST API Design",
+    "CI/CD"
+  ],
+  "companies": [
+    "Salesforce",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7924,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:02:52.448680",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

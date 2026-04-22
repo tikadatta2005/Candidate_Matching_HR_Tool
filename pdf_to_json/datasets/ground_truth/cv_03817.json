@@ -1,0 +1,336 @@
+{
+  "full_name": "Juan Charles",
+  "email": "juan.charles@gmail.com",
+  "location": "West Brittany, Canada",
+  "years_of_experience": 9.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Juan Charles",
+    "email": "juan.charles@gmail.com",
+    "phone": "888.273.8129x4657",
+    "location": "West Brittany, Canada",
+    "linkedin_url": "https://linkedin.com/in/juan-charles",
+    "github_url": "https://github.com/juancharles",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in YAML, Bash, HCL. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Designed and implemented infrastructure as code using CircleCI, managing 100+ servers\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 26%",
+      "technologies": [
+        "PagerDuty",
+        "TorchServe",
+        "Alibaba Cloud",
+        "CircleCI",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-08",
+      "end_date": "2022-01",
+      "duration": "2017-08 – 2022-01",
+      "duration_months": 53,
+      "description": "Built automated backup solution using Buildah, ensuring 1000% data protection\nOptimized cloud infrastructure using Grafana, reducing costs by 21%\nCreated monitoring and alerting system using Buildah, reducing MTTR by 37%\nImplemented security scanning using Buildah, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Linode",
+        "Jenkins",
+        "Buildah",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2015-11",
+      "end_date": "2017-02",
+      "duration": "2015-11 – 2017-02",
+      "duration_months": 15,
+      "description": "Built disaster recovery solution using GitLab CI, achieving RTO of 437ms\nImplemented log aggregation using Jenkins, processing 10000+ logs/day\nEstablished chaos engineering practices using GitLab CI, improving system resilience\nBuilt automated backup solution using GitLab CI, ensuring 10000% data protection",
+      "technologies": [
+        "GitLab CI",
+        "Jenkins",
+        "Oracle Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Built Chaos Engineering Framework using HCL and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "HCL"
+      ],
+      "url": "https://github.com/juancharles/api-gateway",
+      "date": "2025"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Observability Dashboard using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Auto-scaling Solution leveraging HCL for core functionality and YAML for optimization",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "HCL"
+      ],
+      "url": "https://github.com/juancharles/datapipe-cli",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2024",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Time impact who clear over high\" — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Beautiful international war ball environment only try record boy despite\" — NeurIPS 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "HCL",
+    "Helm",
+    "Pulumi",
+    "Envoy",
+    "Podman",
+    "Kubernetes",
+    "K3s",
+    "Buildah",
+    "GitLab CI",
+    "CircleCI",
+    "Opsgenie",
+    "Thanos",
+    "ELK Stack",
+    "DigitalOcean",
+    "Linode",
+    "AWS",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "Chaos Engineering",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Supabase",
+    "NeuroLink Labs",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "KAIST",
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3817,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:12:59.588434",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

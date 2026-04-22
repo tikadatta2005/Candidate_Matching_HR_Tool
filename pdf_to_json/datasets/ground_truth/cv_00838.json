@@ -1,0 +1,364 @@
+{
+  "full_name": "Alyssa Newman",
+  "email": "alyssa.newman@yahoo.com",
+  "location": "East Danielle, USA",
+  "years_of_experience": 7.6,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alyssa Newman",
+    "email": "alyssa.newman@yahoo.com",
+    "phone": "001-573-452-5953",
+    "location": "East Danielle, USA",
+    "linkedin_url": "https://linkedin.com/in/alyssa-newman",
+    "github_url": "https://github.com/alyssanewman",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in Go, HCL, YAML with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Implemented security scanning using Grafana, identifying 100000+ vulnerabilities\nEstablished GitOps workflows using Grafana, improving deployment frequency by 67%",
+      "technologies": [
+        "Grafana",
+        "Rust",
+        "Linkerd"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-04",
+      "end_date": "2022-11",
+      "duration": "2019-04 – 2022-11",
+      "duration_months": 43,
+      "description": "Built CI/CD pipelines using Podman, reducing deployment time from 28s to 173ms\nImplemented log aggregation using Hetzner, processing 100+ logs/day",
+      "technologies": [
+        "MLflow",
+        "Hetzner",
+        "Argo Workflows",
+        "Kubeflow",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-10",
+      "end_date": "2018-12",
+      "duration": "2017-10 – 2018-12",
+      "duration_months": 14,
+      "description": "Implemented container orchestration using CDK, managing 100+ containers\nEstablished GitOps workflows using CDK, improving deployment frequency by 27%\nBuilt CI/CD pipelines using CDK, reducing deployment time from 3s to 358ms",
+      "technologies": [
+        "Linkerd",
+        "CDK",
+        "Platform Engineering",
+        "Rust",
+        "YAML",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Implemented CI/CD Pipeline using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Monitoring System using Bash and YAML, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Designed and implemented Chaos Engineering Framework with YAML, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Go",
+        "Bash",
+        "YAML"
+      ],
+      "url": "https://github.com/alyssanewman/ml-model-registry",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Perez-Gilbert Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "YAML",
+    "Rust",
+    "Bash",
+    "CloudFormation",
+    "ArgoCD",
+    "Pulumi",
+    "Terraform",
+    "Crossplane",
+    "Istio",
+    "Kubernetes",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Tekton",
+    "Argo Workflows",
+    "CircleCI",
+    "Grafana",
+    "Prometheus",
+    "Thanos",
+    "VictoriaMetrics",
+    "Datadog",
+    "DigitalOcean",
+    "Azure",
+    "Oracle Cloud",
+    "AWS",
+    "TorchServe",
+    "MLflow",
+    "Kale",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "PromptStack",
+    "Supabase",
+    "Spotify"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 838,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:44:19.316313",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

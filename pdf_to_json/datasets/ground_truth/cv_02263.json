@@ -1,0 +1,346 @@
+{
+  "full_name": "Julia Roberts",
+  "email": "julia.roberts@gmail.com",
+  "location": "Hendersonstad, India",
+  "years_of_experience": 10.6,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Julia Roberts",
+    "email": "julia.roberts@gmail.com",
+    "phone": "713.552.7625",
+    "location": "Hendersonstad, India",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://juliaroberts.dev"
+  },
+  "summary": "Lead backend engineering professional with 11 years driving technical strategy and team excellence. Expert in Ruby, C#, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Built event-driven architecture using CockroachDB, processing 10000+ events daily\nLed migration from monolithic to microservices using Express.js, improving system scalability by 26%\nCreated authentication and authorization system using Actix, securing 500+ user accounts",
+      "technologies": [
+        "Actix",
+        "DigitalOcean",
+        "Replicate",
+        "C#",
+        "Express.js",
+        "CockroachDB"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-02",
+      "end_date": "2022-10",
+      "duration": "2021-02 – 2022-10",
+      "duration_months": 20,
+      "description": "Designed and implemented microservices architecture using GCP, handling 500+ concurrent users\nImplemented caching layer with DigitalOcean, reducing database load by 59%\nDeveloped real-time data processing pipeline using DigitalOcean, handling 10000+ documents/second\nReduced infrastructure costs by 38% through optimization using FastAPI",
+      "technologies": [
+        "Python",
+        "DigitalOcean",
+        "FastAPI",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2016-08",
+      "end_date": "2020-11",
+      "duration": "2016-08 – 2020-11",
+      "duration_months": 51,
+      "description": "Implemented caching layer with GraphQL, reducing database load by 50%\nReduced infrastructure costs by 52% through optimization using Elasticsearch\nMentored team of 6 junior developers on GraphQL best practices",
+      "technologies": [
+        "GraphQL",
+        "Go",
+        "GitHub Actions",
+        "Jenkins",
+        "Elasticsearch"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2014-11",
+      "end_date": "2016-07",
+      "duration": "2014-11 – 2016-07",
+      "duration_months": 20,
+      "description": "Reduced infrastructure costs by 42% through optimization using LLM Integration\nDesigned and implemented microservices architecture using RAG Architecture, handling 1000+ concurrent users\nLed migration from monolithic to microservices using Gin, improving system scalability by 58%",
+      "technologies": [
+        "LLM Integration",
+        "Gin",
+        "RAG Architecture",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": "3.50",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built Microservices Platform with LangChain and Actix, serving 10,000+ daily active users",
+      "technologies": [
+        "Actix",
+        "LangChain",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Certified Professional Java SE",
+      "issuer": "Oracle",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Davis PLC Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "C#",
+    "Go",
+    "PHP",
+    "Flask",
+    "FastAPI",
+    "Actix",
+    "Spring Boot",
+    "LangChain",
+    "PostgreSQL",
+    "Redis",
+    "DynamoDB",
+    "Jenkins",
+    "Helm",
+    "ArgoCD",
+    "GCP",
+    "Vercel",
+    "Azure",
+    "AWS Bedrock",
+    "Google Gemini",
+    "Scrum",
+    "TDD",
+    "Agile",
+    "REST API Design",
+    "GraphQL"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Snowflake",
+    "Apple",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Server-Side Developer",
+    "Backend Developer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2263,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:56:11.735688",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

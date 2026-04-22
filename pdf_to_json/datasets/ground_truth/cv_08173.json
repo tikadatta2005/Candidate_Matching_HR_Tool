@@ -1,0 +1,322 @@
+{
+  "full_name": "Kathleen Elliott",
+  "email": "kathleen.elliott@protonmail.com",
+  "location": "West Logan, Japan",
+  "years_of_experience": 6.7,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kathleen Elliott",
+    "email": "kathleen.elliott@protonmail.com",
+    "phone": "4079076521",
+    "location": "West Logan, Japan",
+    "linkedin_url": "https://linkedin.com/in/kathleen-elliott",
+    "github_url": "https://github.com/kathleenelliott",
+    "portfolio_url": "https://kathleenelliott.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, Bash, Helm.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Built CI/CD pipelines using ArgoCD, reducing deployment time from 19s to 213ms\nDesigned and implemented infrastructure as code using MLOps, managing 1000+ servers\nCreated monitoring and alerting system using Envoy, reducing MTTR by 66%",
+      "technologies": [
+        "Envoy",
+        "DigitalOcean",
+        "Linkerd",
+        "MLOps",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-05",
+      "end_date": "2022-11",
+      "duration": "2019-05 – 2022-11",
+      "duration_months": 42,
+      "description": "Optimized cloud infrastructure using DigitalOcean, reducing costs by 19%\nImplemented security scanning using DigitalOcean, identifying 10000+ vulnerabilities\nCreated self-service provisioning portal using Terraform, serving 100+ engineers",
+      "technologies": [
+        "Terraform",
+        "Pulumi",
+        "Datadog",
+        " Triton Inference Server",
+        "Linode",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Created Infrastructure as Code leveraging Bash for core functionality and Rust for optimization",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "Hetzner"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Helm",
+    "Ansible",
+    "Crossplane",
+    "CloudFormation",
+    "Podman",
+    "Linkerd",
+    "Kubernetes",
+    "Envoy",
+    "Argo Workflows",
+    "GitLab CI",
+    "Tekton",
+    "Azure DevOps",
+    "Jenkins",
+    "Thanos",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Hetzner",
+    "AWS",
+    "Kale",
+    "MLflow",
+    "TorchServe",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "InfraCore",
+    "Notion"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8173,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:08:35.271479",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

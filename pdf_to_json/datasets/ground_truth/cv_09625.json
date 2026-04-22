@@ -1,0 +1,277 @@
+{
+  "full_name": "Brian Harrison",
+  "email": "brian.harrison@yahoo.com",
+  "location": "West William, Singapore",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brian Harrison",
+    "email": "brian.harrison@yahoo.com",
+    "phone": "+1-441-585-8736",
+    "location": "West William, Singapore",
+    "linkedin_url": "https://linkedin.com/in/brian-harrison",
+    "github_url": "https://github.com/brianharrison",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in MATLAB, Python, and JAX. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Established MLOps practices using Qdrant, reducing model deployment time by 65%\nBuilt end-to-end ML pipeline using Dask, processing 1000+ samples daily",
+      "technologies": [
+        "OpenCV",
+        "Dask",
+        "Qdrant",
+        "Prompt Engineering",
+        "Redshift"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2020-08",
+      "end_date": "2022-12",
+      "duration": "2020-08 – 2022-12",
+      "duration_months": 28,
+      "description": "Established MLOps practices using PostgreSQL, reducing model deployment time by 48%\nImplemented A/B testing framework using Azure ML, running 10000+ experiments\nBuilt end-to-end ML pipeline using Azure ML, processing 500+ samples daily\nEstablished MLOps practices using PostgreSQL, reducing model deployment time by 37%",
+      "technologies": [
+        "Azure ML",
+        "PostgreSQL",
+        "Computer Vision",
+        "Fine-tuning"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2017-02",
+      "end_date": "2020-06",
+      "duration": "2017-02 – 2020-06",
+      "duration_months": 40,
+      "description": "Developed computer vision models using LLM Evaluation, achieving 62% accuracy\nImplemented A/B testing framework using Airflow, running 100000+ experiments",
+      "technologies": [
+        "LLM Evaluation",
+        "Airflow",
+        "Dagster"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.14",
+      "activities": null
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Developed A/B Testing Framework using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "MATLAB",
+        "Python",
+        "JAX"
+      ],
+      "url": "https://github.com/brianharrison/ml-model-registry",
+      "date": "2023"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented Feature Store using Dask, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "MATLAB",
+        "Python",
+        "Dask"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Rodriguez, Brooks and Dixon Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — IEEE 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Python",
+    "JAX",
+    "LightGBM",
+    "Scikit-learn",
+    "Weights & Biases",
+    "Airflow",
+    "Polars",
+    "ChromaDB",
+    "Pinecone",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "GCP Vertex AI",
+    "Azure ML",
+    "LLM Evaluation",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "Microsoft",
+    "Vercel",
+    "Amazon"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "Data Analyst",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "Columbia University"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9625,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:26:39.601737",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

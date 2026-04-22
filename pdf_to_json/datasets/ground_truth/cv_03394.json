@@ -1,0 +1,246 @@
+{
+  "full_name": "Kristen Ford",
+  "email": "kristen.ford@ford.dev",
+  "location": "Paulview, Germany",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kristen Ford",
+    "email": "kristen.ford@ford.dev",
+    "phone": "(574)435-8569",
+    "location": "Paulview, Germany",
+    "linkedin_url": "https://linkedin.com/in/kristen-ford",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Rust, C, and Burp Suite. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Implemented identity management using Python, securing 500+ user identities\nImplemented SIEM solution using SOC2 Compliance, processing 1000+ logs/day",
+      "technologies": [
+        "Python",
+        "SOC2 Compliance",
+        "MongoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2020-10",
+      "end_date": "2024-02",
+      "duration": "2020-10 – 2024-02",
+      "duration_months": 40,
+      "description": "Built security automation using Wireshark, reducing incident response time by 22%\nCreated security awareness training using Azure Sentinel, reducing phishing clicks by 51%",
+      "technologies": [
+        "Azure Sentinel",
+        "AWS Security Hub",
+        "Wireshark",
+        "SOC2 Compliance"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2019-07",
+      "end_date": "2020-09",
+      "duration": "2019-07 – 2020-09",
+      "duration_months": 14,
+      "description": "Created vulnerability management program using Burp Suite, reducing CVEs by 20%\nCreated security awareness training using Incident Response, reducing phishing clicks by 36%",
+      "technologies": [
+        "Incident Response",
+        "Snort",
+        "Burp Suite",
+        "SonarQube",
+        "Threat Modeling"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed and implemented Penetration Testing Framework with Rust, integrating with Sigma for seamless data flow",
+      "technologies": [
+        "Rust",
+        "Sigma",
+        "C"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Security Specialty",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C",
+    "Burp Suite",
+    "Sigma",
+    "SonarQube",
+    "Splunk",
+    "Elasticsearch",
+    "PostgreSQL",
+    "Redis",
+    "MongoDB",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "OWASP Top 10",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "ModelShip",
+    "Vercel",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "SOC Analyst",
+    "Security Architect"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3394,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:08:13.288257",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

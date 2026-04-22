@@ -1,0 +1,281 @@
+{
+  "full_name": "Donna Aguilar",
+  "email": "donna.aguilar@aguilar.dev",
+  "location": "Lake Heatherfort, Singapore",
+  "years_of_experience": 0.6,
+  "seniority_level": "intern",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Donna Aguilar",
+    "email": "donna.aguilar@aguilar.dev",
+    "phone": "237-276-6183x0858",
+    "location": "Lake Heatherfort, Singapore",
+    "linkedin_url": "https://linkedin.com/in/donna-aguilar",
+    "github_url": "https://github.com/donnaaguilar",
+    "portfolio_url": "https://donnaaguilar.dev"
+  },
+  "summary": "Detail-oriented intern with experience in PowerShell through academic projects. Eager to develop professional skills in DevOps / SRE / MLOps.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Created monitoring and alerting system using MLOps, reducing MTTR by 42%\nImplemented log aggregation using Kubeflow, processing 5000+ logs/day\nCreated monitoring and alerting system using CDK, reducing MTTR by 55%",
+      "technologies": [
+        "SRE Practices",
+        "Kubeflow",
+        "CDK",
+        "Terraform",
+        "Tekton",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2025",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Designed Monitoring System leveraging HCL microservices architecture with Python for caching",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Implemented Container Registry using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "HCL"
+      ],
+      "url": "https://github.com/donnaaguilar/config-manager",
+      "date": "2025"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Built GitOps Workflow using PowerShell and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "HCL",
+    "Crossplane",
+    "Helm",
+    "Envoy",
+    "Buildah",
+    "Argo Workflows",
+    "Tekton",
+    "GitHub Actions",
+    "GitLab CI",
+    "Jenkins",
+    "Thanos",
+    "Prometheus",
+    "Opsgenie",
+    "ELK Stack",
+    "Grafana",
+    "Hetzner",
+    "Azure",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "TensorFlow Serving",
+    "Kubeflow",
+    "SRE Practices",
+    "MLOps"
+  ],
+  "companies": [
+    "Twilio"
+  ],
+  "job_titles": [
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1069,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:46:12.676124",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

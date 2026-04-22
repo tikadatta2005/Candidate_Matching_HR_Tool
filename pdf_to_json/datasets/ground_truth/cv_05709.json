@@ -1,0 +1,320 @@
+{
+  "full_name": "Mrs. Alison Coleman",
+  "email": "mrs..alison.coleman@yahoo.com",
+  "location": "Fryeland, Germany",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mrs. Alison Coleman",
+    "email": "mrs..alison.coleman@yahoo.com",
+    "phone": "(892)287-1052",
+    "location": "Fryeland, Germany",
+    "linkedin_url": "https://linkedin.com/in/mrs.-alison-coleman",
+    "github_url": "https://github.com/mrsalisoncoleman",
+    "portfolio_url": "https://mrsalisoncoleman.dev"
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, YAML, and Rust. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Implemented log aggregation using VictoriaMetrics, processing 50000+ logs/day\nImplemented log aggregation using AWS, processing 100+ logs/day\nBuilt automated backup solution using VictoriaMetrics, ensuring 100000% data protection",
+      "technologies": [
+        "AWS",
+        "VictoriaMetrics",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-02",
+      "end_date": "2022-07",
+      "duration": "2020-02 – 2022-07",
+      "duration_months": 29,
+      "description": "Created self-service provisioning portal using TorchServe, serving 5000+ engineers\nImplemented security scanning using Podman, identifying 50000+ vulnerabilities\nCreated self-service provisioning portal using GitLab CI, serving 1000+ engineers\nImplemented container orchestration using Podman, managing 1000+ containers",
+      "technologies": [
+        "GitLab CI",
+        "Terraform",
+        "Podman",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-06",
+      "end_date": "2020-01",
+      "duration": "2017-06 – 2020-01",
+      "duration_months": 31,
+      "description": "Designed and implemented infrastructure as code using PagerDuty, managing 50000+ servers\nCreated monitoring and alerting system using MLflow, reducing MTTR by 34%\nCreated self-service provisioning portal using Grafana, serving 100000+ engineers\nCreated monitoring and alerting system using Hetzner, reducing MTTR by 43%",
+      "technologies": [
+        "Hetzner",
+        "PagerDuty",
+        "Grafana",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.41",
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Evans Ltd Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "YAML",
+    "Rust",
+    "Go",
+    "Terraform",
+    "Pulumi",
+    "CDK",
+    "Helm",
+    "Linkerd",
+    "Kubernetes",
+    "Tekton",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Jenkins",
+    "Prometheus",
+    "PagerDuty",
+    "Thanos",
+    "Opsgenie",
+    "ELK Stack",
+    "Azure",
+    "AWS",
+    "Oracle Cloud",
+    "GCP",
+    " Triton Inference Server",
+    "Kale",
+    "MLOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Salesforce",
+    "ParseLab",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5709,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:31:50.177856",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

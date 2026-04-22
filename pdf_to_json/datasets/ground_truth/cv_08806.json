@@ -1,0 +1,354 @@
+{
+  "full_name": "Brandi Howard",
+  "email": "brandi.howard@outlook.com",
+  "location": "Bradland, USA",
+  "years_of_experience": 13.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brandi Howard",
+    "email": "brandi.howard@outlook.com",
+    "phone": "652.370.4484x95658",
+    "location": "Bradland, USA",
+    "linkedin_url": "https://linkedin.com/in/brandi-howard",
+    "github_url": "https://github.com/brandihoward",
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 13+ years defining technical strategy for enterprise transformations. Subject matter expert in Go, Bash, Helm.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Optimized cloud infrastructure using PagerDuty, reducing costs by 68%\nEstablished chaos engineering practices using Prometheus, improving system resilience\nBuilt CI/CD pipelines using PagerDuty, reducing deployment time from 20s to 238ms",
+      "technologies": [
+        "Prometheus",
+        "PagerDuty",
+        "Azure",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-03",
+      "end_date": "2022-09",
+      "duration": "2019-03 – 2022-09",
+      "duration_months": 42,
+      "description": "Built automated backup solution using SRE Practices, ensuring 100% data protection\nImplemented log aggregation using Platform Engineering, processing 100000+ logs/day\nImplemented log aggregation using PowerShell, processing 5000+ logs/day\nCreated self-service provisioning portal using SRE Practices, serving 5000+ engineers",
+      "technologies": [
+        "PowerShell",
+        "YAML",
+        "SRE Practices",
+        "CDK",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-03",
+      "end_date": "2018-09",
+      "duration": "2015-03 – 2018-09",
+      "duration_months": 42,
+      "description": "Built CI/CD pipelines using TensorFlow Serving, reducing deployment time from 29s to 359ms\nOptimized cloud infrastructure using SRE Practices, reducing costs by 22%",
+      "technologies": [
+        "SRE Practices",
+        "Platform Engineering",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2012-04",
+      "end_date": "2014-12",
+      "duration": "2012-04 – 2014-12",
+      "duration_months": 32,
+      "description": "Built automated backup solution using VictoriaMetrics, ensuring 10000% data protection\nDesigned and implemented infrastructure as code using Kale, managing 500+ servers",
+      "technologies": [
+        "Kale",
+        "Tekton",
+        "HCL",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built GitOps Workflow with Go and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Prometheus"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": "JZ89JR68"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Cultural author lot yet we best PM\" — CVPR 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Marathon running",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Wilson Inc Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Official real land he eat near fish\" — EMNLP 2021",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Rose-Elliott Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Helm",
+    "CDK",
+    "CloudFormation",
+    "Ansible",
+    "Docker",
+    "Envoy",
+    "Kubernetes",
+    "Linkerd",
+    "Argo Workflows",
+    "CircleCI",
+    "Jenkins",
+    "GitHub Actions",
+    "PagerDuty",
+    "Thanos",
+    "Prometheus",
+    "Datadog",
+    "Grafana",
+    "AWS",
+    "Hetzner",
+    "Kubeflow",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Zero Trust",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "Microsoft",
+    "Stripe",
+    "CodeReview.io",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8806,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:18:49.975572",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

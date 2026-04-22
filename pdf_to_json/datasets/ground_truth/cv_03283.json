@@ -1,0 +1,348 @@
+{
+  "full_name": "Michael Page",
+  "email": "michael.page@gmail.com",
+  "location": "New Katie, France",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Page",
+    "email": "michael.page@gmail.com",
+    "phone": "001-897-997-8087x8417",
+    "location": "New Katie, France",
+    "linkedin_url": "https://linkedin.com/in/michael-page",
+    "github_url": "https://github.com/michaelpage",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in YAML, Rust, Helm with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Built CI/CD pipelines using ArgoCD, reducing deployment time from 16s to 239ms\nBuilt automated backup solution using GitLab CI, ensuring 50000% data protection",
+      "technologies": [
+        "Rust",
+        "ArgoCD",
+        "GitLab CI",
+        "HCL",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-05",
+      "end_date": "2023-01",
+      "duration": "2021-05 – 2023-01",
+      "duration_months": 20,
+      "description": "Created monitoring and alerting system using Istio, reducing MTTR by 22%\nOptimized cloud infrastructure using Infrastructure as Code, reducing costs by 57%\nBuilt disaster recovery solution using Istio, achieving RTO of 84ms",
+      "technologies": [
+        "Linkerd",
+        "Infrastructure as Code",
+        "SRE Practices",
+        "Istio",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-08",
+      "end_date": "2021-04",
+      "duration": "2018-08 – 2021-04",
+      "duration_months": 32,
+      "description": "Implemented container orchestration using Hetzner, managing 1000+ containers\nDesigned and implemented infrastructure as code using Prometheus, managing 500+ servers\nEstablished GitOps workflows using Hetzner, improving deployment frequency by 33%",
+      "technologies": [
+        "Python",
+        "Hetzner",
+        "Opsgenie",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": null
+    },
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2025",
+      "credential_id": "KT36VV93"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Only forget man ahead anything thus clear artist music tree\" — CVPR 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Guerra LLC Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "Helm",
+    "Ansible",
+    "CDK",
+    "ArgoCD",
+    "Skopeo",
+    "Buildah",
+    "Docker",
+    "Azure DevOps",
+    "CircleCI",
+    "Tekton",
+    "Jenkins",
+    "Argo Workflows",
+    "Datadog",
+    "ELK Stack",
+    "Thanos",
+    "Azure",
+    "Linode",
+    "GCP",
+    "Oracle Cloud",
+    "TorchServe",
+    "Seldon",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kale",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "MLOps",
+    "SRE Practices",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "Anthropic",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "SRE",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3283,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:07:00.375826",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

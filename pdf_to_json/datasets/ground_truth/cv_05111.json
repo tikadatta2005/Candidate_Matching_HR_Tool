@@ -1,0 +1,319 @@
+{
+  "full_name": "Christopher Johnson",
+  "email": "christopher.johnson@protonmail.com",
+  "location": "South Tabithaport, UK",
+  "years_of_experience": 0.8,
+  "seniority_level": "intern",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christopher Johnson",
+    "email": "christopher.johnson@protonmail.com",
+    "phone": "929-925-7789x8276",
+    "location": "South Tabithaport, UK",
+    "linkedin_url": "https://linkedin.com/in/christopher-johnson",
+    "github_url": "https://github.com/christopherjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Recent graduate with coursework in PowerShell and passion for learning. Ready to bring fresh perspective to DevOps / SRE / MLOps challenges.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Implemented security scanning using Skopeo, identifying 5000+ vulnerabilities\nBuilt CI/CD pipelines using Skopeo, reducing deployment time from 2s to 147ms\nEstablished GitOps workflows using Skopeo, improving deployment frequency by 28%\nBuilt automated backup solution using Skopeo, ensuring 100% data protection",
+      "technologies": [
+        "Skopeo",
+        "TorchServe",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2025",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2024",
+      "gpa": "3.51",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Kubernetes Cluster with AWS, integrating with PowerShell for seamless data flow",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "AWS"
+      ],
+      "url": "https://github.com/christopherjohnson/feature-store",
+      "date": "2023"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created GitOps Workflow leveraging PowerShell for core functionality and Chaos Engineering for optimization",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "Chaos Engineering"
+      ],
+      "url": "https://github.com/christopherjohnson/schema-validator",
+      "date": "2021"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Kubernetes Cluster leveraging Rust microservices architecture with PowerShell for caching",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": "https://github.com/christopherjohnson/code-review-bot",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Casey PLC Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Helm",
+    "Terraform",
+    "Crossplane",
+    "CloudFormation",
+    "Buildah",
+    "K3s",
+    "Docker",
+    "Istio",
+    "GitHub Actions",
+    "Jenkins",
+    "GitLab CI",
+    "CircleCI",
+    "Opsgenie",
+    "Thanos",
+    "PagerDuty",
+    "GCP",
+    "AWS",
+    "Linode",
+    "DigitalOcean",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "MLflow",
+    "SRE Practices",
+    "GitOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "DataPulse"
+  ],
+  "job_titles": [
+    "SRE"
+  ],
+  "universities": [
+    "MIT",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5111,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:27:06.557228",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

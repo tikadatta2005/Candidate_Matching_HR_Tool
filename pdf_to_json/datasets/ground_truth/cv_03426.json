@@ -1,0 +1,277 @@
+{
+  "full_name": "Matthew Noble",
+  "email": "matthew.noble@yahoo.com",
+  "location": "Travisburgh, USA",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Matthew Noble",
+    "email": "matthew.noble@yahoo.com",
+    "phone": "(390)916-6515",
+    "location": "Travisburgh, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/matthewnoble",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Python, MATLAB, SQL.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Built end-to-end ML pipeline using Claude API, processing 10000+ samples daily\nDesigned data warehousing solution using Claude API, enabling analytics on 5000+ records\nImplemented NLP solution using Vector Databases, processing 100000+ text documents daily\nImplemented NLP solution using Neo4j, processing 100000+ text documents daily",
+      "technologies": [
+        "Neo4j",
+        "TensorFlow",
+        "Kubeflow",
+        "MongoDB",
+        "Claude API",
+        "Vector Databases"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2019-10",
+      "end_date": "2023-10",
+      "duration": "2019-10 – 2023-10",
+      "duration_months": 48,
+      "description": "Created recommendation system using ChromaDB, increasing user engagement by 22%\nBuilt end-to-end ML pipeline using R, processing 50000+ samples daily\nBuilt ML model serving infrastructure using R, handling 5000+ predictions/day",
+      "technologies": [
+        "R",
+        "Airflow",
+        "ChromaDB",
+        "SQL",
+        "MATLAB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.90",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": "3.39",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Created Predictive Analytics Platform leveraging Go for core functionality and Python for optimization",
+      "technologies": [
+        "Python",
+        "Go",
+        "Julia"
+      ],
+      "url": "https://github.com/matthewnoble/resume-parser",
+      "date": "2023"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created Data Quality Monitor leveraging SQL for core functionality and Julia for optimization",
+      "technologies": [
+        "MATLAB",
+        "Julia",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented Computer Vision System using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "MATLAB",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lambert and Sons Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jordan, Garrett and Campbell Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "MATLAB",
+    "SQL",
+    "Go",
+    "Julia",
+    "Scikit-learn",
+    "OpenCV",
+    "Spark",
+    "Neptune",
+    "Weaviate",
+    "Snowflake",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "Feature Engineering",
+    "A/B Testing",
+    "Prompt Engineering",
+    "Computer Vision",
+    "Statistical Modeling"
+  ],
+  "companies": [
+    "Palantir",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "TU Delft",
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3426,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:08:35.177642",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

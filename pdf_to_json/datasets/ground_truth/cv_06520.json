@@ -1,0 +1,280 @@
+{
+  "full_name": "Carlos Ross",
+  "email": "carlos.ross@ross.dev",
+  "location": "Cooperbury, USA",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Carlos Ross",
+    "email": "carlos.ross@ross.dev",
+    "phone": "663-582-0276x291",
+    "location": "Cooperbury, USA",
+    "linkedin_url": "https://linkedin.com/in/carlos-ross",
+    "github_url": "https://github.com/carlosross",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in C, Go, and PowerShell. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Implemented SIEM solution using Zero Trust Architecture, processing 500+ logs/day\nDesigned zero-trust architecture using Elasticsearch, securing 100+ endpoints\nCreated security awareness training using Elasticsearch, reducing phishing clicks by 27%\nImplemented security monitoring using Python, detecting 100+ threats",
+      "technologies": [
+        "Elasticsearch",
+        "Suricata",
+        "Python",
+        "Rust",
+        "Zero Trust Architecture",
+        "Burp Suite"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2021-01",
+      "end_date": "2022-10",
+      "duration": "2021-01 – 2022-10",
+      "duration_months": 21,
+      "description": "Designed zero-trust architecture using Python, securing 100000+ endpoints\nBuilt security automation using MongoDB, reducing incident response time by 19%\nBuilt incident response automation using Python, reducing recovery time by 52%",
+      "technologies": [
+        "MongoDB",
+        "Redis",
+        "PostgreSQL",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2016-05",
+      "end_date": "2020-10",
+      "duration": "2016-05 – 2020-10",
+      "duration_months": 53,
+      "description": "Created vulnerability management program using PowerShell, reducing CVEs by 24%\nBuilt secure CI/CD pipeline using Wireshark, preventing 500+ security issues\nImplemented security monitoring using PowerShell, detecting 100000+ threats",
+      "technologies": [
+        "Redis",
+        "Nessus",
+        "SOC2 Compliance",
+        "PowerShell",
+        "Threat Modeling",
+        "Wireshark"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Implemented Threat Intelligence Feed using Sigma, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Burp Suite",
+        "Snort",
+        "Sigma"
+      ],
+      "url": "https://github.com/carlosross/vector-search-api",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Farley-Glover Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "Go",
+    "PowerShell",
+    "Suricata",
+    "Metasploit",
+    "Burp Suite",
+    "Sigma",
+    "Snort",
+    "Hashicorp Vault",
+    "SonarQube",
+    "Nessus",
+    "Splunk",
+    "CrowdStrike",
+    "MongoDB",
+    "Redis",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "SOC2 Compliance",
+    "Zero Trust Architecture",
+    "SAST/DAST",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Tesla",
+    "Uber",
+    "Palantir"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "AppSec Engineer",
+    "Security Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6520,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:38:11.785929",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

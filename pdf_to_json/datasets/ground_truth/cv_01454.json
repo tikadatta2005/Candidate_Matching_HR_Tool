@@ -1,0 +1,265 @@
+{
+  "full_name": "Dean Tyler",
+  "email": "dean.tyler@outlook.com",
+  "location": "West Amybury, Japan",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dean Tyler",
+    "email": "dean.tyler@outlook.com",
+    "phone": "+1-833-804-5969x206",
+    "location": "West Amybury, Japan",
+    "linkedin_url": "https://linkedin.com/in/dean-tyler",
+    "github_url": "https://github.com/deantyler",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in R, Scala, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Built real-time analytics dashboard using RAG, used by 100000+ stakeholders\nCreated feature engineering pipeline using Qdrant, reducing preprocessing time by 39%",
+      "technologies": [
+        "RAG",
+        "Claude API",
+        "Qdrant",
+        "Pandas"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2020-08",
+      "end_date": "2024-01",
+      "duration": "2020-08 – 2024-01",
+      "duration_months": 41,
+      "description": "Implemented A/B testing framework using Pinecone, running 100000+ experiments\nCreated recommendation system using MLflow, increasing user engagement by 38%\nCreated recommendation system using MLflow, increasing user engagement by 45%",
+      "technologies": [
+        "Snowflake",
+        "Pinecone",
+        "Weights & Biases",
+        "Bedrock",
+        "MLflow",
+        "LLM Evaluation"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2017-02",
+      "end_date": "2020-04",
+      "duration": "2017-02 – 2020-04",
+      "duration_months": 38,
+      "description": "Built ML model serving infrastructure using OpenCV, handling 500+ predictions/day\nDeveloped ML models using TensorFlow, improving prediction accuracy by 23%",
+      "technologies": [
+        "OpenCV",
+        "TensorFlow",
+        "Dagster",
+        "A/B Testing",
+        "GCP Vertex AI",
+        "Deep Learning"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "AI Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Implemented Predictive Analytics Platform using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "MATLAB",
+        "R",
+        "Scala"
+      ],
+      "url": "https://github.com/deantyler/graph-query-builder",
+      "date": "2023"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed Anomaly Detection System leveraging R microservices architecture with MATLAB for caching",
+      "technologies": [
+        "R",
+        "Scala",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Scala",
+    "Go",
+    "MATLAB",
+    "PyTorch",
+    "LightGBM",
+    "Kubeflow",
+    "MLflow",
+    "Weights & Biases",
+    "Neptune",
+    "Pinecone",
+    "Databricks",
+    "Databricks",
+    "GCP Vertex AI",
+    "Deep Learning",
+    "NLP"
+  ],
+  "companies": [
+    "Spotify",
+    "Palantir",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "AI Product Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1454,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:49:27.727816",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

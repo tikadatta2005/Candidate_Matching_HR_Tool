@@ -1,0 +1,288 @@
+{
+  "full_name": "Bob Hicks",
+  "email": "bob.hicks@protonmail.com",
+  "location": "West Seanberg, Australia",
+  "years_of_experience": 1.9,
+  "seniority_level": "junior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Bob Hicks",
+    "email": "bob.hicks@protonmail.com",
+    "phone": "213.519.2118",
+    "location": "West Seanberg, Australia",
+    "linkedin_url": "https://linkedin.com/in/bob-hicks",
+    "github_url": "https://github.com/bobhicks",
+    "portfolio_url": "https://bobhicks.dev"
+  },
+  "summary": "Junior cybersecurity developer with 2 years of experience building applications using C, Rust, Metasploit. Committed to writing clean, maintainable code.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Created security awareness training using SonarQube, reducing phishing clicks by 31%\nImplemented security monitoring using Nessus, detecting 100000+ threats\nDeveloped threat intelligence platform using Python, tracking 100000+ threats",
+      "technologies": [
+        "CrowdStrike",
+        "Suricata",
+        "SonarQube",
+        "Python",
+        "Nessus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-10",
+      "end_date": "2024-11",
+      "duration": "2023-10 – 2024-11",
+      "duration_months": 13,
+      "description": "Built security automation using Incident Response, reducing incident response time by 57%\nDesigned zero-trust architecture using Rust, securing 5000+ endpoints\nCreated security awareness training using OWASP ZAP, reducing phishing clicks by 57%\nBuilt security automation using Trivy, reducing incident response time by 32%",
+      "technologies": [
+        "OWASP ZAP",
+        "Rust",
+        "Trivy",
+        "Incident Response",
+        "Wireshark"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2024",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": "3.78",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Encryption Utility using C and Suricata, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "C",
+        "Suricata",
+        "OWASP ZAP"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed Security Compliance Tool leveraging OWASP ZAP microservices architecture with Suricata for caching",
+      "technologies": [
+        "Burp Suite",
+        "OWASP ZAP",
+        "Suricata"
+      ],
+      "url": "https://github.com/bobhicks/health-check-service",
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Wilson Inc Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "Rust",
+    "Metasploit",
+    "Burp Suite",
+    "OWASP ZAP",
+    "Suricata",
+    "Sigma",
+    "CrowdStrike",
+    "Trivy",
+    "Nmap",
+    "Hashicorp Vault",
+    "Splunk",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "SOC2 Compliance",
+    "Threat Modeling",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "Amazon"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "Columbia University",
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9676,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:27:08.986994",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

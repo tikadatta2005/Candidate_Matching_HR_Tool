@@ -1,0 +1,315 @@
+{
+  "full_name": "April Snyder",
+  "email": "april.snyder@snyder.dev",
+  "location": "South Monica, Japan",
+  "years_of_experience": 3.1,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "April Snyder",
+    "email": "april.snyder@snyder.dev",
+    "phone": "001-419-249-2359",
+    "location": "South Monica, Japan",
+    "linkedin_url": null,
+    "github_url": "https://github.com/aprilsnyder",
+    "portfolio_url": "https://aprilsnyder.dev"
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 3 years of experience designing and implementing scalable solutions using Python, PowerShell, HCL. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Implemented log aggregation using Go, processing 1000+ logs/day\nBuilt disaster recovery solution using Bash, achieving RTO of 331ms\nEstablished chaos engineering practices using Prometheus, improving system resilience",
+      "technologies": [
+        "Go",
+        "Prometheus",
+        "Datadog",
+        "Bash",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-11",
+      "end_date": "2024-05",
+      "duration": "2022-11 – 2024-05",
+      "duration_months": 18,
+      "description": "Optimized cloud infrastructure using CircleCI, reducing costs by 53%\nBuilt disaster recovery solution using CircleCI, achieving RTO of 236ms",
+      "technologies": [
+        "Python",
+        "CircleCI",
+        "HCL",
+        "Incident Management",
+        "ELK Stack"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2022",
+      "gpa": "3.73",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2025",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "HCL",
+    "Bash",
+    "Helm",
+    "Pulumi",
+    "CDK",
+    "ArgoCD",
+    "Ansible",
+    "Linkerd",
+    "Istio",
+    "Envoy",
+    "Kubernetes",
+    "Buildah",
+    "GitLab CI",
+    "Argo Workflows",
+    "CircleCI",
+    "Azure DevOps",
+    "Datadog",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "ELK Stack",
+    "PagerDuty",
+    "Linode",
+    "DigitalOcean",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TorchServe",
+    "Kale",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "PromptStack",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3571,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:10:13.190944",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

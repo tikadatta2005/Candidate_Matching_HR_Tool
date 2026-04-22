@@ -1,0 +1,399 @@
+{
+  "full_name": "Stephanie Taylor",
+  "email": "stephanie.taylor@protonmail.com",
+  "location": "Hatfieldburgh, Brazil",
+  "years_of_experience": 10.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stephanie Taylor",
+    "email": "stephanie.taylor@protonmail.com",
+    "phone": "+1-337-784-0871x957",
+    "location": "Hatfieldburgh, Brazil",
+    "linkedin_url": "https://linkedin.com/in/stephanie-taylor",
+    "github_url": null,
+    "portfolio_url": "https://stephanietaylor.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 11 years driving technical strategy and team excellence. Expert in YAML, Bash, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Implemented security scanning using Jenkins, identifying 5000+ vulnerabilities\nBuilt automated backup solution using Jenkins, ensuring 10000% data protection\nDesigned and implemented infrastructure as code using Python, managing 100000+ servers\nDesigned and implemented infrastructure as code using Envoy, managing 500+ servers",
+      "technologies": [
+        "Envoy",
+        "MLOps",
+        "Jenkins",
+        "Azure DevOps",
+        "Python",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-10",
+      "end_date": "2024-01",
+      "duration": "2021-10 – 2024-01",
+      "duration_months": 27,
+      "description": "Built disaster recovery solution using VictoriaMetrics, achieving RTO of 167ms\nImplemented security scanning using GitLab CI, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Infrastructure as Code",
+        "Docker",
+        "GitLab CI",
+        "Kubeflow",
+        "VictoriaMetrics",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2017-08",
+      "end_date": "2021-10",
+      "duration": "2017-08 – 2021-10",
+      "duration_months": 50,
+      "description": "Established chaos engineering practices using Go, improving system resilience\nImplemented log aggregation using Opsgenie, processing 50000+ logs/day\nBuilt automated backup solution using Thanos, ensuring 5000% data protection\nImplemented log aggregation using Opsgenie, processing 5000+ logs/day",
+      "technologies": [
+        "Opsgenie",
+        "Thanos",
+        "Infrastructure as Code",
+        "Go",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2015-01",
+      "end_date": "2017-07",
+      "duration": "2015-01 – 2017-07",
+      "duration_months": 30,
+      "description": "Created monitoring and alerting system using Zero Trust, reducing MTTR by 41%\nCreated monitoring and alerting system using Grafana, reducing MTTR by 19%",
+      "technologies": [
+        "Bash",
+        "Grafana",
+        "Seldon",
+        "Python",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Developed Infrastructure as Code using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed and implemented Monitoring System with YAML, integrating with Go for seamless data flow",
+      "technologies": [
+        "HCL",
+        "Go",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created CI/CD Pipeline leveraging HCL for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "YAML",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "Go",
+    "HCL",
+    "Rust",
+    "CDK",
+    "Pulumi",
+    "K3s",
+    "Kubernetes",
+    "Linkerd",
+    "Podman",
+    "GitHub Actions",
+    "GitLab CI",
+    "Tekton",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Opsgenie",
+    "ELK Stack",
+    "Thanos",
+    "Alibaba Cloud",
+    "Azure",
+    "DigitalOcean",
+    "Hetzner",
+    "GCP",
+    "Kubeflow",
+    "Kale",
+    "TorchServe",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "OpenAI",
+    "Uber",
+    "TechFlow AI",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2890,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:02:35.577818",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

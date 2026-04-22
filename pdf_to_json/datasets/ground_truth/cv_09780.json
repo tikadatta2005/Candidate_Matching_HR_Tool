@@ -1,0 +1,315 @@
+{
+  "full_name": "Kimberly Smith",
+  "email": "kimberly.smith@smith.dev",
+  "location": "Joneshaven, USA",
+  "years_of_experience": 4.9,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Smith",
+    "email": "kimberly.smith@smith.dev",
+    "phone": "(690)287-8498x62802",
+    "location": "Joneshaven, USA",
+    "linkedin_url": "https://linkedin.com/in/kimberly-smith",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven cybersecurity professional with 5 years of experience designing and implementing scalable solutions using Bash, Rust, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Implemented identity management using GCP Security Command Center, securing 100+ user identities\nImplemented identity management using GCP Security Command Center, securing 500+ user identities\nBuilt secure CI/CD pipeline using GCP Security Command Center, preventing 100000+ security issues",
+      "technologies": [
+        "GCP Security Command Center",
+        "Azure Sentinel",
+        "CrowdStrike",
+        "C"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2020-10",
+      "end_date": "2022-10",
+      "duration": "2020-10 – 2022-10",
+      "duration_months": 24,
+      "description": "Implemented encryption solution using React, protecting 5000+ records\nCreated vulnerability management program using OWASP Top 10, reducing CVEs by 69%",
+      "technologies": [
+        "C",
+        "OWASP Top 10",
+        "Snort"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "C",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Created Penetration Testing Framework leveraging Rust for core functionality and PowerShell for optimization",
+      "technologies": [
+        "Suricata",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Created Penetration Testing Framework leveraging Metasploit for core functionality and Go for optimization",
+      "technologies": [
+        "Metasploit",
+        "Go",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2021",
+      "credential_id": "EJ80QI27"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Stevens, Carter and Stephens Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "Python",
+    "Go",
+    "PowerShell",
+    "Metasploit",
+    "Suricata",
+    "Sigma",
+    "Burp Suite",
+    "OWASP ZAP",
+    "Nmap",
+    "Hashicorp Vault",
+    "Nessus",
+    "Redis",
+    "MongoDB",
+    "Elasticsearch",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SOC2 Compliance",
+    "Threat Modeling",
+    "OWASP Top 10",
+    "Zero Trust Architecture",
+    "Incident Response"
+  ],
+  "companies": [
+    "OpenAI",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9780,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:28:08.132782",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

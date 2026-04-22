@@ -1,0 +1,259 @@
+{
+  "full_name": "Juan Miller",
+  "email": "juan.miller@protonmail.com",
+  "location": "Port Matthew, India",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Juan Miller",
+    "email": "juan.miller@protonmail.com",
+    "phone": "460-941-8755",
+    "location": "Port Matthew, India",
+    "linkedin_url": "https://linkedin.com/in/juan-miller",
+    "github_url": "https://github.com/juanmiller",
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in C, Bash, OWASP ZAP with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Created vulnerability management program using Redis, reducing CVEs by 44%\nBuilt secure CI/CD pipeline using MongoDB, preventing 10000+ security issues\nBuilt secure CI/CD pipeline using Redis, preventing 500+ security issues\nImplemented security monitoring using MongoDB, detecting 5000+ threats",
+      "technologies": [
+        "MongoDB",
+        "Redis",
+        "AWS Security Hub"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2020-10",
+      "end_date": "2023-07",
+      "duration": "2020-10 – 2023-07",
+      "duration_months": 33,
+      "description": "Implemented encryption solution using Figma, protecting 5000+ records\nDesigned zero-trust architecture using OWASP ZAP, securing 500+ endpoints\nCreated security awareness training using Hashicorp Vault, reducing phishing clicks by 46%\nBuilt secure CI/CD pipeline using SOC2 Compliance, preventing 500+ security issues",
+      "technologies": [
+        "PostgreSQL",
+        "Hashicorp Vault",
+        "OWASP ZAP",
+        "Zero Trust Architecture",
+        "SOC2 Compliance",
+        "Incident Response"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Built Vulnerability Scanner with C and OWASP ZAP, serving 10,000+ daily active users",
+      "technologies": [
+        "C",
+        "OWASP ZAP",
+        "Sigma"
+      ],
+      "url": "https://github.com/juanmiller/api-gateway",
+      "date": "2022"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Developed Threat Intelligence Feed using Snort, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Suricata",
+        "Burp Suite",
+        "Snort"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Security Specialty",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": "EV08MY96"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "Bash",
+    "OWASP ZAP",
+    "Sigma",
+    "Burp Suite",
+    "Suricata",
+    "Snort",
+    "CrowdStrike",
+    "Wireshark",
+    "SonarQube",
+    "PostgreSQL",
+    "MongoDB",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "Incident Response"
+  ],
+  "companies": [
+    "Supabase",
+    "Datadog"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Security Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7347,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:49:45.994098",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

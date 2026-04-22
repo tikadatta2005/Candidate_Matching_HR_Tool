@@ -1,0 +1,287 @@
+{
+  "full_name": "Billy Henderson Jr.",
+  "email": "billy.henderson.jr.@protonmail.com",
+  "location": "North Kellyborough, UAE",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Billy Henderson Jr.",
+    "email": "billy.henderson.jr.@protonmail.com",
+    "phone": "277-703-1637",
+    "location": "North Kellyborough, UAE",
+    "linkedin_url": "https://linkedin.com/in/billy-henderson-jr.",
+    "github_url": "https://github.com/billyhendersonjr",
+    "portfolio_url": "https://billyhendersonjr.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Go, Julia, and Scala. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Built real-time analytics dashboard using PostgreSQL, used by 10000+ stakeholders\nBuilt ML model serving infrastructure using Scikit-learn, handling 1000+ predictions/day",
+      "technologies": [
+        "Scikit-learn",
+        "OpenAI API",
+        "Computer Vision",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2021-07",
+      "end_date": "2024-09",
+      "duration": "2021-07 – 2024-09",
+      "duration_months": 38,
+      "description": "Developed computer vision models using Kubeflow, achieving 59% accuracy\nBuilt real-time analytics dashboard using Kubeflow, used by 50000+ stakeholders",
+      "technologies": [
+        "Dask",
+        "Hugging Face",
+        "Kubeflow",
+        "Deep Learning"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Built Predictive Analytics Platform with Scala and R, serving 10,000+ daily active users",
+      "technologies": [
+        "Scala",
+        "R",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Created Anomaly Detection System leveraging Go for core functionality and Python for optimization",
+      "technologies": [
+        "R",
+        "Go",
+        "Python"
+      ],
+      "url": "https://github.com/billyhendersonjr/vector-search-api",
+      "date": "2020"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Implemented MLOps Platform using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lopez Group Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Julia",
+    "Scala",
+    "Python",
+    "R",
+    "OpenAI API",
+    "OpenCV",
+    "Neptune",
+    "DVC",
+    "Polars",
+    "Redshift",
+    "Qdrant",
+    "Snowflake",
+    "Databricks",
+    "BigQuery",
+    "GCP Vertex AI",
+    "Hugging Face Endpoints",
+    "AWS SageMaker",
+    "Databricks",
+    "NLP",
+    "A/B Testing",
+    "RAG"
+  ],
+  "companies": [
+    "Vercel",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 959,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:45:18.292584",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "full_name": "Andrea Johnston",
+  "email": "andrea.johnston@johnston.dev",
+  "location": "Townsendchester, France",
+  "years_of_experience": 12.9,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Andrea Johnston",
+    "email": "andrea.johnston@johnston.dev",
+    "phone": "001-606-681-3563x622",
+    "location": "Townsendchester, France",
+    "linkedin_url": "https://linkedin.com/in/andrea-johnston",
+    "github_url": "https://github.com/andreajohnston",
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 13+ years defining technical strategy for enterprise transformations. Subject matter expert in Python, Rust, Bash.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Designed and implemented infrastructure as code using Opsgenie, managing 1000+ servers\nBuilt disaster recovery solution using GitHub Actions, achieving RTO of 297ms\nEstablished GitOps workflows using GitHub Actions, improving deployment frequency by 40%",
+      "technologies": [
+        "Prometheus",
+        "Opsgenie",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-07",
+      "end_date": "2022-01",
+      "duration": "2019-07 – 2022-01",
+      "duration_months": 30,
+      "description": "Implemented container orchestration using GCP, managing 5000+ containers\nImplemented log aggregation using GCP, processing 5000+ logs/day\nCreated self-service provisioning portal using Hetzner, serving 1000+ engineers",
+      "technologies": [
+        "Buildah",
+        "Hetzner",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-04",
+      "end_date": "2019-02",
+      "duration": "2017-04 – 2019-02",
+      "duration_months": 22,
+      "description": "Optimized cloud infrastructure using Zero Trust, reducing costs by 18%\nEstablished GitOps workflows using Bash, improving deployment frequency by 42%",
+      "technologies": [
+        "Thanos",
+        " Triton Inference Server",
+        "Azure",
+        "Bash",
+        "Alibaba Cloud",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2014-03",
+      "end_date": "2017-01",
+      "duration": "2014-03 – 2017-01",
+      "duration_months": 34,
+      "description": "Established GitOps workflows using Kale, improving deployment frequency by 50%\nEstablished chaos engineering practices using Linkerd, improving system resilience\nBuilt CI/CD pipelines using Kale, reducing deployment time from 2s to 402ms\nCreated monitoring and alerting system using ELK Stack, reducing MTTR by 63%",
+      "technologies": [
+        "Kale",
+        "Linkerd",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2012-03",
+      "end_date": "2014-03",
+      "duration": "2012-03 – 2014-03",
+      "duration_months": 24,
+      "description": "Built automated backup solution using Kubeflow, ensuring 50000% data protection\nCreated self-service provisioning portal using Linode, serving 100+ engineers\nBuilt disaster recovery solution using Datadog, achieving RTO of 438ms\nCreated self-service provisioning portal using Datadog, serving 50000+ engineers",
+      "technologies": [
+        "YAML",
+        "Kubeflow",
+        "Datadog",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Hair business program prevent campaign specific director process\" — ICML 2020",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "Bash",
+    "Go",
+    "PowerShell",
+    "Crossplane",
+    "Terraform",
+    "CDK",
+    "Pulumi",
+    "Istio",
+    "Kubernetes",
+    "Tekton",
+    "CircleCI",
+    "Grafana",
+    "PagerDuty",
+    "ELK Stack",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "GCP",
+    "Hetzner",
+    "Alibaba Cloud",
+    "Kubeflow",
+    "Seldon",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Google",
+    "OpenAI",
+    "Confluent",
+    "Confluent",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3196,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:06:01.896589",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

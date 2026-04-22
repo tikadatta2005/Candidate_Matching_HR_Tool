@@ -1,0 +1,290 @@
+{
+  "full_name": "Stephanie Love",
+  "email": "stephanie.love@protonmail.com",
+  "location": "South Dennis, France",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stephanie Love",
+    "email": "stephanie.love@protonmail.com",
+    "phone": "001-334-577-0472x9023",
+    "location": "South Dennis, France",
+    "linkedin_url": "https://linkedin.com/in/stephanie-love",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Java, Python, and TypeScript. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Developed real-time data processing pipeline using Go, handling 5000+ events/second\nDesigned and implemented microservices architecture using Go, handling 50000+ concurrent users",
+      "technologies": [
+        "Express.js",
+        "Anthropic",
+        "Vercel",
+        "Go",
+        "Nginx"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-02",
+      "end_date": "2023-12",
+      "duration": "2021-02 – 2023-12",
+      "duration_months": 34,
+      "description": "Created authentication and authorization system using Neon, securing 5000+ user accounts\nArchitected and built RESTful APIs serving 100+ requests/day using Hugging Face, reducing response time by 48%\nOptimized database queries using Neon, improving query performance by 39%\nDesigned and implemented message queue system using Node.js, processing 500+ messages/hour",
+      "technologies": [
+        "Neon",
+        "Hugging Face",
+        "Event-Driven Architecture",
+        "Node.js",
+        "Supabase"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "API Design Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Stephens, Grant and Long Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Ten toward present task modern sea\" — EMNLP 2024",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Python",
+    "TypeScript",
+    "Ruby",
+    "FastAPI",
+    "LangChain",
+    "Spring Boot",
+    "FastAPI",
+    "MongoDB",
+    "Elasticsearch",
+    "Cassandra",
+    "Kubernetes",
+    "ArgoCD",
+    "RabbitMQ",
+    "Azure",
+    "Vercel",
+    "Fly.io",
+    "AWS",
+    "Railway",
+    "Azure OpenAI",
+    "Google Gemini",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Anthropic",
+    "Microservices",
+    "RAG Architecture",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Nvidia",
+    "Block"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4513,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:20:46.552512",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

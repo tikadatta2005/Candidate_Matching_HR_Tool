@@ -1,0 +1,277 @@
+{
+  "full_name": "Jennifer Butler",
+  "email": "jennifer.butler@butler.dev",
+  "location": "West Cassandraside, India",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "General IT",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Butler",
+    "email": "jennifer.butler@butler.dev",
+    "phone": "462.527.0667",
+    "location": "West Cassandraside, India",
+    "linkedin_url": "https://linkedin.com/in/jennifer-butler",
+    "github_url": "https://github.com/jenniferbutler",
+    "portfolio_url": "https://jenniferbutler.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in PowerShell, SQL, and Bash. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Managed cloud infrastructure using SQL Server, optimizing costs by 70%\nBuilt automation scripts using Ansible, saving 9+ hours/month\nImplemented patch management using SolarWinds, patching 100+ systems\nImplemented patch management using Office 365, patching 10000+ systems",
+      "technologies": [
+        "Office 365",
+        "SQL Server",
+        "Ansible",
+        "VBA",
+        "SolarWinds"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "System Administrator",
+      "title": "System Administrator",
+      "start_date": "2020-02",
+      "end_date": "2024-08",
+      "duration": "2020-02 – 2024-08",
+      "duration_months": 54,
+      "description": "Built monitoring dashboards using Incident Management, tracking 5000+ metrics\nImplemented identity management using Bash, securing 100+ accounts\nProvided tier-2/3 support using Incident Management, resolving 50000+ complex issues",
+      "technologies": [
+        "Exchange",
+        "Incident Management",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2018-07",
+      "end_date": "2020-01",
+      "duration": "2018-07 – 2020-01",
+      "duration_months": 18,
+      "description": "Created IT documentation using MySQL, serving 100+ employees\nBuilt monitoring dashboards using MySQL, tracking 10000+ metrics\nImplemented identity management using SQL Server, securing 5000+ accounts",
+      "technologies": [
+        "MySQL",
+        "System Administration",
+        "SQL Server"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VBA",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Office 365",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Intune",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nagios",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "System Administration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Help Desk",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ITIL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SolarWinds",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed and implemented Service Desk Portal with Bash, integrating with SQL for seamless data flow",
+      "technologies": [
+        "Bash",
+        "Office 365",
+        "SQL"
+      ],
+      "url": "https://github.com/jenniferbutler/autoscale-monitor",
+      "date": "2021"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Built Help Desk System with Active Directory and Office 365, serving 10,000+ daily active users",
+      "technologies": [
+        "Office 365",
+        "Active Directory",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "SQL",
+    "Bash",
+    "VBA",
+    "Office 365",
+    "Active Directory",
+    "Intune",
+    "Nagios",
+    "PostgreSQL",
+    "SQL Server",
+    "MySQL",
+    "AWS",
+    "Google Workspace",
+    "Azure",
+    "System Administration",
+    "Incident Management",
+    "Help Desk",
+    "ITIL"
+  ],
+  "companies": [
+    "Microsoft",
+    "ModelShip",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "Help Desk Analyst",
+    "System Administrator",
+    "Network Administrator"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6868,
+    "tier": "T3",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T13:40:56.377210",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

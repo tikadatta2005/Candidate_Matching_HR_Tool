@@ -1,0 +1,355 @@
+{
+  "full_name": "Megan Graves",
+  "email": "megan.graves@gmail.com",
+  "location": "Waltersshire, Germany",
+  "years_of_experience": 8.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Megan Graves",
+    "email": "megan.graves@gmail.com",
+    "phone": "+1-219-820-4877",
+    "location": "Waltersshire, Germany",
+    "linkedin_url": "https://linkedin.com/in/megan-graves",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, YAML, and Bash. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Implemented security scanning using TensorFlow Serving, identifying 100+ vulnerabilities\nBuilt disaster recovery solution using TensorFlow Serving, achieving RTO of 63ms\nCreated monitoring and alerting system using Infrastructure as Code, reducing MTTR by 52%",
+      "technologies": [
+        "Datadog",
+        "TensorFlow Serving",
+        "Infrastructure as Code",
+        "Helm",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-01",
+      "end_date": "2022-06",
+      "duration": "2019-01 – 2022-06",
+      "duration_months": 41,
+      "description": "Implemented security scanning using GCP, identifying 100+ vulnerabilities\nOptimized cloud infrastructure using GCP, reducing costs by 68%",
+      "technologies": [
+        "DigitalOcean",
+        "GCP",
+        "Docker",
+        "Bash",
+        "Kale",
+        "Envoy"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-01",
+      "end_date": "2018-11",
+      "duration": "2017-01 – 2018-11",
+      "duration_months": 22,
+      "description": "Built CI/CD pipelines using YAML, reducing deployment time from 18s to 104ms\nBuilt automated backup solution using ELK Stack, ensuring 500% data protection\nDesigned and implemented infrastructure as code using Python, managing 100000+ servers",
+      "technologies": [
+        "Python",
+        "Prometheus",
+        "ELK Stack",
+        "YAML",
+        "Azure",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.61",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Developed CI/CD Pipeline using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Built Disaster Recovery System with Bash and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Observability Dashboard leveraging Rust microservices architecture with Python for caching",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — MLH 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "Bash",
+    "Python",
+    "CloudFormation",
+    "Helm",
+    "Terraform",
+    "Ansible",
+    "CDK",
+    "K3s",
+    "Istio",
+    "GitLab CI",
+    "Jenkins",
+    "Argo Workflows",
+    "CircleCI",
+    "Datadog",
+    "Opsgenie",
+    "Prometheus",
+    "Thanos",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "Azure",
+    "AWS",
+    "Kubeflow",
+    "TorchServe",
+    "Kale",
+    "Zero Trust",
+    "GitOps"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "HashiCorp",
+    "Block"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "IIT Bombay",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 970,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:23.773623",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

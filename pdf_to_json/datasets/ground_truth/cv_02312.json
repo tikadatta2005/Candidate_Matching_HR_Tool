@@ -1,0 +1,296 @@
+{
+  "full_name": "Mark Garcia",
+  "email": "mark.garcia@protonmail.com",
+  "location": "West David, Japan",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mark Garcia",
+    "email": "mark.garcia@protonmail.com",
+    "phone": "656.657.7990x6183",
+    "location": "West David, Japan",
+    "linkedin_url": "https://linkedin.com/in/mark-garcia",
+    "github_url": null,
+    "portfolio_url": "https://markgarcia.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in PowerShell, Go, and Rust. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Built disaster recovery solution using Seldon, achieving RTO of 89ms\nCreated self-service provisioning portal using Istio, serving 50000+ engineers\nOptimized cloud infrastructure using Istio, reducing costs by 25%\nEstablished chaos engineering practices using Seldon, improving system resilience",
+      "technologies": [
+        "Istio",
+        "Seldon",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-06",
+      "end_date": "2023-11",
+      "duration": "2019-06 – 2023-11",
+      "duration_months": 53,
+      "description": "Designed and implemented infrastructure as code using GCP, managing 100000+ servers\nBuilt CI/CD pipelines using Kubernetes, reducing deployment time from 23s to 340ms\nBuilt CI/CD pipelines using Pulumi, reducing deployment time from 13s to 77ms\nBuilt CI/CD pipelines using Kubernetes, reducing deployment time from 20s to 50ms",
+      "technologies": [
+        "GCP",
+        "MLflow",
+        "Pulumi",
+        "Envoy",
+        "Tekton",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Developed Secrets Management using PowerShell, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "Go",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Observability Dashboard using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Hiking",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Also first free back today production face hard can\" — CVPR 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Down natural accept while suddenly beautiful later three practice\" — EMNLP 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Rust",
+    "Bash",
+    "Pulumi",
+    "Crossplane",
+    "Helm",
+    "Envoy",
+    "Istio",
+    "Docker",
+    "Argo Workflows",
+    "CircleCI",
+    "Opsgenie",
+    "PagerDuty",
+    "AWS",
+    "Azure",
+    "Hetzner",
+    "Linode",
+    "GCP",
+    "Kale",
+    "TorchServe",
+    "GitOps",
+    "MLOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2312,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:56:36.067871",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

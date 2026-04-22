@@ -1,0 +1,363 @@
+{
+  "full_name": "Crystal Cook",
+  "email": "crystal.cook@yahoo.com",
+  "location": "Port Stacey, Canada",
+  "years_of_experience": 7.7,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Crystal Cook",
+    "email": "crystal.cook@yahoo.com",
+    "phone": "858.251.7032x596",
+    "location": "Port Stacey, Canada",
+    "linkedin_url": "https://linkedin.com/in/crystal-cook",
+    "github_url": "https://github.com/crystalcook",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in Rust, YAML, Crossplane with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Implemented security scanning using Crossplane, identifying 1000+ vulnerabilities\nImplemented security scanning using VictoriaMetrics, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Crossplane",
+        "Thanos",
+        "VictoriaMetrics",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-02",
+      "end_date": "2021-07",
+      "duration": "2020-02 – 2021-07",
+      "duration_months": 17,
+      "description": "Designed and implemented infrastructure as code using MLflow, managing 1000+ servers\nBuilt automated backup solution using MLflow, ensuring 50000% data protection\nDesigned and implemented infrastructure as code using MLflow, managing 1000+ servers\nImplemented container orchestration using MLflow, managing 100000+ containers",
+      "technologies": [
+        "MLflow",
+        "Alibaba Cloud",
+        "VictoriaMetrics"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2017-09",
+      "end_date": "2019-10",
+      "duration": "2017-09 – 2019-10",
+      "duration_months": 25,
+      "description": "Created monitoring and alerting system using Tekton, reducing MTTR by 24%\nImplemented container orchestration using Tekton, managing 5000+ containers\nImplemented log aggregation using Datadog, processing 100000+ logs/day\nDesigned and implemented infrastructure as code using Tekton, managing 1000+ servers",
+      "technologies": [
+        "GitHub Actions",
+        "Datadog",
+        "TensorFlow Serving",
+        "PowerShell",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented Observability Dashboard with Rust, integrating with SRE Practices for seamless data flow",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "SRE Practices"
+      ],
+      "url": "https://github.com/crystalcook/real-time-analytics-engine",
+      "date": "2025"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Kubernetes Cluster with Rust and Chaos Engineering, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Chaos Engineering"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": null
+    },
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "Crossplane",
+    "CloudFormation",
+    "Helm",
+    "Skopeo",
+    "Docker",
+    "GitLab CI",
+    "Jenkins",
+    "GitHub Actions",
+    "CircleCI",
+    "Argo Workflows",
+    "Grafana",
+    "Datadog",
+    "Prometheus",
+    "Linode",
+    "Alibaba Cloud",
+    "GCP",
+    "Azure",
+    "Kubeflow",
+    "Seldon",
+    "Kale",
+    "TorchServe",
+    "TensorFlow Serving",
+    "MLOps",
+    "Chaos Engineering",
+    "SRE Practices",
+    "Zero Trust",
+    "Incident Management"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Spotify",
+    "CodeCraft Studios"
+  ],
+  "job_titles": [
+    "SRE",
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8023,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:05:09.836362",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

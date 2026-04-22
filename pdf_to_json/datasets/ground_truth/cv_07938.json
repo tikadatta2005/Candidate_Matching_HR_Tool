@@ -1,0 +1,294 @@
+{
+  "full_name": "Martin Johnson",
+  "email": "martin.johnson@outlook.com",
+  "location": "Rodneyland, France",
+  "years_of_experience": 7.4,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Martin Johnson",
+    "email": "martin.johnson@outlook.com",
+    "phone": "484-560-9485",
+    "location": "Rodneyland, France",
+    "linkedin_url": "https://linkedin.com/in/martin-johnson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior qa / testing engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Python, JavaScript, C# with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Developed API testing framework using PyTest, testing 100000+ endpoints\nBuilt mobile testing automation using PyTest, testing on 50000+ devices\nBuilt security testing automation using Jira, finding 50000+ vulnerabilities",
+      "technologies": [
+        "Jira",
+        "Test Planning",
+        "Agile Testing",
+        "PyTest",
+        "Sauce Labs"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2021-05",
+      "end_date": "2022-10",
+      "duration": "2021-05 – 2022-10",
+      "duration_months": 17,
+      "description": "Developed BDD framework using Selenium, writing 10000+ scenarios\nBuilt mobile testing automation using AWS, testing on 10000+ devices\nImplemented shift-left testing using Selenium, reducing bug escape rate by 59%\nImplemented CI/CD testing using Playwright, catching 50000+ defects pre-production",
+      "technologies": [
+        "Appium",
+        "Playwright",
+        "Selenium",
+        "AWS",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2017-11",
+      "end_date": "2020-12",
+      "duration": "2017-11 – 2020-12",
+      "duration_months": 37,
+      "description": "Implemented CI/CD testing using Test Automation, catching 10000+ defects pre-production\nCreated performance testing suite using Azure, identifying 500+ bottlenecks\nDeveloped test automation framework using Test Automation, achieving 63% automation coverage",
+      "technologies": [
+        "Azure",
+        "Sauce Labs",
+        "Java",
+        "Test Automation",
+        "C#",
+        "Ruby"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sauce Labs",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Designed and implemented Mobile Testing with TestNG, integrating with Selenium for seamless data flow",
+      "technologies": [
+        "TestNG",
+        "Selenium",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Test Automation Framework with TestNG and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "JavaScript",
+        "Python",
+        "TestNG"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented Mobile Testing with Selenium, integrating with JavaScript for seamless data flow",
+      "technologies": [
+        "Selenium",
+        "JavaScript",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "JavaScript",
+    "C#",
+    "Selenium",
+    "TestNG",
+    "JUnit",
+    "Cypress",
+    "Postman",
+    "Docker",
+    "Sauce Labs",
+    "Redis",
+    "MongoDB",
+    "MySQL",
+    "GCP",
+    "Azure",
+    "AWS",
+    "Security Testing",
+    "Performance Testing",
+    "CI/CD Testing"
+  ],
+  "companies": [
+    "Supabase",
+    "Microsoft",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Software QA Engineer",
+    "QA Lead",
+    "Software QA Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7938,
+    "tier": "T4",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T14:03:12.432565",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

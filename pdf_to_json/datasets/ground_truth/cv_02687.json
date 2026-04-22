@@ -1,0 +1,260 @@
+{
+  "full_name": "Randall Carpenter",
+  "email": "randall.carpenter@carpenter.dev",
+  "location": "Thomasland, Singapore",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Randall Carpenter",
+    "email": "randall.carpenter@carpenter.dev",
+    "phone": "370-372-7929x04699",
+    "location": "Thomasland, Singapore",
+    "linkedin_url": "https://linkedin.com/in/randall-carpenter",
+    "github_url": "https://github.com/randallcarpenter",
+    "portfolio_url": "https://randallcarpenter.dev"
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Kotlin, Java, Actix.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Created authentication and authorization system using Azure OpenAI, securing 100000+ user accounts\nDeveloped real-time data processing pipeline using GraphQL, handling 5000+ queries/second\nBuilt event-driven architecture using Azure OpenAI, processing 50000+ events daily",
+      "technologies": [
+        "Azure OpenAI",
+        "gRPC",
+        "Kubernetes",
+        "Neon",
+        "RabbitMQ",
+        "GraphQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-01",
+      "end_date": "2022-12",
+      "duration": "2020-01 – 2022-12",
+      "duration_months": 35,
+      "description": "Implemented caching layer with C#, reducing database load by 16%\nImplemented caching layer with Scrum, reducing database load by 52%\nBuilt automated CI/CD pipelines with Scrum, reducing deployment time by 19%\nDeveloped real-time data processing pipeline using C#, handling 50000+ documents/second",
+      "technologies": [
+        "C#",
+        "Scrum",
+        "Actix"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": "3.85",
+      "activities": null
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.83",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Created Search Engine leveraging Actix for core functionality and Kotlin for optimization",
+      "technologies": [
+        "Actix",
+        "Java",
+        "Kotlin"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2021",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Java",
+    "Actix",
+    "FastAPI",
+    "PostgreSQL",
+    "SQLite",
+    "DynamoDB",
+    "Helm",
+    "Nginx",
+    "Kafka",
+    "Git",
+    "GCP",
+    "Render",
+    "Railway",
+    "AWS Bedrock",
+    "OpenAI API",
+    "Hugging Face",
+    "Microservices",
+    "LLM Integration",
+    "Scrum"
+  ],
+  "companies": [
+    "CloudNova",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2687,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:00:17.550252",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

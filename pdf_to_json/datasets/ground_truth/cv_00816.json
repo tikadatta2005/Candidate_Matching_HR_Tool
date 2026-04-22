@@ -1,0 +1,327 @@
+{
+  "full_name": "Aaron Henry",
+  "email": "aaron.henry@gmail.com",
+  "location": "South Isaiah, Netherlands",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Aaron Henry",
+    "email": "aaron.henry@gmail.com",
+    "phone": "(725)650-3250x1736",
+    "location": "South Isaiah, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/aaron-henry",
+    "github_url": "https://github.com/aaronhenry",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, YAML, Rust.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Designed and implemented infrastructure as code using Kubernetes, managing 1000+ servers\nBuilt disaster recovery solution using AWS, achieving RTO of 56ms\nImplemented container orchestration using AWS, managing 500+ containers",
+      "technologies": [
+        "Kubernetes",
+        "AWS",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-10",
+      "end_date": "2024-03",
+      "duration": "2021-10 – 2024-03",
+      "duration_months": 29,
+      "description": "Implemented log aggregation using Docker, processing 50000+ logs/day\nBuilt disaster recovery solution using Grafana, achieving RTO of 375ms\nImplemented security scanning using GitLab CI, identifying 100000+ vulnerabilities\nCreated self-service provisioning portal using Pulumi, serving 100000+ engineers",
+      "technologies": [
+        "Hetzner",
+        "Pulumi",
+        "GitLab CI",
+        "Prometheus",
+        "Docker",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-03",
+      "end_date": "2021-05",
+      "duration": "2018-03 – 2021-05",
+      "duration_months": 38,
+      "description": "Created monitoring and alerting system using GitOps, reducing MTTR by 15%\nBuilt disaster recovery solution using Opsgenie, achieving RTO of 384ms\nDesigned and implemented infrastructure as code using Linkerd, managing 100000+ servers",
+      "technologies": [
+        "Linkerd",
+        "Opsgenie",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "YAML",
+    "Rust",
+    "ArgoCD",
+    "Helm",
+    "Crossplane",
+    "Terraform",
+    "Buildah",
+    "Podman",
+    "Skopeo",
+    "Tekton",
+    "Azure DevOps",
+    "Jenkins",
+    "GitLab CI",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Azure",
+    "Hetzner",
+    "Linode",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "TorchServe",
+    "Kubeflow",
+    "Kale",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "Twilio",
+    "Datadog"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 816,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:44:08.320282",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

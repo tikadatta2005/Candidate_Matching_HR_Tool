@@ -1,0 +1,282 @@
+{
+  "full_name": "Robert Jenkins",
+  "email": "robert.jenkins@yahoo.com",
+  "location": "Michaelmouth, USA",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "General IT",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Robert Jenkins",
+    "email": "robert.jenkins@yahoo.com",
+    "phone": "(551)441-1751",
+    "location": "Michaelmouth, USA",
+    "linkedin_url": "https://linkedin.com/in/robert-jenkins",
+    "github_url": "https://github.com/robertjenkins",
+    "portfolio_url": null
+  },
+  "summary": "Senior general it engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Python, SQL with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Created IT documentation using Ansible, serving 100000+ employees\nImplemented IT service management using Office 365, handling 10000+ tickets/month\nBuilt automation scripts using Office 365, saving 15+ hours/month\nImplemented backup and recovery using Office 365, achieving 100000% data protection",
+      "technologies": [
+        "Office 365",
+        "Google Workspace",
+        "SQL Server",
+        "Incident Management",
+        "Ansible",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2019-11",
+      "end_date": "2023-04",
+      "duration": "2019-11 – 2023-04",
+      "duration_months": 41,
+      "description": "Implemented backup and recovery using Hyper-V, achieving 1000% data protection\nCreated network monitoring using MySQL, detecting 5000+ incidents",
+      "technologies": [
+        "Hyper-V",
+        "MySQL",
+        "Incident Management",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.91",
+      "activities": "Network Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VBA",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Office 365",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SharePoint",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nagios",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VMware",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Change Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Network Security",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Help Desk",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "System Administration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hyper-V",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Backup Solution with Python and Active Directory, serving 10,000+ daily active users",
+      "technologies": [
+        "Exchange",
+        "Active Directory",
+        "Python"
+      ],
+      "url": "https://github.com/robertjenkins/datapipe-cli",
+      "date": "2021"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Implemented Help Desk System using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PowerShell",
+        "Exchange",
+        "Office 365"
+      ],
+      "url": "https://github.com/robertjenkins/smartcache",
+      "date": "2019"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Backup Solution using SharePoint and Exchange, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "SharePoint",
+        "Exchange",
+        "PowerShell"
+      ],
+      "url": "https://github.com/robertjenkins/token-bucket-limiter",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"National allow during bank who\" — ICML 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Forward test economic two option\" — NeurIPS 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "SQL",
+    "VBA",
+    "Office 365",
+    "SharePoint",
+    "Active Directory",
+    "Exchange",
+    "Nagios",
+    "VMware",
+    "PostgreSQL",
+    "MySQL",
+    "SQL Server",
+    "Google Workspace",
+    "AWS",
+    "Change Management",
+    "Network Security",
+    "Help Desk",
+    "System Administration",
+    "Incident Management"
+  ],
+  "companies": [
+    "Spotify",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Help Desk Analyst",
+    "Network Administrator"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7185,
+    "tier": "T4",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T13:46:10.623803",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "full_name": "Denise Hoffman",
+  "email": "denise.hoffman@yahoo.com",
+  "location": "Lake Daniel, India",
+  "years_of_experience": 11.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Denise Hoffman",
+    "email": "denise.hoffman@yahoo.com",
+    "phone": "843.602.1781x67806",
+    "location": "Lake Daniel, India",
+    "linkedin_url": "https://linkedin.com/in/denise-hoffman",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 12 years driving technical strategy and team excellence. Expert in HCL, Python, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Implemented log aggregation using HCL, processing 100000+ logs/day\nImplemented log aggregation using Go, processing 100000+ logs/day\nEstablished GitOps workflows using Opsgenie, improving deployment frequency by 43%",
+      "technologies": [
+        "Go",
+        "Opsgenie",
+        "HCL",
+        "Argo Workflows",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-04",
+      "end_date": "2022-09",
+      "duration": "2018-04 – 2022-09",
+      "duration_months": 53,
+      "description": "Implemented log aggregation using VictoriaMetrics, processing 10000+ logs/day\nImplemented container orchestration using VictoriaMetrics, managing 100+ containers",
+      "technologies": [
+        "Podman",
+        "PowerShell",
+        "DigitalOcean",
+        "HCL",
+        "VictoriaMetrics",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2013-10",
+      "end_date": "2017-11",
+      "duration": "2013-10 – 2017-11",
+      "duration_months": 49,
+      "description": "Optimized cloud infrastructure using MLflow, reducing costs by 44%\nBuilt automated backup solution using Azure, ensuring 50000% data protection\nBuilt automated backup solution using MLflow, ensuring 1000% data protection",
+      "technologies": [
+        "Azure",
+        "Docker",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Developed Kubernetes Cluster using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Python",
+    "Rust",
+    "PowerShell",
+    "Ansible",
+    "CDK",
+    "Kubernetes",
+    "Istio",
+    "Podman",
+    "K3s",
+    "CircleCI",
+    "Jenkins",
+    "GitHub Actions",
+    "Argo Workflows",
+    "ELK Stack",
+    "Grafana",
+    "Azure",
+    "AWS",
+    "DigitalOcean",
+    "Linode",
+    "MLflow",
+    "TensorFlow Serving",
+    "Kubeflow",
+    "Infrastructure as Code",
+    "Zero Trust",
+    "Chaos Engineering",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Block",
+    "Datadog",
+    "Google"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 991,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:34.047135",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

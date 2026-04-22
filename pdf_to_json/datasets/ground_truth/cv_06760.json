@@ -1,0 +1,288 @@
+{
+  "full_name": "Alison Bell",
+  "email": "alison.bell@outlook.com",
+  "location": "Dustinburgh, Singapore",
+  "years_of_experience": 5.9,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alison Bell",
+    "email": "alison.bell@outlook.com",
+    "phone": "+1-801-658-2785x4992",
+    "location": "Dustinburgh, Singapore",
+    "linkedin_url": "https://linkedin.com/in/alison-bell",
+    "github_url": "https://github.com/alisonbell",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in TypeScript, Python, Kotlin.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Built automated CI/CD pipelines with Express.js, reducing deployment time by 39%\nCreated authentication and authorization system using Express.js, securing 500+ user accounts\nMentored team of 4 junior developers on Git best practices\nMentored team of 3 junior developers on Git best practices",
+      "technologies": [
+        "Express.js",
+        "Git",
+        "Kotlin"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-11",
+      "end_date": "2023-10",
+      "duration": "2021-11 – 2023-10",
+      "duration_months": 23,
+      "description": "Led migration from monolithic to microservices using Anthropic, improving system scalability by 27%\nLed migration from monolithic to microservices using OpenAI API, improving system scalability by 45%\nOptimized database queries using Anthropic, improving query performance by 43%\nDesigned and implemented microservices architecture using Neon, handling 500+ concurrent users",
+      "technologies": [
+        "Anthropic",
+        "Neon",
+        "GCP",
+        "OpenAI API"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-12",
+      "end_date": "2021-09",
+      "duration": "2019-12 – 2021-09",
+      "duration_months": 21,
+      "description": "Implemented caching layer with gRPC, reducing database load by 40%\nCreated authentication and authorization system using FastAPI, securing 500+ user accounts",
+      "technologies": [
+        "FastAPI",
+        "DigitalOcean",
+        "RAG Architecture",
+        "Replicate",
+        "gRPC"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Built Event Streaming Service with Python and TypeScript, serving 10,000+ daily active users",
+      "technologies": [
+        "TypeScript",
+        "Python",
+        "Express.js"
+      ],
+      "url": "https://github.com/alisonbell/code-review-bot",
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Newton-Hopkins Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Python",
+    "Kotlin",
+    "PHP",
+    "Django",
+    "Express.js",
+    "Cassandra",
+    "SQLite",
+    "MongoDB",
+    "Helm",
+    "Kafka",
+    "ArgoCD",
+    "Vercel",
+    "Cloudflare",
+    "AWS",
+    "Render",
+    "Heroku",
+    "Replicate",
+    "Claude API",
+    "Hugging Face",
+    "CI/CD",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "ModelShip",
+    "Netflix",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "LLM Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6760,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:40:05.415360",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

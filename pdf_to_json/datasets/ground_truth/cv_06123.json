@@ -1,0 +1,294 @@
+{
+  "full_name": "Teresa Smith",
+  "email": "teresa.smith@outlook.com",
+  "location": "Barbaraland, UK",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Teresa Smith",
+    "email": "teresa.smith@outlook.com",
+    "phone": "(921)803-6507x05835",
+    "location": "Barbaraland, UK",
+    "linkedin_url": "https://linkedin.com/in/teresa-smith",
+    "github_url": "https://github.com/teresasmith",
+    "portfolio_url": "https://teresasmith.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Bash, HCL, and PowerShell. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Established chaos engineering practices using CDK, improving system resilience\nCreated monitoring and alerting system using Helm, reducing MTTR by 46%\nOptimized cloud infrastructure using Go, reducing costs by 39%\nCreated self-service provisioning portal using CDK, serving 100+ engineers",
+      "technologies": [
+        "CDK",
+        "Helm",
+        "Platform Engineering",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-10",
+      "end_date": "2023-09",
+      "duration": "2022-10 – 2023-09",
+      "duration_months": 11,
+      "description": "Optimized cloud infrastructure using Hetzner, reducing costs by 48%\nImplemented security scanning using GitHub Actions, identifying 50000+ vulnerabilities\nImplemented log aggregation using DigitalOcean, processing 500+ logs/day",
+      "technologies": [
+        "Envoy",
+        "GitHub Actions",
+        "Docker",
+        "Hetzner",
+        "DigitalOcean",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-10",
+      "end_date": "2022-06",
+      "duration": "2019-10 – 2022-06",
+      "duration_months": 32,
+      "description": "Established GitOps workflows using AWS, improving deployment frequency by 61%\nImplemented container orchestration using Alibaba Cloud, managing 1000+ containers\nCreated self-service provisioning portal using AWS, serving 50000+ engineers\nImplemented log aggregation using Alibaba Cloud, processing 50000+ logs/day",
+      "technologies": [
+        "AWS",
+        "Alibaba Cloud",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-04",
+      "end_date": "2019-04",
+      "duration": "2018-04 – 2019-04",
+      "duration_months": 12,
+      "description": "Created monitoring and alerting system using YAML, reducing MTTR by 22%\nDesigned and implemented infrastructure as code using PowerShell, managing 100000+ servers",
+      "technologies": [
+        "PowerShell",
+        "YAML",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": "3.52",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Riddle Inc Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "PowerShell",
+    "Python",
+    "CloudFormation",
+    "Crossplane",
+    "Podman",
+    "Docker",
+    "Argo Workflows",
+    "Tekton",
+    "Opsgenie",
+    "Thanos",
+    "PagerDuty",
+    "Hetzner",
+    "AWS",
+    " Triton Inference Server",
+    "MLflow",
+    "GitOps",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "PromptStack",
+    "VectorDB Inc",
+    "Meta",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6123,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:04.897757",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

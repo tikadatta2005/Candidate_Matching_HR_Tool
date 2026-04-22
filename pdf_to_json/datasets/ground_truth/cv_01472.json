@@ -1,0 +1,317 @@
+{
+  "full_name": "Christine Peterson",
+  "email": "christine.peterson@gmail.com",
+  "location": "Millerside, Brazil",
+  "years_of_experience": 3.9,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christine Peterson",
+    "email": "christine.peterson@gmail.com",
+    "phone": "(926)202-7068x756",
+    "location": "Millerside, Brazil",
+    "linkedin_url": "https://linkedin.com/in/christine-peterson",
+    "github_url": "https://github.com/christinepeterson",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in YAML, Python, CloudFormation with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Implemented container orchestration using Linkerd, managing 5000+ containers\nImplemented security scanning using Kubernetes, identifying 100+ vulnerabilities\nBuilt disaster recovery solution using Kubernetes, achieving RTO of 242ms\nCreated monitoring and alerting system using Linkerd, reducing MTTR by 57%",
+      "technologies": [
+        "Linkerd",
+        "TensorFlow Serving",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "2023-10",
+      "duration": "2023-02 – 2023-10",
+      "duration_months": 8,
+      "description": "Built automated backup solution using Ansible, ensuring 5000% data protection\nImplemented security scanning using Tekton, identifying 5000+ vulnerabilities\nBuilt automated backup solution using Terraform, ensuring 50000% data protection",
+      "technologies": [
+        "Linkerd",
+        "Ansible",
+        "Tekton",
+        "Terraform",
+        "Oracle Cloud",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-09",
+      "end_date": "2022-11",
+      "duration": "2021-09 – 2022-11",
+      "duration_months": 14,
+      "description": "Implemented security scanning using Argo Workflows, identifying 10000+ vulnerabilities\nBuilt automated backup solution using Thanos, ensuring 500% data protection\nImplemented security scanning using Jenkins, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Argo Workflows",
+        "Jenkins",
+        "SRE Practices",
+        "Thanos"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": "3.86",
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": "3.91",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "CloudFormation",
+    "ArgoCD",
+    "CDK",
+    "Crossplane",
+    "Terraform",
+    "Istio",
+    "Podman",
+    "Linkerd",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Tekton",
+    "GitLab CI",
+    "Argo Workflows",
+    "ELK Stack",
+    "Datadog",
+    "Prometheus",
+    "AWS",
+    "GCP",
+    "MLflow",
+    " Triton Inference Server",
+    "Seldon",
+    "Kale",
+    "Chaos Engineering",
+    "GitOps",
+    "Zero Trust",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Vercel",
+    "NeuroLink Labs",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "EPFL",
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1472,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:49:36.585900",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

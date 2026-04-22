@@ -1,0 +1,309 @@
+{
+  "full_name": "Nathan Page",
+  "email": "nathan.page@outlook.com",
+  "location": "Tommyton, Germany",
+  "years_of_experience": 7.4,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nathan Page",
+    "email": "nathan.page@outlook.com",
+    "phone": "723-886-2698x5195",
+    "location": "Tommyton, Germany",
+    "linkedin_url": "https://linkedin.com/in/nathan-page",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Ruby, Python, Actix with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Designed and implemented message queue system using LlamaIndex, processing 1000+ messages/hour\nArchitected and built RESTful APIs serving 100+ requests/day using Spring Boot, reducing response time by 20%\nDesigned and implemented microservices architecture using GitHub Actions, handling 50000+ concurrent users\nBuilt automated CI/CD pipelines with GitHub Actions, reducing deployment time by 62%",
+      "technologies": [
+        "DigitalOcean",
+        "LlamaIndex",
+        "GitHub Actions",
+        "Spring Boot"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2019-03",
+      "end_date": "2021-03",
+      "duration": "2019-03 – 2021-03",
+      "duration_months": 24,
+      "description": "Implemented caching layer with Flask, reducing database load by 15%\nDesigned and implemented message queue system using Python, processing 100000+ messages/hour",
+      "technologies": [
+        "Node.js",
+        "Flask",
+        "Cloudflare",
+        "REST API Design",
+        "Gin",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2018-03",
+      "end_date": "2019-02",
+      "duration": "2018-03 – 2019-02",
+      "duration_months": 11,
+      "description": "Led migration from monolithic to microservices using DigitalOcean, improving system scalability by 25%\nDeveloped real-time data processing pipeline using DigitalOcean, handling 50000+ events/second",
+      "technologies": [
+        "Rails",
+        "DigitalOcean",
+        "LangChain"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Built Cache Layer using FastAPI and Ruby, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Ruby",
+        "Python",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Designed Message Queue System leveraging FastAPI microservices architecture with Python for caching",
+      "technologies": [
+        "FastAPI",
+        "Python",
+        "Actix"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Implemented API Gateway using Flask, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Actix",
+        "Flask",
+        "Python"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Python",
+    "Actix",
+    "Flask",
+    "FastAPI",
+    "Supabase",
+    "DynamoDB",
+    "Neon",
+    "Kafka",
+    "Kubernetes",
+    "gRPC",
+    "Render",
+    "DigitalOcean",
+    "Google Gemini",
+    "Anthropic",
+    "Azure OpenAI",
+    "Replicate",
+    "CI/CD",
+    "Event-Driven Architecture",
+    "GraphQL",
+    "Microservices",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "Amazon",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Backend Developer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6460,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:37:43.368569",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

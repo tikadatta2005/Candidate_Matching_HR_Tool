@@ -1,0 +1,372 @@
+{
+  "full_name": "Amy Johnson",
+  "email": "amy.johnson@yahoo.com",
+  "location": "Lake Christopherfort, Brazil",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Amy Johnson",
+    "email": "amy.johnson@yahoo.com",
+    "phone": "418.214.4210",
+    "location": "Lake Christopherfort, Brazil",
+    "linkedin_url": "https://linkedin.com/in/amy-johnson",
+    "github_url": "https://github.com/amyjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in Python, Go, PowerShell with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Designed and implemented infrastructure as code using Envoy, managing 10000+ servers\nEstablished chaos engineering practices using Rust, improving system resilience\nBuilt CI/CD pipelines using Docker, reducing deployment time from 29s to 491ms",
+      "technologies": [
+        "Rust",
+        "Docker",
+        "Envoy",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2024-03",
+      "duration": "2020-07 – 2024-03",
+      "duration_months": 44,
+      "description": "Built disaster recovery solution using GCP, achieving RTO of 85ms\nBuilt automated backup solution using GCP, ensuring 500% data protection\nImplemented container orchestration using CDK, managing 10000+ containers\nCreated self-service provisioning portal using Bash, serving 500+ engineers",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "GCP",
+        "ArgoCD",
+        "CDK",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-11",
+      "end_date": "2020-04",
+      "duration": "2016-11 – 2020-04",
+      "duration_months": 41,
+      "description": "Created self-service provisioning portal using Jenkins, serving 50000+ engineers\nImplemented security scanning using Zero Trust, identifying 500+ vulnerabilities\nDesigned and implemented infrastructure as code using Zero Trust, managing 500+ servers\nImplemented container orchestration using VictoriaMetrics, managing 100000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "Jenkins",
+        "VictoriaMetrics",
+        "Zero Trust",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-01",
+      "end_date": "2016-10",
+      "duration": "2016-01 – 2016-10",
+      "duration_months": 9,
+      "description": "Established GitOps workflows using TorchServe, improving deployment frequency by 17%\nImplemented security scanning using Podman, identifying 10000+ vulnerabilities\nImplemented security scanning using TorchServe, identifying 100+ vulnerabilities",
+      "technologies": [
+        "Alibaba Cloud",
+        "Podman",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2014-10",
+      "end_date": "2015-09",
+      "duration": "2014-10 – 2015-09",
+      "duration_months": 11,
+      "description": "Built CI/CD pipelines using VictoriaMetrics, reducing deployment time from 24s to 403ms\nCreated self-service provisioning portal using Rust, serving 5000+ engineers\nImplemented log aggregation using Platform Engineering, processing 1000+ logs/day",
+      "technologies": [
+        "GCP",
+        "VictoriaMetrics",
+        "Skopeo",
+        "Rust",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "PowerShell",
+    "ArgoCD",
+    "CloudFormation",
+    "Helm",
+    "CDK",
+    "Docker",
+    "Linkerd",
+    "Istio",
+    "Tekton",
+    "Argo Workflows",
+    "GitLab CI",
+    "CircleCI",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Grafana",
+    "Linode",
+    "Hetzner",
+    "Kubeflow",
+    "MLflow",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Zero Trust",
+    "Platform Engineering",
+    "SRE Practices",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "Confluent",
+    "Palantir",
+    "OpenAI",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "SRE",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "Stanford University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3806,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:12:51.774435",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

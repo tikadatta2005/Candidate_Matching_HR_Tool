@@ -1,0 +1,331 @@
+{
+  "full_name": "James Mcdonald",
+  "email": "james.mcdonald@mcdonald.dev",
+  "location": "South Kimland, USA",
+  "years_of_experience": 11.4,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Mcdonald",
+    "email": "james.mcdonald@mcdonald.dev",
+    "phone": "6839946944",
+    "location": "South Kimland, USA",
+    "linkedin_url": "https://linkedin.com/in/james-mcdonald",
+    "github_url": "https://github.com/jamesmcdonald",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in C#, PHP, and Python. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Created authentication and authorization system using Django, securing 100000+ user accounts\nDesigned and implemented microservices architecture using Replicate, handling 100000+ concurrent users\nCreated authentication and authorization system using GitHub Actions, securing 100000+ user accounts\nReduced infrastructure costs by 54% through optimization using Replicate",
+      "technologies": [
+        "Django",
+        "GitHub Actions",
+        "Replicate",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2021-09",
+      "end_date": "2023-11",
+      "duration": "2021-09 – 2023-11",
+      "duration_months": 26,
+      "description": "Designed and implemented message queue system using TypeScript, processing 100000+ messages/hour\nLed migration from monolithic to microservices using TypeScript, improving system scalability by 61%",
+      "technologies": [
+        "CockroachDB",
+        "TypeScript",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2017-12",
+      "end_date": "2021-06",
+      "duration": "2017-12 – 2021-06",
+      "duration_months": 42,
+      "description": "Built automated CI/CD pipelines with LangChain, reducing deployment time by 55%\nDesigned and implemented microservices architecture using Express.js, handling 50000+ concurrent users\nArchitected and built RESTful APIs serving 100000+ requests/day using Express.js, reducing response time by 63%",
+      "technologies": [
+        "LangChain",
+        "Express.js",
+        "Helm",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2014-04",
+      "end_date": "2017-09",
+      "duration": "2014-04 – 2017-09",
+      "duration_months": 41,
+      "description": "Implemented caching layer with Microservices, reducing database load by 55%\nDeveloped real-time data processing pipeline using Elasticsearch, handling 10000+ events/second\nLed migration from monolithic to microservices using Microservices, improving system scalability by 52%\nDeveloped real-time data processing pipeline using DigitalOcean, handling 5000+ messages/second",
+      "technologies": [
+        "Microservices",
+        "DigitalOcean",
+        "Elasticsearch"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": "3.10",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": "3.04",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed GraphQL Server using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "FastAPI",
+        "Python",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Developed gRPC Services using FastAPI, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PHP",
+        "FastAPI",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented Auth Service with FastAPI, integrating with FastAPI for seamless data flow",
+      "technologies": [
+        "FastAPI",
+        "FastAPI",
+        "C#"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "PHP",
+    "Python",
+    "FastAPI",
+    "FastAPI",
+    "Elasticsearch",
+    "Cassandra",
+    "Kafka",
+    "Helm",
+    "gRPC",
+    "Jenkins",
+    "Vercel",
+    "Fly.io",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Replicate",
+    "Anthropic",
+    "Agile",
+    "REST API Design",
+    "TDD"
+  ],
+  "companies": [
+    "Block",
+    "Notion",
+    "Twilio",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "API Developer",
+    "API Developer",
+    "Backend Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Columbia University",
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6255,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:36:08.754952",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

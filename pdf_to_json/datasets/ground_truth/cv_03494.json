@@ -1,0 +1,289 @@
+{
+  "full_name": "Christine Jackson",
+  "email": "christine.jackson@jackson.dev",
+  "location": "West Valerie, Singapore",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Christine Jackson",
+    "email": "christine.jackson@jackson.dev",
+    "phone": "001-716-713-5024",
+    "location": "West Valerie, Singapore",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://christinejackson.dev"
+  },
+  "summary": "Lead data science / ml / ai professional with 9 years driving technical strategy and team excellence. Expert in Scala, Julia, LangChain with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Built real-time analytics dashboard using Azure ML, used by 100+ stakeholders\nDeveloped data visualization tools using LangChain, used by 10000+ analysts",
+      "technologies": [
+        "NLP",
+        "Azure ML",
+        "Hugging Face Endpoints",
+        "Airflow",
+        "LangChain"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2020-11",
+      "end_date": "2023-12",
+      "duration": "2020-11 – 2023-12",
+      "duration_months": 37,
+      "description": "Established MLOps practices using PostgreSQL, reducing model deployment time by 50%\nEstablished MLOps practices using PostgreSQL, reducing model deployment time by 37%\nImplemented NLP solution using Dask, processing 100+ text documents daily",
+      "technologies": [
+        "Prompt Engineering",
+        "Dask",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2016-11",
+      "end_date": "2020-10",
+      "duration": "2016-11 – 2020-10",
+      "duration_months": 47,
+      "description": "Created feature engineering pipeline using Lambda Labs, reducing preprocessing time by 43%\nDeveloped data visualization tools using Lambda Labs, used by 100+ analysts\nBuilt end-to-end ML pipeline using MLOps, processing 50000+ samples daily\nCreated feature engineering pipeline using MLOps, reducing preprocessing time by 34%",
+      "technologies": [
+        "Lambda Labs",
+        "MLOps",
+        "Fine-tuning",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.30",
+      "activities": "Research Assistant - ML Lab"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Built Computer Vision System with Scala and Hugging Face, serving 10,000+ daily active users",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "Hugging Face"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Computer Vision System leveraging DVC microservices architecture with Scala for caching",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "DVC"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Developed Predictive Analytics Platform using Scala, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Watch vote son appear movie hot stock glass stuff look\" — NeurIPS 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "Julia",
+    "LangChain",
+    "Hugging Face",
+    "TensorFlow",
+    "Airflow",
+    "DVC",
+    "MLflow",
+    "MongoDB",
+    "Weaviate",
+    "Databricks",
+    "Hugging Face Endpoints",
+    "Lambda Labs",
+    "Prompt Engineering",
+    "LLM Evaluation",
+    "Computer Vision",
+    "Deep Learning",
+    "A/B Testing"
+  ],
+  "companies": [
+    "CloudNova",
+    "Apple",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "Data Scientist",
+    "Data Scientist"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3494,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:09:20.888847",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "full_name": "Nicholas Mcknight",
+  "email": "nicholas.mcknight@mcknight.dev",
+  "location": "North Jamesville, Australia",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicholas Mcknight",
+    "email": "nicholas.mcknight@mcknight.dev",
+    "phone": "(669)494-1835x98642",
+    "location": "North Jamesville, Australia",
+    "linkedin_url": "https://linkedin.com/in/nicholas-mcknight",
+    "github_url": "https://github.com/nicholasmcknight",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in cybersecurity with expertise in Python, Rust, PowerShell. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Designed zero-trust architecture using Azure Sentinel, securing 100000+ endpoints\nConducted penetration testing using Go, identifying 100000+ vulnerabilities\nImplemented identity management using Go, securing 50000+ user identities\nImplemented identity management using Burp Suite, securing 50000+ user identities",
+      "technologies": [
+        "Redis",
+        "Azure Sentinel",
+        "Burp Suite",
+        "Go",
+        "Trivy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2017-04",
+      "end_date": "2021-06",
+      "duration": "2017-04 – 2021-06",
+      "duration_months": 50,
+      "description": "Built secure CI/CD pipeline using Burp Suite, preventing 1000+ security issues\nCreated vulnerability management program using OWASP Top 10, reducing CVEs by 20%",
+      "technologies": [
+        "SonarQube",
+        "Azure Sentinel",
+        "Burp Suite",
+        "Go",
+        "OWASP Top 10",
+        "Nessus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Security Compliance Tool using OWASP ZAP, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Suricata",
+        "OWASP ZAP",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hill-Velez Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "PowerShell",
+    "Snort",
+    "OWASP ZAP",
+    "Suricata",
+    "Metasploit",
+    "Splunk",
+    "Wireshark",
+    "Trivy",
+    "Hashicorp Vault",
+    "SonarQube",
+    "Redis",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "SOC2 Compliance",
+    "OWASP Top 10",
+    "SAST/DAST",
+    "Zero Trust Architecture",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Meta",
+    "Meta"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "Security Architect"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9222,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:22:50.645132",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "full_name": "Jeffrey Patton",
+  "email": "jeffrey.patton@protonmail.com",
+  "location": "West Darren, UK",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jeffrey Patton",
+    "email": "jeffrey.patton@protonmail.com",
+    "phone": "(902)923-4778x045",
+    "location": "West Darren, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/jeffreypatton",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven cybersecurity professional with 4 years of experience designing and implementing scalable solutions using Bash, Rust, Sigma. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Developed threat intelligence platform using SOC2 Compliance, tracking 500+ threats\nBuilt incident response automation using MongoDB, reducing recovery time by 40%",
+      "technologies": [
+        "MongoDB",
+        "SOC2 Compliance",
+        "PostgreSQL",
+        "Nessus",
+        "Elasticsearch"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-06",
+      "end_date": "2023-05",
+      "duration": "2021-06 – 2023-05",
+      "duration_months": 23,
+      "description": "Built security automation using Zero Trust Architecture, reducing incident response time by 23%\nDeveloped threat intelligence platform using Hashicorp Vault, tracking 1000+ threats",
+      "technologies": [
+        "Hashicorp Vault",
+        "Zero Trust Architecture",
+        "Elasticsearch",
+        "Threat Modeling",
+        "C"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.74",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Created SIEM Integration leveraging Snort for core functionality and OWASP ZAP for optimization",
+      "technologies": [
+        "OWASP ZAP",
+        "Suricata",
+        "Snort"
+      ],
+      "url": "https://github.com/jeffreypatton/config-manager",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Fact pretty learn data power morning behavior laugh quite water\" — EMNLP 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "Sigma",
+    "OWASP ZAP",
+    "Suricata",
+    "Snort",
+    "CrowdStrike",
+    "Nmap",
+    "SonarQube",
+    "MongoDB",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Redis",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Incident Response",
+    "Threat Modeling",
+    "Zero Trust Architecture",
+    "OWASP Top 10",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "Datadog",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1118,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:46:37.577111",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

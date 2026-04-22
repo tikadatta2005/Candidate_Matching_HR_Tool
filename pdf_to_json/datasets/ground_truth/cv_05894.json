@@ -1,0 +1,281 @@
+{
+  "full_name": "Chris Martin",
+  "email": "chris.martin@protonmail.com",
+  "location": "Baileybury, Australia",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Chris Martin",
+    "email": "chris.martin@protonmail.com",
+    "phone": "814.776.6709",
+    "location": "Baileybury, Australia",
+    "linkedin_url": "https://linkedin.com/in/chris-martin",
+    "github_url": "https://github.com/chrismartin",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in C#, Node.js, Django.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Implemented caching layer with ASP.NET, reducing database load by 52%\nArchitected and built RESTful APIs serving 100+ requests/day using DigitalOcean, reducing response time by 54%\nImplemented caching layer with Node.js, reducing database load by 21%",
+      "technologies": [
+        "Replicate",
+        "Kotlin",
+        "Google Gemini",
+        "ASP.NET",
+        "DigitalOcean",
+        "Node.js"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-05",
+      "duration": "2019-11 – 2023-05",
+      "duration_months": 42,
+      "description": "Built event-driven architecture using TDD, processing 10000+ events daily\nReduced infrastructure costs by 18% through optimization using Nginx",
+      "technologies": [
+        "DigitalOcean",
+        "Nginx",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2018-08",
+      "end_date": "2019-07",
+      "duration": "2018-08 – 2019-07",
+      "duration_months": 11,
+      "description": "Optimized database queries using Gin, improving query performance by 20%\nDeveloped real-time data processing pipeline using Replicate, handling 50000+ messages/second",
+      "technologies": [
+        "Rails",
+        "Replicate",
+        "GCP",
+        "Gin"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": "2.81",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": "EK58LF67"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Wilcox Inc Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Node.js",
+    "Django",
+    "Gin",
+    "LangChain",
+    "Rails",
+    "PostgreSQL",
+    "MySQL",
+    "CockroachDB",
+    "RabbitMQ",
+    "Terraform",
+    "Azure",
+    "AWS",
+    "Hugging Face",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Claude API",
+    "LLM Integration",
+    "REST API Design",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Confluent",
+    "ModelShip",
+    "Block"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Software Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5894,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:33:18.222588",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

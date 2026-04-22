@@ -1,0 +1,333 @@
+{
+  "full_name": "Darryl Fields",
+  "email": "darryl.fields@outlook.com",
+  "location": "West Brian, USA",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Darryl Fields",
+    "email": "darryl.fields@outlook.com",
+    "phone": "400.956.8417",
+    "location": "West Brian, USA",
+    "linkedin_url": "https://linkedin.com/in/darryl-fields",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Go, Python, and CDK. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Built CI/CD pipelines using GitOps, reducing deployment time from 11s to 244ms\nOptimized cloud infrastructure using Grafana, reducing costs by 21%\nEstablished GitOps workflows using GitOps, improving deployment frequency by 38%\nBuilt CI/CD pipelines using GitOps, reducing deployment time from 13s to 109ms",
+      "technologies": [
+        " Triton Inference Server",
+        "GitOps",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-08",
+      "end_date": "2022-06",
+      "duration": "2021-08 – 2022-06",
+      "duration_months": 10,
+      "description": "Built automated backup solution using Python, ensuring 1000% data protection\nImplemented security scanning using Thanos, identifying 100000+ vulnerabilities\nImplemented security scanning using TensorFlow Serving, identifying 50000+ vulnerabilities\nBuilt CI/CD pipelines using Tekton, reducing deployment time from 6s to 76ms",
+      "technologies": [
+        "Tekton",
+        "Thanos",
+        "Python",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-09",
+      "end_date": "2021-06",
+      "duration": "2020-09 – 2021-06",
+      "duration_months": 9,
+      "description": "Implemented security scanning using Buildah, identifying 100+ vulnerabilities\nImplemented log aggregation using Kale, processing 1000+ logs/day",
+      "technologies": [
+        "Buildah",
+        "Datadog",
+        "Kale",
+        "Rust",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": "3.29",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": "3.52",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented Log Aggregation Platform with Python, integrating with SRE Practices for seamless data flow",
+      "technologies": [
+        "Go",
+        "Python",
+        "SRE Practices"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Secrets Management using Azure DevOps, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Python",
+        "Azure DevOps"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed Log Aggregation Platform leveraging Python microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "Python",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Copeland, Henry and Rivera Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "CDK",
+    "ArgoCD",
+    "Crossplane",
+    "Pulumi",
+    "Skopeo",
+    "Podman",
+    "CircleCI",
+    "Azure DevOps",
+    "Tekton",
+    "GitHub Actions",
+    "Jenkins",
+    "PagerDuty",
+    "Grafana",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Hetzner",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Azure",
+    "Linode",
+    "Kale",
+    "Seldon",
+    "SRE Practices",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "ModelShip",
+    "Nvidia",
+    "Block"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "TU Munich",
+    "Columbia University"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2638,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:59:44.431012",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

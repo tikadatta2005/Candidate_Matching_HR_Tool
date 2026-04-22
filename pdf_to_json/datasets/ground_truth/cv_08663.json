@@ -1,0 +1,316 @@
+{
+  "full_name": "Shane Woods",
+  "email": "shane.woods@woods.dev",
+  "location": "Dixonstad, France",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Shane Woods",
+    "email": "shane.woods@woods.dev",
+    "phone": "+1-379-220-5451x26714",
+    "location": "Dixonstad, France",
+    "linkedin_url": "https://linkedin.com/in/shane-woods",
+    "github_url": "https://github.com/shanewoods",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, HCL, and Ansible. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Built CI/CD pipelines using Linode, reducing deployment time from 25s to 256ms\nBuilt CI/CD pipelines using Envoy, reducing deployment time from 7s to 281ms\nCreated monitoring and alerting system using Envoy, reducing MTTR by 49%\nImplemented log aggregation using Envoy, processing 5000+ logs/day",
+      "technologies": [
+        "Incident Management",
+        "Helm",
+        "Linode",
+        "Envoy",
+        "Infrastructure as Code",
+        "Opsgenie"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-07",
+      "end_date": "2023-06",
+      "duration": "2022-07 – 2023-06",
+      "duration_months": 11,
+      "description": "Built automated backup solution using Opsgenie, ensuring 5000% data protection\nImplemented security scanning using Opsgenie, identifying 10000+ vulnerabilities\nImplemented log aggregation using Bash, processing 5000+ logs/day",
+      "technologies": [
+        "Bash",
+        "Thanos",
+        "Argo Workflows",
+        "GitLab CI",
+        "Helm",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-07",
+      "end_date": "2022-05",
+      "duration": "2020-07 – 2022-05",
+      "duration_months": 22,
+      "description": "Created monitoring and alerting system using PagerDuty, reducing MTTR by 25%\nCreated monitoring and alerting system using Zero Trust, reducing MTTR by 40%",
+      "technologies": [
+        "Zero Trust",
+        "PagerDuty",
+        "Podman"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sanchez, Cook and Ross Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Google DevFest 2023",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lane-Mcdaniel Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "Ansible",
+    "Pulumi",
+    "CloudFormation",
+    "Buildah",
+    "Envoy",
+    "Docker",
+    "CircleCI",
+    "GitLab CI",
+    "Grafana",
+    "Opsgenie",
+    "DigitalOcean",
+    "Linode",
+    "GCP",
+    "Azure",
+    "AWS",
+    "Kubeflow",
+    "Seldon",
+    "MLflow",
+    "TorchServe",
+    "Kale",
+    "Infrastructure as Code",
+    "Zero Trust",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "OpenAI",
+    "Vercel",
+    "Block"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8663,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:17:27.647274",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

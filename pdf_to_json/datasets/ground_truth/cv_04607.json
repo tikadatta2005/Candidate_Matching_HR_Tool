@@ -1,0 +1,280 @@
+{
+  "full_name": "Clarence Roberts",
+  "email": "clarence.roberts@gmail.com",
+  "location": "Matthewtown, Australia",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Clarence Roberts",
+    "email": "clarence.roberts@gmail.com",
+    "phone": "427-802-2957",
+    "location": "Matthewtown, Australia",
+    "linkedin_url": "https://linkedin.com/in/clarence-roberts",
+    "github_url": "https://github.com/clarenceroberts",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Kotlin, Go, and Python. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Implemented caching layer with Microservices, reducing database load by 69%\nReduced infrastructure costs by 56% through optimization using FastAPI\nLed migration from monolithic to microservices using Jenkins, improving system scalability by 67%\nBuilt event-driven architecture using Jenkins, processing 100000+ events daily",
+      "technologies": [
+        "Microservices",
+        "FastAPI",
+        "Docker",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-12",
+      "end_date": "2023-05",
+      "duration": "2020-12 – 2023-05",
+      "duration_months": 29,
+      "description": "Created authentication and authorization system using LangChain, securing 5000+ user accounts\nOptimized database queries using ASP.NET, improving query performance by 60%\nOptimized database queries using OpenAI API, improving query performance by 47%",
+      "technologies": [
+        "LangChain",
+        "OpenAI API",
+        "ASP.NET"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.58",
+      "activities": "Open Source Contributor"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.17",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Created File Processing Service leveraging Kotlin for core functionality and Actix for optimization",
+      "technologies": [
+        "Flask",
+        "Kotlin",
+        "Actix"
+      ],
+      "url": "https://github.com/clarenceroberts/code-review-bot",
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2024",
+      "credential_id": null
+    },
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "credential_id": "HV27PX67"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Wagner-Meyer Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Roberts, Conley and Lamb Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Participant like cell member yourself within happy ball middle ask\" — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Go",
+    "Python",
+    "Flask",
+    "Actix",
+    "FastAPI",
+    "PlanetScale",
+    "PostgreSQL",
+    "Kafka",
+    "Terraform",
+    "GitHub Actions",
+    "Git",
+    "DigitalOcean",
+    "Azure",
+    "Railway",
+    "Anthropic",
+    "Google Gemini",
+    "REST API Design",
+    "Scrum"
+  ],
+  "companies": [
+    "ResumeAI",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "MIT"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4607,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:21:48.572892",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

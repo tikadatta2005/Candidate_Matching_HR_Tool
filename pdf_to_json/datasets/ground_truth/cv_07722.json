@@ -1,0 +1,284 @@
+{
+  "full_name": "Jacob Woods",
+  "email": "jacob.woods@woods.dev",
+  "location": "New Jennifer, Brazil",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jacob Woods",
+    "email": "jacob.woods@woods.dev",
+    "phone": "001-473-891-3113x3149",
+    "location": "New Jennifer, Brazil",
+    "linkedin_url": "https://linkedin.com/in/jacob-woods",
+    "github_url": "https://github.com/jacobwoods",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, HCL, and Pulumi. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Established GitOps workflows using Platform Engineering, improving deployment frequency by 31%\nImplemented container orchestration using Platform Engineering, managing 100000+ containers",
+      "technologies": [
+        "CDK",
+        "GitOps",
+        "Seldon",
+        "YAML",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-06",
+      "end_date": "2024-07",
+      "duration": "2021-06 – 2024-07",
+      "duration_months": 37,
+      "description": "Established chaos engineering practices using Tekton, improving system resilience\nCreated self-service provisioning portal using Linkerd, serving 50000+ engineers\nDesigned and implemented infrastructure as code using Ansible, managing 100+ servers",
+      "technologies": [
+        "Tekton",
+        "Ansible",
+        "Oracle Cloud",
+        "Linkerd",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-12",
+      "end_date": "2020-12",
+      "duration": "2016-12 – 2020-12",
+      "duration_months": 48,
+      "description": "Designed and implemented infrastructure as code using CDK, managing 1000+ servers\nBuilt automated backup solution using Go, ensuring 5000% data protection",
+      "technologies": [
+        "AWS",
+        "CDK",
+        "Go",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": "3.98",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Log Aggregation Platform leveraging Python microservices architecture with Skopeo for caching",
+      "technologies": [
+        "Python",
+        "HCL",
+        "Skopeo"
+      ],
+      "url": "https://github.com/jacobwoods/pdf-parser-toolkit",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Wright, Lloyd and Rowe Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "HCL",
+    "Pulumi",
+    "CloudFormation",
+    "ArgoCD",
+    "Skopeo",
+    "Buildah",
+    "Docker",
+    "GitLab CI",
+    "GitHub Actions",
+    "Opsgenie",
+    "PagerDuty",
+    "Thanos",
+    "GCP",
+    "AWS",
+    "Alibaba Cloud",
+    "Azure",
+    "MLflow",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "MLOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Supabase",
+    "Apple",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Infrastructure Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7722,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:58:11.614713",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

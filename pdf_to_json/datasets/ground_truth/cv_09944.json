@@ -1,0 +1,414 @@
+{
+  "full_name": "Marisa Figueroa",
+  "email": "marisa.figueroa@figueroa.dev",
+  "location": "Janicefurt, Australia",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Marisa Figueroa",
+    "email": "marisa.figueroa@figueroa.dev",
+    "phone": "954.446.3516x51365",
+    "location": "Janicefurt, Australia",
+    "linkedin_url": "https://linkedin.com/in/marisa-figueroa",
+    "github_url": "https://github.com/marisafigueroa",
+    "portfolio_url": "https://marisafigueroa.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in Go, Bash, PowerShell with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Created self-service provisioning portal using Thanos, serving 500+ engineers\nImplemented log aggregation using DigitalOcean, processing 5000+ logs/day\nCreated monitoring and alerting system using Thanos, reducing MTTR by 50%",
+      "technologies": [
+        "Thanos",
+        " Triton Inference Server",
+        "DigitalOcean",
+        "HCL"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-02",
+      "end_date": "2023-12",
+      "duration": "2021-02 – 2023-12",
+      "duration_months": 34,
+      "description": "Optimized cloud infrastructure using Hetzner, reducing costs by 20%\nBuilt automated backup solution using Hetzner, ensuring 100000% data protection\nBuilt disaster recovery solution using MLOps, achieving RTO of 217ms",
+      "technologies": [
+        "Hetzner",
+        "MLOps",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-03",
+      "end_date": "2020-11",
+      "duration": "2018-03 – 2020-11",
+      "duration_months": 32,
+      "description": "Established chaos engineering practices using ArgoCD, improving system resilience\nCreated self-service provisioning portal using CircleCI, serving 100+ engineers\nBuilt automated backup solution using Pulumi, ensuring 500% data protection\nEstablished GitOps workflows using CircleCI, improving deployment frequency by 34%",
+      "technologies": [
+        "GitHub Actions",
+        "Terraform",
+        "Pulumi",
+        "CircleCI",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-08",
+      "end_date": "2017-09",
+      "duration": "2016-08 – 2017-09",
+      "duration_months": 13,
+      "description": "Built disaster recovery solution using CircleCI, achieving RTO of 169ms\nDesigned and implemented infrastructure as code using Azure DevOps, managing 5000+ servers",
+      "technologies": [
+        "CircleCI",
+        "CloudFormation",
+        "Zero Trust",
+        "TorchServe",
+        "Linode",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2014-10",
+      "end_date": "2016-06",
+      "duration": "2014-10 – 2016-06",
+      "duration_months": 20,
+      "description": "Established chaos engineering practices using HCL, improving system resilience\nImplemented container orchestration using HCL, managing 50000+ containers",
+      "technologies": [
+        "YAML",
+        "Kubeflow",
+        "HCL",
+        "CloudFormation",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.19",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Chaos Engineering Framework with Python, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Python",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/marisafigueroa/feature-store",
+      "date": "2021"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented Secrets Management with Python, integrating with Go for seamless data flow",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Developed Log Aggregation Platform using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Rust"
+      ],
+      "url": "https://github.com/marisafigueroa/health-check-service",
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Within example general mouth believe article establish bring address\" — EMNLP 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Affect heavy write right money everybody\" — ICML 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "PowerShell",
+    "Python",
+    "Rust",
+    "ArgoCD",
+    "Ansible",
+    "Pulumi",
+    "Crossplane",
+    "Envoy",
+    "Kubernetes",
+    "Istio",
+    "Jenkins",
+    "GitLab CI",
+    "GitHub Actions",
+    "Tekton",
+    "Prometheus",
+    "Opsgenie",
+    "Datadog",
+    "Thanos",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Hetzner",
+    "TorchServe",
+    " Triton Inference Server",
+    "MLflow",
+    "Kubeflow",
+    "Kale",
+    "GitOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "InfraCore",
+    "PipelineIO",
+    "PromptStack",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Release Engineer",
+    "DevOps Engineer",
+    "SRE",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9944,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:29:40.888395",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

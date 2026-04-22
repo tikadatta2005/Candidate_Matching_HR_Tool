@@ -1,0 +1,331 @@
+{
+  "full_name": "Kathleen Hayes",
+  "email": "kathleen.hayes@gmail.com",
+  "location": "Rachelstad, Singapore",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Kathleen Hayes",
+    "email": "kathleen.hayes@gmail.com",
+    "phone": "(314)799-7165x1631",
+    "location": "Rachelstad, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/kathleenhayes",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in YAML, HCL, and Bash. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Implemented log aggregation using Python, processing 1000+ logs/day\nEstablished chaos engineering practices using Platform Engineering, improving system resilience\nBuilt automated backup solution using Helm, ensuring 5000% data protection",
+      "technologies": [
+        "Helm",
+        "Platform Engineering",
+        "Seldon",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "2025-04",
+      "duration": "2023-02 – 2025-04",
+      "duration_months": 26,
+      "description": "Implemented log aggregation using HCL, processing 100000+ logs/day\nDesigned and implemented infrastructure as code using Podman, managing 5000+ servers\nEstablished GitOps workflows using Podman, improving deployment frequency by 32%",
+      "technologies": [
+        "HCL",
+        "Podman",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-07",
+      "end_date": "2023-02",
+      "duration": "2021-07 – 2023-02",
+      "duration_months": 19,
+      "description": "Built CI/CD pipelines using HCL, reducing deployment time from 21s to 223ms\nCreated self-service provisioning portal using Datadog, serving 100000+ engineers\nCreated self-service provisioning portal using HCL, serving 100+ engineers\nBuilt disaster recovery solution using Datadog, achieving RTO of 396ms",
+      "technologies": [
+        "Datadog",
+        "Buildah",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.52",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Anything successful himself no window explain property\" — ArXiv 2024",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Career nature black price area after state\" — EMNLP 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "Bash",
+    "Rust",
+    "Pulumi",
+    "Terraform",
+    "CDK",
+    "Buildah",
+    "Istio",
+    "Kubernetes",
+    "Envoy",
+    "Argo Workflows",
+    "Jenkins",
+    "GitLab CI",
+    "Tekton",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "GCP",
+    "Linode",
+    "MLflow",
+    "Kubeflow",
+    "Seldon",
+    "TorchServe",
+    "Kale",
+    "Platform Engineering",
+    "MLOps",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "Apple",
+    "Notion",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5864,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:33:04.067144",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

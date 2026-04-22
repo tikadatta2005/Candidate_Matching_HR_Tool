@@ -1,0 +1,276 @@
+{
+  "full_name": "Tiffany Smith",
+  "email": "tiffany.smith@smith.dev",
+  "location": "Mcphersonland, Japan",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tiffany Smith",
+    "email": "tiffany.smith@smith.dev",
+    "phone": "575.548.3016",
+    "location": "Mcphersonland, Japan",
+    "linkedin_url": "https://linkedin.com/in/tiffany-smith",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Kotlin, Ruby, Flask.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Built automated CI/CD pipelines with Node.js, reducing deployment time by 54%\nMentored team of 5 junior developers on Cassandra best practices\nDesigned and implemented message queue system using Node.js, processing 1000+ messages/hour\nCreated authentication and authorization system using Cassandra, securing 50000+ user accounts",
+      "technologies": [
+        "Node.js",
+        "Elasticsearch",
+        "RAG Architecture",
+        "Cassandra"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-11",
+      "end_date": "2022-03",
+      "duration": "2018-11 – 2022-03",
+      "duration_months": 40,
+      "description": "Led migration from monolithic to microservices using MySQL, improving system scalability by 21%\nDesigned and implemented microservices architecture using DynamoDB, handling 500+ concurrent users",
+      "technologies": [
+        "Replicate",
+        "DynamoDB",
+        "MySQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented File Processing Service using Flask, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Flask",
+        "Kotlin",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Implemented Database Proxy using Ruby, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Flask",
+        "Ruby",
+        "Kotlin"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Event Streaming Service leveraging Kotlin microservices architecture with Flask for caching",
+      "technologies": [
+        "Kotlin",
+        "Flask",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Ruby",
+    "Flask",
+    "LlamaIndex",
+    "PlanetScale",
+    "Supabase",
+    "CockroachDB",
+    "DynamoDB",
+    "Docker",
+    "Ansible",
+    "Terraform",
+    "Helm",
+    "AWS",
+    "Cloudflare",
+    "Azure",
+    "Heroku",
+    "Anthropic",
+    "AWS Bedrock",
+    "Microservices",
+    "CI/CD",
+    "Scrum",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Meta",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7224,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:46:58.873502",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

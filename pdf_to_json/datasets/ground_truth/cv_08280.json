@@ -1,0 +1,370 @@
+{
+  "full_name": "Lori Jones",
+  "email": "lori.jones@outlook.com",
+  "location": "West William, USA",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lori Jones",
+    "email": "lori.jones@outlook.com",
+    "phone": "454.340.2800x035",
+    "location": "West William, USA",
+    "linkedin_url": "https://linkedin.com/in/lori-jones",
+    "github_url": null,
+    "portfolio_url": "https://lorijones.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Rust, Python.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Implemented security scanning using Zero Trust, identifying 100000+ vulnerabilities\nBuilt CI/CD pipelines using Kale, reducing deployment time from 25s to 196ms",
+      "technologies": [
+        "PowerShell",
+        "MLflow",
+        "Kale",
+        "GCP",
+        "Zero Trust",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-09",
+      "end_date": "2024-02",
+      "duration": "2021-09 – 2024-02",
+      "duration_months": 29,
+      "description": "Implemented log aggregation using Pulumi, processing 10000+ logs/day\nBuilt CI/CD pipelines using Kubeflow, reducing deployment time from 16s to 347ms\nOptimized cloud infrastructure using Skopeo, reducing costs by 55%\nEstablished chaos engineering practices using ELK Stack, improving system resilience",
+      "technologies": [
+        "Thanos",
+        "Kubeflow",
+        "Chaos Engineering",
+        "ELK Stack",
+        "Pulumi",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-10",
+      "end_date": "2021-08",
+      "duration": "2019-10 – 2021-08",
+      "duration_months": 22,
+      "description": "Created monitoring and alerting system using Incident Management, reducing MTTR by 19%\nCreated self-service provisioning portal using Incident Management, serving 500+ engineers\nOptimized cloud infrastructure using Skopeo, reducing costs by 32%\nBuilt CI/CD pipelines using Incident Management, reducing deployment time from 11s to 240ms",
+      "technologies": [
+        "Incident Management",
+        "Skopeo",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.04",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed GitOps Workflow using PowerShell, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Built Container Registry using Python and PowerShell, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Developed Monitoring System using PowerShell, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Caldwell-Vasquez Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Python",
+    "Go",
+    "ArgoCD",
+    "Pulumi",
+    "Crossplane",
+    "CloudFormation",
+    "Istio",
+    "Linkerd",
+    "Buildah",
+    "Kubernetes",
+    "Docker",
+    "CircleCI",
+    "GitHub Actions",
+    "Tekton",
+    "Jenkins",
+    "Prometheus",
+    "ELK Stack",
+    "AWS",
+    "Linode",
+    "Oracle Cloud",
+    "TorchServe",
+    "Kubeflow",
+    "Kale",
+    "MLflow",
+    "GitOps",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "DeployFast",
+    "Block",
+    "Shopify"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Platform Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8280,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:11:00.625729",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

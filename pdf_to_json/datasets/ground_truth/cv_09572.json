@@ -1,0 +1,358 @@
+{
+  "full_name": "Larry Scott",
+  "email": "larry.scott@outlook.com",
+  "location": "Michaelmouth, USA",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Larry Scott",
+    "email": "larry.scott@outlook.com",
+    "phone": "501.478.1406x1884",
+    "location": "Michaelmouth, USA",
+    "linkedin_url": "https://linkedin.com/in/larry-scott",
+    "github_url": null,
+    "portfolio_url": "https://larryscott.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in PowerShell, Python, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Implemented container orchestration using ArgoCD, managing 100+ containers\nCreated monitoring and alerting system using Kale, reducing MTTR by 25%",
+      "technologies": [
+        "Kale",
+        "GitLab CI",
+        "VictoriaMetrics",
+        "TensorFlow Serving",
+        "ArgoCD",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-09",
+      "end_date": "2024-01",
+      "duration": "2020-09 – 2024-01",
+      "duration_months": 40,
+      "description": "Established chaos engineering practices using Azure DevOps, improving system resilience\nImplemented container orchestration using Azure DevOps, managing 1000+ containers\nOptimized cloud infrastructure using Python, reducing costs by 55%",
+      "technologies": [
+        "Azure DevOps",
+        "Python",
+        "Infrastructure as Code",
+        "Linkerd"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-05",
+      "end_date": "2020-06",
+      "duration": "2017-05 – 2020-06",
+      "duration_months": 37,
+      "description": "Implemented security scanning using Platform Engineering, identifying 500+ vulnerabilities\nEstablished GitOps workflows using Platform Engineering, improving deployment frequency by 30%",
+      "technologies": [
+        "Terraform",
+        "Python",
+        "PowerShell",
+        "VictoriaMetrics",
+        "Pulumi",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Log Aggregation Platform using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Implemented Log Aggregation Platform using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Rust",
+    "Helm",
+    "Ansible",
+    "Terraform",
+    "Pulumi",
+    "CDK",
+    "Buildah",
+    "Istio",
+    "Docker",
+    "Envoy",
+    "GitHub Actions",
+    "Jenkins",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "GCP",
+    "AWS",
+    "Azure",
+    "Oracle Cloud",
+    "Kale",
+    "TorchServe",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Seldon",
+    "Incident Management",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Netflix",
+    "Twilio",
+    "Twilio"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE",
+    "SRE"
+  ],
+  "universities": [
+    "McGill University",
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9572,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:26:09.966205",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "full_name": "Linda Williams",
+  "email": "linda.williams@williams.dev",
+  "location": "Robertsberg, UAE",
+  "years_of_experience": 10.7,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Linda Williams",
+    "email": "linda.williams@williams.dev",
+    "phone": "650-558-8202x446",
+    "location": "Robertsberg, UAE",
+    "linkedin_url": "https://linkedin.com/in/linda-williams",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead cybersecurity professional with 11 years driving technical strategy and team excellence. Expert in Rust, PowerShell, Bash with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Built incident response automation using SAST/DAST, reducing recovery time by 36%\nImplemented SIEM solution using Splunk, processing 500+ logs/day",
+      "technologies": [
+        "C",
+        "SAST/DAST",
+        "Python",
+        "MongoDB",
+        "SOC2 Compliance",
+        "Splunk"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2018-08",
+      "end_date": "2021-05",
+      "duration": "2018-08 – 2021-05",
+      "duration_months": 33,
+      "description": "Implemented SIEM solution using OWASP ZAP, processing 5000+ logs/day\nDesigned zero-trust architecture using SAST/DAST, securing 100000+ endpoints\nCreated security awareness training using Nessus, reducing phishing clicks by 52%",
+      "technologies": [
+        "SAST/DAST",
+        "SonarQube",
+        "C",
+        "OWASP ZAP",
+        "Redis",
+        "Nessus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2015-01",
+      "end_date": "2018-07",
+      "duration": "2015-01 – 2018-07",
+      "duration_months": 42,
+      "description": "Created vulnerability management program using Threat Modeling, reducing CVEs by 28%\nImplemented security monitoring using SAST/DAST, detecting 5000+ threats\nImplemented encryption solution using Figma, protecting 100000+ records",
+      "technologies": [
+        "GCP Security Command Center",
+        "Threat Modeling",
+        "Hashicorp Vault",
+        "SAST/DAST",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Make order rock determine finally popular bit fly\" — EMNLP 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Hiking",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "PowerShell",
+    "Bash",
+    "OWASP ZAP",
+    "Snort",
+    "Sigma",
+    "Suricata",
+    "Metasploit",
+    "Trivy",
+    "CrowdStrike",
+    "SonarQube",
+    "PostgreSQL",
+    "Redis",
+    "MongoDB",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Zero Trust Architecture",
+    "SOC2 Compliance",
+    "Incident Response",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Netflix",
+    "Uber"
+  ],
+  "job_titles": [
+    "Security Architect",
+    "Security Architect",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3340,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:07:37.225509",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

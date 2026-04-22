@@ -1,0 +1,320 @@
+{
+  "full_name": "Kelsey Myers",
+  "email": "kelsey.myers@yahoo.com",
+  "location": "Christopherborough, India",
+  "years_of_experience": 4.1,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kelsey Myers",
+    "email": "kelsey.myers@yahoo.com",
+    "phone": "562-388-3635x8053",
+    "location": "Christopherborough, India",
+    "linkedin_url": "https://linkedin.com/in/kelsey-myers",
+    "github_url": null,
+    "portfolio_url": "https://kelseymyers.dev"
+  },
+  "summary": "Mid-level backend engineering specialist with 4 years building production systems. Skilled in PHP, Rust, C# with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Designed and implemented microservices architecture using Azure, handling 50000+ concurrent users\nMentored team of 7 junior developers on gRPC best practices\nImplemented caching layer with gRPC, reducing database load by 36%\nBuilt automated CI/CD pipelines with LangChain, reducing deployment time by 41%",
+      "technologies": [
+        "gRPC",
+        "Azure",
+        "LangChain"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-09",
+      "end_date": "2022-04",
+      "duration": "2021-09 – 2022-04",
+      "duration_months": 7,
+      "description": "Architected and built RESTful APIs serving 1000+ requests/day using Gin, reducing response time by 51%\nArchitected and built RESTful APIs serving 5000+ requests/day using Cassandra, reducing response time by 66%\nDesigned and implemented message queue system using Cassandra, processing 5000+ messages/hour",
+      "technologies": [
+        "Gin",
+        "Cassandra",
+        "Fly.io"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.99",
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented Message Queue System with C#, integrating with Rails for seamless data flow",
+      "technologies": [
+        "PHP",
+        "C#",
+        "Rails"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented File Processing Service using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rails",
+        "ASP.NET",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created Search Engine leveraging Django for core functionality and Rust for optimization",
+      "technologies": [
+        "Django",
+        "NestJS",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": "HG13CA56"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Rust",
+    "C#",
+    "TypeScript",
+    "ASP.NET",
+    "NestJS",
+    "Rails",
+    "Django",
+    "Neon",
+    "PlanetScale",
+    "SQLite",
+    "Helm",
+    "Kubernetes",
+    "Nginx",
+    "Heroku",
+    "Azure",
+    "Replicate",
+    "Hugging Face",
+    "Claude API",
+    "OpenAI API",
+    "RAG Architecture",
+    "CI/CD",
+    "GraphQL",
+    "Agile",
+    "Microservices"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Netflix"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2309,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:56:34.542171",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

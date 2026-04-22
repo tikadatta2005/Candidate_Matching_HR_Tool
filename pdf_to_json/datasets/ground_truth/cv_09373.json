@@ -1,0 +1,363 @@
+{
+  "full_name": "Kevin Thompson",
+  "email": "kevin.thompson@thompson.dev",
+  "location": "Medinaberg, Netherlands",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kevin Thompson",
+    "email": "kevin.thompson@thompson.dev",
+    "phone": "528-371-4111",
+    "location": "Medinaberg, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/kevin-thompson",
+    "github_url": "https://github.com/kevinthompson",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in YAML, Rust, and HCL. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Established GitOps workflows using Kale, improving deployment frequency by 41%\nDesigned and implemented infrastructure as code using Skopeo, managing 100000+ servers",
+      "technologies": [
+        "K3s",
+        "CDK",
+        "Go",
+        "Skopeo",
+        "Kale"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-01",
+      "end_date": "2025-06",
+      "duration": "2024-01 – 2025-06",
+      "duration_months": 17,
+      "description": "Built CI/CD pipelines using Ansible, reducing deployment time from 27s to 91ms\nBuilt disaster recovery solution using Kale, achieving RTO of 101ms\nEstablished chaos engineering practices using Ansible, improving system resilience\nDesigned and implemented infrastructure as code using Kale, managing 5000+ servers",
+      "technologies": [
+        "Platform Engineering",
+        "Ansible",
+        "Kale",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-01",
+      "end_date": "2023-10",
+      "duration": "2021-01 – 2023-10",
+      "duration_months": 33,
+      "description": "Established GitOps workflows using Linkerd, improving deployment frequency by 27%\nImplemented security scanning using Jenkins, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Linkerd",
+        "Jenkins",
+        "Seldon",
+        "Istio"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented Container Registry with HCL, integrating with YAML for seamless data flow",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Created Monitoring System leveraging YAML for core functionality and Rust for optimization",
+      "technologies": [
+        "YAML",
+        "Rust",
+        "HCL"
+      ],
+      "url": "https://github.com/kevinthompson/smartcache",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "HCL",
+    "CDK",
+    "Crossplane",
+    "Terraform",
+    "K3s",
+    "Kubernetes",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "Grafana",
+    "VictoriaMetrics",
+    "Datadog",
+    "Prometheus",
+    "Opsgenie",
+    "Azure",
+    "AWS",
+    "GCP",
+    "TensorFlow Serving",
+    "Kubeflow",
+    "Kale",
+    "Seldon",
+    "MLflow",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "SRE Practices",
+    "Incident Management",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Nvidia",
+    "Netflix",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9373,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:24:16.052930",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

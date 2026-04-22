@@ -1,0 +1,363 @@
+{
+  "full_name": "Steven Smith",
+  "email": "steven.smith@smith.dev",
+  "location": "Joneston, UAE",
+  "years_of_experience": 4.0,
+  "seniority_level": "mid",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Steven Smith",
+    "email": "steven.smith@smith.dev",
+    "phone": "900-964-9945",
+    "location": "Joneston, UAE",
+    "linkedin_url": "https://linkedin.com/in/steven-smith",
+    "github_url": "https://github.com/stevensmith",
+    "portfolio_url": "https://stevensmith.dev"
+  },
+  "summary": "Mid-level frontend engineering specialist with 4 years building production systems. Skilled in TypeScript, CSS, Dart with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Web Developer",
+      "title": "Web Developer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Built reusable component library using Astro, used by 50000+ developers\nImproved website accessibility score to 27% using Tailwind CSS\nBuilt reusable component library using Responsive Design, used by 1000+ developers",
+      "technologies": [
+        "AWS Amplify",
+        "Tailwind CSS",
+        "Bootstrap",
+        "Astro",
+        "Responsive Design"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "React Developer",
+      "title": "React Developer",
+      "start_date": "2023-12",
+      "end_date": "2025-01",
+      "duration": "2023-12 – 2025-01",
+      "duration_months": 13,
+      "description": "Created accessible UI components using ESLint, achieving WCAG AA compliance\nIntegrated third-party APIs using ESLint, reducing integration time by 62%\nImplemented automated testing framework using Storybook, achieving 37% code coverage",
+      "technologies": [
+        "Component-Driven Development",
+        "Vercel",
+        "Storybook",
+        "ESLint"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2022-11",
+      "end_date": "2023-07",
+      "duration": "2022-11 – 2023-07",
+      "duration_months": 8,
+      "description": "Integrated third-party APIs using Svelte, reducing integration time by 49%\nOptimized frontend bundle size using Material UI, reducing load time by 48%\nIntegrated third-party APIs using Svelte, reducing integration time by 23%",
+      "technologies": [
+        "Jest",
+        "Svelte",
+        "Progressive Web Apps",
+        "Material UI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2021-01",
+      "end_date": "2022-08",
+      "duration": "2021-01 – 2022-08",
+      "duration_months": 19,
+      "description": "Developed design system using Vue.js, standardizing UI across 50000+ applications\nImproved website accessibility score to 70% using Vite\nImplemented state management solution using Vite, reducing API calls by 54%",
+      "technologies": [
+        "Vite",
+        "Vue.js",
+        "HTML",
+        "MongoDB",
+        "Figma"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CSS",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bootstrap",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Next.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Remix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vue.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prettier",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Storybook",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ESLint",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "IndexedDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Accessibility (WCAG)",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Astro",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Material UI",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed SPA Framework leveraging Bootstrap microservices architecture with Remix for caching",
+      "technologies": [
+        "Bootstrap",
+        "Remix",
+        "React"
+      ],
+      "url": "https://github.com/stevensmith/feature-store",
+      "date": "2021"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Content Management UI leveraging React microservices architecture with Dart for caching",
+      "technologies": [
+        "Next.js",
+        "Dart",
+        "React"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Developed Data Visualization Tool using Next.js, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Next.js",
+        "CSS",
+        "Dart"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": "MW06NV83"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Blake LLC Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Method let mission service claim already artist happen situation tell put\" — CVPR 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "CSS",
+    "Dart",
+    "Bootstrap",
+    "Next.js",
+    "React",
+    "Remix",
+    "Vue.js",
+    "Playwright",
+    "Prettier",
+    "Jest",
+    "Storybook",
+    "ESLint",
+    "Supabase",
+    "MongoDB",
+    "IndexedDB",
+    "Cloudflare Pages",
+    "Vercel",
+    "Render",
+    "Accessibility (WCAG)",
+    "Responsive Design",
+    "Component-Driven Development"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "DeployFast",
+    "Quantum Edge",
+    "Notion"
+  ],
+  "job_titles": [
+    "Web Developer",
+    "React Developer",
+    "Full-Stack Developer",
+    "Full-Stack Developer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9840,
+    "tier": "T5",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T14:28:41.614524",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

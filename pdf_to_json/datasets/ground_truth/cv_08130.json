@@ -1,0 +1,282 @@
+{
+  "full_name": "Patrick Mills",
+  "email": "patrick.mills@protonmail.com",
+  "location": "Jacobside, Canada",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patrick Mills",
+    "email": "patrick.mills@protonmail.com",
+    "phone": "417.951.5112x251",
+    "location": "Jacobside, Canada",
+    "linkedin_url": "https://linkedin.com/in/patrick-mills",
+    "github_url": "https://github.com/patrickmills",
+    "portfolio_url": "https://patrickmills.dev"
+  },
+  "summary": "Senior cybersecurity engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Rust, PowerShell, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Built secure CI/CD pipeline using Go, preventing 1000+ security issues\nConducted penetration testing using Bash, identifying 500+ vulnerabilities\nDesigned zero-trust architecture using Bash, securing 500+ endpoints",
+      "technologies": [
+        "Nmap",
+        "OWASP ZAP",
+        "Bash",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2020-03",
+      "end_date": "2023-03",
+      "duration": "2020-03 – 2023-03",
+      "duration_months": 36,
+      "description": "Developed threat intelligence platform using Suricata, tracking 500+ threats\nConducted penetration testing using Suricata, identifying 10000+ vulnerabilities\nImplemented SIEM solution using Python, processing 100000+ logs/day\nDesigned zero-trust architecture using Suricata, securing 10000+ endpoints",
+      "technologies": [
+        "PostgreSQL",
+        "MongoDB",
+        "Python",
+        "AWS Security Hub",
+        "Redis",
+        "Suricata"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2018-03",
+      "end_date": "2019-10",
+      "duration": "2018-03 – 2019-10",
+      "duration_months": 19,
+      "description": "Created vulnerability management program using CrowdStrike, reducing CVEs by 37%\nDesigned zero-trust architecture using CrowdStrike, securing 100+ endpoints",
+      "technologies": [
+        "SonarQube",
+        "MongoDB",
+        "Suricata",
+        "Trivy",
+        "Python",
+        "CrowdStrike"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "3.11",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2019",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "PowerShell",
+    "Bash",
+    "Sigma",
+    "OWASP ZAP",
+    "Burp Suite",
+    "Metasploit",
+    "Suricata",
+    "SonarQube",
+    "Wireshark",
+    "Splunk",
+    "CrowdStrike",
+    "Elasticsearch",
+    "MongoDB",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "Incident Response",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Snowflake",
+    "Stripe",
+    "Twilio"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "AppSec Engineer",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8130,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:07:32.900620",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

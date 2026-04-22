@@ -1,0 +1,312 @@
+{
+  "full_name": "Brenda Lutz",
+  "email": "brenda.lutz@lutz.dev",
+  "location": "Lake Paul, Singapore",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brenda Lutz",
+    "email": "brenda.lutz@lutz.dev",
+    "phone": "(623)573-6950",
+    "location": "Lake Paul, Singapore",
+    "linkedin_url": "https://linkedin.com/in/brenda-lutz",
+    "github_url": "https://github.com/brendalutz",
+    "portfolio_url": "https://brendalutz.dev"
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Rust, HCL, Bash with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Established GitOps workflows using AWS, improving deployment frequency by 56%\nEstablished chaos engineering practices using Alibaba Cloud, improving system resilience\nBuilt automated backup solution using Seldon, ensuring 5000% data protection",
+      "technologies": [
+        "Seldon",
+        "AWS",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-06",
+      "end_date": "2025-01",
+      "duration": "2021-06 – 2025-01",
+      "duration_months": 43,
+      "description": "Designed and implemented infrastructure as code using Helm, managing 500+ servers\nImplemented log aggregation using AWS, processing 1000+ logs/day",
+      "technologies": [
+        "AWS",
+        "Helm",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.15",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.46",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Built Log Aggregation Platform using HCL and Rust, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "Bash"
+      ],
+      "url": "https://github.com/brendalutz/task-scheduler",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "Bash",
+    "Python",
+    "YAML",
+    "Crossplane",
+    "Terraform",
+    "CDK",
+    "Skopeo",
+    "Podman",
+    "Buildah",
+    "Istio",
+    "Jenkins",
+    "GitHub Actions",
+    "ELK Stack",
+    "Opsgenie",
+    "Hetzner",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Seldon",
+    "Kale",
+    "TorchServe",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "MLOps",
+    "SRE Practices",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Figma",
+    "Figma"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2317,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:56:38.869466",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

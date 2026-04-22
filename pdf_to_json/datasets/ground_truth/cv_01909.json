@@ -1,0 +1,214 @@
+{
+  "full_name": "Jason Day",
+  "email": "jason.day@outlook.com",
+  "location": "Port Karenberg, UK",
+  "years_of_experience": 2.1,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jason Day",
+    "email": "jason.day@outlook.com",
+    "phone": "001-865-773-2977x41050",
+    "location": "Port Karenberg, UK",
+    "linkedin_url": "https://linkedin.com/in/jason-day",
+    "github_url": null,
+    "portfolio_url": "https://jasonday.dev"
+  },
+  "summary": "Mid-level cybersecurity specialist with 2 years building production systems. Skilled in Python, Rust, C with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Implemented SIEM solution using PostgreSQL, processing 50000+ logs/day\nImplemented identity management using PostgreSQL, securing 10000+ user identities",
+      "technologies": [
+        "Trivy",
+        "GCP Security Command Center",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "C",
+    "PowerShell",
+    "Suricata",
+    "Snort",
+    "Sigma",
+    "Wireshark",
+    "CrowdStrike",
+    "MongoDB",
+    "PostgreSQL",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "Threat Modeling",
+    "SAST/DAST",
+    "Incident Response",
+    "SOC2 Compliance",
+    "OWASP Top 10"
+  ],
+  "companies": [
+    "Spotify"
+  ],
+  "job_titles": [
+    "Penetration Tester"
+  ],
+  "universities": [
+    "MIT",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1909,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:53:16.572591",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

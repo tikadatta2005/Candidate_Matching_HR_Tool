@@ -1,0 +1,280 @@
+{
+  "full_name": "Mackenzie Martin",
+  "email": "mackenzie.martin@yahoo.com",
+  "location": "Barrettberg, Germany",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mackenzie Martin",
+    "email": "mackenzie.martin@yahoo.com",
+    "phone": "001-677-710-5400",
+    "location": "Barrettberg, Germany",
+    "linkedin_url": "https://linkedin.com/in/mackenzie-martin",
+    "github_url": "https://github.com/mackenziemartin",
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Go, Rust, Snort with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Created security awareness training using PowerShell, reducing phishing clicks by 66%\nCreated vulnerability management program using Bash, reducing CVEs by 55%",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "Metasploit"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2019-08",
+      "end_date": "2023-08",
+      "duration": "2019-08 – 2023-08",
+      "duration_months": 48,
+      "description": "Built secure CI/CD pipeline using GCP Security Command Center, preventing 5000+ security issues\nImplemented SIEM solution using OWASP Top 10, processing 500+ logs/day\nImplemented encryption solution using Angular, protecting 100+ records\nImplemented SIEM solution using Python, processing 100+ logs/day",
+      "technologies": [
+        "OWASP Top 10",
+        "Rust",
+        "GCP Security Command Center",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": "3.04",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Developed Security Dashboard using Snort, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Snort",
+        "Suricata",
+        "Metasploit"
+      ],
+      "url": "https://github.com/mackenziemartin/feature-store",
+      "date": "2024"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Developed Threat Intelligence Feed using Snort, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Metasploit",
+        "Snort",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Developed SIEM Integration using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Suricata"
+      ],
+      "url": "https://github.com/mackenziemartin/prompt-playground",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2019",
+      "credential_id": "KI81RY67"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Coleman Group Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Product pretty camera raise save sure customer break\" — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "Snort",
+    "Burp Suite",
+    "Suricata",
+    "Metasploit",
+    "Nmap",
+    "Splunk",
+    "Elasticsearch",
+    "Redis",
+    "MongoDB",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Zero Trust Architecture",
+    "Incident Response",
+    "SAST/DAST",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "Netflix",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7363,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:50:08.989687",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

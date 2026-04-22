@@ -1,0 +1,291 @@
+{
+  "full_name": "John Long",
+  "email": "john.long@protonmail.com",
+  "location": "East Rachelburgh, Canada",
+  "years_of_experience": 6.9,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Long",
+    "email": "john.long@protonmail.com",
+    "phone": "(895)888-0387",
+    "location": "East Rachelburgh, Canada",
+    "linkedin_url": "https://linkedin.com/in/john-long",
+    "github_url": "https://github.com/johnlong",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Scala, Julia, and Go. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Built end-to-end ML pipeline using Feature Engineering, processing 5000+ samples daily\nImplemented NLP solution using MLflow, processing 5000+ text documents daily",
+      "technologies": [
+        "Feature Engineering",
+        "MLflow",
+        "Scala"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2018-10",
+      "end_date": "2022-12",
+      "duration": "2018-10 – 2022-12",
+      "duration_months": 50,
+      "description": "Built real-time analytics dashboard using Dask, used by 500+ stakeholders\nImplemented NLP solution using RAG, processing 50000+ text documents daily",
+      "technologies": [
+        "RAG",
+        "Dask",
+        "SQL",
+        "XGBoost"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": "2.92",
+      "activities": "Research Assistant - ML Lab"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Computer Vision System leveraging Go microservices architecture with Julia for caching",
+      "technologies": [
+        "Julia",
+        "Go",
+        "Scala"
+      ],
+      "url": "https://github.com/johnlong/pdf-parser-toolkit",
+      "date": "2023"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Recommendation Engine leveraging Scala microservices architecture with Julia for caching",
+      "technologies": [
+        "Julia",
+        "Go",
+        "Scala"
+      ],
+      "url": "https://github.com/johnlong/code-review-bot",
+      "date": "2020"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented Data Warehouse using Julia, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "Go",
+        "Scala"
+      ],
+      "url": "https://github.com/johnlong/pdf-parser-toolkit",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Andrade, Cooley and Peterson Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "Julia",
+    "Go",
+    "Keras",
+    "Scikit-learn",
+    "OpenAI API",
+    "MLflow",
+    "Spark",
+    "Dask",
+    "Dagster",
+    "Polars",
+    "Redshift",
+    "BigQuery",
+    "AWS SageMaker",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "A/B Testing",
+    "Prompt Engineering",
+    "LLM Evaluation",
+    "NLP",
+    "Computer Vision"
+  ],
+  "companies": [
+    "Palantir",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "Technion",
+    "MIT"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8346,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:12:28.397155",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

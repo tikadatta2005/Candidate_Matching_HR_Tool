@@ -1,0 +1,288 @@
+{
+  "full_name": "John Lewis",
+  "email": "john.lewis@yahoo.com",
+  "location": "Dillonside, Netherlands",
+  "years_of_experience": 2.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Lewis",
+    "email": "john.lewis@yahoo.com",
+    "phone": "793-928-8752",
+    "location": "Dillonside, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/john-lewis",
+    "github_url": "https://github.com/johnlewis",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 3 years building production systems. Skilled in PHP, Node.js, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Built event-driven architecture using PlanetScale, processing 10000+ events daily\nMentored team of 8 junior developers on GraphQL best practices",
+      "technologies": [
+        "PlanetScale",
+        "Flask",
+        "GraphQL",
+        "ArgoCD",
+        "Agile",
+        "Fly.io"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-02",
+      "end_date": "2023-10",
+      "duration": "2023-02 – 2023-10",
+      "duration_months": 8,
+      "description": "Reduced infrastructure costs by 46% through optimization using Render\nImplemented caching layer with MySQL, reducing database load by 25%\nReduced infrastructure costs by 68% through optimization using CI/CD",
+      "technologies": [
+        "SQLite",
+        "CI/CD",
+        "MySQL",
+        "Ruby",
+        "Render",
+        "Kotlin"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2024",
+      "gpa": "3.76",
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2023",
+      "gpa": "3.66",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    },
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2020",
+      "credential_id": "RP75CM26"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Crawford, Mckinney and Cain Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Node.js",
+    "Python",
+    "Ruby",
+    "Java",
+    "Django",
+    "FastAPI",
+    "MySQL",
+    "Elasticsearch",
+    "PlanetScale",
+    "GitHub Actions",
+    "Ansible",
+    "Terraform",
+    "ArgoCD",
+    "Render",
+    "Azure",
+    "Cloudflare",
+    "Hugging Face",
+    "Google Gemini",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "Microservices",
+    "TDD",
+    "REST API Design"
+  ],
+  "companies": [
+    "Confluent",
+    "Uber"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "NUS"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3589,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:10:24.730377",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

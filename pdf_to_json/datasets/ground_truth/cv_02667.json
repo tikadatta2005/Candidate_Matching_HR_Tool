@@ -1,0 +1,338 @@
+{
+  "full_name": "Brandi Nixon",
+  "email": "brandi.nixon@outlook.com",
+  "location": "Nancyfurt, UK",
+  "years_of_experience": 6.7,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brandi Nixon",
+    "email": "brandi.nixon@outlook.com",
+    "phone": "330.919.9699x4652",
+    "location": "Nancyfurt, UK",
+    "linkedin_url": "https://linkedin.com/in/brandi-nixon",
+    "github_url": "https://github.com/brandinixon",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Bash, Python, and Rust. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Established GitOps workflows using Python, improving deployment frequency by 48%\nDesigned and implemented infrastructure as code using Python, managing 1000+ servers\nEstablished GitOps workflows using GCP, improving deployment frequency by 52%",
+      "technologies": [
+        "GitOps",
+        "Python",
+        "MLflow",
+        "GCP",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-10",
+      "end_date": "2023-11",
+      "duration": "2020-10 – 2023-11",
+      "duration_months": 37,
+      "description": "Built disaster recovery solution using AWS, achieving RTO of 460ms\nEstablished chaos engineering practices using AWS, improving system resilience\nBuilt CI/CD pipelines using Prometheus, reducing deployment time from 24s to 404ms\nBuilt disaster recovery solution using Infrastructure as Code, achieving RTO of 107ms",
+      "technologies": [
+        "AWS",
+        "Infrastructure as Code",
+        "Rust",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-09",
+      "end_date": "2020-08",
+      "duration": "2019-09 – 2020-08",
+      "duration_months": 11,
+      "description": "Implemented container orchestration using Infrastructure as Code, managing 100+ containers\nCreated monitoring and alerting system using Oracle Cloud, reducing MTTR by 33%\nImplemented log aggregation using Infrastructure as Code, processing 1000+ logs/day",
+      "technologies": [
+        "Oracle Cloud",
+        "Infrastructure as Code",
+        "Envoy",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-10",
+      "end_date": "2019-08",
+      "duration": "2018-10 – 2019-08",
+      "duration_months": 10,
+      "description": "Implemented security scanning using Terraform, identifying 50000+ vulnerabilities\nEstablished chaos engineering practices using Thanos, improving system resilience",
+      "technologies": [
+        "Incident Management",
+        "K3s",
+        "Terraform",
+        "Grafana",
+        "Thanos",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "Rust",
+    "HCL",
+    "PowerShell",
+    "Terraform",
+    "Crossplane",
+    "Docker",
+    "Istio",
+    "Linkerd",
+    "GitHub Actions",
+    "CircleCI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "PagerDuty",
+    "Prometheus",
+    "Alibaba Cloud",
+    "Linode",
+    "TensorFlow Serving",
+    "Kale",
+    "Kubeflow",
+    "Platform Engineering",
+    "MLOps",
+    "GitOps"
+  ],
+  "companies": [
+    "Nvidia",
+    "Apple",
+    "Supabase",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "SRE",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Columbia University",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2667,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:00:03.730123",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

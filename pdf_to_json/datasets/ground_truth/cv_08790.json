@@ -1,0 +1,360 @@
+{
+  "full_name": "Joe Black",
+  "email": "joe.black@outlook.com",
+  "location": "Josephside, Australia",
+  "years_of_experience": 6.7,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joe Black",
+    "email": "joe.black@outlook.com",
+    "phone": "(942)923-3439x74016",
+    "location": "Josephside, Australia",
+    "linkedin_url": "https://linkedin.com/in/joe-black",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Python, Rust.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Created self-service provisioning portal using Kubeflow, serving 100+ engineers\nImplemented security scanning using Platform Engineering, identifying 10000+ vulnerabilities\nImplemented container orchestration using Kubeflow, managing 5000+ containers",
+      "technologies": [
+        "Platform Engineering",
+        "MLOps",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-09",
+      "end_date": "2024-05",
+      "duration": "2020-09 – 2024-05",
+      "duration_months": 44,
+      "description": "Built automated backup solution using Platform Engineering, ensuring 100000% data protection\nEstablished GitOps workflows using MLOps, improving deployment frequency by 17%\nEstablished GitOps workflows using ArgoCD, improving deployment frequency by 55%",
+      "technologies": [
+        "Platform Engineering",
+        "Go",
+        "ArgoCD",
+        "AWS",
+        "MLOps",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-08",
+      "end_date": "2020-04",
+      "duration": "2019-08 – 2020-04",
+      "duration_months": 8,
+      "description": "Built automated backup solution using Docker, ensuring 100% data protection\nEstablished chaos engineering practices using MLflow, improving system resilience",
+      "technologies": [
+        "MLflow",
+        "Istio",
+        "Skopeo",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-11",
+      "end_date": "2019-06",
+      "duration": "2018-11 – 2019-06",
+      "duration_months": 7,
+      "description": "Implemented container orchestration using HCL, managing 500+ containers\nDesigned and implemented infrastructure as code using Azure DevOps, managing 1000+ servers",
+      "technologies": [
+        "Azure DevOps",
+        "Oracle Cloud",
+        "HCL",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Monitoring System leveraging Go microservices architecture with Python for caching",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Risk president civil subject determine least company special world court\" — ICML 2024",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Rust",
+    "PowerShell",
+    "HCL",
+    "CloudFormation",
+    "Crossplane",
+    "Terraform",
+    "CDK",
+    "Ansible",
+    "Istio",
+    "Kubernetes",
+    "Skopeo",
+    "Jenkins",
+    "CircleCI",
+    "Thanos",
+    "PagerDuty",
+    "Azure",
+    "Oracle Cloud",
+    "MLflow",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "SRE Practices",
+    "Zero Trust",
+    "GitOps",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Airbnb",
+    "Airbnb",
+    "PipelineIO",
+    "Stripe"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Release Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8790,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:18:40.716318",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

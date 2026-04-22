@@ -1,0 +1,349 @@
+{
+  "full_name": "Jody Acevedo",
+  "email": "jody.acevedo@gmail.com",
+  "location": "Morganland, Japan",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jody Acevedo",
+    "email": "jody.acevedo@gmail.com",
+    "phone": "5292457849",
+    "location": "Morganland, Japan",
+    "linkedin_url": "https://linkedin.com/in/jody-acevedo",
+    "github_url": null,
+    "portfolio_url": "https://jodyacevedo.dev"
+  },
+  "summary": "Engineering leader with deep technical background in YAML, Go, and PowerShell. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Established GitOps workflows using TensorFlow Serving, improving deployment frequency by 42%\nEstablished chaos engineering practices using K3s, improving system resilience\nOptimized cloud infrastructure using K3s, reducing costs by 63%",
+      "technologies": [
+        " Triton Inference Server",
+        "TensorFlow Serving",
+        "K3s",
+        "Oracle Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-06",
+      "end_date": "2025-02",
+      "duration": "2024-06 – 2025-02",
+      "duration_months": 8,
+      "description": "Implemented container orchestration using Helm, managing 10000+ containers\nImplemented log aggregation using Grafana, processing 5000+ logs/day\nDesigned and implemented infrastructure as code using GitOps, managing 5000+ servers\nBuilt automated backup solution using GitOps, ensuring 10000% data protection",
+      "technologies": [
+        "GitOps",
+        "Grafana",
+        "Helm",
+        "Azure DevOps",
+        "Buildah"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-03",
+      "end_date": "2024-04",
+      "duration": "2022-03 – 2024-04",
+      "duration_months": 25,
+      "description": "Built disaster recovery solution using Ansible, achieving RTO of 445ms\nCreated monitoring and alerting system using Pulumi, reducing MTTR by 47%\nEstablished GitOps workflows using Ansible, improving deployment frequency by 51%",
+      "technologies": [
+        "Ansible",
+        "Pulumi",
+        "MLOps",
+        "Oracle Cloud",
+        "TorchServe"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-01",
+      "end_date": "2021-09",
+      "duration": "2021-01 – 2021-09",
+      "duration_months": 8,
+      "description": "Established chaos engineering practices using Datadog, improving system resilience\nImplemented container orchestration using Istio, managing 50000+ containers",
+      "technologies": [
+        "Istio",
+        "CDK",
+        "Datadog",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2016-11",
+      "end_date": "2021-01",
+      "duration": "2016-11 – 2021-01",
+      "duration_months": 50,
+      "description": "Created monitoring and alerting system using Tekton, reducing MTTR by 17%\nEstablished GitOps workflows using Tekton, improving deployment frequency by 19%\nImplemented security scanning using MLOps, identifying 5000+ vulnerabilities\nBuilt disaster recovery solution using Kale, achieving RTO of 229ms",
+      "technologies": [
+        "MLOps",
+        "HCL",
+        "Kale",
+        "Seldon",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Go",
+    "PowerShell",
+    "Pulumi",
+    "Helm",
+    "Skopeo",
+    "Istio",
+    "Docker",
+    "Kubernetes",
+    "Tekton",
+    "GitHub Actions",
+    "CircleCI",
+    "Prometheus",
+    "PagerDuty",
+    "ELK Stack",
+    "Oracle Cloud",
+    "Hetzner",
+    "Kubeflow",
+    "TorchServe",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Kale",
+    "Chaos Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "Palantir",
+    "Spotify",
+    "Block",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5374,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:29:10.842268",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

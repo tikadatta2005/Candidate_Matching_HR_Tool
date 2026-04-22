@@ -1,0 +1,339 @@
+{
+  "full_name": "Carrie Moore",
+  "email": "carrie.moore@yahoo.com",
+  "location": "Adamhaven, Singapore",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Carrie Moore",
+    "email": "carrie.moore@yahoo.com",
+    "phone": "+1-851-785-8976x811",
+    "location": "Adamhaven, Singapore",
+    "linkedin_url": "https://linkedin.com/in/carrie-moore",
+    "github_url": "https://github.com/carriemoore",
+    "portfolio_url": "https://carriemoore.dev"
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Go, Rust, Ruby. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Implemented caching layer with Hugging Face, reducing database load by 45%\nDesigned and implemented microservices architecture using FastAPI, handling 100000+ concurrent users\nOptimized database queries using FastAPI, improving query performance by 37%",
+      "technologies": [
+        "FastAPI",
+        "Hugging Face",
+        "Azure",
+        "Replicate"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-01",
+      "end_date": "2021-12",
+      "duration": "2021-01 – 2021-12",
+      "duration_months": 11,
+      "description": "Designed and implemented message queue system using ASP.NET, processing 100000+ messages/hour\nImplemented caching layer with CockroachDB, reducing database load by 23%\nArchitected and built RESTful APIs serving 5000+ requests/day using CockroachDB, reducing response time by 69%\nLed migration from monolithic to microservices using CockroachDB, improving system scalability by 63%",
+      "technologies": [
+        "ASP.NET",
+        "FastAPI",
+        "Terraform",
+        "OpenAI API",
+        "CockroachDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2016-08",
+      "end_date": "2021-01",
+      "duration": "2016-08 – 2021-01",
+      "duration_months": 53,
+      "description": "Built automated CI/CD pipelines with ArgoCD, reducing deployment time by 51%\nDeveloped real-time data processing pipeline using Vercel, handling 5000+ transactions/second\nDeveloped real-time data processing pipeline using AWS Bedrock, handling 500+ documents/second\nDesigned and implemented microservices architecture using Vercel, handling 100+ concurrent users",
+      "technologies": [
+        "Vercel",
+        "ArgoCD",
+        "AWS Bedrock"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — MLH 2025",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Both other suffer kid painting brother he everything sense air\" — CVPR 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "Ruby",
+    "C#",
+    "PHP",
+    "Django",
+    "Flask",
+    "LlamaIndex",
+    "Gin",
+    "PostgreSQL",
+    "SQLite",
+    "Elasticsearch",
+    "DynamoDB",
+    "gRPC",
+    "Jenkins",
+    "RabbitMQ",
+    "Helm",
+    "AWS",
+    "Fly.io",
+    "Cloudflare",
+    "GCP",
+    "Vercel",
+    "Anthropic",
+    "Replicate",
+    "Claude API",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "LLM Integration",
+    "REST API Design",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "HashiCorp",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Software Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3545,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:09:54.889643",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

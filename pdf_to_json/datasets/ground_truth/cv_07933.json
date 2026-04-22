@@ -1,0 +1,376 @@
+{
+  "full_name": "Anthony Peterson",
+  "email": "anthony.peterson@outlook.com",
+  "location": "Angelachester, Germany",
+  "years_of_experience": 11.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Anthony Peterson",
+    "email": "anthony.peterson@outlook.com",
+    "phone": "200.686.3802x0529",
+    "location": "Angelachester, Germany",
+    "linkedin_url": "https://linkedin.com/in/anthony-peterson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 11 years driving technical strategy and team excellence. Expert in YAML, PowerShell, Ansible with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Established chaos engineering practices using Terraform, improving system resilience\nBuilt disaster recovery solution using Grafana, achieving RTO of 275ms\nOptimized cloud infrastructure using Kubernetes, reducing costs by 29%\nCreated monitoring and alerting system using Grafana, reducing MTTR by 59%",
+      "technologies": [
+        "Oracle Cloud",
+        "Azure",
+        "Grafana",
+        "Kubernetes",
+        "ArgoCD",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-07",
+      "duration": "2022-06 – 2023-07",
+      "duration_months": 13,
+      "description": "Optimized cloud infrastructure using MLflow, reducing costs by 26%\nBuilt automated backup solution using Tekton, ensuring 50000% data protection\nImplemented log aggregation using Tekton, processing 500+ logs/day",
+      "technologies": [
+        "Tekton",
+        "DigitalOcean",
+        "MLflow",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-10",
+      "end_date": "2021-12",
+      "duration": "2018-10 – 2021-12",
+      "duration_months": 38,
+      "description": "Implemented container orchestration using Prometheus, managing 5000+ containers\nBuilt disaster recovery solution using Buildah, achieving RTO of 142ms\nBuilt automated backup solution using Buildah, ensuring 1000% data protection",
+      "technologies": [
+        "Prometheus",
+        "Go",
+        "Argo Workflows",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-03",
+      "end_date": "2018-07",
+      "duration": "2015-03 – 2018-07",
+      "duration_months": 40,
+      "description": "Optimized cloud infrastructure using HCL, reducing costs by 32%\nCreated monitoring and alerting system using DigitalOcean, reducing MTTR by 52%\nDesigned and implemented infrastructure as code using HCL, managing 500+ servers",
+      "technologies": [
+        "HCL",
+        "Helm",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-03",
+      "end_date": "2015-02",
+      "duration": "2014-03 – 2015-02",
+      "duration_months": 11,
+      "description": "Implemented container orchestration using CloudFormation, managing 500+ containers\nImplemented log aggregation using PagerDuty, processing 100+ logs/day",
+      "technologies": [
+        "CircleCI",
+        "CloudFormation",
+        "PagerDuty",
+        "Seldon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": "3.26",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2020",
+      "credential_id": null
+    },
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Leader report walk candidate great poor within environmental soon actually current\" — ArXiv 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "Ansible",
+    "CloudFormation",
+    "Terraform",
+    "CDK",
+    "Istio",
+    "Envoy",
+    "CircleCI",
+    "Jenkins",
+    "GitHub Actions",
+    "GitLab CI",
+    "Argo Workflows",
+    "Grafana",
+    "PagerDuty",
+    "Datadog",
+    "Prometheus",
+    "VictoriaMetrics",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Kale",
+    "TorchServe",
+    "MLflow",
+    "Platform Engineering",
+    "GitOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Tesla",
+    "AgentForge",
+    "VectorDB Inc",
+    "Shopify",
+    "OpenAI"
+  ],
+  "job_titles": [
+    "SRE",
+    "Cloud Engineer",
+    "Cloud Engineer",
+    "Release Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "NUS",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7933,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:03:05.281644",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "full_name": "Larry Horne",
+  "email": "larry.horne@yahoo.com",
+  "location": "Veronicaburgh, Japan",
+  "years_of_experience": 4.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Larry Horne",
+    "email": "larry.horne@yahoo.com",
+    "phone": "(592)584-0645",
+    "location": "Veronicaburgh, Japan",
+    "linkedin_url": "https://linkedin.com/in/larry-horne",
+    "github_url": "https://github.com/larryhorne",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using Go, HCL, CloudFormation. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Created self-service provisioning portal using Azure, serving 100+ engineers\nBuilt automated backup solution using TensorFlow Serving, ensuring 10000% data protection\nEstablished GitOps workflows using Crossplane, improving deployment frequency by 46%",
+      "technologies": [
+        "Crossplane",
+        "CDK",
+        "Terraform",
+        "TensorFlow Serving",
+        "Azure",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-07",
+      "end_date": "2025-03",
+      "duration": "2024-07 – 2025-03",
+      "duration_months": 8,
+      "description": "Built automated backup solution using Jenkins, ensuring 1000% data protection\nBuilt CI/CD pipelines using VictoriaMetrics, reducing deployment time from 9s to 348ms\nBuilt CI/CD pipelines using Alibaba Cloud, reducing deployment time from 15s to 261ms",
+      "technologies": [
+        "VictoriaMetrics",
+        "ArgoCD",
+        "Azure",
+        "Jenkins",
+        "PowerShell",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-10",
+      "end_date": "2024-03",
+      "duration": "2021-10 – 2024-03",
+      "duration_months": 29,
+      "description": "Implemented log aggregation using Pulumi, processing 100+ logs/day\nImplemented log aggregation using Pulumi, processing 10000+ logs/day\nOptimized cloud infrastructure using TorchServe, reducing costs by 36%",
+      "technologies": [
+        "TorchServe",
+        "Podman",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": "2.89",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Last while seven trouble set blood less\" — ICML 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Usually blue myself treat Congress million day standard\" — ArXiv 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "CloudFormation",
+    "Pulumi",
+    "ArgoCD",
+    "Podman",
+    "Buildah",
+    "Linkerd",
+    "GitLab CI",
+    "Tekton",
+    "Opsgenie",
+    "Prometheus",
+    "Hetzner",
+    "GCP",
+    "Oracle Cloud",
+    "Kale",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TorchServe",
+    "Zero Trust",
+    "Incident Management",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "MLOps"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Stripe",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3855,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:13:26.258106",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

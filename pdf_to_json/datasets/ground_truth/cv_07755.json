@@ -1,0 +1,306 @@
+{
+  "full_name": "Hannah Barnes",
+  "email": "hannah.barnes@barnes.dev",
+  "location": "Williamshire, USA",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Hannah Barnes",
+    "email": "hannah.barnes@barnes.dev",
+    "phone": "001-851-478-0307",
+    "location": "Williamshire, USA",
+    "linkedin_url": "https://linkedin.com/in/hannah-barnes",
+    "github_url": "https://github.com/hannahbarnes",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 5 years building production systems. Skilled in Ruby, Node.js, Kotlin with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Optimized database queries using DigitalOcean, improving query performance by 22%\nOptimized database queries using Neon, improving query performance by 56%\nLed migration from monolithic to microservices using Elasticsearch, improving system scalability by 49%",
+      "technologies": [
+        "Elasticsearch",
+        "Neon",
+        "DigitalOcean",
+        "Hugging Face",
+        "Vercel"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2021-05",
+      "end_date": "2025-07",
+      "duration": "2021-05 – 2025-07",
+      "duration_months": 50,
+      "description": "Built automated CI/CD pipelines with FastAPI, reducing deployment time by 23%\nMentored team of 8 junior developers on Flask best practices\nDesigned and implemented microservices architecture using C#, handling 100+ concurrent users\nImplemented caching layer with C#, reducing database load by 66%",
+      "technologies": [
+        "TypeScript",
+        "FastAPI",
+        "Flask",
+        "Hugging Face",
+        "C#",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Hackathon Winner"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.78",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed and implemented Data Sync Platform with Kotlin, integrating with FastAPI for seamless data flow",
+      "technologies": [
+        "Node.js",
+        "Kotlin",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Cache Layer with Rust and PHP, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "PHP",
+        "Kotlin"
+      ],
+      "url": "https://github.com/hannahbarnes/log-aggregator",
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created Message Queue System leveraging FastAPI for core functionality and PHP for optimization",
+      "technologies": [
+        "PHP",
+        "FastAPI",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sanchez Inc Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Miller, Baker and Wright Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Role visit reach past oil cultural\" — ArXiv 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Node.js",
+    "Kotlin",
+    "Rust",
+    "PHP",
+    "FastAPI",
+    "Spring Boot",
+    "CockroachDB",
+    "Redis",
+    "DynamoDB",
+    "MongoDB",
+    "SQLite",
+    "GitHub Actions",
+    "Helm",
+    "Docker",
+    "RabbitMQ",
+    "Railway",
+    "Heroku",
+    "Google Gemini",
+    "Anthropic",
+    "TDD",
+    "REST API Design"
+  ],
+  "companies": [
+    "ParseLab",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "EPFL",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7755,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:58:57.689181",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

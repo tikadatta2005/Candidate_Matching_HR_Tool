@@ -1,0 +1,293 @@
+{
+  "full_name": "Henry Jones",
+  "email": "henry.jones@jones.dev",
+  "location": "South Ericfurt, Singapore",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Henry Jones",
+    "email": "henry.jones@jones.dev",
+    "phone": "(486)395-2938",
+    "location": "South Ericfurt, Singapore",
+    "linkedin_url": "https://linkedin.com/in/henry-jones",
+    "github_url": "https://github.com/henryjones",
+    "portfolio_url": "https://henryjones.dev"
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 5 years building production systems. Skilled in HCL, YAML, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Implemented log aggregation using PagerDuty, processing 5000+ logs/day\nImplemented security scanning using GitLab CI, identifying 1000+ vulnerabilities\nDesigned and implemented infrastructure as code using PagerDuty, managing 10000+ servers\nOptimized cloud infrastructure using PagerDuty, reducing costs by 57%",
+      "technologies": [
+        "CircleCI",
+        "PagerDuty",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-12",
+      "end_date": "2022-10",
+      "duration": "2020-12 – 2022-10",
+      "duration_months": 22,
+      "description": "Built disaster recovery solution using CircleCI, achieving RTO of 157ms\nImplemented log aggregation using Docker, processing 100000+ logs/day",
+      "technologies": [
+        "Skopeo",
+        "Docker",
+        "GitLab CI",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": "3.80",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2022",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Python",
+    "Ansible",
+    "CDK",
+    "ArgoCD",
+    "Linkerd",
+    "Podman",
+    "Buildah",
+    "Istio",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Argo Workflows",
+    "CircleCI",
+    "Grafana",
+    "ELK Stack",
+    "Hetzner",
+    "DigitalOcean",
+    "GCP",
+    "Linode",
+    "Seldon",
+    "Kubeflow",
+    "Incident Management",
+    "SRE Practices",
+    "MLOps",
+    "Infrastructure as Code",
+    "GitOps"
+  ],
+  "companies": [
+    "Microsoft",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3224,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:06:20.645514",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

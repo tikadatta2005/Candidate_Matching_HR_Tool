@@ -1,0 +1,284 @@
+{
+  "full_name": "Kelli Pena",
+  "email": "kelli.pena@protonmail.com",
+  "location": "Lake Rebeccamouth, Germany",
+  "years_of_experience": 2.5,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kelli Pena",
+    "email": "kelli.pena@protonmail.com",
+    "phone": "001-299-756-6637x2438",
+    "location": "Lake Rebeccamouth, Germany",
+    "linkedin_url": "https://linkedin.com/in/kelli-pena",
+    "github_url": "https://github.com/kellipena",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 2 years building production systems. Skilled in R, Scala, TensorFlow with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Built ML model serving infrastructure using Spark, handling 100+ predictions/day\nDeveloped data visualization tools using Spark, used by 5000+ analysts\nBuilt real-time analytics dashboard using OpenAI API, used by 100+ stakeholders\nDeveloped computer vision models using PyTorch, achieving 16% accuracy",
+      "technologies": [
+        "OpenAI API",
+        "Scala",
+        "PyTorch",
+        "Spark"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2023-04",
+      "end_date": "2023-12",
+      "duration": "2023-04 – 2023-12",
+      "duration_months": 8,
+      "description": "Built real-time analytics dashboard using GCP Vertex AI, used by 100+ stakeholders\nCreated feature engineering pipeline using Go, reducing preprocessing time by 32%\nBuilt ML model serving infrastructure using Go, handling 10000+ predictions/day",
+      "technologies": [
+        "GCP Vertex AI",
+        "Fine-tuning",
+        "A/B Testing",
+        "Go",
+        "Feature Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Analytics Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Designed MLOps Platform leveraging Scala microservices architecture with Feature Engineering for caching",
+      "technologies": [
+        "R",
+        "Scala",
+        "Feature Engineering"
+      ],
+      "url": "https://github.com/kellipena/config-manager",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Graham-Little Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2020",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Pittman PLC Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Scala",
+    "TensorFlow",
+    "LightGBM",
+    "PyTorch",
+    "XGBoost",
+    "OpenCV",
+    "Spark",
+    "Airflow",
+    "Dagster",
+    "DVC",
+    "NumPy",
+    "Pinecone",
+    "Snowflake",
+    "Redshift",
+    "Databricks",
+    "Databricks",
+    "Lambda Labs",
+    "GCP Vertex AI",
+    "Azure ML",
+    "Computer Vision",
+    "MLOps",
+    "Statistical Modeling",
+    "Vector Databases",
+    "NLP"
+  ],
+  "companies": [
+    "Amazon",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4626,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:22:01.769563",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "full_name": "Heather Perez",
+  "email": "heather.perez@perez.dev",
+  "location": "South Cindy, UAE",
+  "years_of_experience": 5.6,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Heather Perez",
+    "email": "heather.perez@perez.dev",
+    "phone": "(722)632-6017",
+    "location": "South Cindy, UAE",
+    "linkedin_url": "https://linkedin.com/in/heather-perez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Kotlin, PHP, Go.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Built automated CI/CD pipelines with Rails, reducing deployment time by 53%\nDesigned and implemented microservices architecture using Rails, handling 50000+ concurrent users",
+      "technologies": [
+        "Rails",
+        "Python",
+        "C#",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-02",
+      "end_date": "2024-06",
+      "duration": "2020-02 – 2024-06",
+      "duration_months": 52,
+      "description": "Designed and implemented microservices architecture using CockroachDB, handling 1000+ concurrent users\nArchitected and built RESTful APIs serving 500+ requests/day using PHP, reducing response time by 54%\nLed migration from monolithic to microservices using Node.js, improving system scalability by 36%\nImplemented caching layer with CockroachDB, reducing database load by 20%",
+      "technologies": [
+        "Node.js",
+        "PHP",
+        "CockroachDB",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.01",
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed Microservices Platform leveraging LangChain microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "LangChain",
+        "Java"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Event Streaming Service using FastAPI, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Kotlin",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": "DN88KO32"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "PHP",
+    "Go",
+    "Java",
+    "FastAPI",
+    "LangChain",
+    "CockroachDB",
+    "MySQL",
+    "gRPC",
+    "Git",
+    "Helm",
+    "Fly.io",
+    "Cloudflare",
+    "Railway",
+    "Google Gemini",
+    "Anthropic",
+    "Microservices",
+    "GraphQL",
+    "Event-Driven Architecture",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Figma",
+    "OpenAI"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Washington",
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3297,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:07:09.871532",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

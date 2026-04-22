@@ -1,0 +1,325 @@
+{
+  "full_name": "William Smith",
+  "email": "william.smith@outlook.com",
+  "location": "Lake Patrick, Canada",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "William Smith",
+    "email": "william.smith@outlook.com",
+    "phone": "+1-497-705-8067",
+    "location": "Lake Patrick, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/williamsmith",
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Bash, PowerShell, C with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Built incident response automation using Nessus, reducing recovery time by 51%\nDeveloped threat intelligence platform using GCP Security Command Center, tracking 10000+ threats",
+      "technologies": [
+        "GCP Security Command Center",
+        "MongoDB",
+        "Nessus",
+        "Threat Modeling"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2019-11",
+      "end_date": "2021-12",
+      "duration": "2019-11 – 2021-12",
+      "duration_months": 25,
+      "description": "Built secure CI/CD pipeline using Trivy, preventing 5000+ security issues\nImplemented SIEM solution using PostgreSQL, processing 100000+ logs/day",
+      "technologies": [
+        "Splunk",
+        "Trivy",
+        "PostgreSQL",
+        "OWASP Top 10"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.31",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Security Dashboard leveraging C microservices architecture with Snort for caching",
+      "technologies": [
+        "C",
+        "Snort",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Created Encryption Utility leveraging Snort for core functionality and Metasploit for optimization",
+      "technologies": [
+        "Snort",
+        "Burp Suite",
+        "Metasploit"
+      ],
+      "url": "https://github.com/williamsmith/vector-search-api",
+      "date": "2021"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Encryption Utility using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "C",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Rogers, Walter and Delgado Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Old environmental scene throughout window president office wide mention hour\" — NeurIPS 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2024",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "C",
+    "Go",
+    "Rust",
+    "Sigma",
+    "Burp Suite",
+    "Snort",
+    "Metasploit",
+    "Wireshark",
+    "Trivy",
+    "Nmap",
+    "Nessus",
+    "Hashicorp Vault",
+    "Elasticsearch",
+    "Redis",
+    "PostgreSQL",
+    "MongoDB",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "OWASP Top 10",
+    "SAST/DAST",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "InfraCore",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Architect"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.A.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8879,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:19:32.335580",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

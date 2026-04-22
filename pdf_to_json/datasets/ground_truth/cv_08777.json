@@ -1,0 +1,341 @@
+{
+  "full_name": "Joshua Scott",
+  "email": "joshua.scott@yahoo.com",
+  "location": "East Kristen, Netherlands",
+  "years_of_experience": 12.1,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Joshua Scott",
+    "email": "joshua.scott@yahoo.com",
+    "phone": "452.633.3542x1135",
+    "location": "East Kristen, Netherlands",
+    "linkedin_url": null,
+    "github_url": "https://github.com/joshuascott",
+    "portfolio_url": "https://joshuascott.dev"
+  },
+  "summary": "Principal devops / sre / mlops architect with 12+ years defining technical strategy for enterprise transformations. Subject matter expert in Python, PowerShell, HCL.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Implemented container orchestration using Buildah, managing 1000+ containers\nImplemented security scanning using HCL, identifying 500+ vulnerabilities",
+      "technologies": [
+        "GitLab CI",
+        "CloudFormation",
+        "Bash",
+        "Azure DevOps",
+        "HCL",
+        "Buildah"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-06",
+      "end_date": "2021-10",
+      "duration": "2018-06 – 2021-10",
+      "duration_months": 40,
+      "description": "Built disaster recovery solution using Pulumi, achieving RTO of 442ms\nBuilt CI/CD pipelines using Hetzner, reducing deployment time from 19s to 409ms\nDesigned and implemented infrastructure as code using Pulumi, managing 500+ servers",
+      "technologies": [
+        "Skopeo",
+        "Pulumi",
+        "DigitalOcean",
+        "GitHub Actions",
+        "Hetzner"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2013-07",
+      "end_date": "2017-12",
+      "duration": "2013-07 – 2017-12",
+      "duration_months": 53,
+      "description": "Optimized cloud infrastructure using CDK, reducing costs by 54%\nBuilt automated backup solution using GitOps, ensuring 1000% data protection\nImplemented log aggregation using Docker, processing 1000+ logs/day\nCreated monitoring and alerting system using Hetzner, reducing MTTR by 42%",
+      "technologies": [
+        "Docker",
+        "GitOps",
+        "Hetzner",
+        "Bash",
+        "CDK",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": "3.41",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Cost indeed order evening add poor\" — CVPR 2024",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Really sell imagine raise order surface thousand finish candidate\" — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Bell PLC Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Then them trial increase several south example\" — IEEE 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "HCL",
+    "Go",
+    "Bash",
+    "CDK",
+    "Crossplane",
+    "Ansible",
+    "Terraform",
+    "CloudFormation",
+    "Docker",
+    "Skopeo",
+    "Istio",
+    "Envoy",
+    "GitLab CI",
+    "Azure DevOps",
+    "Datadog",
+    "ELK Stack",
+    "DigitalOcean",
+    "GCP",
+    "Linode",
+    "Seldon",
+    "Kubeflow",
+    "Infrastructure as Code",
+    "Incident Management",
+    "SRE Practices",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Datadog",
+    "Netflix",
+    "Notion"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Cloud Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8777,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:18:33.330034",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

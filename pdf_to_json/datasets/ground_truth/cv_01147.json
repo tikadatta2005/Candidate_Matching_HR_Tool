@@ -1,0 +1,283 @@
+{
+  "full_name": "Kathleen Williams",
+  "email": "kathleen.williams@protonmail.com",
+  "location": "Gomezhaven, France",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kathleen Williams",
+    "email": "kathleen.williams@protonmail.com",
+    "phone": "(887)835-4453x4514",
+    "location": "Gomezhaven, France",
+    "linkedin_url": "https://linkedin.com/in/kathleen-williams",
+    "github_url": "https://github.com/kathleenwilliams",
+    "portfolio_url": "https://kathleenwilliams.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Go, and Terraform. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Built disaster recovery solution using Ansible, achieving RTO of 302ms\nBuilt CI/CD pipelines using Linode, reducing deployment time from 5s to 294ms",
+      "technologies": [
+        "TensorFlow Serving",
+        "SRE Practices",
+        "Linode",
+        "Ansible",
+        "Prometheus",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-01",
+      "end_date": "2023-02",
+      "duration": "2019-01 – 2023-02",
+      "duration_months": 49,
+      "description": "Built CI/CD pipelines using Docker, reducing deployment time from 12s to 200ms\nEstablished chaos engineering practices using Podman, improving system resilience",
+      "technologies": [
+        "Infrastructure as Code",
+        "Docker",
+        "Podman"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-10",
+      "end_date": "2018-12",
+      "duration": "2017-10 – 2018-12",
+      "duration_months": 14,
+      "description": "Optimized cloud infrastructure using Azure DevOps, reducing costs by 51%\nImplemented container orchestration using Bash, managing 5000+ containers\nCreated self-service provisioning portal using  Triton Inference Server, serving 10000+ engineers\nBuilt disaster recovery solution using Opsgenie, achieving RTO of 144ms",
+      "technologies": [
+        "Azure DevOps",
+        "Opsgenie",
+        "CircleCI",
+        "Bash",
+        "GitHub Actions",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": "3.43",
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed Container Registry leveraging Oracle Cloud microservices architecture with Rust for caching",
+      "technologies": [
+        "Rust",
+        "Go",
+        "Oracle Cloud"
+      ],
+      "url": "https://github.com/kathleenwilliams/ml-model-registry",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Program their media skill no task\" — ArXiv 2021",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "Terraform",
+    "Crossplane",
+    "Ansible",
+    "Envoy",
+    "Buildah",
+    "Jenkins",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Argo Workflows",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "AWS",
+    "Oracle Cloud",
+    "GCP",
+    "TensorFlow Serving",
+    "MLflow",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Google",
+    "Tesla"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Platform Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Technion",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1147,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:46:51.810357",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

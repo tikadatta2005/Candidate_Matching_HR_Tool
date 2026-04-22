@@ -1,0 +1,350 @@
+{
+  "full_name": "Brittany Sanders",
+  "email": "brittany.sanders@protonmail.com",
+  "location": "South Jo, Netherlands",
+  "years_of_experience": 11.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brittany Sanders",
+    "email": "brittany.sanders@protonmail.com",
+    "phone": "(706)948-2379x613",
+    "location": "South Jo, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/brittany-sanders",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Bash, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Built disaster recovery solution using Incident Management, achieving RTO of 484ms\nBuilt automated backup solution using Kubernetes, ensuring 5000% data protection\nOptimized cloud infrastructure using Incident Management, reducing costs by 27%\nImplemented log aggregation using GitLab CI, processing 50000+ logs/day",
+      "technologies": [
+        "Incident Management",
+        "Kubernetes",
+        "GitLab CI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2017-10",
+      "end_date": "2021-09",
+      "duration": "2017-10 – 2021-09",
+      "duration_months": 47,
+      "description": "Built disaster recovery solution using SRE Practices, achieving RTO of 121ms\nEstablished chaos engineering practices using Linkerd, improving system resilience",
+      "technologies": [
+        "Linkerd",
+        "SRE Practices",
+        "Prometheus",
+        "Terraform",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2013-08",
+      "end_date": "2017-04",
+      "duration": "2013-08 – 2017-04",
+      "duration_months": 44,
+      "description": "Implemented security scanning using TorchServe, identifying 100000+ vulnerabilities\nBuilt CI/CD pipelines using K3s, reducing deployment time from 2s to 430ms\nImplemented container orchestration using TorchServe, managing 5000+ containers",
+      "technologies": [
+        "TorchServe",
+        "K3s",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": "KS18FE32"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Research southern in institution view\" — ArXiv 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Go",
+    "CDK",
+    "ArgoCD",
+    "Crossplane",
+    "CloudFormation",
+    "Ansible",
+    "Buildah",
+    "Podman",
+    "Linkerd",
+    "Jenkins",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitHub Actions",
+    "GitLab CI",
+    "Prometheus",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "Linode",
+    "Hetzner",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kale",
+    "Seldon",
+    "MLflow",
+    "Platform Engineering",
+    "MLOps",
+    "Incident Management",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Block",
+    "AgentForge",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4540,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:03.814540",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

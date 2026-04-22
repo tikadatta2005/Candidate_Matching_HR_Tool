@@ -1,0 +1,299 @@
+{
+  "full_name": "Walter Wood",
+  "email": "walter.wood@wood.dev",
+  "location": "Rothfurt, Brazil",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Walter Wood",
+    "email": "walter.wood@wood.dev",
+    "phone": "4766339689",
+    "location": "Rothfurt, Brazil",
+    "linkedin_url": "https://linkedin.com/in/walter-wood",
+    "github_url": "https://github.com/walterwood",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, TypeScript, and Rust. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Implemented caching layer with TDD, reducing database load by 45%\nImplemented caching layer with GCP, reducing database load by 64%\nBuilt automated CI/CD pipelines with Vercel, reducing deployment time by 63%\nBuilt event-driven architecture using Vercel, processing 50000+ events daily",
+      "technologies": [
+        "GCP",
+        "GitHub Actions",
+        "TDD",
+        "Vercel"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-08",
+      "end_date": "2022-08",
+      "duration": "2020-08 – 2022-08",
+      "duration_months": 24,
+      "description": "Implemented caching layer with TypeScript, reducing database load by 15%\nDesigned and implemented microservices architecture using REST API Design, handling 1000+ concurrent users",
+      "technologies": [
+        "REST API Design",
+        "TypeScript",
+        "Microservices",
+        "Azure",
+        "Rust",
+        "gRPC"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2018-12",
+      "end_date": "2020-03",
+      "duration": "2018-12 – 2020-03",
+      "duration_months": 15,
+      "description": "Designed and implemented message queue system using DynamoDB, processing 1000+ messages/hour\nCreated authentication and authorization system using Event-Driven Architecture, securing 100+ user accounts",
+      "technologies": [
+        "Event-Driven Architecture",
+        "Azure",
+        "AWS",
+        "DynamoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "2.92",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Created Data Sync Platform leveraging Rust for core functionality and FastAPI for optimization",
+      "technologies": [
+        "FastAPI",
+        "LangChain",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Bernard and Sons Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2019",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "TypeScript",
+    "Rust",
+    "LangChain",
+    "FastAPI",
+    "MongoDB",
+    "MySQL",
+    "GitHub Actions",
+    "Git",
+    "Ansible",
+    "Fly.io",
+    "Cloudflare",
+    "Railway",
+    "Render",
+    "AWS Bedrock",
+    "Claude API",
+    "Hugging Face",
+    "LLM Integration",
+    "TDD",
+    "CI/CD",
+    "Scrum"
+  ],
+  "companies": [
+    "Apple",
+    "Airbnb",
+    "Figma"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "API Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9306,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:23:37.818124",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "full_name": "Erica Mccarty",
+  "email": "erica.mccarty@protonmail.com",
+  "location": "Charlesville, Australia",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Erica Mccarty",
+    "email": "erica.mccarty@protonmail.com",
+    "phone": "6868152578",
+    "location": "Charlesville, Australia",
+    "linkedin_url": "https://linkedin.com/in/erica-mccarty",
+    "github_url": "https://github.com/ericamccarty",
+    "portfolio_url": "https://ericamccarty.dev"
+  },
+  "summary": "Senior backend engineering engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Go, Java, Rust with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Architected and built RESTful APIs serving 5000+ requests/day using Azure OpenAI, reducing response time by 29%\nOptimized database queries using Heroku, improving query performance by 34%\nReduced infrastructure costs by 24% through optimization using Kafka",
+      "technologies": [
+        "Kafka",
+        "Jenkins",
+        "Heroku",
+        "Azure OpenAI",
+        "C#"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2020-01",
+      "end_date": "2024-02",
+      "duration": "2020-01 – 2024-02",
+      "duration_months": 49,
+      "description": "Designed and implemented message queue system using Gin, processing 50000+ messages/hour\nMentored team of 3 junior developers on Gin best practices\nBuilt automated CI/CD pipelines with SQLite, reducing deployment time by 16%",
+      "technologies": [
+        "Gin",
+        "SQLite",
+        "Event-Driven Architecture",
+        "Actix",
+        "Kotlin",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Hackathon Winner"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Created GraphQL Server leveraging FastAPI for core functionality and Java for optimization",
+      "technologies": [
+        "Java",
+        "Rust",
+        "FastAPI"
+      ],
+      "url": "https://github.com/ericamccarty/schema-validator",
+      "date": "2021"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Built Cache Layer using Rust and ASP.NET, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Rust",
+        "Go",
+        "ASP.NET"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Developed Database Proxy using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Java",
+        "FastAPI",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Gas hot tonight performance\" — EMNLP 2024",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Decide lay war just employee receive parent system\" — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Us consider baby southern forward person also edge\" — CVPR 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Java",
+    "Rust",
+    "ASP.NET",
+    "FastAPI",
+    "Cassandra",
+    "Neon",
+    "SQLite",
+    "gRPC",
+    "Kafka",
+    "Nginx",
+    "Fly.io",
+    "Render",
+    "Vercel",
+    "Railway",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Replicate",
+    "Microservices",
+    "Event-Driven Architecture",
+    "TDD",
+    "CI/CD"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "UIUC",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9606,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:26:28.607200",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

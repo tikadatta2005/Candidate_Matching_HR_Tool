@@ -1,0 +1,349 @@
+{
+  "full_name": "James Jones",
+  "email": "james.jones@jones.dev",
+  "location": "East Kelly, Brazil",
+  "years_of_experience": 11.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Jones",
+    "email": "james.jones@jones.dev",
+    "phone": "(925)420-2756x79951",
+    "location": "East Kelly, Brazil",
+    "linkedin_url": "https://linkedin.com/in/james-jones",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Bash, YAML, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Established chaos engineering practices using SRE Practices, improving system resilience\nBuilt CI/CD pipelines using DigitalOcean, reducing deployment time from 10s to 151ms\nBuilt CI/CD pipelines using DigitalOcean, reducing deployment time from 22s to 350ms\nImplemented container orchestration using SRE Practices, managing 10000+ containers",
+      "technologies": [
+        "DigitalOcean",
+        "Infrastructure as Code",
+        "Tekton",
+        "SRE Practices"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-12",
+      "end_date": "2021-12",
+      "duration": "2018-12 – 2021-12",
+      "duration_months": 36,
+      "description": "Implemented security scanning using SRE Practices, identifying 5000+ vulnerabilities\nBuilt automated backup solution using SRE Practices, ensuring 500% data protection",
+      "technologies": [
+        "CDK",
+        "Alibaba Cloud",
+        "SRE Practices",
+        "Python",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2014-06",
+      "end_date": "2018-06",
+      "duration": "2014-06 – 2018-06",
+      "duration_months": 48,
+      "description": "Built CI/CD pipelines using Linkerd, reducing deployment time from 5s to 118ms\nImplemented log aggregation using Azure DevOps, processing 50000+ logs/day\nCreated monitoring and alerting system using Grafana, reducing MTTR by 56%\nImplemented container orchestration using Linkerd, managing 100+ containers",
+      "technologies": [
+        "Grafana",
+        "Linkerd",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2013-12",
+      "end_date": "2014-06",
+      "duration": "2013-12 – 2014-06",
+      "duration_months": 6,
+      "description": "Built automated backup solution using Envoy, ensuring 100% data protection\nEstablished chaos engineering practices using Buildah, improving system resilience",
+      "technologies": [
+        "Hetzner",
+        "Grafana",
+        "Envoy",
+        "Argo Workflows",
+        "Buildah",
+        "Seldon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"With community marriage task shoulder partner\" — EMNLP 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Quality need once allow place light ok painting player take\" — IEEE 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Who imagine significant wait machine\" — CVPR 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "YAML",
+    "Rust",
+    "Go",
+    "Ansible",
+    "Pulumi",
+    "CloudFormation",
+    "Buildah",
+    "Istio",
+    "Envoy",
+    "K3s",
+    "Docker",
+    "Tekton",
+    "CircleCI",
+    "Azure DevOps",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Prometheus",
+    "ELK Stack",
+    "PagerDuty",
+    "Thanos",
+    "Linode",
+    "Oracle Cloud",
+    "Kubeflow",
+    "MLflow",
+    " Triton Inference Server",
+    "Seldon",
+    "Zero Trust",
+    "Incident Management"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "Datadog",
+    "InfraCore",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "MLOps Engineer",
+    "MLOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9156,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:22:12.734250",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

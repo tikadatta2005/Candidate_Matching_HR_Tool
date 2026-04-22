@@ -1,0 +1,376 @@
+{
+  "full_name": "Tammy Lynch",
+  "email": "tammy.lynch@gmail.com",
+  "location": "North Douglas, Canada",
+  "years_of_experience": 17.5,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Tammy Lynch",
+    "email": "tammy.lynch@gmail.com",
+    "phone": "308.882.0378x208",
+    "location": "North Douglas, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/tammylynch",
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Bash, Go, HCL with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Implemented log aggregation using Hetzner, processing 500+ logs/day\nCreated monitoring and alerting system using Go, reducing MTTR by 34%\nEstablished chaos engineering practices using Hetzner, improving system resilience\nBuilt automated backup solution using DigitalOcean, ensuring 100000% data protection",
+      "technologies": [
+        "HCL",
+        "DigitalOcean",
+        "Hetzner",
+        "Go",
+        "Docker",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-11",
+      "end_date": "2021-11",
+      "duration": "2018-11 – 2021-11",
+      "duration_months": 36,
+      "description": "Established chaos engineering practices using Incident Management, improving system resilience\nBuilt CI/CD pipelines using Incident Management, reducing deployment time from 3s to 216ms\nBuilt automated backup solution using MLflow, ensuring 1000% data protection",
+      "technologies": [
+        "Crossplane",
+        "Incident Management",
+        "MLflow"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-11",
+      "end_date": "2018-10",
+      "duration": "2014-11 – 2018-10",
+      "duration_months": 47,
+      "description": "Built automated backup solution using CloudFormation, ensuring 500% data protection\nCreated monitoring and alerting system using ELK Stack, reducing MTTR by 46%",
+      "technologies": [
+        "CloudFormation",
+        "TorchServe",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2011-02",
+      "end_date": "2014-07",
+      "duration": "2011-02 – 2014-07",
+      "duration_months": 41,
+      "description": "Built CI/CD pipelines using Podman, reducing deployment time from 20s to 152ms\nCreated self-service provisioning portal using Opsgenie, serving 1000+ engineers\nBuilt CI/CD pipelines using Thanos, reducing deployment time from 13s to 499ms",
+      "technologies": [
+        "GCP",
+        "Opsgenie",
+        "Podman",
+        "Thanos",
+        "GitOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2007-10",
+      "end_date": "2010-12",
+      "duration": "2007-10 – 2010-12",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using VictoriaMetrics, serving 5000+ engineers\nCreated monitoring and alerting system using GitHub Actions, reducing MTTR by 24%",
+      "technologies": [
+        "Seldon",
+        "GitHub Actions",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2006",
+      "gpa": "2.96",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Disaster Recovery System with Bash and HCL, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "HCL",
+    "Rust",
+    "ArgoCD",
+    "Helm",
+    "Crossplane",
+    "CDK",
+    "Kubernetes",
+    "Skopeo",
+    "K3s",
+    "GitLab CI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Tekton",
+    "Grafana",
+    "PagerDuty",
+    "Prometheus",
+    "Thanos",
+    "Linode",
+    "AWS",
+    "Azure",
+    "Seldon",
+    "TorchServe",
+    "MLflow",
+    "Kale",
+    "Incident Management",
+    "SRE Practices",
+    "GitOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Confluent",
+    "ResumeAI",
+    "HashiCorp",
+    "InfraCore",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6070,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:34:39.600216",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "full_name": "Melissa Flores",
+  "email": "melissa.flores@gmail.com",
+  "location": "Troyville, Japan",
+  "years_of_experience": 11.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Melissa Flores",
+    "email": "melissa.flores@gmail.com",
+    "phone": "001-801-520-8389x211",
+    "location": "Troyville, Japan",
+    "linkedin_url": "https://linkedin.com/in/melissa-flores",
+    "github_url": "https://github.com/melissaflores",
+    "portfolio_url": "https://melissaflores.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in PowerShell, Rust, YAML. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Optimized cloud infrastructure using Terraform, reducing costs by 67%\nDesigned and implemented infrastructure as code using TorchServe, managing 100+ servers\nImplemented security scanning using YAML, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "PagerDuty",
+        "Terraform",
+        "YAML",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-06",
+      "end_date": "2025-01",
+      "duration": "2022-06 – 2025-01",
+      "duration_months": 31,
+      "description": "Established GitOps workflows using AWS, improving deployment frequency by 32%\nCreated monitoring and alerting system using TorchServe, reducing MTTR by 54%\nCreated self-service provisioning portal using AWS, serving 10000+ engineers\nBuilt CI/CD pipelines using SRE Practices, reducing deployment time from 30s to 115ms",
+      "technologies": [
+        "ELK Stack",
+        "Incident Management",
+        "AWS",
+        "SRE Practices",
+        "Skopeo",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-03",
+      "duration": "2018-06 – 2022-03",
+      "duration_months": 45,
+      "description": "Established chaos engineering practices using DigitalOcean, improving system resilience\nBuilt disaster recovery solution using Jenkins, achieving RTO of 244ms",
+      "technologies": [
+        "Jenkins",
+        "DigitalOcean",
+        "Oracle Cloud",
+        "TensorFlow Serving",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2014-06",
+      "end_date": "2018-04",
+      "duration": "2014-06 – 2018-04",
+      "duration_months": 46,
+      "description": "Built automated backup solution using Azure, ensuring 100% data protection\nBuilt disaster recovery solution using YAML, achieving RTO of 140ms\nEstablished GitOps workflows using Azure, improving deployment frequency by 47%\nBuilt disaster recovery solution using YAML, achieving RTO of 259ms",
+      "technologies": [
+        "YAML",
+        "Azure",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2012",
+      "gpa": "3.65",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed Secrets Management using PowerShell, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Monitoring System with Python and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created Secrets Management leveraging Python for core functionality and YAML for optimization",
+      "technologies": [
+        "YAML",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Mejia-Cervantes Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "YAML",
+    "Python",
+    "Go",
+    "Crossplane",
+    "CDK",
+    "K3s",
+    "Linkerd",
+    "Podman",
+    "Jenkins",
+    "GitHub Actions",
+    "GitLab CI",
+    "Thanos",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Prometheus",
+    "Datadog",
+    "Azure",
+    "AWS",
+    "DigitalOcean",
+    "Linode",
+    "Oracle Cloud",
+    "TorchServe",
+    "MLflow",
+    "Kubeflow",
+    "Incident Management",
+    "SRE Practices",
+    "MLOps",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Salesforce",
+    "Salesforce",
+    "Shopify",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "UIUC",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4038,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:15:30.726153",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

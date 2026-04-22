@@ -1,0 +1,341 @@
+{
+  "full_name": "Zachary Snow",
+  "email": "zachary.snow@protonmail.com",
+  "location": "Murphyfort, Brazil",
+  "years_of_experience": 12.9,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Zachary Snow",
+    "email": "zachary.snow@protonmail.com",
+    "phone": "001-641-776-8691x9845",
+    "location": "Murphyfort, Brazil",
+    "linkedin_url": "https://linkedin.com/in/zachary-snow",
+    "github_url": "https://github.com/zacharysnow",
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Bash, Go, Rust with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Built disaster recovery solution using Envoy, achieving RTO of 322ms\nOptimized cloud infrastructure using ArgoCD, reducing costs by 48%\nCreated self-service provisioning portal using  Triton Inference Server, serving 1000+ engineers\nImplemented container orchestration using Envoy, managing 50000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "CDK",
+        "Datadog",
+        " Triton Inference Server",
+        "Envoy",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-04",
+      "end_date": "2022-06",
+      "duration": "2018-04 – 2022-06",
+      "duration_months": 50,
+      "description": "Built CI/CD pipelines using Python, reducing deployment time from 15s to 83ms\nBuilt CI/CD pipelines using K3s, reducing deployment time from 26s to 154ms",
+      "technologies": [
+        "MLflow",
+        "Python",
+        "Helm",
+        "AWS",
+        "K3s",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-09",
+      "end_date": "2017-11",
+      "duration": "2015-09 – 2017-11",
+      "duration_months": 26,
+      "description": "Implemented container orchestration using Seldon, managing 10000+ containers\nBuilt CI/CD pipelines using MLOps, reducing deployment time from 7s to 63ms\nCreated monitoring and alerting system using Envoy, reducing MTTR by 32%",
+      "technologies": [
+        "GitLab CI",
+        "MLOps",
+        "TorchServe",
+        "Envoy",
+        "Seldon",
+        "Skopeo"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2011-12",
+      "end_date": "2015-03",
+      "duration": "2011-12 – 2015-03",
+      "duration_months": 39,
+      "description": "Established GitOps workflows using ArgoCD, improving deployment frequency by 27%\nImplemented container orchestration using MLOps, managing 500+ containers\nImplemented security scanning using Buildah, identifying 5000+ vulnerabilities\nBuilt automated backup solution using ArgoCD, ensuring 100% data protection",
+      "technologies": [
+        "Crossplane",
+        "Buildah",
+        "ArgoCD",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Developed Disaster Recovery System using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Developed CI/CD Pipeline using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Bash"
+      ],
+      "url": "https://github.com/zacharysnow/health-check-service",
+      "date": "2023"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Implemented Monitoring System using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "Rust",
+    "Python",
+    "Crossplane",
+    "Terraform",
+    "Pulumi",
+    "K3s",
+    "Skopeo",
+    "Tekton",
+    "Jenkins",
+    "Grafana",
+    "Datadog",
+    "Prometheus",
+    "Oracle Cloud",
+    "AWS",
+    "Alibaba Cloud",
+    "Kubeflow",
+    "TorchServe",
+    "TensorFlow Serving",
+    "SRE Practices",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "ModelShip",
+    "ScaleGrid",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6979,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:41:48.180801",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

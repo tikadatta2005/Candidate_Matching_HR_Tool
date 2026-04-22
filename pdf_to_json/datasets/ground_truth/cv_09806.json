@@ -1,0 +1,324 @@
+{
+  "full_name": "Dr. Alice Cobb",
+  "email": "dr..alice.cobb@gmail.com",
+  "location": "North Aprilville, India",
+  "years_of_experience": 1.1,
+  "seniority_level": "junior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dr. Alice Cobb",
+    "email": "dr..alice.cobb@gmail.com",
+    "phone": "865.665.6642x86094",
+    "location": "North Aprilville, India",
+    "linkedin_url": "https://linkedin.com/in/dr.-alice-cobb",
+    "github_url": null,
+    "portfolio_url": "https://dralicecobb.dev"
+  },
+  "summary": "Software developer specializing in Rust with hands-on experience in HCL. Looking to grow in DevOps / SRE / MLOps.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Established chaos engineering practices using Seldon, improving system resilience\nBuilt CI/CD pipelines using Chaos Engineering, reducing deployment time from 30s to 396ms",
+      "technologies": [
+        "GitLab CI",
+        "Tekton",
+        "MLflow",
+        "Chaos Engineering",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2024",
+      "gpa": "3.16",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented Observability Dashboard with Go, integrating with HCL for seamless data flow",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Created Kubernetes Cluster leveraging Go for core functionality and Rust for optimization",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Built Secrets Management with Rust and HCL, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Go",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2019",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "Go",
+    "Helm",
+    "Crossplane",
+    "Pulumi",
+    "Envoy",
+    "Podman",
+    "Kubernetes",
+    "Buildah",
+    "CircleCI",
+    "Tekton",
+    "GitLab CI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "PagerDuty",
+    "Datadog",
+    "VictoriaMetrics",
+    "DigitalOcean",
+    "Linode",
+    "Hetzner",
+    "GCP",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TorchServe",
+    "MLflow",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Nvidia"
+  ],
+  "job_titles": [
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9806,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:28:22.439895",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

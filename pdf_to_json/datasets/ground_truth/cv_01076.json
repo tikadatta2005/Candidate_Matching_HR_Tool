@@ -1,0 +1,278 @@
+{
+  "full_name": "Samantha Hill",
+  "email": "samantha.hill@gmail.com",
+  "location": "South Tina, UK",
+  "years_of_experience": 7.7,
+  "seniority_level": "senior",
+  "primary_domain": "General IT",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Samantha Hill",
+    "email": "samantha.hill@gmail.com",
+    "phone": "001-385-729-7356",
+    "location": "South Tina, UK",
+    "linkedin_url": "https://linkedin.com/in/samantha-hill",
+    "github_url": "https://github.com/samanthahill",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in general it with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Python, Bash, PowerShell.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Implemented IT service management using Exchange, handling 100000+ tickets/month\nCreated IT documentation using ITIL, serving 100+ employees\nBuilt monitoring dashboards using MySQL, tracking 500+ metrics",
+      "technologies": [
+        "AWS",
+        "ITIL",
+        "Nagios",
+        "MySQL",
+        "Exchange"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2021-07",
+      "end_date": "2022-09",
+      "duration": "2021-07 – 2022-09",
+      "duration_months": 14,
+      "description": "Managed Windows/Active Directory infrastructure using Zabbix, supporting 100000+ users\nBuilt monitoring dashboards using Zabbix, tracking 500+ metrics\nCreated network monitoring using Help Desk, detecting 100+ incidents",
+      "technologies": [
+        "Zabbix",
+        "Help Desk",
+        "Hyper-V"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "IT Specialist",
+      "title": "IT Specialist",
+      "start_date": "2017-11",
+      "end_date": "2021-03",
+      "duration": "2017-11 – 2021-03",
+      "duration_months": 40,
+      "description": "Created network monitoring using Hyper-V, detecting 5000+ incidents\nManaged cloud infrastructure using Bash, optimizing costs by 35%",
+      "technologies": [
+        "Intune",
+        "Bash",
+        "Hyper-V"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Network Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Office 365",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SharePoint",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zabbix",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SolarWinds",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Intune",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ITIL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "System Administration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hyper-V",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Help Desk",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Designed Backup Solution leveraging Python microservices architecture with Exchange for caching",
+      "technologies": [
+        "Python",
+        "Exchange",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Compliance Dashboard leveraging Bash microservices architecture with Active Directory for caching",
+      "technologies": [
+        "Active Directory",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Watson-Cook Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "PowerShell",
+    "Office 365",
+    "Exchange",
+    "Active Directory",
+    "SharePoint",
+    "Zabbix",
+    "SolarWinds",
+    "Intune",
+    "PostgreSQL",
+    "MySQL",
+    "SQL Server",
+    "AWS",
+    "Google Workspace",
+    "Azure",
+    "Incident Management",
+    "ITIL",
+    "System Administration"
+  ],
+  "companies": [
+    "Snowflake",
+    "Cloudflare",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Help Desk Analyst",
+    "Help Desk Analyst",
+    "IT Specialist"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1076,
+    "tier": "T1",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T12:46:16.061531",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

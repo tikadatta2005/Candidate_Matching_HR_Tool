@@ -1,0 +1,334 @@
+{
+  "full_name": "Jaclyn Rivera",
+  "email": "jaclyn.rivera@yahoo.com",
+  "location": "Theresaside, Germany",
+  "years_of_experience": 11.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jaclyn Rivera",
+    "email": "jaclyn.rivera@yahoo.com",
+    "phone": "+1-997-913-9863x7010",
+    "location": "Theresaside, Germany",
+    "linkedin_url": "https://linkedin.com/in/jaclyn-rivera",
+    "github_url": "https://github.com/jaclynrivera",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 12 years driving technical strategy and team excellence. Expert in YAML, Bash, Helm with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Implemented log aggregation using Argo Workflows, processing 1000+ logs/day\nImplemented security scanning using Argo Workflows, identifying 500+ vulnerabilities\nCreated monitoring and alerting system using Argo Workflows, reducing MTTR by 59%",
+      "technologies": [
+        "Argo Workflows",
+        "GitLab CI",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-08",
+      "end_date": "2024-06",
+      "duration": "2021-08 – 2024-06",
+      "duration_months": 34,
+      "description": "Designed and implemented infrastructure as code using ELK Stack, managing 100+ servers\nCreated monitoring and alerting system using ELK Stack, reducing MTTR by 28%\nImplemented security scanning using SRE Practices, identifying 500+ vulnerabilities\nImplemented security scanning using Buildah, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "ELK Stack",
+        "SRE Practices",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-04",
+      "end_date": "2021-02",
+      "duration": "2017-04 – 2021-02",
+      "duration_months": 46,
+      "description": "Created self-service provisioning portal using Podman, serving 50000+ engineers\nImplemented log aggregation using Hetzner, processing 500+ logs/day\nEstablished GitOps workflows using Hetzner, improving deployment frequency by 57%",
+      "technologies": [
+        "Ansible",
+        "Oracle Cloud",
+        "Podman",
+        "Hetzner"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2013-04",
+      "end_date": "2017-02",
+      "duration": "2013-04 – 2017-02",
+      "duration_months": 46,
+      "description": "Built CI/CD pipelines using GitHub Actions, reducing deployment time from 24s to 351ms\nBuilt CI/CD pipelines using Incident Management, reducing deployment time from 25s to 417ms\nBuilt disaster recovery solution using MLOps, achieving RTO of 149ms\nCreated self-service provisioning portal using Incident Management, serving 10000+ engineers",
+      "technologies": [
+        "Incident Management",
+        "Infrastructure as Code",
+        "MLOps",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2012",
+      "gpa": "2.95",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Pretty small he mouth theory red different recognize around\" — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Google DevFest 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "Helm",
+    "CDK",
+    "CloudFormation",
+    "Crossplane",
+    "ArgoCD",
+    "Istio",
+    "Podman",
+    "Envoy",
+    "Docker",
+    "Buildah",
+    "Jenkins",
+    "Tekton",
+    "GitLab CI",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "GCP",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "TensorFlow Serving",
+    "Seldon",
+    "TorchServe",
+    "MLflow",
+    "Incident Management",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Tesla",
+    "HashiCorp",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "Cloud Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9830,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:28:35.964712",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

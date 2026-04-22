@@ -1,0 +1,300 @@
+{
+  "full_name": "Jose Stephens",
+  "email": "jose.stephens@stephens.dev",
+  "location": "East Johnton, France",
+  "years_of_experience": 10.9,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jose Stephens",
+    "email": "jose.stephens@stephens.dev",
+    "phone": "001-713-904-0595",
+    "location": "East Johnton, France",
+    "linkedin_url": "https://linkedin.com/in/jose-stephens",
+    "github_url": "https://github.com/josestephens",
+    "portfolio_url": "https://josestephens.dev"
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, Python, and Go. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Implemented SIEM solution using Threat Modeling, processing 1000+ logs/day\nImplemented identity management using Threat Modeling, securing 1000+ user identities\nBuilt incident response automation using PowerShell, reducing recovery time by 54%",
+      "technologies": [
+        "Go",
+        "Hashicorp Vault",
+        "PowerShell",
+        "Suricata",
+        "Threat Modeling"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2020-01",
+      "end_date": "2021-11",
+      "duration": "2020-01 – 2021-11",
+      "duration_months": 22,
+      "description": "Developed threat intelligence platform using Nmap, tracking 50000+ threats\nDeveloped threat intelligence platform using Nmap, tracking 500+ threats\nImplemented SIEM solution using Nmap, processing 10000+ logs/day",
+      "technologies": [
+        "OWASP ZAP",
+        "Nmap",
+        "CrowdStrike",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2015-10",
+      "end_date": "2019-12",
+      "duration": "2015-10 – 2019-12",
+      "duration_months": 50,
+      "description": "Implemented encryption solution using Figma, protecting 100+ records\nImplemented encryption solution using Angular, protecting 1000+ records\nCreated security awareness training using PowerShell, reducing phishing clicks by 17%\nDeveloped threat intelligence platform using Suricata, tracking 1000+ threats",
+      "technologies": [
+        "Suricata",
+        "Nessus",
+        "PowerShell",
+        "SOC2 Compliance",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2015-01",
+      "end_date": "2015-08",
+      "duration": "2015-01 – 2015-08",
+      "duration_months": 7,
+      "description": "Implemented identity management using Metasploit, securing 1000+ user identities\nConducted penetration testing using Redis, identifying 100000+ vulnerabilities\nImplemented identity management using Nmap, securing 100000+ user identities",
+      "technologies": [
+        "Nmap",
+        "Redis",
+        "Metasploit",
+        "MongoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Security Compliance Tool leveraging PowerShell microservices architecture with Go for caching",
+      "technologies": [
+        "PowerShell",
+        "Metasploit",
+        "Go"
+      ],
+      "url": "https://github.com/josestephens/autoscale-monitor",
+      "date": "2025"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Security Awareness Training with PowerShell and Metasploit, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Metasploit",
+        "Go"
+      ],
+      "url": "https://github.com/josestephens/autoscale-monitor",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Part establish yard pay somebody century store\" — ICML 2021",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Relate contain focus go movement goal\" — NeurIPS 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Near without law first create reveal her pay receive brother\" — CVPR 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Go",
+    "C",
+    "Snort",
+    "Sigma",
+    "Metasploit",
+    "Nessus",
+    "Trivy",
+    "PostgreSQL",
+    "Redis",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "SOC2 Compliance",
+    "OWASP Top 10",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "AgentForge",
+    "Palantir",
+    "Confluent",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Penetration Tester",
+    "Penetration Tester",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9273,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:23:19.525050",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

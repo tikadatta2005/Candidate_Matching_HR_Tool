@@ -1,0 +1,301 @@
+{
+  "full_name": "Marc Torres",
+  "email": "marc.torres@torres.dev",
+  "location": "Lake John, Canada",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Marc Torres",
+    "email": "marc.torres@torres.dev",
+    "phone": "972-570-7211x6228",
+    "location": "Lake John, Canada",
+    "linkedin_url": "https://linkedin.com/in/marc-torres",
+    "github_url": "https://github.com/marctorres",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Kotlin, Java, Node.js.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Mentored team of 6 junior developers on Hugging Face best practices\nImplemented caching layer with AWS Bedrock, reducing database load by 46%",
+      "technologies": [
+        "Hugging Face",
+        "LLM Integration",
+        "Docker",
+        "TDD",
+        "Go",
+        "AWS Bedrock"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-05",
+      "end_date": "2023-11",
+      "duration": "2020-05 – 2023-11",
+      "duration_months": 42,
+      "description": "Built event-driven architecture using FastAPI, processing 500+ events daily\nOptimized database queries using Jenkins, improving query performance by 57%\nDesigned and implemented microservices architecture using FastAPI, handling 5000+ concurrent users\nImplemented caching layer with Docker, reducing database load by 49%",
+      "technologies": [
+        "Docker",
+        "Event-Driven Architecture",
+        "Jenkins",
+        "FastAPI"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "3.32",
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built gRPC Services using Gin and Node.js, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Node.js",
+        "Kotlin",
+        "Gin"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Data Sync Platform with Actix and ASP.NET, serving 10,000+ daily active users",
+      "technologies": [
+        "ASP.NET",
+        "Node.js",
+        "Actix"
+      ],
+      "url": "https://github.com/marctorres/pdf-parser-toolkit",
+      "date": "2025"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Implemented Payment Processing System using Actix, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Actix",
+        "Kotlin",
+        "Java"
+      ],
+      "url": "https://github.com/marctorres/event-sourcing-engine",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Java",
+    "Node.js",
+    "NestJS",
+    "Gin",
+    "Rails",
+    "Actix",
+    "ASP.NET",
+    "Redis",
+    "Supabase",
+    "CockroachDB",
+    "Kafka",
+    "Terraform",
+    "gRPC",
+    "Nginx",
+    "Helm",
+    "Railway",
+    "Fly.io",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Google Gemini",
+    "CI/CD",
+    "Microservices",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5735,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:32:02.493259",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "full_name": "Sara Cook",
+  "email": "sara.cook@outlook.com",
+  "location": "Johnsonstad, USA",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Sara Cook",
+    "email": "sara.cook@outlook.com",
+    "phone": "807-634-2864",
+    "location": "Johnsonstad, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/saracook",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 4 years building production systems. Skilled in SQL, R, Go with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Built real-time analytics dashboard using NumPy, used by 10000+ stakeholders\nDeveloped computer vision models using Claude API, achieving 65% accuracy\nImplemented NLP solution using NumPy, processing 1000+ text documents daily",
+      "technologies": [
+        "Claude API",
+        "NumPy",
+        "Hugging Face"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-01",
+      "end_date": "2024-09",
+      "duration": "2022-01 – 2024-09",
+      "duration_months": 32,
+      "description": "Created recommendation system using Claude API, increasing user engagement by 16%\nDeveloped ML models using A/B Testing, improving prediction accuracy by 47%\nDesigned data warehousing solution using Claude API, enabling analytics on 5000+ records",
+      "technologies": [
+        "Claude API",
+        "PyTorch",
+        "A/B Testing"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "AI Research"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed Predictive Analytics Platform leveraging R microservices architecture with SQL for caching",
+      "technologies": [
+        "R",
+        "Go",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed and implemented Data Warehouse with SQL, integrating with R for seamless data flow",
+      "technologies": [
+        "R",
+        "Go",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Developed ML Model Training Pipeline using R, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "SQL",
+        "Go",
+        "R"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Beautiful whom wear education tax talk none\" — ICML 2021",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Nguyen, Campbell and Morales Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Johnson and Sons Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "R",
+    "Go",
+    "OpenCV",
+    "JAX",
+    "Spark",
+    "MLflow",
+    "NumPy",
+    "DVC",
+    "Polars",
+    "Neo4j",
+    "Weaviate",
+    "BigQuery",
+    "Bedrock",
+    "Databricks",
+    "Computer Vision",
+    "MLOps",
+    "RAG",
+    "Vector Databases"
+  ],
+  "companies": [
+    "Palantir",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "UT Austin",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9304,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:23:36.592396",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

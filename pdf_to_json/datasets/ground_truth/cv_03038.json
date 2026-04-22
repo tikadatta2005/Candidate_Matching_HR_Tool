@@ -1,0 +1,311 @@
+{
+  "full_name": "Jason Romero",
+  "email": "jason.romero@romero.dev",
+  "location": "West Martinview, France",
+  "years_of_experience": 9.9,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jason Romero",
+    "email": "jason.romero@romero.dev",
+    "phone": "(416)503-1219x144",
+    "location": "West Martinview, France",
+    "linkedin_url": "https://linkedin.com/in/jason-romero",
+    "github_url": null,
+    "portfolio_url": "https://jasonromero.dev"
+  },
+  "summary": "Lead cybersecurity professional with 10 years driving technical strategy and team excellence. Expert in Go, Bash, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Implemented encryption solution using Vue, protecting 100+ records\nConducted penetration testing using Elasticsearch, identifying 10000+ vulnerabilities\nBuilt security automation using SonarQube, reducing incident response time by 19%",
+      "technologies": [
+        "OWASP Top 10",
+        "SonarQube",
+        "PowerShell",
+        "Elasticsearch",
+        "Threat Modeling"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-01",
+      "end_date": "2023-11",
+      "duration": "2023-01 – 2023-11",
+      "duration_months": 10,
+      "description": "Created vulnerability management program using SAST/DAST, reducing CVEs by 53%\nConducted penetration testing using Incident Response, identifying 100+ vulnerabilities",
+      "technologies": [
+        "Bash",
+        "AWS Security Hub",
+        "Incident Response",
+        "SAST/DAST"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2020-06",
+      "end_date": "2022-08",
+      "duration": "2020-06 – 2022-08",
+      "duration_months": 26,
+      "description": "Designed zero-trust architecture using Redis, securing 100+ endpoints\nCreated security awareness training using Threat Modeling, reducing phishing clicks by 22%\nImplemented SIEM solution using Threat Modeling, processing 500+ logs/day",
+      "technologies": [
+        "Redis",
+        "Wireshark",
+        "C",
+        "Threat Modeling"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2018-10",
+      "end_date": "2020-03",
+      "duration": "2018-10 – 2020-03",
+      "duration_months": 17,
+      "description": "Created vulnerability management program using Azure Sentinel, reducing CVEs by 31%\nConducted penetration testing using AWS Security Hub, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "AWS Security Hub",
+        "Burp Suite",
+        "Hashicorp Vault",
+        "PowerShell",
+        "Azure Sentinel",
+        "Threat Modeling"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2015-04",
+      "end_date": "2018-07",
+      "duration": "2015-04 – 2018-07",
+      "duration_months": 39,
+      "description": "Created vulnerability management program using PostgreSQL, reducing CVEs by 20%\nBuilt secure CI/CD pipeline using PostgreSQL, preventing 1000+ security issues\nImplemented security monitoring using PostgreSQL, detecting 50000+ threats\nImplemented identity management using PostgreSQL, securing 1000+ user identities",
+      "technologies": [
+        "Threat Modeling",
+        "PostgreSQL",
+        "MongoDB",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.65",
+      "activities": "Ethical Hacking Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Rust",
+    "PowerShell",
+    "Sigma",
+    "Metasploit",
+    "Suricata",
+    "Nmap",
+    "Nessus",
+    "Trivy",
+    "Elasticsearch",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "Incident Response"
+  ],
+  "companies": [
+    "InfraCore",
+    "AgentForge",
+    "Confluent",
+    "Google",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "SOC Analyst",
+    "Security Architect",
+    "Penetration Tester",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3038,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:04:16.258706",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "full_name": "Robert Esparza",
+  "email": "robert.esparza@esparza.dev",
+  "location": "West Colinborough, UK",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Robert Esparza",
+    "email": "robert.esparza@esparza.dev",
+    "phone": "001-710-621-7484x979",
+    "location": "West Colinborough, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/robertesparza",
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in R, Julia, LlamaIndex with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Created recommendation system using Qdrant, increasing user engagement by 25%\nDeveloped ML models using Julia, improving prediction accuracy by 38%\nDesigned data warehousing solution using Airflow, enabling analytics on 5000+ records",
+      "technologies": [
+        "Airflow",
+        "Qdrant",
+        "Julia"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2020-12",
+      "end_date": "2023-03",
+      "duration": "2020-12 – 2023-03",
+      "duration_months": 27,
+      "description": "Created feature engineering pipeline using ChromaDB, reducing preprocessing time by 47%\nDeveloped computer vision models using Airflow, achieving 31% accuracy\nDeveloped computer vision models using Lambda Labs, achieving 39% accuracy\nBuilt real-time analytics dashboard using ChromaDB, used by 100+ stakeholders",
+      "technologies": [
+        "Computer Vision",
+        "XGBoost",
+        "TensorFlow",
+        "ChromaDB",
+        "Airflow",
+        "Lambda Labs"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Data Science Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Data Warehouse using Bedrock, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "R",
+        "Julia",
+        "Bedrock"
+      ],
+      "url": "https://github.com/robertesparza/code-review-bot",
+      "date": "2020"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Data Warehouse using Julia and NumPy, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "R",
+        "Julia",
+        "NumPy"
+      ],
+      "url": "https://github.com/robertesparza/autoscale-monitor",
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Feature Store using R, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "R",
+        "Julia",
+        "Feature Engineering"
+      ],
+      "url": "https://github.com/robertesparza/health-check-service",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Julia",
+    "LlamaIndex",
+    "Hugging Face",
+    "Polars",
+    "Dask",
+    "NumPy",
+    "Kubeflow",
+    "Dagster",
+    "Redshift",
+    "Pinecone",
+    "Qdrant",
+    "Weaviate",
+    "PostgreSQL",
+    "Databricks",
+    "Lambda Labs",
+    "Bedrock",
+    "GCP Vertex AI",
+    "Azure ML",
+    "A/B Testing",
+    "Prompt Engineering",
+    "Feature Engineering"
+  ],
+  "companies": [
+    "Confluent",
+    "Uber"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5551,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:30:35.019735",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

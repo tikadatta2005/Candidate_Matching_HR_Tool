@@ -1,0 +1,325 @@
+{
+  "full_name": "Jacob Davis",
+  "email": "jacob.davis@davis.dev",
+  "location": "Maddoxmouth, France",
+  "years_of_experience": 1.2,
+  "seniority_level": "junior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jacob Davis",
+    "email": "jacob.davis@davis.dev",
+    "phone": "886-536-9076",
+    "location": "Maddoxmouth, France",
+    "linkedin_url": "https://linkedin.com/in/jacob-davis",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Junior backend engineering developer with 1 years of experience building applications using Kotlin, PHP, Java. Committed to writing clean, maintainable code.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Built event-driven architecture using NestJS, processing 500+ events daily\nDesigned and implemented microservices architecture using CI/CD, handling 1000+ concurrent users",
+      "technologies": [
+        "Anthropic",
+        "CI/CD",
+        "Google Gemini",
+        "NestJS"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": "3.88",
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2022",
+      "gpa": "2.84",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created Event Streaming Service leveraging FastAPI for core functionality and PHP for optimization",
+      "technologies": [
+        "PHP",
+        "FastAPI",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Auth Service using NestJS, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rails",
+        "NestJS",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Built gRPC Services with PHP and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "PHP",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "PHP",
+    "Java",
+    "Python",
+    "Ruby",
+    "LlamaIndex",
+    "Gin",
+    "Rails",
+    "FastAPI",
+    "NestJS",
+    "Redis",
+    "CockroachDB",
+    "Kubernetes",
+    "ArgoCD",
+    "Kafka",
+    "Ansible",
+    "Docker",
+    "Fly.io",
+    "Cloudflare",
+    "AWS",
+    "Render",
+    "AWS Bedrock",
+    "Replicate",
+    "Hugging Face",
+    "Google Gemini",
+    "Anthropic",
+    "REST API Design",
+    "Event-Driven Architecture",
+    "Agile",
+    "Microservices"
+  ],
+  "companies": [
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "Software Engineer"
+  ],
+  "universities": [
+    "IIT Bombay",
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4853,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:24:35.791354",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

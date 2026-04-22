@@ -1,0 +1,275 @@
+{
+  "full_name": "Kelly Johnson",
+  "email": "kelly.johnson@gmail.com",
+  "location": "Dianetown, Germany",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kelly Johnson",
+    "email": "kelly.johnson@gmail.com",
+    "phone": "881-958-0472",
+    "location": "Dianetown, Germany",
+    "linkedin_url": "https://linkedin.com/in/kelly-johnson",
+    "github_url": "https://github.com/kellyjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Go, C, and PowerShell. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Created vulnerability management program using Python, reducing CVEs by 61%\nImplemented security monitoring using Trivy, detecting 50000+ threats\nCreated vulnerability management program using Threat Modeling, reducing CVEs by 59%\nConducted penetration testing using SAST/DAST, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Nessus",
+        "Threat Modeling",
+        "Python",
+        "SAST/DAST",
+        "GCP Security Command Center",
+        "Trivy"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2020-03",
+      "end_date": "2022-10",
+      "duration": "2020-03 – 2022-10",
+      "duration_months": 31,
+      "description": "Developed threat intelligence platform using GCP Security Command Center, tracking 100+ threats\nImplemented security monitoring using AWS Security Hub, detecting 100+ threats\nCreated vulnerability management program using AWS Security Hub, reducing CVEs by 64%",
+      "technologies": [
+        "GCP Security Command Center",
+        "Python",
+        "SonarQube",
+        "SAST/DAST",
+        "Nessus",
+        "AWS Security Hub"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2017-04",
+      "end_date": "2019-09",
+      "duration": "2017-04 – 2019-09",
+      "duration_months": 29,
+      "description": "Designed zero-trust architecture using Azure Sentinel, securing 100+ endpoints\nDesigned zero-trust architecture using Azure Sentinel, securing 50000+ endpoints\nBuilt secure CI/CD pipeline using SAST/DAST, preventing 5000+ security issues\nBuilt security automation using SAST/DAST, reducing incident response time by 26%",
+      "technologies": [
+        "SAST/DAST",
+        "Azure Sentinel",
+        "C"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Cyber Defense Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Created Malware Detection leveraging C for core functionality and Snort for optimization",
+      "technologies": [
+        "Go",
+        "Snort",
+        "C"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Larson and Sons Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Santiago, Meyer and Duarte Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "C",
+    "PowerShell",
+    "Snort",
+    "Suricata",
+    "Splunk",
+    "CrowdStrike",
+    "Trivy",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Redis",
+    "MongoDB",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "Zero Trust Architecture",
+    "Incident Response",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Snowflake",
+    "ScaleGrid",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "SOC Analyst",
+    "Security Architect"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9549,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:25:56.642418",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

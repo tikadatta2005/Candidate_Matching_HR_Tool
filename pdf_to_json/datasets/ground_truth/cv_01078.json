@@ -1,0 +1,289 @@
+{
+  "full_name": "Caitlin Humphrey",
+  "email": "caitlin.humphrey@humphrey.dev",
+  "location": "West James, Canada",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Caitlin Humphrey",
+    "email": "caitlin.humphrey@humphrey.dev",
+    "phone": "001-746-565-3538x96298",
+    "location": "West James, Canada",
+    "linkedin_url": "https://linkedin.com/in/caitlin-humphrey",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, TypeScript, and Flask. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Mentored team of 6 junior developers on gRPC best practices\nReduced infrastructure costs by 17% through optimization using TDD",
+      "technologies": [
+        "gRPC",
+        "CockroachDB",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2018-12",
+      "end_date": "2023-05",
+      "duration": "2018-12 – 2023-05",
+      "duration_months": 53,
+      "description": "Mentored team of 6 junior developers on OpenAI API best practices\nCreated authentication and authorization system using Event-Driven Architecture, securing 10000+ user accounts\nLed migration from monolithic to microservices using Google Gemini, improving system scalability by 52%\nOptimized database queries using NestJS, improving query performance by 38%",
+      "technologies": [
+        "Event-Driven Architecture",
+        "Google Gemini",
+        "OpenAI API",
+        "NestJS",
+        "Azure",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.15",
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed and implemented Message Queue System with Flask, integrating with Spring Boot for seamless data flow",
+      "technologies": [
+        "Flask",
+        "Spring Boot",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built Message Queue System using Flask and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Flask",
+        "Express.js",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Created Data Sync Platform leveraging Spring Boot for core functionality and Express.js for optimization",
+      "technologies": [
+        "Spring Boot",
+        "TypeScript",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "TypeScript",
+    "Flask",
+    "Express.js",
+    "Spring Boot",
+    "MongoDB",
+    "PostgreSQL",
+    "CockroachDB",
+    "Redis",
+    "Ansible",
+    "Kubernetes",
+    "Vercel",
+    "Render",
+    "AWS Bedrock",
+    "Hugging Face",
+    "Azure OpenAI",
+    "OpenAI API",
+    "GraphQL",
+    "Scrum",
+    "Event-Driven Architecture",
+    "LLM Integration",
+    "TDD"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Google"
+  ],
+  "job_titles": [
+    "API Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "UIUC",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1078,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:46:17.127711",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

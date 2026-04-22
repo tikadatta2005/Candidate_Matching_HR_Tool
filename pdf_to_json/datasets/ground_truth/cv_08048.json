@@ -1,0 +1,303 @@
+{
+  "full_name": "Melissa Romero",
+  "email": "melissa.romero@outlook.com",
+  "location": "East Johnshire, Singapore",
+  "years_of_experience": 4.7,
+  "seniority_level": "mid",
+  "primary_domain": "Mobile Development",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Melissa Romero",
+    "email": "melissa.romero@outlook.com",
+    "phone": "+1-929-796-7990x139",
+    "location": "East Johnshire, Singapore",
+    "linkedin_url": "https://linkedin.com/in/melissa-romero",
+    "github_url": "https://github.com/melissaromero",
+    "portfolio_url": "https://melissaromero.dev"
+  },
+  "summary": "Results-driven mobile development professional with 5 years of experience designing and implementing scalable solutions using Dart, TypeScript, Objective-C. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Mobile Developer",
+      "title": "Mobile Developer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Implemented app streaming using Gradle, reducing download size by 30%\nDeveloped cross-platform solution using Firebase, reducing development time by 35%\nCreated in-app purchase integration using KMP, generating 50000+ in revenue",
+      "technologies": [
+        "KMP",
+        "Gradle",
+        "AWS Amplify",
+        "App Store Optimization",
+        "Firebase"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "iOS Developer",
+      "title": "iOS Developer",
+      "start_date": "2021-06",
+      "end_date": "2023-05",
+      "duration": "2021-06 – 2023-05",
+      "duration_months": 23,
+      "description": "Implemented push notification system using Core Data, increasing user engagement by 28%\nBuilt widget functionality using Core Data, increasing daily active users by 57%\nBuilt widget functionality using Core Data, increasing daily active users by 31%",
+      "technologies": [
+        "Expo",
+        "Core Data",
+        "Dart",
+        "Kotlin",
+        "MVVM",
+        "CocoaPods"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": "3.53",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.79",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Objective-C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Swift",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flutter",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "UIKit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jetpack Compose",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gradle",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fastlane",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestFlight",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Realm",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Core Data",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase Firestore",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RevenueCat",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD for Mobile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MVVM",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Offline-First",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "KMP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Push Notification Service with Jetpack Compose and Kotlin, serving 10,000+ daily active users",
+      "technologies": [
+        "Jetpack Compose",
+        "Kotlin",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed Offline Sync leveraging Jetpack Compose microservices architecture with TypeScript for caching",
+      "technologies": [
+        "Swift",
+        "Jetpack Compose",
+        "TypeScript"
+      ],
+      "url": "https://github.com/melissaromero/health-check-service",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Associate Android Developer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": "WW66DO16"
+    },
+    {
+      "name": "Apple Certified iOS App Developer",
+      "issuer": "Apple",
+      "date": "2022",
+      "credential_id": "PH27WX10"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "TypeScript",
+    "Objective-C",
+    "Kotlin",
+    "Swift",
+    "Flutter",
+    "UIKit",
+    "Jetpack Compose",
+    "Gradle",
+    "Fastlane",
+    "Firebase",
+    "TestFlight",
+    "Realm",
+    "SQLite",
+    "Core Data",
+    "Firebase Firestore",
+    "RevenueCat",
+    "Firebase",
+    "CI/CD for Mobile",
+    "App Store Optimization",
+    "MVVM",
+    "Offline-First"
+  ],
+  "companies": [
+    "Airbnb",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Mobile Developer",
+    "iOS Developer"
+  ],
+  "universities": [
+    "Technion",
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8048,
+    "tier": "T4",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T14:05:44.146009",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

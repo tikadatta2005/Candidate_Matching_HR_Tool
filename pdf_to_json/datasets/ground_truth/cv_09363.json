@@ -1,0 +1,401 @@
+{
+  "full_name": "Michael Ward",
+  "email": "michael.ward@outlook.com",
+  "location": "Johnsonborough, USA",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Ward",
+    "email": "michael.ward@outlook.com",
+    "phone": "564.583.0653",
+    "location": "Johnsonborough, USA",
+    "linkedin_url": "https://linkedin.com/in/michael-ward",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Rust, Go, and PowerShell. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Implemented log aggregation using Kubeflow, processing 100+ logs/day\nImplemented security scanning using Kubeflow, identifying 50000+ vulnerabilities\nImplemented security scanning using Jenkins, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Skopeo",
+        "Kubeflow",
+        "Jenkins",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-11",
+      "end_date": "2024-10",
+      "duration": "2022-11 – 2024-10",
+      "duration_months": 23,
+      "description": "Established GitOps workflows using Kale, improving deployment frequency by 50%\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 41%\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 25%",
+      "technologies": [
+        " Triton Inference Server",
+        "Kale",
+        "Datadog",
+        "PagerDuty",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-11",
+      "end_date": "2022-08",
+      "duration": "2020-11 – 2022-08",
+      "duration_months": 21,
+      "description": "Implemented security scanning using HCL, identifying 500+ vulnerabilities\nImplemented security scanning using Bash, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Bash",
+        "Oracle Cloud",
+        "HCL",
+        "VictoriaMetrics",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-07",
+      "end_date": "2020-05",
+      "duration": "2018-07 – 2020-05",
+      "duration_months": 22,
+      "description": "Established chaos engineering practices using Thanos, improving system resilience\nImplemented container orchestration using TensorFlow Serving, managing 100000+ containers\nBuilt automated backup solution using CircleCI, ensuring 100% data protection\nEstablished GitOps workflows using Kale, improving deployment frequency by 20%",
+      "technologies": [
+        "GCP",
+        "TensorFlow Serving",
+        "Thanos",
+        "CircleCI",
+        "Kale"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Implemented CI/CD Pipeline using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Disaster Recovery System using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "Go",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Created Observability Dashboard leveraging PowerShell for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2019",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Store certain hundred I herself create\" — NeurIPS 2020",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lopez Ltd Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "PowerShell",
+    "CloudFormation",
+    "Ansible",
+    "Terraform",
+    "Pulumi",
+    "Istio",
+    "Skopeo",
+    "Kubernetes",
+    "Buildah",
+    "Linkerd",
+    "Azure DevOps",
+    "CircleCI",
+    "PagerDuty",
+    "Grafana",
+    "VictoriaMetrics",
+    "AWS",
+    "DigitalOcean",
+    "Linode",
+    "MLflow",
+    "TorchServe",
+    "Seldon",
+    " Triton Inference Server",
+    "Zero Trust",
+    "Chaos Engineering",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "Spotify",
+    "Stripe",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "KAIST",
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9363,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:24:10.065219",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

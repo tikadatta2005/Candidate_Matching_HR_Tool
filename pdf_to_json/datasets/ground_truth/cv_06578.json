@@ -1,0 +1,281 @@
+{
+  "full_name": "Benjamin Reilly",
+  "email": "benjamin.reilly@gmail.com",
+  "location": "South Rachelview, Singapore",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Benjamin Reilly",
+    "email": "benjamin.reilly@gmail.com",
+    "phone": "+1-436-385-1318x42956",
+    "location": "South Rachelview, Singapore",
+    "linkedin_url": "https://linkedin.com/in/benjamin-reilly",
+    "github_url": "https://github.com/benjaminreilly",
+    "portfolio_url": "https://benjaminreilly.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, SQL, and R. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Built end-to-end ML pipeline using BigQuery, processing 50000+ samples daily\nCreated feature engineering pipeline using TensorFlow, reducing preprocessing time by 65%\nDeveloped ML models using TensorFlow, improving prediction accuracy by 35%\nBuilt end-to-end ML pipeline using TensorFlow, processing 1000+ samples daily",
+      "technologies": [
+        "BigQuery",
+        "Hugging Face",
+        "TensorFlow",
+        "Redshift"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2020-06",
+      "end_date": "2023-10",
+      "duration": "2020-06 – 2023-10",
+      "duration_months": 40,
+      "description": "Developed data visualization tools using Bedrock, used by 1000+ analysts\nDesigned data warehousing solution using Databricks, enabling analytics on 500+ records",
+      "technologies": [
+        "Databricks",
+        "Keras",
+        "Bedrock"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Built BI Dashboard using R and Scala, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "R",
+        "Scala",
+        "SQL"
+      ],
+      "url": "https://github.com/benjaminreilly/code-review-bot",
+      "date": "2024"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Feature Store with R and SQL, serving 10,000+ daily active users",
+      "technologies": [
+        "SQL",
+        "Go",
+        "R"
+      ],
+      "url": "https://github.com/benjaminreilly/token-bucket-limiter",
+      "date": "2021"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Created Computer Vision System leveraging Go for core functionality and R for optimization",
+      "technologies": [
+        "R",
+        "SQL",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Him size career assume main popular\" — EMNLP 2022",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "SQL",
+    "R",
+    "Scala",
+    "Scikit-learn",
+    "Keras",
+    "JAX",
+    "Hugging Face",
+    "MLflow",
+    "NumPy",
+    "Neptune",
+    "Airflow",
+    "ChromaDB",
+    "Redshift",
+    "BigQuery",
+    "Azure ML",
+    "Lambda Labs",
+    "RAG",
+    "NLP",
+    "Statistical Modeling",
+    "Feature Engineering",
+    "Deep Learning"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Block"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6578,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:38:39.481028",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "full_name": "Warren Weaver",
+  "email": "warren.weaver@gmail.com",
+  "location": "Wardmouth, Germany",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Warren Weaver",
+    "email": "warren.weaver@gmail.com",
+    "phone": "756-231-4796x126",
+    "location": "Wardmouth, Germany",
+    "linkedin_url": "https://linkedin.com/in/warren-weaver",
+    "github_url": "https://github.com/warrenweaver",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in YAML, Bash, CloudFormation with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Implemented log aggregation using MLOps, processing 5000+ logs/day\nCreated monitoring and alerting system using MLOps, reducing MTTR by 56%",
+      "technologies": [
+        "Docker",
+        "Platform Engineering",
+        "MLOps",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed Monitoring System leveraging Bash microservices architecture with YAML for caching",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Seldon"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented Chaos Engineering Framework using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Azure DevOps"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Kubernetes Cluster with YAML and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "K3s"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "CloudFormation",
+    "CDK",
+    "ArgoCD",
+    "Helm",
+    "Pulumi",
+    "Docker",
+    "K3s",
+    "Podman",
+    "Buildah",
+    "Linkerd",
+    "GitLab CI",
+    "Tekton",
+    "Azure DevOps",
+    "GitHub Actions",
+    "CircleCI",
+    "ELK Stack",
+    "Grafana",
+    "Datadog",
+    "Opsgenie",
+    "Thanos",
+    "AWS",
+    "Hetzner",
+    "TensorFlow Serving",
+    "Seldon",
+    "MLflow",
+    "Zero Trust",
+    "Chaos Engineering",
+    "SRE Practices",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "Shopify"
+  ],
+  "job_titles": [
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2526,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:58:28.568064",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

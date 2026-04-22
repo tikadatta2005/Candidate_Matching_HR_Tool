@@ -1,0 +1,263 @@
+{
+  "full_name": "Thomas Harris",
+  "email": "thomas.harris@gmail.com",
+  "location": "Charlesmouth, Singapore",
+  "years_of_experience": 3.9,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Thomas Harris",
+    "email": "thomas.harris@gmail.com",
+    "phone": "001-810-551-3810x1551",
+    "location": "Charlesmouth, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/thomasharris",
+    "portfolio_url": "https://thomasharris.dev"
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using PowerShell, Bash, Go. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built CI/CD pipelines using Skopeo, reducing deployment time from 17s to 391ms\nBuilt CI/CD pipelines using Seldon, reducing deployment time from 8s to 305ms",
+      "technologies": [
+        "Skopeo",
+        "MLOps",
+        "Linkerd",
+        "Seldon",
+        "Ansible",
+        "Kale"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-01",
+      "end_date": "2023-05",
+      "duration": "2022-01 – 2023-05",
+      "duration_months": 16,
+      "description": "Implemented container orchestration using Tekton, managing 1000+ containers\nCreated monitoring and alerting system using ELK Stack, reducing MTTR by 51%",
+      "technologies": [
+        "YAML",
+        "Tekton",
+        "Jenkins",
+        "ELK Stack"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "Go",
+    "Terraform",
+    "Pulumi",
+    "ArgoCD",
+    "Skopeo",
+    "Linkerd",
+    "Jenkins",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitLab CI",
+    "Grafana",
+    "Thanos",
+    "Prometheus",
+    "Oracle Cloud",
+    "AWS",
+    "GCP",
+    "Alibaba Cloud",
+    "Kale",
+    "MLflow",
+    "MLOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Meta",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4801,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:23:59.982952",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

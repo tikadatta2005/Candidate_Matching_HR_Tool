@@ -1,0 +1,266 @@
+{
+  "full_name": "Allison Walker DDS",
+  "email": "allison.walker.dds@dds.dev",
+  "location": "Perryside, Japan",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Allison Walker DDS",
+    "email": "allison.walker.dds@dds.dev",
+    "phone": "233.973.2043",
+    "location": "Perryside, Japan",
+    "linkedin_url": null,
+    "github_url": "https://github.com/allisonwalkerdds",
+    "portfolio_url": null
+  },
+  "summary": "Lead cybersecurity professional with 9 years driving technical strategy and team excellence. Expert in PowerShell, Python, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Created vulnerability management program using Threat Modeling, reducing CVEs by 38%\nBuilt secure CI/CD pipeline using Zero Trust Architecture, preventing 50000+ security issues\nBuilt security automation using Threat Modeling, reducing incident response time by 34%\nDesigned zero-trust architecture using Azure Sentinel, securing 50000+ endpoints",
+      "technologies": [
+        "Threat Modeling",
+        "Zero Trust Architecture",
+        "Azure Sentinel"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-03",
+      "end_date": "2022-07",
+      "duration": "2021-03 – 2022-07",
+      "duration_months": 16,
+      "description": "Conducted penetration testing using GCP Security Command Center, identifying 1000+ vulnerabilities\nImplemented identity management using Python, securing 1000+ user identities\nBuilt security automation using Zero Trust Architecture, reducing incident response time by 47%",
+      "technologies": [
+        "GCP Security Command Center",
+        "Python",
+        "Burp Suite",
+        "OWASP ZAP",
+        "Zero Trust Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2017-01",
+      "end_date": "2021-02",
+      "duration": "2017-01 – 2021-02",
+      "duration_months": 49,
+      "description": "Built secure CI/CD pipeline using Splunk, preventing 100000+ security issues\nCreated security awareness training using Splunk, reducing phishing clicks by 23%\nImplemented encryption solution using React, protecting 1000+ records",
+      "technologies": [
+        "Hashicorp Vault",
+        "Redis",
+        "Splunk"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.04",
+      "activities": "CTF Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented Penetration Testing Framework with Python, integrating with OWASP ZAP for seamless data flow",
+      "technologies": [
+        "Sigma",
+        "Python",
+        "OWASP ZAP"
+      ],
+      "url": "https://github.com/allisonwalkerdds/config-manager",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Rust",
+    "Snort",
+    "OWASP ZAP",
+    "Sigma",
+    "Wireshark",
+    "Trivy",
+    "Redis",
+    "Elasticsearch",
+    "PostgreSQL",
+    "MongoDB",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "OWASP Top 10",
+    "SAST/DAST",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "Anthropic",
+    "Confluent",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "Penetration Tester",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 575,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:42:06.804196",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

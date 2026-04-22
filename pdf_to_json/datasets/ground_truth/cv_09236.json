@@ -1,0 +1,304 @@
+{
+  "full_name": "Glenn Gordon",
+  "email": "glenn.gordon@yahoo.com",
+  "location": "East Williamburgh, Brazil",
+  "years_of_experience": 2.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Glenn Gordon",
+    "email": "glenn.gordon@yahoo.com",
+    "phone": "001-291-245-7618",
+    "location": "East Williamburgh, Brazil",
+    "linkedin_url": "https://linkedin.com/in/glenn-gordon",
+    "github_url": "https://github.com/glenngordon",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 3 years building production systems. Skilled in YAML, Bash, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Created self-service provisioning portal using YAML, serving 100+ engineers\nEstablished chaos engineering practices using MLOps, improving system resilience",
+      "technologies": [
+        "MLOps",
+        "GCP",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2023",
+      "gpa": "2.89",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented Infrastructure as Code using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Bash"
+      ],
+      "url": "https://github.com/glenngordon/deployment-dashboard",
+      "date": "2020"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Chaos Engineering Framework leveraging YAML microservices architecture with Python for caching",
+      "technologies": [
+        "Bash",
+        "Python",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed GitOps Workflow using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "PowerShell"
+      ],
+      "url": "https://github.com/glenngordon/code-review-bot",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Leg truth water increase plant state little lay\" — ICML 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "Python",
+    "HCL",
+    "PowerShell",
+    "ArgoCD",
+    "Ansible",
+    "Terraform",
+    "CDK",
+    "Docker",
+    "Buildah",
+    "Envoy",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Jenkins",
+    "Thanos",
+    "PagerDuty",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "Linode",
+    "Hetzner",
+    "Kale",
+    "Seldon",
+    "TensorFlow Serving",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "CodeCraft Studios"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9236,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:22:58.893591",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

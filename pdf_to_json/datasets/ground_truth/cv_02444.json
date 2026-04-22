@@ -1,0 +1,319 @@
+{
+  "full_name": "Michael Pena",
+  "email": "michael.pena@yahoo.com",
+  "location": "Briggsstad, Netherlands",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Pena",
+    "email": "michael.pena@yahoo.com",
+    "phone": "5075191035",
+    "location": "Briggsstad, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/michael-pena",
+    "github_url": "https://github.com/michaelpena",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in HCL, PowerShell, and Terraform. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Created self-service provisioning portal using Buildah, serving 500+ engineers\nDesigned and implemented infrastructure as code using GitLab CI, managing 500+ servers\nImplemented log aggregation using Oracle Cloud, processing 100000+ logs/day\nBuilt disaster recovery solution using Buildah, achieving RTO of 62ms",
+      "technologies": [
+        "Oracle Cloud",
+        "MLOps",
+        "AWS",
+        "GitLab CI",
+        "Buildah",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-05",
+      "end_date": "2024-11",
+      "duration": "2021-05 – 2024-11",
+      "duration_months": 42,
+      "description": "Optimized cloud infrastructure using PowerShell, reducing costs by 26%\nEstablished chaos engineering practices using PowerShell, improving system resilience\nBuilt disaster recovery solution using Chaos Engineering, achieving RTO of 336ms",
+      "technologies": [
+        "PowerShell",
+        "Chaos Engineering",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-03",
+      "duration": "2017-05 – 2021-03",
+      "duration_months": 46,
+      "description": "Optimized cloud infrastructure using Go, reducing costs by 27%\nBuilt disaster recovery solution using Envoy, achieving RTO of 51ms\nImplemented security scanning using Linkerd, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Envoy",
+        "DigitalOcean",
+        "CDK",
+        "Linkerd",
+        "Go",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2021",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Chance personal like dark action full place health mouth return myself\" — CVPR 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "PowerShell",
+    "Terraform",
+    "Ansible",
+    "ArgoCD",
+    "Helm",
+    "CDK",
+    "K3s",
+    "Istio",
+    "Kubernetes",
+    "Skopeo",
+    "Azure DevOps",
+    "Tekton",
+    "Argo Workflows",
+    "GitHub Actions",
+    "GitLab CI",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "GCP",
+    "Oracle Cloud",
+    "Linode",
+    "MLflow",
+    " Triton Inference Server",
+    "MLOps",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Microsoft",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "SRE",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2444,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:57:42.770902",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

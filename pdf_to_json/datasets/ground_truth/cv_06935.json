@@ -1,0 +1,334 @@
+{
+  "full_name": "Christine Dixon",
+  "email": "christine.dixon@gmail.com",
+  "location": "Kingberg, Australia",
+  "years_of_experience": 8.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christine Dixon",
+    "email": "christine.dixon@gmail.com",
+    "phone": "9056447203",
+    "location": "Kingberg, Australia",
+    "linkedin_url": "https://linkedin.com/in/christine-dixon",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 9 years driving technical strategy and team excellence. Expert in Bash, HCL, YAML with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Designed and implemented infrastructure as code using Helm, managing 1000+ servers\nEstablished chaos engineering practices using  Triton Inference Server, improving system resilience\nImplemented security scanning using Python, identifying 500+ vulnerabilities\nImplemented log aggregation using  Triton Inference Server, processing 100000+ logs/day",
+      "technologies": [
+        " Triton Inference Server",
+        "Helm",
+        "Python",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-02",
+      "end_date": "2022-08",
+      "duration": "2021-02 – 2022-08",
+      "duration_months": 18,
+      "description": "Implemented log aggregation using Prometheus, processing 5000+ logs/day\nImplemented container orchestration using Zero Trust, managing 5000+ containers",
+      "technologies": [
+        "Ansible",
+        "Zero Trust",
+        "ArgoCD",
+        "Kubernetes",
+        "Prometheus"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-08",
+      "end_date": "2020-09",
+      "duration": "2016-08 – 2020-09",
+      "duration_months": 49,
+      "description": "Built automated backup solution using YAML, ensuring 1000% data protection\nCreated self-service provisioning portal using TensorFlow Serving, serving 10000+ engineers\nImplemented container orchestration using CDK, managing 50000+ containers\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 10000+ servers",
+      "technologies": [
+        "TensorFlow Serving",
+        "YAML",
+        "SRE Practices",
+        "CDK"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.78",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": "3.84",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Developed Kubernetes Cluster using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2020",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "YAML",
+    "ArgoCD",
+    "Pulumi",
+    "Linkerd",
+    "Istio",
+    "Kubernetes",
+    "Skopeo",
+    "Envoy",
+    "CircleCI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Prometheus",
+    "Thanos",
+    "ELK Stack",
+    "Opsgenie",
+    "Hetzner",
+    "Oracle Cloud",
+    "Linode",
+    "GCP",
+    "Seldon",
+    "Kubeflow",
+    "TorchServe",
+    "Incident Management",
+    "Platform Engineering",
+    "Zero Trust",
+    "GitOps"
+  ],
+  "companies": [
+    "CloudNova",
+    "VectorDB Inc",
+    "CodeCraft Studios"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Infrastructure Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Stanford University",
+    "EPFL"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6935,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:41:27.954298",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

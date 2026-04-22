@@ -1,0 +1,301 @@
+{
+  "full_name": "Melissa Gonzalez",
+  "email": "melissa.gonzalez@gonzalez.dev",
+  "location": "Port Lawrencemouth, France",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Melissa Gonzalez",
+    "email": "melissa.gonzalez@gonzalez.dev",
+    "phone": "(982)591-1710",
+    "location": "Port Lawrencemouth, France",
+    "linkedin_url": "https://linkedin.com/in/melissa-gonzalez",
+    "github_url": "https://github.com/melissagonzalez",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, HCL, Pulumi.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Built disaster recovery solution using DigitalOcean, achieving RTO of 449ms\nImplemented container orchestration using Kubernetes, managing 5000+ containers\nDesigned and implemented infrastructure as code using GitLab CI, managing 500+ servers",
+      "technologies": [
+        "Go",
+        "GitLab CI",
+        "Kubernetes",
+        " Triton Inference Server",
+        "Jenkins",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-06",
+      "end_date": "2025-04",
+      "duration": "2024-06 – 2025-04",
+      "duration_months": 10,
+      "description": "Designed and implemented infrastructure as code using Oracle Cloud, managing 100+ servers\nCreated self-service provisioning portal using Oracle Cloud, serving 100000+ engineers\nImplemented container orchestration using Seldon, managing 500+ containers",
+      "technologies": [
+        "Helm",
+        "Seldon",
+        "Oracle Cloud",
+        "Datadog",
+        "Ansible",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-04",
+      "end_date": "2024-02",
+      "duration": "2020-04 – 2024-02",
+      "duration_months": 46,
+      "description": "Implemented container orchestration using CircleCI, managing 100+ containers\nDesigned and implemented infrastructure as code using MLflow, managing 10000+ servers\nImplemented log aggregation using Azure, processing 1000+ logs/day\nEstablished GitOps workflows using CircleCI, improving deployment frequency by 53%",
+      "technologies": [
+        "Azure",
+        "CircleCI",
+        "MLflow",
+        "Argo Workflows",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.21",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": "3.03",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2025",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Pulumi",
+    "Ansible",
+    "Buildah",
+    "Linkerd",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitLab CI",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Azure",
+    "Oracle Cloud",
+    "TensorFlow Serving",
+    "Kale",
+    "MLflow",
+    "TorchServe",
+    "Platform Engineering",
+    "MLOps",
+    "GitOps",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Twilio",
+    "Datadog",
+    "Block"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4608,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:49.404899",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "full_name": "John Carey",
+  "email": "john.carey@outlook.com",
+  "location": "East Karen, Canada",
+  "years_of_experience": 4.0,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Carey",
+    "email": "john.carey@outlook.com",
+    "phone": "+1-666-562-6570",
+    "location": "East Karen, Canada",
+    "linkedin_url": "https://linkedin.com/in/john-carey",
+    "github_url": "https://github.com/johncarey",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using Ruby, Python, FastAPI. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Built event-driven architecture using Gin, processing 500+ events daily\nMentored team of 2 junior developers on DynamoDB best practices\nDesigned and implemented microservices architecture using Fly.io, handling 5000+ concurrent users\nReduced infrastructure costs by 20% through optimization using gRPC",
+      "technologies": [
+        "DynamoDB",
+        "Event-Driven Architecture",
+        "Fly.io",
+        "Gin",
+        "gRPC"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-09",
+      "end_date": "2023-07",
+      "duration": "2021-09 – 2023-07",
+      "duration_months": 22,
+      "description": "Implemented caching layer with Rails, reducing database load by 65%\nDesigned and implemented microservices architecture using Rails, handling 100+ concurrent users\nReduced infrastructure costs by 36% through optimization using AWS",
+      "technologies": [
+        "Go",
+        "Django",
+        "AWS",
+        "Rails"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Event Streaming Service leveraging Python microservices architecture with FastAPI for caching",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Search Engine leveraging Python microservices architecture with FastAPI for caching",
+      "technologies": [
+        "Python",
+        "Django",
+        "FastAPI"
+      ],
+      "url": "https://github.com/johncarey/autoscale-monitor",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Python",
+    "FastAPI",
+    "Django",
+    "SQLite",
+    "MongoDB",
+    "Elasticsearch",
+    "Git",
+    "Helm",
+    "GCP",
+    "Vercel",
+    "Google Gemini",
+    "OpenAI API",
+    "Anthropic",
+    "Claude API",
+    "AWS Bedrock",
+    "RAG Architecture",
+    "Scrum",
+    "LLM Integration",
+    "Agile"
+  ],
+  "companies": [
+    "Notion",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2625,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:59:36.256970",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

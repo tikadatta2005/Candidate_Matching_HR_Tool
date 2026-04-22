@@ -1,0 +1,254 @@
+{
+  "full_name": "Thomas Simpson",
+  "email": "thomas.simpson@gmail.com",
+  "location": "East Dustin, Brazil",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Thomas Simpson",
+    "email": "thomas.simpson@gmail.com",
+    "phone": "001-784-923-7405x1717",
+    "location": "East Dustin, Brazil",
+    "linkedin_url": "https://linkedin.com/in/thomas-simpson",
+    "github_url": "https://github.com/thomassimpson",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven cybersecurity professional with 4 years of experience designing and implementing scalable solutions using C, PowerShell, Rust. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Built secure CI/CD pipeline using Wireshark, preventing 10000+ security issues\nImplemented SIEM solution using Nmap, processing 5000+ logs/day",
+      "technologies": [
+        "PowerShell",
+        "Nmap",
+        "PostgreSQL",
+        "CrowdStrike",
+        "Snort",
+        "Wireshark"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2021-09",
+      "end_date": "2022-12",
+      "duration": "2021-09 – 2022-12",
+      "duration_months": 15,
+      "description": "Created vulnerability management program using Nessus, reducing CVEs by 62%\nImplemented security monitoring using Nessus, detecting 5000+ threats",
+      "technologies": [
+        "SonarQube",
+        "Bash",
+        "Nessus"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": "3.90",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Built Access Control System with C and OWASP ZAP, serving 10,000+ daily active users",
+      "technologies": [
+        "C",
+        "PowerShell",
+        "OWASP ZAP"
+      ],
+      "url": "https://github.com/thomassimpson/graph-query-builder",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Item culture body consider quickly approach\" — CVPR 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Webb, Bean and Mcdaniel Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "PowerShell",
+    "Rust",
+    "Burp Suite",
+    "Sigma",
+    "Suricata",
+    "OWASP ZAP",
+    "SonarQube",
+    "Splunk",
+    "MongoDB",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Redis",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "SAST/DAST",
+    "SOC2 Compliance",
+    "OWASP Top 10",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Snowflake",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4006,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:15:08.591720",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

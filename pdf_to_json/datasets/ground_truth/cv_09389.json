@@ -1,0 +1,363 @@
+{
+  "full_name": "Timothy Noble",
+  "email": "timothy.noble@outlook.com",
+  "location": "South Leslieville, Brazil",
+  "years_of_experience": 11.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Timothy Noble",
+    "email": "timothy.noble@outlook.com",
+    "phone": "+1-311-603-6217x33471",
+    "location": "South Leslieville, Brazil",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Python, and YAML. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Optimized cloud infrastructure using Seldon, reducing costs by 66%\nOptimized cloud infrastructure using Kubeflow, reducing costs by 31%\nEstablished chaos engineering practices using Helm, improving system resilience",
+      "technologies": [
+        "Helm",
+        "Kubeflow",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-04",
+      "end_date": "2023-07",
+      "duration": "2022-04 – 2023-07",
+      "duration_months": 15,
+      "description": "Created monitoring and alerting system using Ansible, reducing MTTR by 21%\nCreated monitoring and alerting system using  Triton Inference Server, reducing MTTR by 34%\nBuilt disaster recovery solution using Ansible, achieving RTO of 206ms\nCreated monitoring and alerting system using  Triton Inference Server, reducing MTTR by 42%",
+      "technologies": [
+        " Triton Inference Server",
+        "Ansible",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-10",
+      "duration": "2017-05 – 2021-10",
+      "duration_months": 53,
+      "description": "Established GitOps workflows using ArgoCD, improving deployment frequency by 27%\nBuilt disaster recovery solution using Linode, achieving RTO of 287ms\nImplemented log aggregation using ArgoCD, processing 500+ logs/day",
+      "technologies": [
+        "Prometheus",
+        "Envoy",
+        "ArgoCD",
+        "Linode",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2013-11",
+      "end_date": "2017-04",
+      "duration": "2013-11 – 2017-04",
+      "duration_months": 41,
+      "description": "Established GitOps workflows using Prometheus, improving deployment frequency by 64%\nImplemented log aggregation using Azure, processing 1000+ logs/day",
+      "technologies": [
+        "Prometheus",
+        "TorchServe",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2012",
+      "gpa": "3.68",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed Monitoring System leveraging YAML microservices architecture with Python for caching",
+      "technologies": [
+        "Rust",
+        "Python",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Developed Observability Dashboard using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Rust",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Chaos Engineering Framework with Python and YAML, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "Rust",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Brown Ltd Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "YAML",
+    "CDK",
+    "Crossplane",
+    "Podman",
+    "Kubernetes",
+    "Skopeo",
+    "Envoy",
+    "Jenkins",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "Tekton",
+    "Grafana",
+    "ELK Stack",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "DigitalOcean",
+    "GCP",
+    "MLflow",
+    "Kale",
+    "MLOps",
+    "Chaos Engineering",
+    "GitOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Spotify",
+    "Apple",
+    "ScaleGrid",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Cloud Engineer",
+    "Platform Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9389,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:24:25.036865",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

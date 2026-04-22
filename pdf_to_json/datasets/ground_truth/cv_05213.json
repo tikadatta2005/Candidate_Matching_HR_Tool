@@ -1,0 +1,307 @@
+{
+  "full_name": "Debra Mcmahon",
+  "email": "debra.mcmahon@gmail.com",
+  "location": "Geraldshire, UAE",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Debra Mcmahon",
+    "email": "debra.mcmahon@gmail.com",
+    "phone": "+1-994-979-9828x86845",
+    "location": "Geraldshire, UAE",
+    "linkedin_url": "https://linkedin.com/in/debra-mcmahon",
+    "github_url": "https://github.com/debramcmahon",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Kotlin, C#, and PHP. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Designed and implemented microservices architecture using ASP.NET, handling 10000+ concurrent users\nMentored team of 2 junior developers on LangChain best practices",
+      "technologies": [
+        "LangChain",
+        "Azure",
+        "Elasticsearch",
+        "Java",
+        "ASP.NET"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-09",
+      "end_date": "2023-12",
+      "duration": "2021-09 – 2023-12",
+      "duration_months": 27,
+      "description": "Developed real-time data processing pipeline using Claude API, handling 10000+ users/second\nImplemented caching layer with Supabase, reducing database load by 22%",
+      "technologies": [
+        "Supabase",
+        "Redis",
+        "Jenkins",
+        "Claude API",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Built API Gateway using Flask and Django, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Flask",
+        "Django",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built Message Queue System using PHP and Kotlin, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "PHP",
+        "Kotlin",
+        "C#"
+      ],
+      "url": "https://github.com/debramcmahon/code-review-bot",
+      "date": "2021"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Designed Data Sync Platform leveraging Django microservices architecture with Kotlin for caching",
+      "technologies": [
+        "Kotlin",
+        "Django",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2019",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "C#",
+    "PHP",
+    "Node.js",
+    "Flask",
+    "Django",
+    "CockroachDB",
+    "PlanetScale",
+    "MySQL",
+    "Elasticsearch",
+    "RabbitMQ",
+    "Ansible",
+    "DigitalOcean",
+    "Fly.io",
+    "Cloudflare",
+    "AWS",
+    "Vercel",
+    "Google Gemini",
+    "AWS Bedrock",
+    "Claude API",
+    "Anthropic",
+    "Replicate",
+    "CI/CD",
+    "REST API Design",
+    "GraphQL"
+  ],
+  "companies": [
+    "Twilio",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5213,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:27:54.870071",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

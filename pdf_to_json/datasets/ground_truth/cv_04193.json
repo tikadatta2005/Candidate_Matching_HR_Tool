@@ -1,0 +1,297 @@
+{
+  "full_name": "Terry Williams",
+  "email": "terry.williams@williams.dev",
+  "location": "South Jeff, India",
+  "years_of_experience": 4.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Terry Williams",
+    "email": "terry.williams@williams.dev",
+    "phone": "2695122189",
+    "location": "South Jeff, India",
+    "linkedin_url": "https://linkedin.com/in/terry-williams",
+    "github_url": null,
+    "portfolio_url": "https://terrywilliams.dev"
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 5 years building production systems. Skilled in YAML, Rust, Helm with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Established GitOps workflows using Podman, improving deployment frequency by 53%\nImplemented security scanning using Prometheus, identifying 50000+ vulnerabilities\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 23%\nImplemented log aggregation using TorchServe, processing 50000+ logs/day",
+      "technologies": [
+        "Prometheus",
+        "TensorFlow Serving",
+        "PagerDuty",
+        "Podman",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-02",
+      "duration": "2022-05 – 2023-02",
+      "duration_months": 9,
+      "description": "Established chaos engineering practices using Seldon, improving system resilience\nBuilt CI/CD pipelines using Zero Trust, reducing deployment time from 23s to 233ms",
+      "technologies": [
+        "Azure",
+        "Oracle Cloud",
+        "Zero Trust",
+        "Seldon",
+        "Crossplane",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-10",
+      "end_date": "2021-11",
+      "duration": "2020-10 – 2021-11",
+      "duration_months": 13,
+      "description": "Implemented log aggregation using  Triton Inference Server, processing 10000+ logs/day\nImplemented log aggregation using  Triton Inference Server, processing 100000+ logs/day\nEstablished GitOps workflows using  Triton Inference Server, improving deployment frequency by 17%",
+      "technologies": [
+        " Triton Inference Server",
+        "HCL",
+        "PagerDuty",
+        "ELK Stack"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Base throughout eat source\" — CVPR 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Williams, Fleming and Martin Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "Helm",
+    "CDK",
+    "ArgoCD",
+    "Podman",
+    "Linkerd",
+    "Buildah",
+    "Argo Workflows",
+    "Jenkins",
+    "GitHub Actions",
+    "CircleCI",
+    "PagerDuty",
+    "Thanos",
+    "Opsgenie",
+    "Hetzner",
+    "Azure",
+    "Seldon",
+    " Triton Inference Server",
+    "Kale",
+    "MLflow",
+    "Kubeflow",
+    "SRE Practices",
+    "GitOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Microsoft",
+    "DeployFast",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4193,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:17:14.213494",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

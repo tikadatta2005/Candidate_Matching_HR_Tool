@@ -1,0 +1,315 @@
+{
+  "full_name": "Melissa Cole",
+  "email": "melissa.cole@cole.dev",
+  "location": "Wilsonburgh, France",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Melissa Cole",
+    "email": "melissa.cole@cole.dev",
+    "phone": "(313)624-6518x359",
+    "location": "Wilsonburgh, France",
+    "linkedin_url": "https://linkedin.com/in/melissa-cole",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Java, PHP, Python. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Developed real-time data processing pipeline using Claude API, handling 100+ transactions/second\nImplemented caching layer with GCP, reducing database load by 39%\nImplemented caching layer with Claude API, reducing database load by 64%\nBuilt automated CI/CD pipelines with Claude API, reducing deployment time by 61%",
+      "technologies": [
+        "GCP",
+        "FastAPI",
+        "Event-Driven Architecture",
+        "Claude API"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2020-07",
+      "end_date": "2022-07",
+      "duration": "2020-07 – 2022-07",
+      "duration_months": 24,
+      "description": "Built event-driven architecture using Vercel, processing 100000+ events daily\nBuilt event-driven architecture using OpenAI API, processing 100+ events daily\nArchitected and built RESTful APIs serving 1000+ requests/day using GitHub Actions, reducing response time by 29%\nArchitected and built RESTful APIs serving 50000+ requests/day using Vercel, reducing response time by 41%",
+      "technologies": [
+        "Vercel",
+        "GitHub Actions",
+        "OpenAI API",
+        "TypeScript"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-05",
+      "end_date": "2020-01",
+      "duration": "2017-05 – 2020-01",
+      "duration_months": 32,
+      "description": "Developed real-time data processing pipeline using FastAPI, handling 50000+ messages/second\nCreated authentication and authorization system using Google Gemini, securing 500+ user accounts\nDesigned and implemented message queue system using Google Gemini, processing 500+ messages/hour",
+      "technologies": [
+        "Nginx",
+        "PlanetScale",
+        "FastAPI",
+        "Google Gemini",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": "3.66",
+      "activities": "Open Source Contributor"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.39",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Created Microservices Platform leveraging Python for core functionality and PHP for optimization",
+      "technologies": [
+        "Python",
+        "Rails",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "PHP",
+    "Python",
+    "Rails",
+    "Express.js",
+    "MongoDB",
+    "DynamoDB",
+    "Redis",
+    "Helm",
+    "Terraform",
+    "Jenkins",
+    "Kafka",
+    "GitHub Actions",
+    "Vercel",
+    "Render",
+    "Google Gemini",
+    "Replicate",
+    "Hugging Face",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Scrum",
+    "REST API Design",
+    "Microservices",
+    "TDD"
+  ],
+  "companies": [
+    "OpenAI",
+    "CloudNova",
+    "Supabase"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2599,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:59:19.347914",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

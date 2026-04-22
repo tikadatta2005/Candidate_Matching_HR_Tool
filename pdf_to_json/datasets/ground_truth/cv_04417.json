@@ -1,0 +1,328 @@
+{
+  "full_name": "Christopher Mills",
+  "email": "christopher.mills@mills.dev",
+  "location": "Brianbury, Netherlands",
+  "years_of_experience": 11.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christopher Mills",
+    "email": "christopher.mills@mills.dev",
+    "phone": "481.821.6049x018",
+    "location": "Brianbury, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/christopher-mills",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Bash, Go, CDK. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Established chaos engineering practices using TorchServe, improving system resilience\nCreated monitoring and alerting system using Argo Workflows, reducing MTTR by 38%\nDesigned and implemented infrastructure as code using Argo Workflows, managing 1000+ servers\nEstablished GitOps workflows using Thanos, improving deployment frequency by 26%",
+      "technologies": [
+        "Argo Workflows",
+        "TorchServe",
+        "Python",
+        "AWS",
+        "CircleCI",
+        "Thanos"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-11",
+      "end_date": "2023-04",
+      "duration": "2019-11 – 2023-04",
+      "duration_months": 41,
+      "description": "Implemented log aggregation using Grafana, processing 5000+ logs/day\nBuilt CI/CD pipelines using Oracle Cloud, reducing deployment time from 9s to 497ms",
+      "technologies": [
+        "Grafana",
+        "Oracle Cloud",
+        "DigitalOcean",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2016-06",
+      "end_date": "2019-07",
+      "duration": "2016-06 – 2019-07",
+      "duration_months": 37,
+      "description": "Implemented security scanning using ArgoCD, identifying 100+ vulnerabilities\nImplemented security scanning using MLOps, identifying 50000+ vulnerabilities\nCreated monitoring and alerting system using Incident Management, reducing MTTR by 61%\nEstablished chaos engineering practices using DigitalOcean, improving system resilience",
+      "technologies": [
+        "Hetzner",
+        "MLOps",
+        "Incident Management",
+        "HCL",
+        "ArgoCD",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2013-07",
+      "end_date": "2016-03",
+      "duration": "2013-07 – 2016-03",
+      "duration_months": 32,
+      "description": "Created self-service provisioning portal using Rust, serving 1000+ engineers\nEstablished chaos engineering practices using Rust, improving system resilience",
+      "technologies": [
+        "Zero Trust",
+        "K3s",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2012",
+      "gpa": "3.88",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Created Secrets Management leveraging Bash for core functionality and Go for optimization",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Chaos Engineering"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented Kubernetes Cluster with Go, integrating with K3s for seamless data flow",
+      "technologies": [
+        "Bash",
+        "Go",
+        "K3s"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "CDK",
+    "Terraform",
+    "CloudFormation",
+    "ArgoCD",
+    "Kubernetes",
+    "K3s",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitHub Actions",
+    "ELK Stack",
+    "Thanos",
+    "VictoriaMetrics",
+    "Grafana",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "MLflow",
+    " Triton Inference Server",
+    "Zero Trust",
+    "SRE Practices",
+    "GitOps",
+    "Chaos Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Meta",
+    "Supabase",
+    "Google",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "SRE",
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4417,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:19:43.894532",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

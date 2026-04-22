@@ -1,0 +1,263 @@
+{
+  "full_name": "Michael Robbins",
+  "email": "michael.robbins@gmail.com",
+  "location": "Floreshaven, UAE",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Robbins",
+    "email": "michael.robbins@gmail.com",
+    "phone": "381-364-3588",
+    "location": "Floreshaven, UAE",
+    "linkedin_url": "https://linkedin.com/in/michael-robbins",
+    "github_url": "https://github.com/michaelrobbins",
+    "portfolio_url": null
+  },
+  "summary": "Lead data science / ml / ai professional with 9 years driving technical strategy and team excellence. Expert in Julia, Scala, MATLAB with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Built ML model serving infrastructure using LightGBM, handling 1000+ predictions/day\nDeveloped ML models using LlamaIndex, improving prediction accuracy by 36%\nCreated feature engineering pipeline using LLM Evaluation, reducing preprocessing time by 52%",
+      "technologies": [
+        "Fine-tuning",
+        "LLM Evaluation",
+        "A/B Testing",
+        "LightGBM",
+        "ChromaDB",
+        "LlamaIndex"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-03",
+      "end_date": "2024-09",
+      "duration": "2021-03 – 2024-09",
+      "duration_months": 42,
+      "description": "Developed data visualization tools using Airflow, used by 50000+ analysts\nEstablished MLOps practices using Hugging Face, reducing model deployment time by 39%\nBuilt real-time analytics dashboard using Airflow, used by 100000+ stakeholders",
+      "technologies": [
+        "Databricks",
+        "PostgreSQL",
+        "Neptune",
+        "Julia",
+        "Hugging Face",
+        "Airflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2016-09",
+      "end_date": "2020-10",
+      "duration": "2016-09 – 2020-10",
+      "duration_months": 49,
+      "description": "Implemented A/B testing framework using PyTorch, running 5000+ experiments\nCreated feature engineering pipeline using Python, reducing preprocessing time by 16%",
+      "technologies": [
+        "Python",
+        "Bedrock",
+        "Go",
+        "PyTorch",
+        "PostgreSQL",
+        "Computer Vision"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented Recommendation Engine using Julia, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "R",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built MLOps Platform with SQL and Julia, serving 10,000+ daily active users",
+      "technologies": [
+        "SQL",
+        "Julia",
+        "R"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at White Group Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Scala",
+    "MATLAB",
+    "SQL",
+    "R",
+    "Hugging Face",
+    "XGBoost",
+    "DVC",
+    "Spark",
+    "Weaviate",
+    "PostgreSQL",
+    "ChromaDB",
+    "AWS SageMaker",
+    "Lambda Labs",
+    "A/B Testing",
+    "Vector Databases",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "Airbnb",
+    "Meta",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "AI Product Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5888,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:33:15.363020",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

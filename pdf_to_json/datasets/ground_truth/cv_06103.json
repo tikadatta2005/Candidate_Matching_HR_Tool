@@ -1,0 +1,300 @@
+{
+  "full_name": "Andrew Hardy",
+  "email": "andrew.hardy@outlook.com",
+  "location": "Kochmouth, Brazil",
+  "years_of_experience": 6.5,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Andrew Hardy",
+    "email": "andrew.hardy@outlook.com",
+    "phone": "770-771-2612x28150",
+    "location": "Kochmouth, Brazil",
+    "linkedin_url": null,
+    "github_url": "https://github.com/andrewhardy",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in qa / testing with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in C#, JavaScript, Ruby.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Created performance testing suite using MySQL, identifying 500+ bottlenecks\nImplemented exploratory testing using PyTest, discovering 50000+ edge cases",
+      "technologies": [
+        "TDD",
+        "Python",
+        "Security Testing",
+        "JMeter",
+        "PyTest",
+        "MySQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2019-07",
+      "end_date": "2022-03",
+      "duration": "2019-07 – 2022-03",
+      "duration_months": 32,
+      "description": "Implemented exploratory testing using TestNG, discovering 100000+ edge cases\nBuilt mobile testing automation using TestNG, testing on 10000+ devices",
+      "technologies": [
+        "Cypress",
+        "BrowserStack",
+        "TestNG",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SoapUI",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "BrowserStack",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed BDD Framework leveraging Java microservices architecture with Ruby for caching",
+      "technologies": [
+        "Playwright",
+        "Java",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Developed CI/CD Testing using Ruby, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "JavaScript",
+        "Selenium",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Built Accessibility Testing using Python and JavaScript, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "JavaScript",
+        "Playwright",
+        "Python"
+      ],
+      "url": "https://github.com/andrewhardy/config-manager",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2021",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "JavaScript",
+    "Ruby",
+    "Python",
+    "Java",
+    "Playwright",
+    "Selenium",
+    "PyTest",
+    "SoapUI",
+    "Git",
+    "Postman",
+    "Jira",
+    "MySQL",
+    "PostgreSQL",
+    "Redis",
+    "Azure",
+    "GCP",
+    "AWS",
+    "Performance Testing",
+    "Security Testing",
+    "CI/CD Testing",
+    "BDD",
+    "TDD"
+  ],
+  "companies": [
+    "PipelineIO",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Test Automation Engineer",
+    "QA Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6103,
+    "tier": "T3",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:34:55.387876",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "full_name": "Kevin Salas",
+  "email": "kevin.salas@outlook.com",
+  "location": "East Robertoside, Singapore",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kevin Salas",
+    "email": "kevin.salas@outlook.com",
+    "phone": "001-933-699-6789",
+    "location": "East Robertoside, Singapore",
+    "linkedin_url": "https://linkedin.com/in/kevin-salas",
+    "github_url": "https://github.com/kevinsalas",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Rust, HCL, and PowerShell. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Implemented container orchestration using ArgoCD, managing 100+ containers\nOptimized cloud infrastructure using MLOps, reducing costs by 69%",
+      "technologies": [
+        "MLOps",
+        "MLflow",
+        "Terraform",
+        "ArgoCD",
+        "Kale"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-09",
+      "end_date": "2025-04",
+      "duration": "2021-09 – 2025-04",
+      "duration_months": 43,
+      "description": "Built disaster recovery solution using Grafana, achieving RTO of 173ms\nDesigned and implemented infrastructure as code using SRE Practices, managing 10000+ servers\nDesigned and implemented infrastructure as code using SRE Practices, managing 1000+ servers\nOptimized cloud infrastructure using Linkerd, reducing costs by 20%",
+      "technologies": [
+        "SRE Practices",
+        "Envoy",
+        "GCP",
+        "Tekton",
+        "Grafana",
+        "Linkerd"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Built Secrets Management with YAML and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Designed Disaster Recovery System leveraging PowerShell microservices architecture with Rust for caching",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "Rust"
+      ],
+      "url": "https://github.com/kevinsalas/resume-parser",
+      "date": "2019"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created Chaos Engineering Framework leveraging Bash for core functionality and Rust for optimization",
+      "technologies": [
+        "Bash",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": "https://github.com/kevinsalas/pdf-parser-toolkit",
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hunt Group Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "PowerShell",
+    "YAML",
+    "Bash",
+    "Ansible",
+    "ArgoCD",
+    "Crossplane",
+    "Helm",
+    "Terraform",
+    "Kubernetes",
+    "Envoy",
+    "Skopeo",
+    "CircleCI",
+    "Tekton",
+    "Grafana",
+    "Prometheus",
+    "Opsgenie",
+    "Linode",
+    "Oracle Cloud",
+    "Kubeflow",
+    "TorchServe",
+    "GitOps",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Block"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9689,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:27:16.238882",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

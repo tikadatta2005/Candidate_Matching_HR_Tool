@@ -1,0 +1,322 @@
+{
+  "full_name": "Jason Jones",
+  "email": "jason.jones@outlook.com",
+  "location": "Williamsport, India",
+  "years_of_experience": 4.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jason Jones",
+    "email": "jason.jones@outlook.com",
+    "phone": "001-376-512-4472x648",
+    "location": "Williamsport, India",
+    "linkedin_url": "https://linkedin.com/in/jason-jones",
+    "github_url": "https://github.com/jasonjones",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Python, Rust, and HCL. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Built CI/CD pipelines using Jenkins, reducing deployment time from 19s to 188ms\nDesigned and implemented infrastructure as code using VictoriaMetrics, managing 100000+ servers",
+      "technologies": [
+        "Jenkins",
+        "VictoriaMetrics",
+        "GCP",
+        "Linode",
+        "Platform Engineering",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-06",
+      "end_date": "2024-12",
+      "duration": "2024-06 – 2024-12",
+      "duration_months": 6,
+      "description": "Established GitOps workflows using DigitalOcean, improving deployment frequency by 58%\nOptimized cloud infrastructure using Thanos, reducing costs by 46%\nDesigned and implemented infrastructure as code using GitHub Actions, managing 50000+ servers",
+      "technologies": [
+        "GitHub Actions",
+        "DigitalOcean",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-12",
+      "end_date": "2023-12",
+      "duration": "2020-12 – 2023-12",
+      "duration_months": 36,
+      "description": "Optimized cloud infrastructure using GitOps, reducing costs by 36%\nCreated monitoring and alerting system using GitOps, reducing MTTR by 68%\nDesigned and implemented infrastructure as code using ELK Stack, managing 100+ servers",
+      "technologies": [
+        "MLflow",
+        "K3s",
+        "ELK Stack",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Marathon running",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Hiking",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "HCL",
+    "PowerShell",
+    "Ansible",
+    "Terraform",
+    "CDK",
+    "Helm",
+    "ArgoCD",
+    "Skopeo",
+    "Podman",
+    "Envoy",
+    "GitHub Actions",
+    "Jenkins",
+    "Azure DevOps",
+    "CircleCI",
+    "GitLab CI",
+    "Opsgenie",
+    "ELK Stack",
+    "Prometheus",
+    "Azure",
+    "GCP",
+    "DigitalOcean",
+    "Hetzner",
+    "Seldon",
+    " Triton Inference Server",
+    "MLOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "CloudNova",
+    "CloudNova",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "NUS",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8167,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:08:27.256654",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

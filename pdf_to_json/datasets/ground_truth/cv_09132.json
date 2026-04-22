@@ -1,0 +1,296 @@
+{
+  "full_name": "Jasmine Black",
+  "email": "jasmine.black@outlook.com",
+  "location": "Annview, France",
+  "years_of_experience": 3.5,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jasmine Black",
+    "email": "jasmine.black@outlook.com",
+    "phone": "351-364-2792",
+    "location": "Annview, France",
+    "linkedin_url": "https://linkedin.com/in/jasmine-black",
+    "github_url": "https://github.com/jasmineblack",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 4 years building production systems. Skilled in MATLAB, Go, Julia with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Developed ML models using Weaviate, improving prediction accuracy by 29%\nBuilt end-to-end ML pipeline using Weights & Biases, processing 50000+ samples daily",
+      "technologies": [
+        "Databricks",
+        "Neo4j",
+        "A/B Testing",
+        "Weaviate",
+        "Weights & Biases"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2022-07",
+      "end_date": "2024-05",
+      "duration": "2022-07 – 2024-05",
+      "duration_months": 22,
+      "description": "Created recommendation system using Dagster, increasing user engagement by 55%\nBuilt ML model serving infrastructure using Neptune, handling 5000+ predictions/day\nBuilt real-time analytics dashboard using Neptune, used by 10000+ stakeholders\nCreated feature engineering pipeline using Statistical Modeling, reducing preprocessing time by 46%",
+      "technologies": [
+        "Neptune",
+        "Dagster",
+        "Statistical Modeling",
+        "PyTorch",
+        "A/B Testing",
+        "Feature Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2023",
+      "gpa": "2.91",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented MLOps Platform with MATLAB, integrating with Julia for seamless data flow",
+      "technologies": [
+        "Go",
+        "MATLAB",
+        "Julia"
+      ],
+      "url": "https://github.com/jasmineblack/config-manager",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Miller-Massey Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Message reflect next soldier heavy career section course environment\" — NeurIPS 2022",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Go",
+    "Julia",
+    "PyTorch",
+    "Keras",
+    "LangChain",
+    "LlamaIndex",
+    "Dagster",
+    "DVC",
+    "Pandas",
+    "Airflow",
+    "BigQuery",
+    "Neo4j",
+    "PostgreSQL",
+    "Weaviate",
+    "Databricks",
+    "Lambda Labs",
+    "Azure ML",
+    "Hugging Face Endpoints",
+    "GCP Vertex AI",
+    "RAG",
+    "Vector Databases",
+    "LLM Evaluation",
+    "A/B Testing",
+    "Feature Engineering"
+  ],
+  "companies": [
+    "Snowflake",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9132,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:21:59.235178",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

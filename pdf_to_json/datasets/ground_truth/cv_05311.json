@@ -1,0 +1,265 @@
+{
+  "full_name": "Michelle Jackson",
+  "email": "michelle.jackson@jackson.dev",
+  "location": "Martinbury, India",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "Product Management",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michelle Jackson",
+    "email": "michelle.jackson@jackson.dev",
+    "phone": "(828)935-5555x3553",
+    "location": "Martinbury, India",
+    "linkedin_url": "https://linkedin.com/in/michelle-jackson",
+    "github_url": "https://github.com/michellejackson",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in product management with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in R, Python, SQL.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Technical PM",
+      "title": "Technical PM",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Implemented user onboarding using User Research, improving retention by 61%\nCreated product documentation using Jira, serving 5000+ stakeholders",
+      "technologies": [
+        "Amplitude",
+        "Scrum",
+        "User Research",
+        "Figma",
+        "Jira"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Technical PM",
+      "title": "Technical PM",
+      "start_date": "2021-08",
+      "end_date": "2024-07",
+      "duration": "2021-08 – 2024-07",
+      "duration_months": 35,
+      "description": "Led agile product development using MySQL, delivering 50000+ sprints\nLed product launches using MySQL, achieving 50000+ signups\nDeveloped product roadmap using BigQuery, prioritizing 10000+ features\nLed product launches using MySQL, achieving 10000+ signups",
+      "technologies": [
+        "Agile",
+        "MySQL",
+        "BigQuery"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Product Owner",
+      "title": "Product Owner",
+      "start_date": "2017-11",
+      "end_date": "2021-04",
+      "duration": "2017-11 – 2021-04",
+      "duration_months": 41,
+      "description": "Implemented user onboarding using Kanban, improving retention by 67%\nDeveloped OKR tracking using AWS, achieving 43% of quarterly goals",
+      "technologies": [
+        "AWS",
+        "Kanban",
+        "Miro"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": "3.91",
+      "activities": null
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Confluence",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Notion",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Roadmunk",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Mixpanel",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zoom",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "User Research",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Amplitude",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed User Onboarding Flow leveraging R microservices architecture with Notion for caching",
+      "technologies": [
+        "Confluence",
+        "R",
+        "Notion"
+      ],
+      "url": "https://github.com/michellejackson/vector-search-api",
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented User Onboarding Flow with Confluence, integrating with Python for seamless data flow",
+      "technologies": [
+        "Confluence",
+        "SQL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Python",
+    "SQL",
+    "Confluence",
+    "Notion",
+    "Roadmunk",
+    "Mixpanel",
+    "Zoom",
+    "PostgreSQL",
+    "BigQuery",
+    "AWS",
+    "GCP",
+    "Azure",
+    "A/B Testing",
+    "Agile"
+  ],
+  "companies": [
+    "Airbnb",
+    "Vercel",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Technical PM",
+    "Technical PM",
+    "Product Owner"
+  ],
+  "universities": [
+    "McGill University",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5311,
+    "tier": "T3",
+    "domain": "product_management",
+    "generated_at": "2026-03-18T13:28:41.175374",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

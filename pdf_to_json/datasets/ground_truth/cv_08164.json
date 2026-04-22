@@ -1,0 +1,305 @@
+{
+  "full_name": "Stephen Williams",
+  "email": "stephen.williams@gmail.com",
+  "location": "Lake Tiffanymouth, France",
+  "years_of_experience": 6.7,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Stephen Williams",
+    "email": "stephen.williams@gmail.com",
+    "phone": "(609)592-3481x5487",
+    "location": "Lake Tiffanymouth, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/stephenwilliams",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Go, Bash.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-10",
+      "end_date": "Present",
+      "duration": "2024-10 – Present",
+      "duration_months": 17,
+      "description": "Created monitoring and alerting system using Azure DevOps, reducing MTTR by 17%\nImplemented container orchestration using Thanos, managing 100000+ containers\nDesigned and implemented infrastructure as code using Skopeo, managing 500+ servers\nImplemented container orchestration using MLOps, managing 10000+ containers",
+      "technologies": [
+        "GCP",
+        "PowerShell",
+        "Thanos",
+        "Azure DevOps",
+        "Skopeo",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-11",
+      "end_date": "2024-10",
+      "duration": "2023-11 – 2024-10",
+      "duration_months": 11,
+      "description": "Built automated backup solution using YAML, ensuring 100% data protection\nEstablished GitOps workflows using Kale, improving deployment frequency by 34%",
+      "technologies": [
+        "Kale",
+        "Infrastructure as Code",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2023-07",
+      "duration": "2019-03 – 2023-07",
+      "duration_months": 52,
+      "description": "Implemented log aggregation using Prometheus, processing 100000+ logs/day\nCreated monitoring and alerting system using Prometheus, reducing MTTR by 40%",
+      "technologies": [
+        "Prometheus",
+        "CloudFormation",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ramirez, Villanueva and Garcia Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Around police four certainly whatever page group particular\" — ICML 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Bash",
+    "Python",
+    "YAML",
+    "Pulumi",
+    "Terraform",
+    "ArgoCD",
+    "K3s",
+    "Kubernetes",
+    "Istio",
+    "Linkerd",
+    "Envoy",
+    "GitHub Actions",
+    "Argo Workflows",
+    "CircleCI",
+    "Grafana",
+    "Thanos",
+    "ELK Stack",
+    "Opsgenie",
+    "Alibaba Cloud",
+    "AWS",
+    "TorchServe",
+    " Triton Inference Server",
+    "MLflow",
+    "MLOps",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "Supabase",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8164,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:08:23.739527",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

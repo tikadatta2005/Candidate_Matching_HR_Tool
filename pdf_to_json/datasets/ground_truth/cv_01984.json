@@ -1,0 +1,288 @@
+{
+  "full_name": "Cody Brown",
+  "email": "cody.brown@gmail.com",
+  "location": "Johnnyburgh, India",
+  "years_of_experience": 3.3,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Cody Brown",
+    "email": "cody.brown@gmail.com",
+    "phone": "(354)245-2786",
+    "location": "Johnnyburgh, India",
+    "linkedin_url": "https://linkedin.com/in/cody-brown",
+    "github_url": "https://github.com/codybrown",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 3 years of experience designing and implementing scalable solutions using R, Scala, Julia. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Designed data warehousing solution using OpenAI API, enabling analytics on 1000+ records\nImplemented A/B testing framework using OpenAI API, running 100000+ experiments\nBuilt ML model serving infrastructure using OpenAI API, handling 1000+ predictions/day\nEstablished MLOps practices using Airflow, reducing model deployment time by 20%",
+      "technologies": [
+        "Claude API",
+        "Airflow",
+        "OpenAI API",
+        "ChromaDB",
+        "Weaviate",
+        "PostgreSQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-10",
+      "end_date": "2024-04",
+      "duration": "2022-10 – 2024-04",
+      "duration_months": 18,
+      "description": "Built end-to-end ML pipeline using Hugging Face, processing 5000+ samples daily\nBuilt end-to-end ML pipeline using Hugging Face, processing 5000+ samples daily\nDeveloped ML models using Go, improving prediction accuracy by 15%\nImplemented A/B testing framework using Hugging Face, running 500+ experiments",
+      "technologies": [
+        "Statistical Modeling",
+        "JAX",
+        "Hugging Face",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": "3.07",
+      "activities": null
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": "3.05",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed and implemented Predictive Analytics Platform with R, integrating with Scala for seamless data flow",
+      "technologies": [
+        "R",
+        "SQL",
+        "Scala"
+      ],
+      "url": "https://github.com/codybrown/pdf-parser-toolkit",
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented MLOps Platform using R, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "R",
+        "SQL",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Designed Anomaly Detection System leveraging SQL microservices architecture with R for caching",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "R"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Scala",
+    "Julia",
+    "SQL",
+    "Hugging Face",
+    "LangChain",
+    "PyTorch",
+    "Weights & Biases",
+    "Dagster",
+    "MongoDB",
+    "Neo4j",
+    "Redshift",
+    "Databricks",
+    "AWS SageMaker",
+    "Azure ML",
+    "Databricks",
+    "GCP Vertex AI",
+    "Bedrock",
+    "A/B Testing",
+    "Vector Databases"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1984,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:53:52.832155",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "full_name": "Jonathan Stuart",
+  "email": "jonathan.stuart@yahoo.com",
+  "location": "Ericabury, Japan",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jonathan Stuart",
+    "email": "jonathan.stuart@yahoo.com",
+    "phone": "607.959.5370",
+    "location": "Ericabury, Japan",
+    "linkedin_url": "https://linkedin.com/in/jonathan-stuart",
+    "github_url": "https://github.com/jonathanstuart",
+    "portfolio_url": "https://jonathanstuart.dev"
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using Rust, Java, NestJS. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Designed and implemented message queue system using GitHub Actions, processing 1000+ messages/hour\nArchitected and built RESTful APIs serving 10000+ requests/day using PostgreSQL, reducing response time by 35%",
+      "technologies": [
+        "PostgreSQL",
+        "AWS",
+        "Supabase",
+        "GitHub Actions",
+        "Claude API"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2021-09",
+      "end_date": "2025-01",
+      "duration": "2021-09 – 2025-01",
+      "duration_months": 40,
+      "description": "Implemented caching layer with Kubernetes, reducing database load by 52%\nLed migration from monolithic to microservices using Gin, improving system scalability by 66%\nReduced infrastructure costs by 41% through optimization using Kubernetes",
+      "technologies": [
+        "Neon",
+        "Gin",
+        "Cloudflare",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Pace Ltd Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Java",
+    "NestJS",
+    "Flask",
+    "Django",
+    "ASP.NET",
+    "FastAPI",
+    "MySQL",
+    "DynamoDB",
+    "GitHub Actions",
+    "ArgoCD",
+    "Nginx",
+    "Helm",
+    "RabbitMQ",
+    "Railway",
+    "DigitalOcean",
+    "Fly.io",
+    "Heroku",
+    "Anthropic",
+    "Claude API",
+    "Google Gemini",
+    "Azure OpenAI",
+    "Microservices",
+    "CI/CD",
+    "Event-Driven Architecture",
+    "Agile",
+    "TDD"
+  ],
+  "companies": [
+    "Nvidia",
+    "Figma"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "TU Delft",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9950,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:29:44.746170",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "full_name": "Sharon Faulkner",
+  "email": "sharon.faulkner@yahoo.com",
+  "location": "Horneburgh, UAE",
+  "years_of_experience": 3.3,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sharon Faulkner",
+    "email": "sharon.faulkner@yahoo.com",
+    "phone": "260-522-7433",
+    "location": "Horneburgh, UAE",
+    "linkedin_url": "https://linkedin.com/in/sharon-faulkner",
+    "github_url": "https://github.com/sharonfaulkner",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level cybersecurity specialist with 3 years building production systems. Skilled in Rust, Bash, Metasploit with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Built incident response automation using C, reducing recovery time by 66%\nConducted penetration testing using Sigma, identifying 1000+ vulnerabilities\nBuilt secure CI/CD pipeline using C, preventing 5000+ security issues\nImplemented SIEM solution using Sigma, processing 10000+ logs/day",
+      "technologies": [
+        "Splunk",
+        "Sigma",
+        "C"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-10",
+      "end_date": "2025-03",
+      "duration": "2023-10 – 2025-03",
+      "duration_months": 17,
+      "description": "Developed threat intelligence platform using Zero Trust Architecture, tracking 5000+ threats\nConducted penetration testing using CrowdStrike, identifying 50000+ vulnerabilities\nDesigned zero-trust architecture using CrowdStrike, securing 5000+ endpoints\nImplemented security monitoring using Zero Trust Architecture, detecting 100+ threats",
+      "technologies": [
+        "Nessus",
+        "CrowdStrike",
+        "Zero Trust Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2022-08",
+      "end_date": "2023-10",
+      "duration": "2022-08 – 2023-10",
+      "duration_months": 14,
+      "description": "Implemented identity management using SAST/DAST, securing 5000+ user identities\nDesigned zero-trust architecture using SAST/DAST, securing 10000+ endpoints\nImplemented identity management using SAST/DAST, securing 5000+ user identities",
+      "technologies": [
+        "Elasticsearch",
+        "SAST/DAST",
+        "AWS Security Hub",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2022",
+      "gpa": "3.77",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Developed Vulnerability Scanner using Metasploit, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Burp Suite",
+        "Rust",
+        "Metasploit"
+      ],
+      "url": "https://github.com/sharonfaulkner/autoscale-monitor",
+      "date": "2020"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created SIEM Integration leveraging Sigma for core functionality and Metasploit for optimization",
+      "technologies": [
+        "Metasploit",
+        "Sigma",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — IEEE 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Metasploit",
+    "Sigma",
+    "Burp Suite",
+    "SonarQube",
+    "Wireshark",
+    "Nmap",
+    "CrowdStrike",
+    "Hashicorp Vault",
+    "Elasticsearch",
+    "MongoDB",
+    "Redis",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "SAST/DAST",
+    "Threat Modeling",
+    "OWASP Top 10",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "Palantir",
+    "Cloudflare",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "SOC Analyst",
+    "Security Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1363,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:48:41.801817",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

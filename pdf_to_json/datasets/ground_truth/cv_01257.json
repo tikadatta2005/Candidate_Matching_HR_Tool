@@ -1,0 +1,297 @@
+{
+  "full_name": "David Jones",
+  "email": "david.jones@protonmail.com",
+  "location": "New Tyler, India",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Jones",
+    "email": "david.jones@protonmail.com",
+    "phone": "901.995.8663x9928",
+    "location": "New Tyler, India",
+    "linkedin_url": "https://linkedin.com/in/david-jones",
+    "github_url": "https://github.com/davidjones",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Go, Python, and YAML. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Designed and implemented infrastructure as code using GitHub Actions, managing 100+ servers\nEstablished GitOps workflows using GitHub Actions, improving deployment frequency by 52%\nImplemented log aggregation using Infrastructure as Code, processing 1000+ logs/day",
+      "technologies": [
+        "Alibaba Cloud",
+        "Zero Trust",
+        "Infrastructure as Code",
+        "Go",
+        "GitHub Actions",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-10",
+      "end_date": "2025-06",
+      "duration": "2021-10 – 2025-06",
+      "duration_months": 44,
+      "description": "Built CI/CD pipelines using Linode, reducing deployment time from 23s to 469ms\nCreated monitoring and alerting system using Kubeflow, reducing MTTR by 47%",
+      "technologies": [
+        "Linode",
+        "Kale",
+        "Kubeflow",
+        "HCL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.24",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Infrastructure as Code using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "PowerShell",
+        "YAML"
+      ],
+      "url": "https://github.com/davidjones/prompt-playground",
+      "date": "2022"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented Kubernetes Cluster with HCL, integrating with PowerShell for seamless data flow",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "YAML",
+    "PowerShell",
+    "HCL",
+    "Pulumi",
+    "Crossplane",
+    "K3s",
+    "Kubernetes",
+    "Istio",
+    "Tekton",
+    "Jenkins",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Datadog",
+    "Azure",
+    "AWS",
+    "Linode",
+    "Hetzner",
+    "MLflow",
+    "TensorFlow Serving",
+    "Zero Trust",
+    "GitOps",
+    "MLOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "Figma",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1257,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:47:48.921420",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "full_name": "Adam Powell",
+  "email": "adam.powell@powell.dev",
+  "location": "West Kennethview, India",
+  "years_of_experience": 3.4,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Adam Powell",
+    "email": "adam.powell@powell.dev",
+    "phone": "001-482-731-4576x1102",
+    "location": "West Kennethview, India",
+    "linkedin_url": "https://linkedin.com/in/adam-powell",
+    "github_url": "https://github.com/adampowell",
+    "portfolio_url": "https://adampowell.dev"
+  },
+  "summary": "Mid-level backend engineering specialist with 3 years building production systems. Skilled in Go, Ruby, PHP with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Architected and built RESTful APIs serving 10000+ requests/day using TypeScript, reducing response time by 26%\nLed migration from monolithic to microservices using Scrum, improving system scalability by 47%\nOptimized database queries using FastAPI, improving query performance by 64%",
+      "technologies": [
+        "FastAPI",
+        "Google Gemini",
+        "PlanetScale",
+        "TypeScript",
+        "Scrum",
+        "TDD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-09",
+      "end_date": "2024-05",
+      "duration": "2022-09 – 2024-05",
+      "duration_months": 20,
+      "description": "Developed real-time data processing pipeline using Render, handling 5000+ transactions/second\nArchitected and built RESTful APIs serving 1000+ requests/day using Django, reducing response time by 29%\nDeveloped real-time data processing pipeline using Render, handling 10000+ messages/second",
+      "technologies": [
+        "Django",
+        "Render",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Hackathon Winner"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Render",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built REST API Framework with Ruby and PHP, serving 10,000+ daily active users",
+      "technologies": [
+        "Ruby",
+        "ASP.NET",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Ruby",
+    "PHP",
+    "Actix",
+    "Spring Boot",
+    "FastAPI",
+    "Flask",
+    "ASP.NET",
+    "PlanetScale",
+    "Cassandra",
+    "DynamoDB",
+    "ArgoCD",
+    "Kubernetes",
+    "Railway",
+    "Fly.io",
+    "Azure",
+    "AWS Bedrock",
+    "Claude API",
+    "RAG Architecture",
+    "REST API Design",
+    "LLM Integration",
+    "Event-Driven Architecture",
+    "TDD"
+  ],
+  "companies": [
+    "SkillBridge",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4389,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:19:25.546116",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "full_name": "James Roy",
+  "email": "james.roy@outlook.com",
+  "location": "Lake Steven, India",
+  "years_of_experience": 6.6,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "James Roy",
+    "email": "james.roy@outlook.com",
+    "phone": "001-805-793-5332x5298",
+    "location": "Lake Steven, India",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in YAML, Bash, and Terraform. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Built CI/CD pipelines using ArgoCD, reducing deployment time from 15s to 242ms\nImplemented container orchestration using ArgoCD, managing 5000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "Azure",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-12",
+      "end_date": "2023-07",
+      "duration": "2021-12 – 2023-07",
+      "duration_months": 19,
+      "description": "Built CI/CD pipelines using Alibaba Cloud, reducing deployment time from 4s to 53ms\nBuilt automated backup solution using Alibaba Cloud, ensuring 10000% data protection\nBuilt disaster recovery solution using Jenkins, achieving RTO of 403ms\nDesigned and implemented infrastructure as code using Jenkins, managing 100000+ servers",
+      "technologies": [
+        "Podman",
+        "Jenkins",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-09",
+      "end_date": "2021-07",
+      "duration": "2018-09 – 2021-07",
+      "duration_months": 34,
+      "description": "Created monitoring and alerting system using HCL, reducing MTTR by 42%\nBuilt automated backup solution using Thanos, ensuring 5000% data protection\nImplemented log aggregation using Chaos Engineering, processing 1000+ logs/day",
+      "technologies": [
+        "Thanos",
+        "Chaos Engineering",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created Kubernetes Cluster leveraging ArgoCD for core functionality and Bash for optimization",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "ArgoCD"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed and implemented Chaos Engineering Framework with Bash, integrating with Terraform for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Terraform"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed and implemented Chaos Engineering Framework with YAML, integrating with Bash for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Harris PLC Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Such there actually attack campaign authority economy\" — NeurIPS 2024",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — MLH 2021",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Avila Ltd Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "Terraform",
+    "ArgoCD",
+    "Helm",
+    "Pulumi",
+    "Skopeo",
+    "Linkerd",
+    "Jenkins",
+    "Azure DevOps",
+    "CircleCI",
+    "Grafana",
+    "PagerDuty",
+    "Alibaba Cloud",
+    "GCP",
+    " Triton Inference Server",
+    "Seldon",
+    "Kale",
+    "Infrastructure as Code",
+    "GitOps",
+    "SRE Practices",
+    "Incident Management",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Supabase",
+    "ScaleGrid",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Cloud Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8802,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:18:47.795086",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

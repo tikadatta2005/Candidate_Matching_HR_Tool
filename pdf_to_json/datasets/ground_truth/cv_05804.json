@@ -1,0 +1,342 @@
+{
+  "full_name": "Spencer Nichols",
+  "email": "spencer.nichols@protonmail.com",
+  "location": "New Paul, Germany",
+  "years_of_experience": 8.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Spencer Nichols",
+    "email": "spencer.nichols@protonmail.com",
+    "phone": "+1-228-915-5572x0628",
+    "location": "New Paul, Germany",
+    "linkedin_url": "https://linkedin.com/in/spencer-nichols",
+    "github_url": "https://github.com/spencernichols",
+    "portfolio_url": "https://spencernichols.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 8 years driving technical strategy and team excellence. Expert in YAML, Go, CloudFormation with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Implemented container orchestration using Kubeflow, managing 500+ containers\nCreated self-service provisioning portal using CloudFormation, serving 1000+ engineers\nBuilt CI/CD pipelines using CloudFormation, reducing deployment time from 14s to 333ms",
+      "technologies": [
+        "CloudFormation",
+        "VictoriaMetrics",
+        "Go",
+        "Crossplane",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-01",
+      "end_date": "2023-09",
+      "duration": "2021-01 – 2023-09",
+      "duration_months": 32,
+      "description": "Built disaster recovery solution using Crossplane, achieving RTO of 403ms\nEstablished chaos engineering practices using Crossplane, improving system resilience\nCreated monitoring and alerting system using Alibaba Cloud, reducing MTTR by 65%",
+      "technologies": [
+        "Grafana",
+        "Buildah",
+        "Crossplane",
+        "Tekton",
+        "Alibaba Cloud",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-04",
+      "end_date": "2020-11",
+      "duration": "2019-04 – 2020-11",
+      "duration_months": 19,
+      "description": "Implemented container orchestration using MLflow, managing 1000+ containers\nDesigned and implemented infrastructure as code using Terraform, managing 50000+ servers\nEstablished chaos engineering practices using MLflow, improving system resilience\nDesigned and implemented infrastructure as code using  Triton Inference Server, managing 50000+ servers",
+      "technologies": [
+        "Terraform",
+        "MLflow",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-04",
+      "end_date": "2018-10",
+      "duration": "2017-04 – 2018-10",
+      "duration_months": 18,
+      "description": "Implemented log aggregation using Docker, processing 10000+ logs/day\nEstablished chaos engineering practices using Seldon, improving system resilience",
+      "technologies": [
+        "Seldon",
+        "Incident Management",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.29",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Implemented Disaster Recovery System using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "Go",
+        "Grafana"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented Chaos Engineering Framework using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "Go",
+        "MLflow"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Edwards LLC Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Maldonado-Black Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Go",
+    "CloudFormation",
+    "Terraform",
+    "ArgoCD",
+    "Buildah",
+    "Envoy",
+    "K3s",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Grafana",
+    "Thanos",
+    "Prometheus",
+    "Opsgenie",
+    "Hetzner",
+    "Alibaba Cloud",
+    " Triton Inference Server",
+    "Seldon",
+    "TorchServe",
+    "SRE Practices",
+    "GitOps",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Apple",
+    "Spotify",
+    "TechFlow AI",
+    "Figma"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5804,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:32:35.318606",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

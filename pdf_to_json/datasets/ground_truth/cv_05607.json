@@ -1,0 +1,327 @@
+{
+  "full_name": "David Brown",
+  "email": "david.brown@outlook.com",
+  "location": "New Robert, Australia",
+  "years_of_experience": 15.6,
+  "seniority_level": "principal",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Brown",
+    "email": "david.brown@outlook.com",
+    "phone": "(330)278-3003x157",
+    "location": "New Robert, Australia",
+    "linkedin_url": "https://linkedin.com/in/david-brown",
+    "github_url": "https://github.com/davidbrown",
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in cybersecurity. Expertise in Bash, Go, C with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Implemented SIEM solution using Trivy, processing 50000+ logs/day\nConducted penetration testing using Nessus, identifying 500+ vulnerabilities\nCreated vulnerability management program using Snort, reducing CVEs by 55%",
+      "technologies": [
+        "Burp Suite",
+        "Nessus",
+        "Incident Response",
+        "Trivy",
+        "Azure Sentinel",
+        "Snort"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2019-05",
+      "end_date": "2021-12",
+      "duration": "2019-05 – 2021-12",
+      "duration_months": 31,
+      "description": "Implemented SIEM solution using AWS Security Hub, processing 10000+ logs/day\nCreated vulnerability management program using Redis, reducing CVEs by 26%",
+      "technologies": [
+        "AWS Security Hub",
+        "Redis",
+        "SOC2 Compliance",
+        "SonarQube",
+        "Nessus"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2015-06",
+      "end_date": "2019-02",
+      "duration": "2015-06 – 2019-02",
+      "duration_months": 44,
+      "description": "Designed zero-trust architecture using CrowdStrike, securing 1000+ endpoints\nImplemented security monitoring using Wireshark, detecting 10000+ threats",
+      "technologies": [
+        "Snort",
+        "Elasticsearch",
+        "Bash",
+        "Wireshark",
+        "Zero Trust Architecture",
+        "CrowdStrike"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2012-11",
+      "end_date": "2015-02",
+      "duration": "2012-11 – 2015-02",
+      "duration_months": 27,
+      "description": "Built incident response automation using Metasploit, reducing recovery time by 29%\nImplemented SIEM solution using Python, processing 5000+ logs/day\nConducted penetration testing using Incident Response, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "SonarQube",
+        "Azure Sentinel",
+        "Incident Response",
+        "PowerShell",
+        "Python",
+        "Metasploit"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2009-03",
+      "end_date": "2012-06",
+      "duration": "2009-03 – 2012-06",
+      "duration_months": 39,
+      "description": "Created vulnerability management program using Rust, reducing CVEs by 44%\nImplemented identity management using C, securing 10000+ user identities\nCreated vulnerability management program using Rust, reducing CVEs by 67%",
+      "technologies": [
+        "C",
+        "Elasticsearch",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2008",
+      "gpa": null,
+      "activities": "CTF Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Encryption Utility using C, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "C",
+        "Suricata"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hoffman, Adams and Lara Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2021",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hamilton-Wyatt Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "C",
+    "Suricata",
+    "OWASP ZAP",
+    "SonarQube",
+    "Wireshark",
+    "Trivy",
+    "Hashicorp Vault",
+    "PostgreSQL",
+    "MongoDB",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "OWASP Top 10",
+    "Zero Trust Architecture",
+    "Incident Response"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Meta",
+    "DeployFast",
+    "Uber",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "AppSec Engineer",
+    "AppSec Engineer",
+    "SOC Analyst",
+    "Security Architect"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5607,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:31:01.398431",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

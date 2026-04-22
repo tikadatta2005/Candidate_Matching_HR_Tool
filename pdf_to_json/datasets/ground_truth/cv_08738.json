@@ -1,0 +1,323 @@
+{
+  "full_name": "Jennifer Clark",
+  "email": "jennifer.clark@outlook.com",
+  "location": "Johnsonmouth, Canada",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Clark",
+    "email": "jennifer.clark@outlook.com",
+    "phone": "539-919-9728x798",
+    "location": "Johnsonmouth, Canada",
+    "linkedin_url": "https://linkedin.com/in/jennifer-clark",
+    "github_url": "https://github.com/jenniferclark",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in PowerShell, Python, and Rust. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Implemented container orchestration using CircleCI, managing 500+ containers\nBuilt disaster recovery solution using Hetzner, achieving RTO of 203ms\nImplemented container orchestration using Hetzner, managing 5000+ containers\nEstablished chaos engineering practices using Hetzner, improving system resilience",
+      "technologies": [
+        "CircleCI",
+        "Hetzner",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-08",
+      "end_date": "2023-08",
+      "duration": "2021-08 – 2023-08",
+      "duration_months": 24,
+      "description": "Established GitOps workflows using ArgoCD, improving deployment frequency by 21%\nCreated self-service provisioning portal using Chaos Engineering, serving 100+ engineers\nEstablished GitOps workflows using K3s, improving deployment frequency by 38%\nBuilt disaster recovery solution using ArgoCD, achieving RTO of 474ms",
+      "technologies": [
+        "Buildah",
+        "K3s",
+        "ArgoCD",
+        "MLOps",
+        "Kale",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Created CI/CD Pipeline leveraging PowerShell for core functionality and Rust for optimization",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created Monitoring System leveraging Go for core functionality and Python for optimization",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Python"
+      ],
+      "url": "https://github.com/jenniferclark/health-check-service",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Rust",
+    "Go",
+    "Pulumi",
+    "CDK",
+    "Linkerd",
+    "Istio",
+    "Kubernetes",
+    "GitLab CI",
+    "Tekton",
+    "Jenkins",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "AWS",
+    "DigitalOcean",
+    "Linode",
+    "GCP",
+    "Alibaba Cloud",
+    "TensorFlow Serving",
+    "Seldon",
+    "MLflow",
+    "Kale",
+    "TorchServe",
+    "SRE Practices",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "OpenAI",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8738,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:18:11.283736",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

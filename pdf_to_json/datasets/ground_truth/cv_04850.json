@@ -1,0 +1,332 @@
+{
+  "full_name": "Jason Carr",
+  "email": "jason.carr@yahoo.com",
+  "location": "South David, Canada",
+  "years_of_experience": 10.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jason Carr",
+    "email": "jason.carr@yahoo.com",
+    "phone": "857-928-2618x679",
+    "location": "South David, Canada",
+    "linkedin_url": "https://linkedin.com/in/jason-carr",
+    "github_url": "https://github.com/jasoncarr",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Bash, Rust, and CloudFormation. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Created self-service provisioning portal using GCP, serving 50000+ engineers\nEstablished GitOps workflows using GCP, improving deployment frequency by 30%\nOptimized cloud infrastructure using GCP, reducing costs by 51%",
+      "technologies": [
+        "GCP",
+        "DigitalOcean",
+        "MLOps",
+        "SRE Practices"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-05",
+      "end_date": "2021-07",
+      "duration": "2019-05 – 2021-07",
+      "duration_months": 26,
+      "description": "Implemented log aggregation using Platform Engineering, processing 500+ logs/day\nImplemented container orchestration using GitOps, managing 10000+ containers\nImplemented log aggregation using K3s, processing 50000+ logs/day",
+      "technologies": [
+        "GitOps",
+        "Linode",
+        "Platform Engineering",
+        "K3s",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-03",
+      "end_date": "2019-02",
+      "duration": "2015-03 – 2019-02",
+      "duration_months": 47,
+      "description": "Created self-service provisioning portal using Istio, serving 5000+ engineers\nDesigned and implemented infrastructure as code using Hetzner, managing 100000+ servers\nBuilt CI/CD pipelines using Istio, reducing deployment time from 22s to 151ms",
+      "technologies": [
+        "Hetzner",
+        "Istio",
+        "MLflow"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": "3.82",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "CloudFormation",
+    "Crossplane",
+    "ArgoCD",
+    "Envoy",
+    "Kubernetes",
+    "Istio",
+    "Docker",
+    "K3s",
+    "Argo Workflows",
+    "Jenkins",
+    "GitHub Actions",
+    "CircleCI",
+    "Azure DevOps",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Datadog",
+    "PagerDuty",
+    "AWS",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "GCP",
+    " Triton Inference Server",
+    "Kale",
+    "TensorFlow Serving",
+    "Seldon",
+    "Zero Trust",
+    "Incident Management"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Twilio",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4850,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:24:33.643608",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

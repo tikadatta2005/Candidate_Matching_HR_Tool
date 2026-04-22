@@ -1,0 +1,295 @@
+{
+  "full_name": "Daniel Ware",
+  "email": "daniel.ware@ware.dev",
+  "location": "Port Steven, India",
+  "years_of_experience": 6.6,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Daniel Ware",
+    "email": "daniel.ware@ware.dev",
+    "phone": "7148951310",
+    "location": "Port Steven, India",
+    "linkedin_url": "https://linkedin.com/in/daniel-ware",
+    "github_url": "https://github.com/danielware",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, Rust, and Snort. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Implemented identity management using CrowdStrike, securing 1000+ user identities\nImplemented security monitoring using CrowdStrike, detecting 1000+ threats\nBuilt secure CI/CD pipeline using Zero Trust Architecture, preventing 500+ security issues",
+      "technologies": [
+        "Zero Trust Architecture",
+        "Rust",
+        "Trivy",
+        "Go",
+        "CrowdStrike"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2019-06",
+      "end_date": "2023-09",
+      "duration": "2019-06 – 2023-09",
+      "duration_months": 51,
+      "description": "Designed zero-trust architecture using PostgreSQL, securing 50000+ endpoints\nBuilt security automation using Wireshark, reducing incident response time by 28%\nBuilt secure CI/CD pipeline using Go, preventing 500+ security issues\nBuilt secure CI/CD pipeline using Wireshark, preventing 50000+ security issues",
+      "technologies": [
+        "PostgreSQL",
+        "Go",
+        "Wireshark",
+        "Nessus"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "3.60",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Go",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Security Audit System with Snort and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "Rust",
+        "Snort"
+      ],
+      "url": "https://github.com/danielware/deployment-dashboard",
+      "date": "2019"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Built Security Awareness Training with Metasploit and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Metasploit",
+        "Python",
+        "Snort"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Bag plan strong avoid\" — ArXiv 2023",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "Snort",
+    "Metasploit",
+    "Wireshark",
+    "Nmap",
+    "Splunk",
+    "Hashicorp Vault",
+    "PostgreSQL",
+    "Elasticsearch",
+    "MongoDB",
+    "Redis",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "Incident Response",
+    "SOC2 Compliance",
+    "Zero Trust Architecture",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "AgentForge",
+    "Apple"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "Security Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9667,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:27:03.510440",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

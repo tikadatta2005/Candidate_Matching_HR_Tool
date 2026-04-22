@@ -1,0 +1,281 @@
+{
+  "full_name": "Julie Li",
+  "email": "julie.li@li.dev",
+  "location": "Melindaburgh, UAE",
+  "years_of_experience": 3.0,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Julie Li",
+    "email": "julie.li@li.dev",
+    "phone": "7166442593",
+    "location": "Melindaburgh, UAE",
+    "linkedin_url": "https://linkedin.com/in/julie-li",
+    "github_url": "https://github.com/julieli",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 3 years building production systems. Skilled in Python, Scala, SQL with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Implemented NLP solution using Pinecone, processing 500+ text documents daily\nCreated feature engineering pipeline using Scikit-learn, reducing preprocessing time by 26%\nBuilt ML model serving infrastructure using PyTorch, handling 10000+ predictions/day\nImplemented A/B testing framework using PyTorch, running 10000+ experiments",
+      "technologies": [
+        "PyTorch",
+        "Pinecone",
+        "Scikit-learn"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-10",
+      "end_date": "2023-08",
+      "duration": "2022-10 – 2023-08",
+      "duration_months": 10,
+      "description": "Created feature engineering pipeline using JAX, reducing preprocessing time by 24%\nCreated feature engineering pipeline using JAX, reducing preprocessing time by 63%",
+      "technologies": [
+        "Neptune",
+        "JAX",
+        "R",
+        "Keras",
+        "Hugging Face Endpoints"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "AI Research"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Built Data Warehouse with Python and R, serving 10,000+ daily active users",
+      "technologies": [
+        "Scala",
+        "Python",
+        "R"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Scala",
+    "SQL",
+    "MATLAB",
+    "R",
+    "LlamaIndex",
+    "JAX",
+    "PyTorch",
+    "Spark",
+    "Neptune",
+    "Airflow",
+    "Pandas",
+    "Neo4j",
+    "Snowflake",
+    "Weaviate",
+    "Qdrant",
+    "Hugging Face Endpoints",
+    "Azure ML",
+    "Statistical Modeling",
+    "A/B Testing",
+    "Feature Engineering",
+    "RAG"
+  ],
+  "companies": [
+    "PromptStack",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "Data Scientist",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "Columbia University",
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7898,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:02:15.682819",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "full_name": "Stephanie Baker",
+  "email": "stephanie.baker@outlook.com",
+  "location": "Danielstad, Japan",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stephanie Baker",
+    "email": "stephanie.baker@outlook.com",
+    "phone": "001-626-431-4243x8224",
+    "location": "Danielstad, Japan",
+    "linkedin_url": "https://linkedin.com/in/stephanie-baker",
+    "github_url": "https://github.com/stephaniebaker",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in PowerShell, Bash, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Implemented security scanning using Tekton, identifying 100+ vulnerabilities\nBuilt CI/CD pipelines using Tekton, reducing deployment time from 30s to 351ms\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 100+ servers\nBuilt disaster recovery solution using Tekton, achieving RTO of 185ms",
+      "technologies": [
+        "Tekton",
+        "Terraform",
+        "Pulumi",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-08",
+      "end_date": "2024-09",
+      "duration": "2020-08 – 2024-09",
+      "duration_months": 49,
+      "description": "Established GitOps workflows using Crossplane, improving deployment frequency by 66%\nOptimized cloud infrastructure using TorchServe, reducing costs by 16%",
+      "technologies": [
+        "Crossplane",
+        "Thanos",
+        "PowerShell",
+        "Helm",
+        "TorchServe",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-01",
+      "end_date": "2020-07",
+      "duration": "2020-01 – 2020-07",
+      "duration_months": 6,
+      "description": "Created monitoring and alerting system using GitHub Actions, reducing MTTR by 18%\nBuilt CI/CD pipelines using PowerShell, reducing deployment time from 2s to 199ms",
+      "technologies": [
+        "Rust",
+        "MLflow",
+        "GitHub Actions",
+        "PowerShell",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-11",
+      "end_date": "2019-12",
+      "duration": "2015-11 – 2019-12",
+      "duration_months": 49,
+      "description": "Implemented container orchestration using Chaos Engineering, managing 1000+ containers\nDesigned and implemented infrastructure as code using Chaos Engineering, managing 100+ servers\nImplemented security scanning using Zero Trust, identifying 500+ vulnerabilities\nCreated self-service provisioning portal using Chaos Engineering, serving 5000+ engineers",
+      "technologies": [
+        "Chaos Engineering",
+        "Skopeo",
+        "Buildah",
+        "Zero Trust"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": "3.80",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Built Chaos Engineering Framework with Bash and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": "https://github.com/stephaniebaker/config-manager",
+      "date": "2023"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Implemented Container Registry using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Go",
+        "PowerShell"
+      ],
+      "url": "https://github.com/stephaniebaker/schema-validator",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Payne Inc Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "Go",
+    "Helm",
+    "Crossplane",
+    "ArgoCD",
+    "Istio",
+    "K3s",
+    "Jenkins",
+    "Azure DevOps",
+    "Prometheus",
+    "Thanos",
+    "Oracle Cloud",
+    "AWS",
+    "GCP",
+    "Hetzner",
+    "TensorFlow Serving",
+    "Seldon",
+    "MLflow",
+    "Kale",
+    " Triton Inference Server",
+    "Zero Trust",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "Nvidia",
+    "Vercel",
+    "Salesforce",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Platform Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3989,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:14:56.560708",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

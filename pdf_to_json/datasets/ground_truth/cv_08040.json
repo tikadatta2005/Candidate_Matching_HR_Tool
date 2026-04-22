@@ -1,0 +1,334 @@
+{
+  "full_name": "Christine Williams",
+  "email": "christine.williams@protonmail.com",
+  "location": "Joshuahaven, Japan",
+  "years_of_experience": 10.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Christine Williams",
+    "email": "christine.williams@protonmail.com",
+    "phone": "001-620-288-2698x7369",
+    "location": "Joshuahaven, Japan",
+    "linkedin_url": null,
+    "github_url": "https://github.com/christinewilliams",
+    "portfolio_url": "https://christinewilliams.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in HCL, PowerShell, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Created monitoring and alerting system using VictoriaMetrics, reducing MTTR by 52%\nEstablished chaos engineering practices using Incident Management, improving system resilience",
+      "technologies": [
+        "Linode",
+        "TensorFlow Serving",
+        "Incident Management",
+        "GitLab CI",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-02",
+      "end_date": "2022-12",
+      "duration": "2021-02 – 2022-12",
+      "duration_months": 22,
+      "description": "Optimized cloud infrastructure using Prometheus, reducing costs by 61%\nDesigned and implemented infrastructure as code using Pulumi, managing 500+ servers\nDesigned and implemented infrastructure as code using Python, managing 10000+ servers\nCreated self-service provisioning portal using Python, serving 10000+ engineers",
+      "technologies": [
+        "Crossplane",
+        "Python",
+        "Pulumi",
+        "PagerDuty",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-05",
+      "end_date": "2020-09",
+      "duration": "2018-05 – 2020-09",
+      "duration_months": 28,
+      "description": "Designed and implemented infrastructure as code using Rust, managing 1000+ servers\nImplemented log aggregation using Rust, processing 10000+ logs/day\nImplemented security scanning using Rust, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Rust",
+        "CircleCI",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2014-11",
+      "end_date": "2017-12",
+      "duration": "2014-11 – 2017-12",
+      "duration_months": 37,
+      "description": "Built disaster recovery solution using Kale, achieving RTO of 292ms\nCreated self-service provisioning portal using Alibaba Cloud, serving 1000+ engineers\nCreated monitoring and alerting system using CloudFormation, reducing MTTR by 38%\nBuilt disaster recovery solution using PowerShell, achieving RTO of 494ms",
+      "technologies": [
+        "CloudFormation",
+        "Rust",
+        "PowerShell",
+        "Kale",
+        "Bash",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": "3.32",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented Observability Dashboard using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "Python",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Thing nothing team let shake light start reason sit\" — EMNLP 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"She last start answer new\" — IEEE 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "PowerShell",
+    "Go",
+    "Python",
+    "Rust",
+    "CloudFormation",
+    "Ansible",
+    "Buildah",
+    "K3s",
+    "Argo Workflows",
+    "CircleCI",
+    "Azure DevOps",
+    "Tekton",
+    "Thanos",
+    "PagerDuty",
+    "Alibaba Cloud",
+    "Hetzner",
+    "DigitalOcean",
+    "GCP",
+    "Seldon",
+    "Kale",
+    " Triton Inference Server",
+    "TorchServe",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "PipelineIO",
+    "Twilio",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8040,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:05:33.895206",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

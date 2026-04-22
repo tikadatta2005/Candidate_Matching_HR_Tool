@@ -1,0 +1,315 @@
+{
+  "full_name": "Kimberly Mitchell",
+  "email": "kimberly.mitchell@outlook.com",
+  "location": "Goodwinbury, Canada",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Mitchell",
+    "email": "kimberly.mitchell@outlook.com",
+    "phone": "+1-230-481-8363x29397",
+    "location": "Goodwinbury, Canada",
+    "linkedin_url": "https://linkedin.com/in/kimberly-mitchell",
+    "github_url": "https://github.com/kimberlymitchell",
+    "portfolio_url": "https://kimberlymitchell.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Bash, HCL, and Rust. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Implemented security scanning using Pulumi, identifying 100000+ vulnerabilities\nBuilt disaster recovery solution using MLflow, achieving RTO of 448ms",
+      "technologies": [
+        "Istio",
+        "Pulumi",
+        "MLflow",
+        "Terraform",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-06",
+      "end_date": "2023-10",
+      "duration": "2019-06 – 2023-10",
+      "duration_months": 52,
+      "description": "Implemented log aggregation using Pulumi, processing 500+ logs/day\nImplemented log aggregation using Argo Workflows, processing 100000+ logs/day\nImplemented container orchestration using Chaos Engineering, managing 50000+ containers",
+      "technologies": [
+        "Argo Workflows",
+        "Chaos Engineering",
+        "MLOps",
+        "PagerDuty",
+        "SRE Practices",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-02",
+      "end_date": "2019-05",
+      "duration": "2018-02 – 2019-05",
+      "duration_months": 15,
+      "description": "Created monitoring and alerting system using Jenkins, reducing MTTR by 25%\nDesigned and implemented infrastructure as code using VictoriaMetrics, managing 50000+ servers",
+      "technologies": [
+        "Jenkins",
+        "VictoriaMetrics",
+        "Python",
+        "Pulumi",
+        "Envoy",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.09",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created Log Aggregation Platform leveraging HCL for core functionality and Bash for optimization",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "Rust"
+      ],
+      "url": "https://github.com/kimberlymitchell/deployment-dashboard",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Rust",
+    "Go",
+    "CDK",
+    "Crossplane",
+    "Ansible",
+    "CloudFormation",
+    "ArgoCD",
+    "Docker",
+    "Skopeo",
+    "Buildah",
+    "Jenkins",
+    "Tekton",
+    "Datadog",
+    "Grafana",
+    "Hetzner",
+    "Alibaba Cloud",
+    "Kubeflow",
+    "Kale",
+    " Triton Inference Server",
+    "MLflow",
+    "TorchServe",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "Tesla",
+    "AgentForge",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Cloud Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "NUS",
+    "Technion"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1682,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:51:24.152475",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

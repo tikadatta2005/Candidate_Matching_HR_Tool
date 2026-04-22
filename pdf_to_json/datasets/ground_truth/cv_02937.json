@@ -1,0 +1,287 @@
+{
+  "full_name": "Justin Nelson",
+  "email": "justin.nelson@outlook.com",
+  "location": "New Timothymouth, USA",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Justin Nelson",
+    "email": "justin.nelson@outlook.com",
+    "phone": "499.577.6753",
+    "location": "New Timothymouth, USA",
+    "linkedin_url": "https://linkedin.com/in/justin-nelson",
+    "github_url": "https://github.com/justinnelson",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in SQL, MATLAB, OpenCV. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Created feature engineering pipeline using A/B Testing, reducing preprocessing time by 48%\nCreated feature engineering pipeline using Go, reducing preprocessing time by 68%",
+      "technologies": [
+        "Go",
+        "Airflow",
+        "Snowflake",
+        "Fine-tuning",
+        "A/B Testing",
+        "Computer Vision"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2017-09",
+      "end_date": "2022-02",
+      "duration": "2017-09 – 2022-02",
+      "duration_months": 53,
+      "description": "Designed data warehousing solution using Statistical Modeling, enabling analytics on 5000+ records\nBuilt real-time analytics dashboard using AWS SageMaker, used by 1000+ stakeholders",
+      "technologies": [
+        "Redshift",
+        "AWS SageMaker",
+        "Keras",
+        "Statistical Modeling"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2015-07",
+      "end_date": "2017-07",
+      "duration": "2015-07 – 2017-07",
+      "duration_months": 24,
+      "description": "Built end-to-end ML pipeline using Hugging Face Endpoints, processing 5000+ samples daily\nBuilt end-to-end ML pipeline using MLOps, processing 500+ samples daily\nBuilt ML model serving infrastructure using MLOps, handling 10000+ predictions/day",
+      "technologies": [
+        "MLOps",
+        "Kubeflow",
+        "Hugging Face Endpoints",
+        "Claude API"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "AI Research"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed and implemented Recommendation Engine with Statistical Modeling, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "SQL",
+        "MATLAB",
+        "Statistical Modeling"
+      ],
+      "url": "https://github.com/justinnelson/chatbot-framework",
+      "date": "2023"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Created Data Warehouse leveraging SQL for core functionality and Redshift for optimization",
+      "technologies": [
+        "SQL",
+        "MATLAB",
+        "Redshift"
+      ],
+      "url": "https://github.com/justinnelson/token-bucket-limiter",
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "MATLAB",
+    "OpenCV",
+    "Claude API",
+    "OpenAI API",
+    "XGBoost",
+    "TensorFlow",
+    "Dagster",
+    "Pandas",
+    "Spark",
+    "Redshift",
+    "Pinecone",
+    "Lambda Labs",
+    "AWS SageMaker",
+    "Azure ML",
+    "MLOps",
+    "Vector Databases"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Airbnb",
+    "Supabase"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "AI Product Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "NUS",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2937,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:03:08.130727",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

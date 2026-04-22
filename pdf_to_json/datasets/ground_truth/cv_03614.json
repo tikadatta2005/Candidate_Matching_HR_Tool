@@ -1,0 +1,334 @@
+{
+  "full_name": "Valerie Petersen",
+  "email": "valerie.petersen@yahoo.com",
+  "location": "North Paige, Singapore",
+  "years_of_experience": 13.9,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Valerie Petersen",
+    "email": "valerie.petersen@yahoo.com",
+    "phone": "316.504.9609",
+    "location": "North Paige, Singapore",
+    "linkedin_url": "https://linkedin.com/in/valerie-petersen",
+    "github_url": "https://github.com/valeriepetersen",
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in backend engineering. Expertise in Rust, Ruby, Kotlin with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Built automated CI/CD pipelines with Rust, reducing deployment time by 68%\nReduced infrastructure costs by 19% through optimization using ArgoCD\nCreated authentication and authorization system using Cloudflare, securing 50000+ user accounts\nLed migration from monolithic to microservices using Rust, improving system scalability by 49%",
+      "technologies": [
+        "Rust",
+        "Cloudflare",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2017-12",
+      "end_date": "2022-05",
+      "duration": "2017-12 – 2022-05",
+      "duration_months": 53,
+      "description": "Designed and implemented microservices architecture using Azure, handling 500+ concurrent users\nLed migration from monolithic to microservices using Azure OpenAI, improving system scalability by 69%\nDeveloped real-time data processing pipeline using Azure OpenAI, handling 5000+ records/second\nLed migration from monolithic to microservices using Vercel, improving system scalability by 16%",
+      "technologies": [
+        "Azure OpenAI",
+        "Vercel",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2015-05",
+      "end_date": "2017-08",
+      "duration": "2015-05 – 2017-08",
+      "duration_months": 27,
+      "description": "Implemented caching layer with Actix, reducing database load by 32%\nDeveloped real-time data processing pipeline using Ruby, handling 100+ logs/second\nImplemented caching layer with Redis, reducing database load by 58%\nDesigned and implemented message queue system using Ruby, processing 100000+ messages/hour",
+      "technologies": [
+        "Actix",
+        "GitHub Actions",
+        "Ruby",
+        "CI/CD",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2011-02",
+      "end_date": "2014-12",
+      "duration": "2011-02 – 2014-12",
+      "duration_months": 46,
+      "description": "Developed real-time data processing pipeline using Azure, handling 50000+ logs/second\nOptimized database queries using Kubernetes, improving query performance by 46%",
+      "technologies": [
+        "CI/CD",
+        "DigitalOcean",
+        "Kubernetes",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2011",
+      "gpa": "3.96",
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2011",
+      "gpa": "3.01",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Left then same other measure give unit group someone\" — ICML 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Ruby",
+    "Kotlin",
+    "TypeScript",
+    "NestJS",
+    "Actix",
+    "ASP.NET",
+    "Elasticsearch",
+    "Neon",
+    "SQLite",
+    "RabbitMQ",
+    "Helm",
+    "Docker",
+    "ArgoCD",
+    "Nginx",
+    "Render",
+    "Heroku",
+    "Cloudflare",
+    "AWS",
+    "Claude API",
+    "OpenAI API",
+    "Azure OpenAI",
+    "Replicate",
+    "Agile",
+    "Microservices",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Shopify",
+    "Datadog",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Backend Developer",
+    "Backend Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3614,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:10:41.132340",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "full_name": "Amy Mack",
+  "email": "amy.mack@yahoo.com",
+  "location": "Millschester, USA",
+  "years_of_experience": 5.5,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Amy Mack",
+    "email": "amy.mack@yahoo.com",
+    "phone": "736-282-7568x4978",
+    "location": "Millschester, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/amymack",
+    "portfolio_url": "https://amymack.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Rust, Go, and Bash. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Conducted penetration testing using Sigma, identifying 100+ vulnerabilities\nImplemented SIEM solution using Incident Response, processing 500+ logs/day\nImplemented identity management using Sigma, securing 50000+ user identities",
+      "technologies": [
+        "Rust",
+        "Incident Response",
+        "Sigma",
+        "Burp Suite",
+        "AWS Security Hub"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2021-03",
+      "end_date": "2022-09",
+      "duration": "2021-03 – 2022-09",
+      "duration_months": 18,
+      "description": "Conducted penetration testing using SonarQube, identifying 5000+ vulnerabilities\nBuilt incident response automation using OWASP ZAP, reducing recovery time by 36%\nConducted penetration testing using OWASP ZAP, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Nessus",
+        "SonarQube",
+        "OWASP ZAP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2020-03",
+      "end_date": "2020-10",
+      "duration": "2020-03 – 2020-10",
+      "duration_months": 7,
+      "description": "Conducted penetration testing using Metasploit, identifying 1000+ vulnerabilities\nCreated security awareness training using PostgreSQL, reducing phishing clicks by 64%",
+      "technologies": [
+        "OWASP ZAP",
+        "Metasploit",
+        "Bash",
+        "SonarQube",
+        "C",
+        "PostgreSQL"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Security Dashboard using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Burp Suite",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed and implemented Security Dashboard with Bash, integrating with Go for seamless data flow",
+      "technologies": [
+        "Burp Suite",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/amymack/pdf-parser-toolkit",
+      "date": "2023"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented Security Compliance Tool with Bash, integrating with Sigma for seamless data flow",
+      "technologies": [
+        "Sigma",
+        "Go",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Unit several discussion service blood morning myself identify keep\" — ICML 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "Bash",
+    "Sigma",
+    "Burp Suite",
+    "Hashicorp Vault",
+    "Splunk",
+    "Trivy",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Threat Modeling",
+    "SOC2 Compliance",
+    "Incident Response"
+  ],
+  "companies": [
+    "PromptStack",
+    "Snowflake",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Engineer",
+    "Security Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2226,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:55:53.156741",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

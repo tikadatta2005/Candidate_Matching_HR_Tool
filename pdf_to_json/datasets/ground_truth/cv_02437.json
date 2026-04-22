@@ -1,0 +1,285 @@
+{
+  "full_name": "Dominique Howe",
+  "email": "dominique.howe@howe.dev",
+  "location": "West Karenside, UAE",
+  "years_of_experience": 2.0,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dominique Howe",
+    "email": "dominique.howe@howe.dev",
+    "phone": "(448)549-2615",
+    "location": "West Karenside, UAE",
+    "linkedin_url": "https://linkedin.com/in/dominique-howe",
+    "github_url": "https://github.com/dominiquehowe",
+    "portfolio_url": "https://dominiquehowe.dev"
+  },
+  "summary": "Experienced software engineer with expertise in PowerShell, Bash, and Rust. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built incident response automation using Sigma, reducing recovery time by 39%\nDeveloped threat intelligence platform using Sigma, tracking 5000+ threats\nDesigned zero-trust architecture using C, securing 100000+ endpoints\nBuilt security automation using OWASP Top 10, reducing incident response time by 48%",
+      "technologies": [
+        "C",
+        "OWASP Top 10",
+        "Sigma"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2025-03",
+      "end_date": "2025-09",
+      "duration": "2025-03 – 2025-09",
+      "duration_months": 6,
+      "description": "Developed threat intelligence platform using Go, tracking 1000+ threats\nCreated vulnerability management program using Go, reducing CVEs by 19%",
+      "technologies": [
+        "Go",
+        "Incident Response",
+        "CrowdStrike",
+        "Nmap",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2023-11",
+      "end_date": "2024-11",
+      "duration": "2023-11 – 2024-11",
+      "duration_months": 12,
+      "description": "Designed zero-trust architecture using Hashicorp Vault, securing 50000+ endpoints\nDesigned zero-trust architecture using Hashicorp Vault, securing 5000+ endpoints\nCreated security awareness training using Burp Suite, reducing phishing clicks by 56%",
+      "technologies": [
+        "Redis",
+        "SOC2 Compliance",
+        "Burp Suite",
+        "Hashicorp Vault"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Ethical Hacking Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Created Threat Intelligence Feed leveraging PowerShell for core functionality and Suricata for optimization",
+      "technologies": [
+        "Suricata",
+        "PowerShell",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Created Security Awareness Training leveraging Rust for core functionality and OWASP ZAP for optimization",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "OWASP ZAP"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Designed Vulnerability Scanner leveraging Bash microservices architecture with PowerShell for caching",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "Bash"
+      ],
+      "url": "https://github.com/dominiquehowe/vector-search-api",
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2022",
+      "credential_id": "GL20BU80"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "Rust",
+    "Suricata",
+    "Metasploit",
+    "OWASP ZAP",
+    "Nmap",
+    "Wireshark",
+    "SonarQube",
+    "Trivy",
+    "Redis",
+    "MongoDB",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "SAST/DAST",
+    "OWASP Top 10"
+  ],
+  "companies": [
+    "Datadog",
+    "CloudNova",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "SOC Analyst",
+    "Security Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2437,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:57:39.241654",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

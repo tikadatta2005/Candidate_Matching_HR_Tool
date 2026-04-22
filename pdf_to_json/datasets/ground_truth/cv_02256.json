@@ -1,0 +1,362 @@
+{
+  "full_name": "Manuel Blevins",
+  "email": "manuel.blevins@yahoo.com",
+  "location": "Kimberlymouth, Canada",
+  "years_of_experience": 5.5,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Manuel Blevins",
+    "email": "manuel.blevins@yahoo.com",
+    "phone": "248-945-4430",
+    "location": "Kimberlymouth, Canada",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in C#, Java, Node.js.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Led migration from monolithic to microservices using Redis, improving system scalability by 31%\nDesigned and implemented microservices architecture using Kubernetes, handling 10000+ concurrent users\nBuilt automated CI/CD pipelines with Redis, reducing deployment time by 31%",
+      "technologies": [
+        "Redis",
+        "AWS",
+        "Ansible",
+        "Neon",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2021-11",
+      "end_date": "2022-12",
+      "duration": "2021-11 – 2022-12",
+      "duration_months": 13,
+      "description": "Mentored team of 4 junior developers on C# best practices\nDesigned and implemented microservices architecture using C#, handling 100+ concurrent users\nArchitected and built RESTful APIs serving 5000+ requests/day using Actix, reducing response time by 29%",
+      "technologies": [
+        "DynamoDB",
+        "C#",
+        "Actix"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2019-12",
+      "end_date": "2021-08",
+      "duration": "2019-12 – 2021-08",
+      "duration_months": 20,
+      "description": "Designed and implemented microservices architecture using ArgoCD, handling 500+ concurrent users\nBuilt event-driven architecture using Azure, processing 1000+ events daily\nImplemented caching layer with Azure, reducing database load by 23%",
+      "technologies": [
+        "Azure OpenAI",
+        "ArgoCD",
+        "TDD",
+        "Azure",
+        "CockroachDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed gRPC Services leveraging Node.js microservices architecture with LangChain for caching",
+      "technologies": [
+        "Node.js",
+        "LangChain",
+        "Django"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Built Search Engine using Node.js and Django, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Java",
+        "Node.js",
+        "Django"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Implemented File Processing Service using Django, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Django",
+        "PHP",
+        "Rails"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Light fact possible fall information subject stay get beyond\" — ArXiv 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Davis and Sons Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Java",
+    "Node.js",
+    "PHP",
+    "Rails",
+    "LangChain",
+    "Express.js",
+    "Django",
+    "Gin",
+    "PostgreSQL",
+    "DynamoDB",
+    "MongoDB",
+    "MySQL",
+    "Supabase",
+    "Nginx",
+    "Ansible",
+    "Helm",
+    "gRPC",
+    "Azure",
+    "Vercel",
+    "AWS",
+    "Railway",
+    "DigitalOcean",
+    "Hugging Face",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "Anthropic",
+    "GraphQL",
+    "RAG Architecture",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "ModelShip",
+    "HashiCorp",
+    "CodeCraft Studios"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "API Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2256,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:56:08.240852",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

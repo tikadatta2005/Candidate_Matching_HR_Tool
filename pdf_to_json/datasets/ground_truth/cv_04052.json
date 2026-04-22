@@ -1,0 +1,282 @@
+{
+  "full_name": "John Gordon",
+  "email": "john.gordon@gordon.dev",
+  "location": "Sandrafurt, UAE",
+  "years_of_experience": 9.5,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Gordon",
+    "email": "john.gordon@gordon.dev",
+    "phone": "939.331.3403x60737",
+    "location": "Sandrafurt, UAE",
+    "linkedin_url": "https://linkedin.com/in/john-gordon",
+    "github_url": "https://github.com/johngordon",
+    "portfolio_url": null
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in Python, Kotlin, Java with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Developed real-time data processing pipeline using AWS Bedrock, handling 100+ messages/second\nDeveloped real-time data processing pipeline using AWS Bedrock, handling 1000+ queries/second\nArchitected and built RESTful APIs serving 1000+ requests/day using Fly.io, reducing response time by 17%",
+      "technologies": [
+        "PostgreSQL",
+        "LangChain",
+        "FastAPI",
+        "AWS Bedrock",
+        "Spring Boot",
+        "Fly.io"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2020-10",
+      "end_date": "2021-06",
+      "duration": "2020-10 – 2021-06",
+      "duration_months": 8,
+      "description": "Led migration from monolithic to microservices using Neon, improving system scalability by 40%\nDeveloped real-time data processing pipeline using Ansible, handling 50000+ users/second\nDesigned and implemented microservices architecture using Claude API, handling 100000+ concurrent users\nBuilt automated CI/CD pipelines with Claude API, reducing deployment time by 39%",
+      "technologies": [
+        "Ansible",
+        "Neon",
+        "Kotlin",
+        "Claude API"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-11",
+      "end_date": "2020-04",
+      "duration": "2015-11 – 2020-04",
+      "duration_months": 53,
+      "description": "Designed and implemented message queue system using CI/CD, processing 5000+ messages/hour\nBuilt automated CI/CD pipelines with CI/CD, reducing deployment time by 59%\nOptimized database queries using CI/CD, improving query performance by 31%\nDesigned and implemented message queue system using Heroku, processing 100+ messages/hour",
+      "technologies": [
+        "Actix",
+        "Heroku",
+        "CI/CD",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": "2.84",
+      "activities": "API Design Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Kotlin",
+    "Java",
+    "Rust",
+    "TypeScript",
+    "Gin",
+    "Actix",
+    "Neon",
+    "Elasticsearch",
+    "Redis",
+    "Cassandra",
+    "RabbitMQ",
+    "Docker",
+    "DigitalOcean",
+    "Heroku",
+    "Replicate",
+    "OpenAI API",
+    "Hugging Face",
+    "CI/CD",
+    "LLM Integration",
+    "Agile"
+  ],
+  "companies": [
+    "Airbnb",
+    "Vercel",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Server-Side Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4052,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:15:40.392031",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

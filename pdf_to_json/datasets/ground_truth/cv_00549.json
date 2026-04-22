@@ -1,0 +1,353 @@
+{
+  "full_name": "Michael Pennington",
+  "email": "michael.pennington@gmail.com",
+  "location": "Valdezchester, UK",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Pennington",
+    "email": "michael.pennington@gmail.com",
+    "phone": "492.752.3622",
+    "location": "Valdezchester, UK",
+    "linkedin_url": "https://linkedin.com/in/michael-pennington",
+    "github_url": "https://github.com/michaelpennington",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Bash, YAML, and Python. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Implemented log aggregation using MLOps, processing 500+ logs/day\nImplemented security scanning using ArgoCD, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "ArgoCD",
+        "Kubernetes",
+        "MLOps",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-02",
+      "end_date": "2025-01",
+      "duration": "2024-02 – 2025-01",
+      "duration_months": 11,
+      "description": "Implemented log aggregation using SRE Practices, processing 100+ logs/day\nImplemented log aggregation using VictoriaMetrics, processing 100000+ logs/day\nBuilt CI/CD pipelines using VictoriaMetrics, reducing deployment time from 11s to 132ms",
+      "technologies": [
+        "SRE Practices",
+        "VictoriaMetrics",
+        "DigitalOcean",
+        "Pulumi",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-10",
+      "end_date": "2023-08",
+      "duration": "2019-10 – 2023-08",
+      "duration_months": 46,
+      "description": "Designed and implemented infrastructure as code using Envoy, managing 100+ servers\nEstablished GitOps workflows using Rust, improving deployment frequency by 58%\nEstablished GitOps workflows using Envoy, improving deployment frequency by 52%",
+      "technologies": [
+        "Envoy",
+        "Rust",
+        "Platform Engineering",
+        "Azure",
+        "Helm",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Auto-scaling Solution using Bash and YAML, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "YAML",
+        "Bash"
+      ],
+      "url": "https://github.com/michaelpennington/chatbot-framework",
+      "date": "2025"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Designed and implemented Observability Dashboard with Bash, integrating with YAML for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Python"
+      ],
+      "url": "https://github.com/michaelpennington/ml-model-registry",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "YAML",
+    "Python",
+    "Helm",
+    "Pulumi",
+    "K3s",
+    "Istio",
+    "Docker",
+    "Tekton",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Jenkins",
+    "Opsgenie",
+    "Grafana",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Datadog",
+    "GCP",
+    "Hetzner",
+    "Oracle Cloud",
+    "Linode",
+    "Azure",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Infrastructure as Code",
+    "SRE Practices",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Block",
+    "Netflix",
+    "Amazon"
+  ],
+  "job_titles": [
+    "SRE",
+    "Infrastructure Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 549,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:41:53.610364",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

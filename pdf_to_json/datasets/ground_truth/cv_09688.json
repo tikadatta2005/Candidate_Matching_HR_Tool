@@ -1,0 +1,371 @@
+{
+  "full_name": "Angela Moreno",
+  "email": "angela.moreno@moreno.dev",
+  "location": "South Rachelburgh, Brazil",
+  "years_of_experience": 11.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Angela Moreno",
+    "email": "angela.moreno@moreno.dev",
+    "phone": "(532)939-8399",
+    "location": "South Rachelburgh, Brazil",
+    "linkedin_url": "https://linkedin.com/in/angela-moreno",
+    "github_url": "https://github.com/angelamoreno",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 12 years driving technical strategy and team excellence. Expert in HCL, Bash, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Built disaster recovery solution using Envoy, achieving RTO of 175ms\nCreated monitoring and alerting system using Oracle Cloud, reducing MTTR by 57%\nEstablished GitOps workflows using Jenkins, improving deployment frequency by 30%",
+      "technologies": [
+        "Docker",
+        "Jenkins",
+        "Istio",
+        "Envoy",
+        "Oracle Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-02",
+      "end_date": "2022-01",
+      "duration": "2018-02 – 2022-01",
+      "duration_months": 47,
+      "description": "Implemented log aggregation using AWS, processing 100000+ logs/day\nOptimized cloud infrastructure using Kubeflow, reducing costs by 32%",
+      "technologies": [
+        "Python",
+        "Skopeo",
+        "AWS",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2015-10",
+      "end_date": "2017-08",
+      "duration": "2015-10 – 2017-08",
+      "duration_months": 22,
+      "description": "Implemented security scanning using Opsgenie, identifying 5000+ vulnerabilities\nImplemented log aggregation using Opsgenie, processing 100000+ logs/day\nImplemented security scanning using Hetzner, identifying 100000+ vulnerabilities\nImplemented security scanning using Go, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Go",
+        "Opsgenie",
+        "Tekton",
+        "Hetzner",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2013-08",
+      "end_date": "2015-07",
+      "duration": "2013-08 – 2015-07",
+      "duration_months": 23,
+      "description": "Implemented log aggregation using Oracle Cloud, processing 100000+ logs/day\nCreated monitoring and alerting system using Oracle Cloud, reducing MTTR by 58%\nCreated self-service provisioning portal using Oracle Cloud, serving 50000+ engineers\nBuilt disaster recovery solution using CDK, achieving RTO of 270ms",
+      "technologies": [
+        "Oracle Cloud",
+        "YAML",
+        "CDK"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2013",
+      "gpa": "3.66",
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2013",
+      "gpa": "2.81",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Imagine institution different recognize any later good next sell hard\" — EMNLP 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Black, Raymond and Mitchell Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Go",
+    "CDK",
+    "Helm",
+    "CloudFormation",
+    "Terraform",
+    "Buildah",
+    "Docker",
+    "Linkerd",
+    "GitLab CI",
+    "Azure DevOps",
+    "GitHub Actions",
+    "CircleCI",
+    "Tekton",
+    "ELK Stack",
+    "Datadog",
+    "VictoriaMetrics",
+    "Prometheus",
+    "GCP",
+    "Linode",
+    "Azure",
+    "Oracle Cloud",
+    "AWS",
+    "Kubeflow",
+    "MLflow",
+    "Seldon",
+    "TensorFlow Serving",
+    "MLOps",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Twilio",
+    "CodeReview.io",
+    "HashiCorp",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "SRE",
+    "Release Engineer",
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Technion",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9688,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:27:15.589539",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

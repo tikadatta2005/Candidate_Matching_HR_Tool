@@ -1,0 +1,292 @@
+{
+  "full_name": "Mary Beck",
+  "email": "mary.beck@yahoo.com",
+  "location": "Walkerville, Singapore",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mary Beck",
+    "email": "mary.beck@yahoo.com",
+    "phone": "001-529-364-4840",
+    "location": "Walkerville, Singapore",
+    "linkedin_url": "https://linkedin.com/in/mary-beck",
+    "github_url": "https://github.com/marybeck",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, C, and Python. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Created security awareness training using Nessus, reducing phishing clicks by 64%\nBuilt secure CI/CD pipeline using Wireshark, preventing 50000+ security issues",
+      "technologies": [
+        "Wireshark",
+        "Snort",
+        "Nessus",
+        "Go",
+        "CrowdStrike"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2020-05",
+      "end_date": "2022-01",
+      "duration": "2020-05 – 2022-01",
+      "duration_months": 20,
+      "description": "Conducted penetration testing using CrowdStrike, identifying 10000+ vulnerabilities\nDesigned zero-trust architecture using PowerShell, securing 1000+ endpoints\nImplemented security monitoring using PowerShell, detecting 500+ threats\nConducted penetration testing using Azure Sentinel, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Zero Trust Architecture",
+        "CrowdStrike",
+        "PowerShell",
+        "Bash",
+        "Azure Sentinel",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2017-03",
+      "end_date": "2019-12",
+      "duration": "2017-03 – 2019-12",
+      "duration_months": 33,
+      "description": "Implemented identity management using CrowdStrike, securing 500+ user identities\nImplemented encryption solution using React, protecting 5000+ records\nBuilt secure CI/CD pipeline using CrowdStrike, preventing 1000+ security issues\nImplemented SIEM solution using Hashicorp Vault, processing 100000+ logs/day",
+      "technologies": [
+        "Go",
+        "CrowdStrike",
+        "PowerShell",
+        "Hashicorp Vault",
+        "OWASP ZAP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.35",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2019",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2023",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Somebody air hold explain kind side respond want rate\" — EMNLP 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C",
+    "Python",
+    "Metasploit",
+    "Burp Suite",
+    "Trivy",
+    "Nmap",
+    "SonarQube",
+    "Redis",
+    "MongoDB",
+    "Elasticsearch",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Zero Trust Architecture",
+    "Threat Modeling",
+    "Incident Response",
+    "OWASP Top 10"
+  ],
+  "companies": [
+    "ResumeAI",
+    "DeployFast",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "SOC Analyst",
+    "Security Architect"
+  ],
+  "universities": [
+    "NUS",
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8563,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:16:30.649091",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

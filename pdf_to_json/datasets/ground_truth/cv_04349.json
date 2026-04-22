@@ -1,0 +1,375 @@
+{
+  "full_name": "Adam Jenkins",
+  "email": "adam.jenkins@gmail.com",
+  "location": "Woodsville, Canada",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Adam Jenkins",
+    "email": "adam.jenkins@gmail.com",
+    "phone": "562-351-4658x92696",
+    "location": "Woodsville, Canada",
+    "linkedin_url": "https://linkedin.com/in/adam-jenkins",
+    "github_url": "https://github.com/adamjenkins",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, HCL, Crossplane. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Established GitOps workflows using Tekton, improving deployment frequency by 24%\nBuilt disaster recovery solution using Kubernetes, achieving RTO of 209ms\nImplemented container orchestration using Linkerd, managing 100+ containers\nEstablished chaos engineering practices using Linkerd, improving system resilience",
+      "technologies": [
+        "Linkerd",
+        "Prometheus",
+        "Kubernetes",
+        "Tekton"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-06",
+      "end_date": "2025-02",
+      "duration": "2024-06 – 2025-02",
+      "duration_months": 8,
+      "description": "Implemented log aggregation using Docker, processing 5000+ logs/day\nEstablished GitOps workflows using Helm, improving deployment frequency by 55%\nBuilt CI/CD pipelines using Istio, reducing deployment time from 18s to 474ms\nImplemented container orchestration using Helm, managing 10000+ containers",
+      "technologies": [
+        "Zero Trust",
+        "VictoriaMetrics",
+        "Istio",
+        "Docker",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-08",
+      "end_date": "2024-04",
+      "duration": "2021-08 – 2024-04",
+      "duration_months": 32,
+      "description": "Established chaos engineering practices using Crossplane, improving system resilience\nBuilt automated backup solution using Kale, ensuring 5000% data protection\nOptimized cloud infrastructure using Crossplane, reducing costs by 15%",
+      "technologies": [
+        "Kale",
+        "Crossplane",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-11",
+      "end_date": "2021-02",
+      "duration": "2016-11 – 2021-02",
+      "duration_months": 51,
+      "description": "Designed and implemented infrastructure as code using Go, managing 100+ servers\nEstablished GitOps workflows using Envoy, improving deployment frequency by 62%\nBuilt disaster recovery solution using Kale, achieving RTO of 178ms",
+      "technologies": [
+        "Kale",
+        "MLflow",
+        "Go",
+        "Helm",
+        "Python",
+        "Envoy"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": "3.56",
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented Disaster Recovery System with Kubernetes, integrating with HCL for seamless data flow",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Kubernetes"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Created Monitoring System leveraging HCL for core functionality and MLflow for optimization",
+      "technologies": [
+        "Go",
+        "HCL",
+        "MLflow"
+      ],
+      "url": "https://github.com/adamjenkins/prompt-playground",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "Crossplane",
+    "Ansible",
+    "CloudFormation",
+    "ArgoCD",
+    "Terraform",
+    "Kubernetes",
+    "Buildah",
+    "GitHub Actions",
+    "CircleCI",
+    "Azure DevOps",
+    "Tekton",
+    "Jenkins",
+    "ELK Stack",
+    "Prometheus",
+    "PagerDuty",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "Hetzner",
+    "GCP",
+    "Kubeflow",
+    "TorchServe",
+    " Triton Inference Server",
+    "MLflow",
+    "Seldon",
+    "MLOps",
+    "SRE Practices",
+    "Chaos Engineering",
+    "GitOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "Netflix",
+    "Datadog",
+    "Stripe",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "SRE",
+    "Cloud Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4349,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:18:58.742938",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

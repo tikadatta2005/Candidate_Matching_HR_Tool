@@ -1,0 +1,288 @@
+{
+  "full_name": "Nicole Hood DDS",
+  "email": "nicole.hood.dds@dds.dev",
+  "location": "Kimberlyfurt, UK",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "Mobile Development",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicole Hood DDS",
+    "email": "nicole.hood.dds@dds.dev",
+    "phone": "5627987787",
+    "location": "Kimberlyfurt, UK",
+    "linkedin_url": "https://linkedin.com/in/nicole-hood-dds",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in mobile development with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Dart, Swift, C++.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Mobile Developer",
+      "title": "Mobile Developer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Created in-app purchase integration using C++, generating 100+ in revenue\nImplemented push notification system using Clean Architecture, increasing user engagement by 65%\nDeveloped mobile application using Gradle, achieving 100000+ downloads\nDeveloped cross-platform solution using C++, reducing development time by 70%",
+      "technologies": [
+        "RevenueCat",
+        "Gradle",
+        "C++",
+        "Clean Architecture",
+        "Xcode",
+        "CocoaPods"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Flutter Developer",
+      "title": "Flutter Developer",
+      "start_date": "2020-06",
+      "end_date": "2021-11",
+      "duration": "2020-06 – 2021-11",
+      "duration_months": 17,
+      "description": "Built widget functionality using Core Data, increasing daily active users by 50%\nDeveloped mobile application using SwiftUI, achieving 10000+ downloads\nImplemented deep linking using Hive, improving conversion rates by 65%\nBuilt AR/VR features using Core Data, increasing user retention by 45%",
+      "technologies": [
+        "RevenueCat",
+        "SwiftUI",
+        "Core Data",
+        "Hive"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "App Development Team"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Swift",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C++",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "UIKit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React Native",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jetpack Compose",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gradle",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fastlane",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Center",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase Firestore",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RevenueCat",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Clean Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MVVM",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD for Mobile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Xcode",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CocoaPods",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Created Mobile Backend API leveraging Java for core functionality and Jetpack Compose for optimization",
+      "technologies": [
+        "Java",
+        "UIKit",
+        "Jetpack Compose"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented Mobile Backend API using React Native, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Java",
+        "React Native",
+        "Jetpack Compose"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Morales, Bautista and Ross Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "Swift",
+    "C++",
+    "TypeScript",
+    "Java",
+    "UIKit",
+    "React Native",
+    "Jetpack Compose",
+    "Gradle",
+    "Fastlane",
+    "App Center",
+    "Firebase Firestore",
+    "SQLite",
+    "RevenueCat",
+    "Firebase",
+    "Supabase",
+    "AWS Amplify",
+    "Clean Architecture",
+    "App Store Optimization",
+    "MVVM",
+    "CI/CD for Mobile"
+  ],
+  "companies": [
+    "Salesforce",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Mobile Developer",
+    "Flutter Developer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 874,
+    "tier": "T1",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T12:44:36.070072",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

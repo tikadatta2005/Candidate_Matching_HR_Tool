@@ -1,0 +1,324 @@
+{
+  "full_name": "Brenda Garcia",
+  "email": "brenda.garcia@garcia.dev",
+  "location": "New Edwardtown, USA",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brenda Garcia",
+    "email": "brenda.garcia@garcia.dev",
+    "phone": "890.370.9160x44474",
+    "location": "New Edwardtown, USA",
+    "linkedin_url": "https://linkedin.com/in/brenda-garcia",
+    "github_url": "https://github.com/brendagarcia",
+    "portfolio_url": "https://brendagarcia.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Bash, HCL with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Built disaster recovery solution using Istio, achieving RTO of 200ms\nCreated self-service provisioning portal using Buildah, serving 5000+ engineers",
+      "technologies": [
+        "Istio",
+        "Linkerd",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "2024-12",
+      "duration": "2023-02 – 2024-12",
+      "duration_months": 22,
+      "description": "Designed and implemented infrastructure as code using Grafana, managing 50000+ servers\nImplemented log aggregation using Rust, processing 50000+ logs/day",
+      "technologies": [
+        "Grafana",
+        "GitLab CI",
+        "Terraform",
+        "Python",
+        "Kubernetes",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-04",
+      "end_date": "2023-01",
+      "duration": "2019-04 – 2023-01",
+      "duration_months": 45,
+      "description": "Designed and implemented infrastructure as code using Oracle Cloud, managing 5000+ servers\nImplemented container orchestration using Pulumi, managing 5000+ containers\nBuilt disaster recovery solution using Pulumi, achieving RTO of 194ms",
+      "technologies": [
+        "Oracle Cloud",
+        "Helm",
+        "CircleCI",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Designed Secrets Management leveraging HCL microservices architecture with Bash for caching",
+      "technologies": [
+        "PowerShell",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Infrastructure as Code using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": "https://github.com/brendagarcia/code-review-bot",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "HCL",
+    "Helm",
+    "CDK",
+    "Ansible",
+    "Envoy",
+    "Buildah",
+    "K3s",
+    "GitLab CI",
+    "Argo Workflows",
+    "Grafana",
+    "PagerDuty",
+    "Datadog",
+    "Linode",
+    "AWS",
+    "Alibaba Cloud",
+    "Azure",
+    "Kale",
+    " Triton Inference Server",
+    "Seldon",
+    "TensorFlow Serving",
+    "MLflow",
+    "SRE Practices",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Google",
+    "ScaleGrid",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5063,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:26:44.732425",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

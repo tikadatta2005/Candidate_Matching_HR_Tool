@@ -1,0 +1,350 @@
+{
+  "full_name": "Denise Leach",
+  "email": "denise.leach@outlook.com",
+  "location": "Port Krystalport, Netherlands",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Denise Leach",
+    "email": "denise.leach@outlook.com",
+    "phone": "+1-696-467-6056",
+    "location": "Port Krystalport, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/denise-leach",
+    "github_url": "https://github.com/deniseleach",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 5 years building production systems. Skilled in HCL, Python, YAML with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Established chaos engineering practices using MLOps, improving system resilience\nBuilt automated backup solution using AWS, ensuring 100000% data protection\nImplemented log aggregation using MLflow, processing 100000+ logs/day\nBuilt automated backup solution using MLflow, ensuring 100% data protection",
+      "technologies": [
+        "MLflow",
+        "AWS",
+        "MLOps",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-02",
+      "end_date": "2022-04",
+      "duration": "2021-02 – 2022-04",
+      "duration_months": 14,
+      "description": "Built CI/CD pipelines using  Triton Inference Server, reducing deployment time from 15s to 128ms\nCreated self-service provisioning portal using GCP, serving 1000+ engineers",
+      "technologies": [
+        "Hetzner",
+        "Jenkins",
+        "GitHub Actions",
+        "Grafana",
+        "GCP",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed and implemented Disaster Recovery System with HCL, integrating with Python for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Python",
+        "HCL"
+      ],
+      "url": "https://github.com/deniseleach/prompt-playground",
+      "date": "2020"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Designed Chaos Engineering Framework leveraging Python microservices architecture with HCL for caching",
+      "technologies": [
+        "Python",
+        "YAML",
+        "HCL"
+      ],
+      "url": "https://github.com/deniseleach/schema-validator",
+      "date": "2023"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Log Aggregation Platform using YAML and HCL, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "HCL",
+        "Python",
+        "YAML"
+      ],
+      "url": "https://github.com/deniseleach/chatbot-framework",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": "WC56VI57"
+    },
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": "XU09OM74"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Python",
+    "YAML",
+    "CDK",
+    "Pulumi",
+    "Terraform",
+    "Crossplane",
+    "CloudFormation",
+    "Podman",
+    "Buildah",
+    "Skopeo",
+    "Kubernetes",
+    "CircleCI",
+    "Tekton",
+    "Grafana",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "PagerDuty",
+    "Opsgenie",
+    "Alibaba Cloud",
+    "Linode",
+    "DigitalOcean",
+    "GCP",
+    "Kale",
+    "Kubeflow",
+    "GitOps",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "OpenAI",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 782,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:43:50.788651",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

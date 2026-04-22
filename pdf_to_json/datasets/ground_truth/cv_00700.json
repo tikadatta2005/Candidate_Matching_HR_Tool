@@ -1,0 +1,290 @@
+{
+  "full_name": "Laura Woods",
+  "email": "laura.woods@protonmail.com",
+  "location": "North Caroltown, UK",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Laura Woods",
+    "email": "laura.woods@protonmail.com",
+    "phone": "881.922.4890x5670",
+    "location": "North Caroltown, UK",
+    "linkedin_url": "https://linkedin.com/in/laura-woods",
+    "github_url": "https://github.com/laurawoods",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in frontend engineering with expertise in Dart, TypeScript, CSS. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "UI Engineer",
+      "title": "UI Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Optimized frontend bundle size using Git, reducing load time by 26%\nOptimized frontend bundle size using Progressive Web Apps, reducing load time by 16%\nImplemented state management solution using Astro, reducing API calls by 61%",
+      "technologies": [
+        "Cloudflare Pages",
+        "TypeScript",
+        "Git",
+        "Progressive Web Apps",
+        "Astro"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2020-02",
+      "end_date": "2023-03",
+      "duration": "2020-02 – 2023-03",
+      "duration_months": 37,
+      "description": "Integrated third-party APIs using Supabase, reducing integration time by 19%\nBuilt interactive data visualizations using Supabase, serving 50000+ daily users\nDeveloped design system using React, standardizing UI across 10000+ applications",
+      "technologies": [
+        "React",
+        "Prettier",
+        "Supabase"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Web Developer",
+      "title": "Web Developer",
+      "start_date": "2015-04",
+      "end_date": "2019-10",
+      "duration": "2015-04 – 2019-10",
+      "duration_months": 54,
+      "description": "Built interactive data visualizations using Bootstrap, serving 1000+ daily users\nCreated accessible UI components using Progressive Web Apps, achieving WCAG AA compliance\nImproved website accessibility score to 58% using Progressive Web Apps",
+      "technologies": [
+        "Bootstrap",
+        "HTML",
+        "Progressive Web Apps"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "2.98",
+      "activities": "Google Developer Group"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CSS",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HTML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Next.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Remix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bootstrap",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vite",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Storybook",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Progressive Web Apps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Designed and implemented Progressive Web App with TypeScript, integrating with Remix for seamless data flow",
+      "technologies": [
+        "HTML",
+        "Remix",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented SPA Framework with CSS, integrating with TypeScript for seamless data flow",
+      "technologies": [
+        "CSS",
+        "Bootstrap",
+        "TypeScript"
+      ],
+      "url": "https://github.com/laurawoods/vector-search-api",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Though help PM become rich every change\" — CVPR 2023",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hart-Young Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Something memory wrong hard any financial\" — ArXiv 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "TypeScript",
+    "CSS",
+    "HTML",
+    "Next.js",
+    "Remix",
+    "Bootstrap",
+    "Vite",
+    "Cypress",
+    "Storybook",
+    "Jest",
+    "Supabase",
+    "PostgreSQL",
+    "Netlify",
+    "AWS Amplify",
+    "Render",
+    "Vercel",
+    "Cloudflare Pages",
+    "Progressive Web Apps",
+    "Agile",
+    "Responsive Design"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "SkillBridge",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "UI Engineer",
+    "Full-Stack Developer",
+    "Web Developer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 700,
+    "tier": "T1",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T12:43:09.130133",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "full_name": "Diane Higgins",
+  "email": "diane.higgins@gmail.com",
+  "location": "South Amy, UK",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Diane Higgins",
+    "email": "diane.higgins@gmail.com",
+    "phone": "+1-209-636-3662x057",
+    "location": "South Amy, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/dianehiggins",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Rust, Pulumi.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Implemented container orchestration using Buildah, managing 100+ containers\nOptimized cloud infrastructure using Buildah, reducing costs by 26%",
+      "technologies": [
+        "Buildah",
+        "Thanos",
+        "Incident Management",
+        "Argo Workflows",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-01",
+      "end_date": "2024-06",
+      "duration": "2021-01 – 2024-06",
+      "duration_months": 41,
+      "description": "Built automated backup solution using Bash, ensuring 50000% data protection\nCreated monitoring and alerting system using PagerDuty, reducing MTTR by 63%\nCreated self-service provisioning portal using Bash, serving 100+ engineers",
+      "technologies": [
+        "PagerDuty",
+        "Linode",
+        "Infrastructure as Code",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-07",
+      "end_date": "2020-07",
+      "duration": "2019-07 – 2020-07",
+      "duration_months": 12,
+      "description": "Built automated backup solution using YAML, ensuring 50000% data protection\nImplemented security scanning using Grafana, identifying 100+ vulnerabilities\nImplemented log aggregation using  Triton Inference Server, processing 100+ logs/day",
+      "technologies": [
+        "Grafana",
+        "Incident Management",
+        "YAML",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Juarez-Ramsey Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Stein PLC Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "Pulumi",
+    "Ansible",
+    "Helm",
+    "Envoy",
+    "Kubernetes",
+    "Docker",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Jenkins",
+    "GitLab CI",
+    "Azure DevOps",
+    "Thanos",
+    "Grafana",
+    "Opsgenie",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "MLflow",
+    "Seldon",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "Anthropic",
+    "Snowflake",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4359,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:19:05.470773",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

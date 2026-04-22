@@ -1,0 +1,353 @@
+{
+  "full_name": "Eric Simpson",
+  "email": "eric.simpson@simpson.dev",
+  "location": "West Megantown, Australia",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Simpson",
+    "email": "eric.simpson@simpson.dev",
+    "phone": "334.242.1065",
+    "location": "West Megantown, Australia",
+    "linkedin_url": "https://linkedin.com/in/eric-simpson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in HCL, YAML, and Terraform. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Implemented container orchestration using PagerDuty, managing 10000+ containers\nImplemented container orchestration using PagerDuty, managing 100000+ containers\nEstablished GitOps workflows using AWS, improving deployment frequency by 60%\nEstablished GitOps workflows using AWS, improving deployment frequency by 70%",
+      "technologies": [
+        "Platform Engineering",
+        "Seldon",
+        "AWS",
+        "GitHub Actions",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-09",
+      "duration": "2017-05 – 2021-09",
+      "duration_months": 52,
+      "description": "Built CI/CD pipelines using Alibaba Cloud, reducing deployment time from 18s to 266ms\nImplemented container orchestration using Alibaba Cloud, managing 1000+ containers",
+      "technologies": [
+        "Azure DevOps",
+        "Alibaba Cloud",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": "2.87",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Container Registry leveraging YAML for core functionality and HCL for optimization",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "TensorFlow Serving"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Created CI/CD Pipeline leveraging YAML for core functionality and Argo Workflows for optimization",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "Argo Workflows"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Smith LLC Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Terraform",
+    "CloudFormation",
+    "Ansible",
+    "Crossplane",
+    "CDK",
+    "Linkerd",
+    "Istio",
+    "Skopeo",
+    "Buildah",
+    "Argo Workflows",
+    "Jenkins",
+    "Azure DevOps",
+    "GitLab CI",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "GCP",
+    "Azure",
+    "AWS",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Kale",
+    "Zero Trust",
+    "Platform Engineering",
+    "Incident Management",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Google"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "NUS"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1544,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:50:13.766972",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

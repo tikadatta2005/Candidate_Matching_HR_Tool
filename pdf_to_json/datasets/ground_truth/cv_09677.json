@@ -1,0 +1,294 @@
+{
+  "full_name": "Monica Perez",
+  "email": "monica.perez@protonmail.com",
+  "location": "Janicehaven, USA",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Monica Perez",
+    "email": "monica.perez@protonmail.com",
+    "phone": "(595)391-8234x15764",
+    "location": "Janicehaven, USA",
+    "linkedin_url": "https://linkedin.com/in/monica-perez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 4 years building production systems. Skilled in PHP, Java, Node.js with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Mentored team of 7 junior developers on Kubernetes best practices\nDeveloped real-time data processing pipeline using GCP, handling 5000+ requests/second\nOptimized database queries using AWS, improving query performance by 58%",
+      "technologies": [
+        "AWS",
+        "GCP",
+        "Supabase",
+        "Azure OpenAI",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2021-06",
+      "end_date": "2024-08",
+      "duration": "2021-06 – 2024-08",
+      "duration_months": 38,
+      "description": "Built event-driven architecture using GraphQL, processing 1000+ events daily\nBuilt event-driven architecture using GraphQL, processing 1000+ events daily\nImplemented caching layer with GraphQL, reducing database load by 62%",
+      "technologies": [
+        "Vercel",
+        "Java",
+        "PostgreSQL",
+        "TDD",
+        "GraphQL",
+        "NestJS"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed Data Sync Platform leveraging Node.js microservices architecture with ASP.NET for caching",
+      "technologies": [
+        "Node.js",
+        "ASP.NET",
+        "Django"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed Search Engine using Java, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Django",
+        "Java",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Message Queue System with PHP, integrating with Node.js for seamless data flow",
+      "technologies": [
+        "Node.js",
+        "PHP",
+        "Java"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Marathon running",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Parker-Diaz Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Java",
+    "Node.js",
+    "ASP.NET",
+    "NestJS",
+    "Django",
+    "Cassandra",
+    "MySQL",
+    "RabbitMQ",
+    "Nginx",
+    "ArgoCD",
+    "Kubernetes",
+    "Docker",
+    "Cloudflare",
+    "Render",
+    "Replicate",
+    "Azure OpenAI",
+    "REST API Design",
+    "Agile",
+    "TDD",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Twilio",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9677,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:27:09.608120",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

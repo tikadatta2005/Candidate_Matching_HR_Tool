@@ -1,0 +1,294 @@
+{
+  "full_name": "Tyler Bennett",
+  "email": "tyler.bennett@protonmail.com",
+  "location": "Harrisstad, Brazil",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tyler Bennett",
+    "email": "tyler.bennett@protonmail.com",
+    "phone": "253.979.7153x629",
+    "location": "Harrisstad, Brazil",
+    "linkedin_url": "https://linkedin.com/in/tyler-bennett",
+    "github_url": "https://github.com/tylerbennett",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in qa / testing with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in C#, Java, JavaScript.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Built mobile testing automation using Appium, testing on 500+ devices\nCreated performance testing suite using BDD, identifying 50000+ bottlenecks\nImplemented exploratory testing using Cypress, discovering 500+ edge cases",
+      "technologies": [
+        "Redis",
+        "Security Testing",
+        "Appium",
+        "Cypress",
+        "Test Automation",
+        "BDD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2020-08",
+      "end_date": "2023-08",
+      "duration": "2020-08 – 2023-08",
+      "duration_months": 36,
+      "description": "Built mobile testing automation using Security Testing, testing on 50000+ devices\nBuilt security testing automation using JUnit, finding 500+ vulnerabilities\nCreated test data management using JUnit, generating 100000+ test records",
+      "technologies": [
+        "Java",
+        "Security Testing",
+        "JUnit",
+        "Playwright"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2017-09",
+      "end_date": "2020-05",
+      "duration": "2017-09 – 2020-05",
+      "duration_months": 32,
+      "description": "Developed API testing framework using BDD, testing 100000+ endpoints\nBuilt security testing automation using Test Automation, finding 10000+ vulnerabilities",
+      "technologies": [
+        "Redis",
+        "PostgreSQL",
+        "Appium",
+        "BDD",
+        "Test Automation"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "QA Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SoapUI",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sauce Labs",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed API Testing leveraging Python microservices architecture with JavaScript for caching",
+      "technologies": [
+        "Python",
+        "JavaScript",
+        "PyTest"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Implemented Load Testing using Cypress, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "C#",
+        "Cypress",
+        "JavaScript"
+      ],
+      "url": "https://github.com/tylerbennett/config-manager",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Martin Group Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Java",
+    "JavaScript",
+    "Ruby",
+    "Python",
+    "Appium",
+    "JUnit",
+    "Cypress",
+    "PyTest",
+    "TestNG",
+    "Git",
+    "SoapUI",
+    "Sauce Labs",
+    "MongoDB",
+    "PostgreSQL",
+    "Azure",
+    "GCP",
+    "Test Automation",
+    "CI/CD Testing",
+    "Agile Testing",
+    "Test Planning"
+  ],
+  "companies": [
+    "DataPulse",
+    "Spotify",
+    "Meta"
+  ],
+  "job_titles": [
+    "QA Engineer",
+    "SDET",
+    "SDET"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5579,
+    "tier": "T3",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:30:48.312111",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

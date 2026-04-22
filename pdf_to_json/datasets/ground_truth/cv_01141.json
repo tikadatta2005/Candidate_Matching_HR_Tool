@@ -1,0 +1,343 @@
+{
+  "full_name": "Michelle Ponce",
+  "email": "michelle.ponce@protonmail.com",
+  "location": "Matthewfort, Germany",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michelle Ponce",
+    "email": "michelle.ponce@protonmail.com",
+    "phone": "3744993598",
+    "location": "Matthewfort, Germany",
+    "linkedin_url": "https://linkedin.com/in/michelle-ponce",
+    "github_url": "https://github.com/michelleponce",
+    "portfolio_url": "https://michelleponce.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Rust, Go, Bash. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Optimized cloud infrastructure using MLOps, reducing costs by 61%\nImplemented log aggregation using MLOps, processing 500+ logs/day",
+      "technologies": [
+        "Argo Workflows",
+        "PagerDuty",
+        "CloudFormation",
+        "Incident Management",
+        "MLOps",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-04",
+      "end_date": "2021-09",
+      "duration": "2018-04 – 2021-09",
+      "duration_months": 41,
+      "description": "Established chaos engineering practices using Linode, improving system resilience\nCreated self-service provisioning portal using TensorFlow Serving, serving 10000+ engineers\nBuilt automated backup solution using Helm, ensuring 500% data protection",
+      "technologies": [
+        "TensorFlow Serving",
+        "Helm",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-01",
+      "end_date": "2018-02",
+      "duration": "2016-01 – 2018-02",
+      "duration_months": 25,
+      "description": "Built automated backup solution using GitLab CI, ensuring 5000% data protection\nEstablished chaos engineering practices using GitOps, improving system resilience",
+      "technologies": [
+        "GitLab CI",
+        "Thanos",
+        "GitOps",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2022",
+      "credential_id": "UM77FY26"
+    },
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "Bash",
+    "HCL",
+    "YAML",
+    "Pulumi",
+    "CDK",
+    "ArgoCD",
+    "Helm",
+    "Crossplane",
+    "Docker",
+    "Linkerd",
+    "Podman",
+    "Skopeo",
+    "Tekton",
+    "Azure DevOps",
+    "GitLab CI",
+    "Jenkins",
+    "Datadog",
+    "Prometheus",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Hetzner",
+    "Linode",
+    "GCP",
+    " Triton Inference Server",
+    "Kale",
+    "GitOps",
+    "Infrastructure as Code",
+    "Zero Trust",
+    "MLOps"
+  ],
+  "companies": [
+    "Vercel",
+    "Anthropic",
+    "Figma"
+  ],
+  "job_titles": [
+    "SRE",
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1141,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:46:48.997661",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

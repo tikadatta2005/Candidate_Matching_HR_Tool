@@ -1,0 +1,277 @@
+{
+  "full_name": "Lisa Smith",
+  "email": "lisa.smith@yahoo.com",
+  "location": "North Rachel, India",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Smith",
+    "email": "lisa.smith@yahoo.com",
+    "phone": "001-432-905-1762",
+    "location": "North Rachel, India",
+    "linkedin_url": "https://linkedin.com/in/lisa-smith",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in C, Python, and Metasploit. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built incident response automation using Nessus, reducing recovery time by 66%\nImplemented identity management using Nessus, securing 100000+ user identities\nBuilt incident response automation using Wireshark, reducing recovery time by 42%\nCreated security awareness training using Nessus, reducing phishing clicks by 56%",
+      "technologies": [
+        "Nessus",
+        "Suricata",
+        "Wireshark"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2024-09",
+      "end_date": "2025-04",
+      "duration": "2024-09 – 2025-04",
+      "duration_months": 7,
+      "description": "Implemented security monitoring using Hashicorp Vault, detecting 100000+ threats\nImplemented encryption solution using React, protecting 10000+ records",
+      "technologies": [
+        "Azure Sentinel",
+        "Wireshark",
+        "Hashicorp Vault",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2023-08",
+      "end_date": "2024-08",
+      "duration": "2023-08 – 2024-08",
+      "duration_months": 12,
+      "description": "Implemented security monitoring using Go, detecting 1000+ threats\nConducted penetration testing using Snort, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Threat Modeling",
+        "Nessus",
+        "Snort",
+        "Wireshark",
+        "Nmap",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2020-06",
+      "end_date": "2023-02",
+      "duration": "2020-06 – 2023-02",
+      "duration_months": 32,
+      "description": "Designed zero-trust architecture using Trivy, securing 50000+ endpoints\nImplemented SIEM solution using GCP Security Command Center, processing 5000+ logs/day",
+      "technologies": [
+        "CrowdStrike",
+        "GCP Security Command Center",
+        "Zero Trust Architecture",
+        "Trivy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2016-10",
+      "end_date": "2020-03",
+      "duration": "2016-10 – 2020-03",
+      "duration_months": 41,
+      "description": "Built security automation using OWASP Top 10, reducing incident response time by 38%\nImplemented identity management using Splunk, securing 50000+ user identities\nImplemented SIEM solution using Splunk, processing 500+ logs/day\nCreated vulnerability management program using Metasploit, reducing CVEs by 50%",
+      "technologies": [
+        "Splunk",
+        "OWASP Top 10",
+        "Metasploit",
+        "Nmap",
+        "Burp Suite"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "Python",
+    "Metasploit",
+    "Burp Suite",
+    "Nmap",
+    "Hashicorp Vault",
+    "CrowdStrike",
+    "PostgreSQL",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "SOC2 Compliance",
+    "Threat Modeling",
+    "Zero Trust Architecture",
+    "Incident Response"
+  ],
+  "companies": [
+    "PromptStack",
+    "Confluent",
+    "Vercel",
+    "ModelShip",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "AppSec Engineer",
+    "Security Engineer",
+    "SOC Analyst",
+    "Security Architect"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6511,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:38:07.542472",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

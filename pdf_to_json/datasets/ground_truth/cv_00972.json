@@ -1,0 +1,352 @@
+{
+  "full_name": "Toni Hill",
+  "email": "toni.hill@gmail.com",
+  "location": "Raymondberg, Netherlands",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Toni Hill",
+    "email": "toni.hill@gmail.com",
+    "phone": "458.258.8382x56726",
+    "location": "Raymondberg, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/toni-hill",
+    "github_url": "https://github.com/tonihill",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Rust, Bash, and YAML. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Established GitOps workflows using Pulumi, improving deployment frequency by 57%\nEstablished chaos engineering practices using Helm, improving system resilience",
+      "technologies": [
+        "Pulumi",
+        "HCL",
+        "Helm",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-10",
+      "end_date": "2022-06",
+      "duration": "2021-10 – 2022-06",
+      "duration_months": 8,
+      "description": "Built CI/CD pipelines using TensorFlow Serving, reducing deployment time from 10s to 402ms\nEstablished GitOps workflows using ELK Stack, improving deployment frequency by 29%\nCreated self-service provisioning portal using YAML, serving 100000+ engineers\nBuilt automated backup solution using TensorFlow Serving, ensuring 100% data protection",
+      "technologies": [
+        "Kubernetes",
+        "YAML",
+        "TorchServe",
+        "TensorFlow Serving",
+        "Jenkins",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented Secrets Management with YAML, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Rust"
+      ],
+      "url": "https://github.com/tonihill/token-bucket-limiter",
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Created Disaster Recovery System leveraging Bash for core functionality and YAML for optimization",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed and implemented Disaster Recovery System with Bash, integrating with Rust for seamless data flow",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2019",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "YAML",
+    "Helm",
+    "Crossplane",
+    "CDK",
+    "Linkerd",
+    "Skopeo",
+    "Tekton",
+    "Azure DevOps",
+    "GitLab CI",
+    "Jenkins",
+    "PagerDuty",
+    "Prometheus",
+    "Thanos",
+    "ELK Stack",
+    "Grafana",
+    "Oracle Cloud",
+    "GCP",
+    "DigitalOcean",
+    "MLflow",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Kale",
+    " Triton Inference Server",
+    "MLOps",
+    "Incident Management",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Google",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "SRE",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 972,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:24.603241",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

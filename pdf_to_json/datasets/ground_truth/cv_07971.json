@@ -1,0 +1,327 @@
+{
+  "full_name": "Christopher Bryan",
+  "email": "christopher.bryan@yahoo.com",
+  "location": "Janetberg, Canada",
+  "years_of_experience": 9.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christopher Bryan",
+    "email": "christopher.bryan@yahoo.com",
+    "phone": "2074777692",
+    "location": "Janetberg, Canada",
+    "linkedin_url": "https://linkedin.com/in/christopher-bryan",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in YAML, Python, Terraform with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Implemented log aggregation using Thanos, processing 5000+ logs/day\nImplemented log aggregation using Envoy, processing 500+ logs/day",
+      "technologies": [
+        "Envoy",
+        "Go",
+        "PowerShell",
+        "Thanos",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-07",
+      "end_date": "2023-05",
+      "duration": "2019-07 – 2023-05",
+      "duration_months": 46,
+      "description": "Created self-service provisioning portal using Incident Management, serving 100+ engineers\nImplemented log aggregation using Go, processing 100000+ logs/day\nBuilt CI/CD pipelines using Go, reducing deployment time from 6s to 89ms\nBuilt CI/CD pipelines using Go, reducing deployment time from 18s to 236ms",
+      "technologies": [
+        "Incident Management",
+        "Go",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2016-01",
+      "end_date": "2019-05",
+      "duration": "2016-01 – 2019-05",
+      "duration_months": 40,
+      "description": "Established GitOps workflows using K3s, improving deployment frequency by 20%\nImplemented container orchestration using Go, managing 5000+ containers",
+      "technologies": [
+        "K3s",
+        "Go",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": "2.98",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": "3.98",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed and implemented Chaos Engineering Framework with Python, integrating with Linkerd for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Linkerd"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Created Log Aggregation Platform leveraging YAML for core functionality and Python for optimization",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Pulumi"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed Chaos Engineering Framework leveraging Incident Management microservices architecture with YAML for caching",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Incident Management"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": "XE37FK54"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "Terraform",
+    "CloudFormation",
+    "Ansible",
+    "Pulumi",
+    "ArgoCD",
+    "Istio",
+    "Linkerd",
+    "Skopeo",
+    "Podman",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Opsgenie",
+    "Datadog",
+    "AWS",
+    "Hetzner",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Kubeflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "MLOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Apple",
+    "Airbnb",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7971,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:04:02.202144",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

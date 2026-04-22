@@ -1,0 +1,383 @@
+{
+  "full_name": "Nathan Burns",
+  "email": "nathan.burns@yahoo.com",
+  "location": "New Brandon, USA",
+  "years_of_experience": 11.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nathan Burns",
+    "email": "nathan.burns@yahoo.com",
+    "phone": "825.380.8696",
+    "location": "New Brandon, USA",
+    "linkedin_url": "https://linkedin.com/in/nathan-burns",
+    "github_url": null,
+    "portfolio_url": "https://nathanburns.dev"
+  },
+  "summary": "Engineering leader with deep technical background in YAML, Python, and Rust. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Created monitoring and alerting system using Envoy, reducing MTTR by 49%\nImplemented log aggregation using MLOps, processing 500+ logs/day\nImplemented container orchestration using Envoy, managing 50000+ containers\nDesigned and implemented infrastructure as code using Chaos Engineering, managing 500+ servers",
+      "technologies": [
+        "CircleCI",
+        "Envoy",
+        "MLOps",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-12",
+      "end_date": "2022-04",
+      "duration": "2017-12 – 2022-04",
+      "duration_months": 52,
+      "description": "Established GitOps workflows using Thanos, improving deployment frequency by 26%\nBuilt CI/CD pipelines using MLOps, reducing deployment time from 18s to 262ms",
+      "technologies": [
+        "Thanos",
+        "MLOps",
+        "Alibaba Cloud",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-01",
+      "end_date": "2017-06",
+      "duration": "2014-01 – 2017-06",
+      "duration_months": 41,
+      "description": "Established chaos engineering practices using Seldon, improving system resilience\nImplemented log aggregation using Platform Engineering, processing 100+ logs/day\nImplemented container orchestration using Chaos Engineering, managing 500+ containers\nBuilt automated backup solution using Helm, ensuring 10000% data protection",
+      "technologies": [
+        "Helm",
+        "Seldon",
+        "Chaos Engineering",
+        "Platform Engineering",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2013-04",
+      "end_date": "2013-10",
+      "duration": "2013-04 – 2013-10",
+      "duration_months": 6,
+      "description": "Built disaster recovery solution using Kubeflow, achieving RTO of 141ms\nEstablished GitOps workflows using Kubeflow, improving deployment frequency by 63%",
+      "technologies": [
+        "VictoriaMetrics",
+        "Oracle Cloud",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": "3.39",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented GitOps Workflow with Rust, integrating with Python for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Cooking",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Pittman-Turner Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "Rust",
+    "Ansible",
+    "Terraform",
+    "CloudFormation",
+    "Pulumi",
+    "ArgoCD",
+    "Istio",
+    "Skopeo",
+    "Buildah",
+    "Kubernetes",
+    "Linkerd",
+    "Argo Workflows",
+    "GitLab CI",
+    "Tekton",
+    "Jenkins",
+    "VictoriaMetrics",
+    "Thanos",
+    "ELK Stack",
+    "GCP",
+    "Alibaba Cloud",
+    "Linode",
+    "DigitalOcean",
+    "MLflow",
+    "TensorFlow Serving",
+    "Kale",
+    " Triton Inference Server",
+    "Seldon",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "ModelShip",
+    "Vercel",
+    "Datadog",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8518,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:16:04.882205",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

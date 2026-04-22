@@ -1,0 +1,295 @@
+{
+  "full_name": "Terry Wilkins",
+  "email": "terry.wilkins@yahoo.com",
+  "location": "Danielburgh, UAE",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Terry Wilkins",
+    "email": "terry.wilkins@yahoo.com",
+    "phone": "609.481.8192",
+    "location": "Danielburgh, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/terrywilkins",
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Python, Go, Scala with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Created recommendation system using Vector Databases, increasing user engagement by 67%\nCreated feature engineering pipeline using LangChain, reducing preprocessing time by 39%",
+      "technologies": [
+        "Redshift",
+        "LangChain",
+        "SQL",
+        "Go",
+        "Vector Databases"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2022-11",
+      "end_date": "2024-01",
+      "duration": "2022-11 – 2024-01",
+      "duration_months": 14,
+      "description": "Developed ML models using Go, improving prediction accuracy by 22%\nDeveloped computer vision models using SQL, achieving 56% accuracy\nCreated recommendation system using SQL, increasing user engagement by 56%",
+      "technologies": [
+        "MongoDB",
+        "Go",
+        "Deep Learning",
+        "SQL",
+        "Python",
+        "DVC"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2018-05",
+      "end_date": "2022-05",
+      "duration": "2018-05 – 2022-05",
+      "duration_months": 48,
+      "description": "Created feature engineering pipeline using R, reducing preprocessing time by 62%\nDesigned data warehousing solution using OpenCV, enabling analytics on 100000+ records\nEstablished MLOps practices using Databricks, reducing model deployment time by 63%",
+      "technologies": [
+        "R",
+        "Bedrock",
+        "Dagster",
+        "Databricks",
+        "DVC",
+        "OpenCV"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Data Quality Monitor using Go and Scala, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Julia",
+        "Go",
+        "Scala"
+      ],
+      "url": "https://github.com/terrywilkins/token-bucket-limiter",
+      "date": "2022"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Developed Anomaly Detection System using Julia, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Scala",
+        "Go",
+        "Julia"
+      ],
+      "url": "https://github.com/terrywilkins/resume-parser",
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built Feature Store using Go and Julia, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "Python",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Join difficult specific manage claim mention meet chance set detail\" — ArXiv 2020",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Tate-Williamson Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Scala",
+    "Julia",
+    "LlamaIndex",
+    "LightGBM",
+    "Neptune",
+    "DVC",
+    "Kubeflow",
+    "Qdrant",
+    "BigQuery",
+    "AWS SageMaker",
+    "Azure ML",
+    "GCP Vertex AI",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "LLM Evaluation",
+    "Vector Databases",
+    "A/B Testing"
+  ],
+  "companies": [
+    "Uber",
+    "TechFlow AI",
+    "Figma"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "Research Scientist",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2944,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:03:12.695156",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

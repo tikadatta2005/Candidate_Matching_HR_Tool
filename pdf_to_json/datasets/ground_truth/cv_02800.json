@@ -1,0 +1,284 @@
+{
+  "full_name": "Bruce Moore",
+  "email": "bruce.moore@yahoo.com",
+  "location": "South Amber, Canada",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Bruce Moore",
+    "email": "bruce.moore@yahoo.com",
+    "phone": "(262)696-6827x3428",
+    "location": "South Amber, Canada",
+    "linkedin_url": "https://linkedin.com/in/bruce-moore",
+    "github_url": "https://github.com/brucemoore",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, SQL, Julia.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Developed computer vision models using Databricks, achieving 35% accuracy\nBuilt real-time analytics dashboard using Hugging Face, used by 10000+ stakeholders",
+      "technologies": [
+        "Statistical Modeling",
+        "Databricks",
+        "Hugging Face"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2018-07",
+      "end_date": "2021-10",
+      "duration": "2018-07 – 2021-10",
+      "duration_months": 39,
+      "description": "Implemented A/B testing framework using ChromaDB, running 10000+ experiments\nCreated recommendation system using ChromaDB, increasing user engagement by 52%",
+      "technologies": [
+        "MongoDB",
+        "ChromaDB",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.18",
+      "activities": "Data Science Club"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Created NLP Text Analyzer leveraging Julia for core functionality and R for optimization",
+      "technologies": [
+        "Julia",
+        "R",
+        "Go"
+      ],
+      "url": "https://github.com/brucemoore/smartcache",
+      "date": "2022"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed Predictive Analytics Platform leveraging R microservices architecture with Scala for caching",
+      "technologies": [
+        "Go",
+        "Scala",
+        "R"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "SQL",
+    "Julia",
+    "Scala",
+    "R",
+    "Keras",
+    "PyTorch",
+    "Polars",
+    "NumPy",
+    "MongoDB",
+    "Databricks",
+    "Qdrant",
+    "BigQuery",
+    "ChromaDB",
+    "Lambda Labs",
+    "Databricks",
+    "MLOps",
+    "LLM Evaluation",
+    "Feature Engineering",
+    "NLP",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "Snowflake",
+    "OpenAI"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "University of Michigan",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2800,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:01:34.274449",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

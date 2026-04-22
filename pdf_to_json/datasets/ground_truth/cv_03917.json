@@ -1,0 +1,289 @@
+{
+  "full_name": "Paul Harris",
+  "email": "paul.harris@outlook.com",
+  "location": "Ramoston, France",
+  "years_of_experience": 15.0,
+  "seniority_level": "principal",
+  "primary_domain": "General IT",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Paul Harris",
+    "email": "paul.harris@outlook.com",
+    "phone": "001-573-930-8689",
+    "location": "Ramoston, France",
+    "linkedin_url": "https://linkedin.com/in/paul-harris",
+    "github_url": null,
+    "portfolio_url": "https://paulharris.dev"
+  },
+  "summary": "Distinguished technologist with 15 years shaping general it practice. Deep expertise in SQL, PowerShell, SharePoint and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Created IT documentation using Bash, serving 1000+ employees\nManaged Windows/Active Directory infrastructure using Exchange, supporting 10000+ users\nCreated IT documentation using Bash, serving 5000+ employees",
+      "technologies": [
+        "Exchange",
+        "MySQL",
+        "Bash",
+        "AWS"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2018-01",
+      "end_date": "2021-11",
+      "duration": "2018-01 – 2021-11",
+      "duration_months": 46,
+      "description": "Managed Windows/Active Directory infrastructure using Nagios, supporting 100000+ users\nCreated IT documentation using Nagios, serving 10000+ employees\nBuilt automation scripts using Active Directory, saving 14+ hours/month\nCreated network monitoring using Azure AD, detecting 5000+ incidents",
+      "technologies": [
+        "Active Directory",
+        "Azure AD",
+        "Ansible",
+        "Nagios"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2014-12",
+      "end_date": "2017-12",
+      "duration": "2014-12 – 2017-12",
+      "duration_months": 36,
+      "description": "Implemented patch management using SolarWinds, patching 1000+ systems\nManaged Windows/Active Directory infrastructure using Zabbix, supporting 10000+ users",
+      "technologies": [
+        "Exchange",
+        "Zabbix",
+        "SolarWinds"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "System Administrator",
+      "title": "System Administrator",
+      "start_date": "2010-12",
+      "end_date": "2014-12",
+      "duration": "2010-12 – 2014-12",
+      "duration_months": 48,
+      "description": "Created network monitoring using AWS, detecting 10000+ incidents\nCreated network monitoring using PowerShell, detecting 100+ incidents\nImplemented patch management using Azure AD, patching 1000+ systems",
+      "technologies": [
+        "PostgreSQL",
+        "PowerShell",
+        "VMware",
+        "Azure AD",
+        "VBA",
+        "AWS"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2010",
+      "gpa": "3.08",
+      "activities": "IT Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SharePoint",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Intune",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nagios",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure AD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Network Security",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Created Service Desk Portal leveraging SharePoint for core functionality and SQL for optimization",
+      "technologies": [
+        "SQL",
+        "Active Directory",
+        "SharePoint"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built IT Documentation with Active Directory and SQL, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Active Directory",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CompTIA A+",
+      "issuer": "CompTIA",
+      "date": "2020",
+      "credential_id": "KL42VL51"
+    },
+    {
+      "name": "CompTIA Network+",
+      "issuer": "CompTIA",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Apply agree technology town inside father happy management standard very\" — ArXiv 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "PowerShell",
+    "SharePoint",
+    "Active Directory",
+    "Intune",
+    "Nagios",
+    "Azure AD",
+    "PostgreSQL",
+    "SQL Server",
+    "Google Workspace",
+    "Azure",
+    "AWS",
+    "Incident Management",
+    "Network Security"
+  ],
+  "companies": [
+    "Vercel",
+    "Confluent",
+    "Palantir",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "Network Administrator",
+    "Help Desk Analyst",
+    "Help Desk Analyst",
+    "System Administrator"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3917,
+    "tier": "T2",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T13:14:08.097214",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

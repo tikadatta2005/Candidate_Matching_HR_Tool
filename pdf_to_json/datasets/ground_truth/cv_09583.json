@@ -1,0 +1,304 @@
+{
+  "full_name": "Heather Watkins",
+  "email": "heather.watkins@protonmail.com",
+  "location": "Morenoview, UAE",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Heather Watkins",
+    "email": "heather.watkins@protonmail.com",
+    "phone": "(710)941-0692",
+    "location": "Morenoview, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/heatherwatkins",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using Python, YAML, HCL. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Built CI/CD pipelines using Python, reducing deployment time from 20s to 67ms\nOptimized cloud infrastructure using Python, reducing costs by 49%\nOptimized cloud infrastructure using MLflow, reducing costs by 59%",
+      "technologies": [
+        "MLflow",
+        "Azure DevOps",
+        "Docker",
+        "Python",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": "3.17",
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.52",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Implemented Chaos Engineering Framework using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "YAML",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Auto-scaling Solution leveraging YAML microservices architecture with Python for caching",
+      "technologies": [
+        "Python",
+        "HCL",
+        "YAML"
+      ],
+      "url": "https://github.com/heatherwatkins/deployment-dashboard",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "YAML",
+    "HCL",
+    "Helm",
+    "Crossplane",
+    "Pulumi",
+    "Podman",
+    "Linkerd",
+    "Envoy",
+    "CircleCI",
+    "Jenkins",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "GCP",
+    "Linode",
+    "Kale",
+    "TensorFlow Serving",
+    "TorchServe",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Incident Management",
+    "GitOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9583,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:26:16.020715",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

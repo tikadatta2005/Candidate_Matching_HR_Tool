@@ -1,0 +1,271 @@
+{
+  "full_name": "Eric Tran",
+  "email": "eric.tran@yahoo.com",
+  "location": "South Steven, Brazil",
+  "years_of_experience": 2.2,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Tran",
+    "email": "eric.tran@yahoo.com",
+    "phone": "290-300-0242",
+    "location": "South Steven, Brazil",
+    "linkedin_url": "https://linkedin.com/in/eric-tran",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven cybersecurity professional with 2 years of experience designing and implementing scalable solutions using Go, Rust, Sigma. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Developed threat intelligence platform using Elasticsearch, tracking 5000+ threats\nDesigned zero-trust architecture using Elasticsearch, securing 100+ endpoints",
+      "technologies": [
+        "Redis",
+        "Elasticsearch",
+        "Zero Trust Architecture",
+        "Rust",
+        "SonarQube"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2024-02",
+      "end_date": "2024-10",
+      "duration": "2024-02 – 2024-10",
+      "duration_months": 8,
+      "description": "Created security awareness training using Zero Trust Architecture, reducing phishing clicks by 48%\nCreated vulnerability management program using Snort, reducing CVEs by 52%",
+      "technologies": [
+        "SOC2 Compliance",
+        "Zero Trust Architecture",
+        "OWASP ZAP",
+        "Sigma",
+        "Snort"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2023-06",
+      "end_date": "2023-12",
+      "duration": "2023-06 – 2023-12",
+      "duration_months": 6,
+      "description": "Implemented identity management using Bash, securing 500+ user identities\nBuilt security automation using Redis, reducing incident response time by 52%\nCreated security awareness training using Sigma, reducing phishing clicks by 41%\nCreated security awareness training using Sigma, reducing phishing clicks by 28%",
+      "technologies": [
+        "Sigma",
+        "MongoDB",
+        "Bash",
+        "Redis",
+        "AWS Security Hub"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2024",
+      "gpa": null,
+      "activities": "InfoSec Society"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": "3.35",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Encryption Utility using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "Sigma",
+    "OWASP ZAP",
+    "Suricata",
+    "Snort",
+    "Nessus",
+    "Wireshark",
+    "CrowdStrike",
+    "PostgreSQL",
+    "Redis",
+    "Elasticsearch",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "Threat Modeling",
+    "OWASP Top 10",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "Stripe",
+    "InfraCore",
+    "Uber"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Architect",
+    "Security Architect"
+  ],
+  "universities": [
+    "UT Austin",
+    "NUS"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2727,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:00:44.730632",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

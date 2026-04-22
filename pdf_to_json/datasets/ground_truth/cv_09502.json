@@ -1,0 +1,293 @@
+{
+  "full_name": "Jennifer Diaz",
+  "email": "jennifer.diaz@gmail.com",
+  "location": "New Michael, France",
+  "years_of_experience": 11.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Diaz",
+    "email": "jennifer.diaz@gmail.com",
+    "phone": "466.595.2601",
+    "location": "New Michael, France",
+    "linkedin_url": "https://linkedin.com/in/jennifer-diaz",
+    "github_url": "https://github.com/jenniferdiaz",
+    "portfolio_url": "https://jenniferdiaz.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Rust, Python, PowerShell. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Built disaster recovery solution using Rust, achieving RTO of 298ms\nBuilt CI/CD pipelines using Rust, reducing deployment time from 6s to 455ms",
+      "technologies": [
+        "Rust",
+        "Kubernetes",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-03",
+      "end_date": "2022-03",
+      "duration": "2018-03 – 2022-03",
+      "duration_months": 48,
+      "description": "Implemented container orchestration using Datadog, managing 100+ containers\nEstablished GitOps workflows using Istio, improving deployment frequency by 34%\nCreated monitoring and alerting system using Datadog, reducing MTTR by 66%",
+      "technologies": [
+        "Kubernetes",
+        "Thanos",
+        "Datadog",
+        "Kale",
+        "Istio"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2014-03",
+      "end_date": "2017-11",
+      "duration": "2014-03 – 2017-11",
+      "duration_months": 44,
+      "description": "Created monitoring and alerting system using CircleCI, reducing MTTR by 19%\nDesigned and implemented infrastructure as code using Kale, managing 500+ servers\nBuilt automated backup solution using Envoy, ensuring 100000% data protection",
+      "technologies": [
+        "TorchServe",
+        "CircleCI",
+        "Kale",
+        "Envoy",
+        "GitHub Actions",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2020",
+      "credential_id": "KS90JQ07"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Smith, Dunn and Dixon Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Practice national story use possible training almost necessary\" — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "PowerShell",
+    "Ansible",
+    "Crossplane",
+    "ArgoCD",
+    "Envoy",
+    "Docker",
+    "CircleCI",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Tekton",
+    "Thanos",
+    "ELK Stack",
+    "Hetzner",
+    "DigitalOcean",
+    "Oracle Cloud",
+    " Triton Inference Server",
+    "MLflow",
+    "MLOps",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Twilio",
+    "Spotify",
+    "Figma"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "MLOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9502,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:25:30.389136",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

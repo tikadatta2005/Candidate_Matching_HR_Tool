@@ -1,0 +1,280 @@
+{
+  "full_name": "Jennifer Gonzales",
+  "email": "jennifer.gonzales@gonzales.dev",
+  "location": "Lake Sara, Canada",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jennifer Gonzales",
+    "email": "jennifer.gonzales@gonzales.dev",
+    "phone": "(297)727-7719x846",
+    "location": "Lake Sara, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/jennifergonzales",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 4 years building production systems. Skilled in PHP, Kotlin, Actix with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built event-driven architecture using Render, processing 500+ events daily\nReduced infrastructure costs by 18% through optimization using ArgoCD\nDesigned and implemented message queue system using Render, processing 100000+ messages/hour",
+      "technologies": [
+        "Supabase",
+        "Anthropic",
+        "Node.js",
+        "ArgoCD",
+        "Render",
+        "RabbitMQ"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-10",
+      "end_date": "2023-03",
+      "duration": "2021-10 – 2023-03",
+      "duration_months": 17,
+      "description": "Designed and implemented message queue system using Express.js, processing 10000+ messages/hour\nOptimized database queries using Kotlin, improving query performance by 70%",
+      "technologies": [
+        "Express.js",
+        "Kotlin",
+        "OpenAI API"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-11",
+      "end_date": "2021-05",
+      "duration": "2020-11 – 2021-05",
+      "duration_months": 6,
+      "description": "Developed real-time data processing pipeline using RabbitMQ, handling 100000+ queries/second\nDesigned and implemented microservices architecture using NestJS, handling 500+ concurrent users\nArchitected and built RESTful APIs serving 10000+ requests/day using REST API Design, reducing response time by 46%\nArchitected and built RESTful APIs serving 100+ requests/day using Node.js, reducing response time by 56%",
+      "technologies": [
+        "NestJS",
+        "RabbitMQ",
+        "Node.js",
+        "PlanetScale",
+        "REST API Design"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sellers-Rivera Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Mitchell-Malone Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Kotlin",
+    "Actix",
+    "Spring Boot",
+    "NestJS",
+    "Neon",
+    "CockroachDB",
+    "MySQL",
+    "Docker",
+    "Jenkins",
+    "Railway",
+    "Render",
+    "Heroku",
+    "DigitalOcean",
+    "Azure",
+    "Anthropic",
+    "Azure OpenAI",
+    "OpenAI API",
+    "CI/CD",
+    "Agile",
+    "TDD"
+  ],
+  "companies": [
+    "SkillBridge",
+    "PromptStack",
+    "Netflix"
+  ],
+  "job_titles": [
+    "API Developer",
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2510,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:58:17.198016",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

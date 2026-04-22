@@ -1,0 +1,276 @@
+{
+  "full_name": "Lindsey Johnson MD",
+  "email": "lindsey.johnson.md@md.dev",
+  "location": "Elizabethborough, India",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Mobile Development",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lindsey Johnson MD",
+    "email": "lindsey.johnson.md@md.dev",
+    "phone": "549-386-0296x532",
+    "location": "Elizabethborough, India",
+    "linkedin_url": "https://linkedin.com/in/lindsey-johnson-md",
+    "github_url": "https://github.com/lindseyjohnsonmd",
+    "portfolio_url": "https://lindseyjohnsonmd.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Java, Kotlin, and SwiftUI. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Mobile Developer",
+      "title": "Mobile Developer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Created in-app purchase integration using Offline-First, generating 500+ in revenue\nBuilt offline-first architecture using Clean Architecture, improving app responsiveness by 29%\nImplemented app streaming using Expo, reducing download size by 68%\nBuilt widget functionality using Clean Architecture, increasing daily active users by 65%",
+      "technologies": [
+        "Clean Architecture",
+        "Expo",
+        "Firebase Firestore",
+        "Offline-First",
+        "C++"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Android Developer",
+      "title": "Android Developer",
+      "start_date": "2021-05",
+      "end_date": "2024-11",
+      "duration": "2021-05 – 2024-11",
+      "duration_months": 42,
+      "description": "Built offline-first architecture using Flutter, improving app responsiveness by 68%\nBuilt AR/VR features using Flutter, increasing user retention by 61%\nCreated app analytics tracking using Offline-First, providing insights on 1000+ users\nBuilt AR/VR features using Flutter, increasing user retention by 33%",
+      "technologies": [
+        "Offline-First",
+        "C++",
+        "MVVM",
+        "Flutter"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SwiftUI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Expo",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flutter",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "KMP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "UIKit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CocoaPods",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fastlane",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Xcode",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hive",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase Firestore",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Core Data",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RevenueCat",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD for Mobile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Clean Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Offline-First",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "C++",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MVVM",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Implemented Offline Sync using Kotlin, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "KMP",
+        "UIKit",
+        "Kotlin"
+      ],
+      "url": "https://github.com/lindseyjohnsonmd/task-scheduler",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Kotlin",
+    "SwiftUI",
+    "Expo",
+    "Flutter",
+    "KMP",
+    "UIKit",
+    "CocoaPods",
+    "Fastlane",
+    "Xcode",
+    "SQLite",
+    "Hive",
+    "Firebase Firestore",
+    "Core Data",
+    "AWS Amplify",
+    "RevenueCat",
+    "Firebase",
+    "Supabase",
+    "CI/CD for Mobile",
+    "App Store Optimization",
+    "Clean Architecture"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Mobile Developer",
+    "Android Developer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2089,
+    "tier": "T1",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T12:54:45.506843",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

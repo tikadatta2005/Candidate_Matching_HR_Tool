@@ -1,0 +1,330 @@
+{
+  "full_name": "Karen Moore",
+  "email": "karen.moore@moore.dev",
+  "location": "Mandyburgh, Canada",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Karen Moore",
+    "email": "karen.moore@moore.dev",
+    "phone": "(248)834-2797x30294",
+    "location": "Mandyburgh, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/karenmoore",
+    "portfolio_url": "https://karenmoore.dev"
+  },
+  "summary": "Engineering leader with deep technical background in HCL, Bash, and Go. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Created self-service provisioning portal using CDK, serving 5000+ engineers\nImplemented log aggregation using PagerDuty, processing 500+ logs/day",
+      "technologies": [
+        "CDK",
+        "Alibaba Cloud",
+        "Kale",
+        "Infrastructure as Code",
+        "PagerDuty",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-03",
+      "end_date": "2022-01",
+      "duration": "2019-03 – 2022-01",
+      "duration_months": 34,
+      "description": "Built automated backup solution using Envoy, ensuring 10000% data protection\nEstablished GitOps workflows using Envoy, improving deployment frequency by 26%\nEstablished chaos engineering practices using HCL, improving system resilience",
+      "technologies": [
+        "HCL",
+        "Ansible",
+        "Envoy",
+        "Skopeo"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-11",
+      "end_date": "2019-01",
+      "duration": "2016-11 – 2019-01",
+      "duration_months": 26,
+      "description": "Built disaster recovery solution using TorchServe, achieving RTO of 250ms\nEstablished GitOps workflows using TorchServe, improving deployment frequency by 45%",
+      "technologies": [
+        "TorchServe",
+        "Infrastructure as Code",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed Infrastructure as Code leveraging HCL microservices architecture with Bash for caching",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/karenmoore/event-sourcing-engine",
+      "date": "2019"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Chaos Engineering Framework using Bash and HCL, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "Go"
+      ],
+      "url": "https://github.com/karenmoore/autoscale-monitor",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jackson-Johnson Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Go",
+    "Crossplane",
+    "ArgoCD",
+    "CloudFormation",
+    "Kubernetes",
+    "Linkerd",
+    "Envoy",
+    "K3s",
+    "Podman",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Tekton",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "PagerDuty",
+    "Thanos",
+    "Hetzner",
+    "Azure",
+    "Linode",
+    "Alibaba Cloud",
+    "AWS",
+    "TorchServe",
+    "MLflow",
+    "Seldon",
+    "GitOps",
+    "Chaos Engineering",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Supabase",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1654,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:51:10.107547",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

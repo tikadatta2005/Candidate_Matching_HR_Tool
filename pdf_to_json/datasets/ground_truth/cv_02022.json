@@ -1,0 +1,328 @@
+{
+  "full_name": "Jesus Williams",
+  "email": "jesus.williams@outlook.com",
+  "location": "West Margaret, Singapore",
+  "years_of_experience": 3.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jesus Williams",
+    "email": "jesus.williams@outlook.com",
+    "phone": "+1-633-759-4822",
+    "location": "West Margaret, Singapore",
+    "linkedin_url": "https://linkedin.com/in/jesus-williams",
+    "github_url": "https://github.com/jesuswilliams",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 3 years building production systems. Skilled in YAML, HCL, Bash with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Created monitoring and alerting system using GitHub Actions, reducing MTTR by 20%\nCreated self-service provisioning portal using  Triton Inference Server, serving 1000+ engineers\nEstablished chaos engineering practices using Zero Trust, improving system resilience",
+      "technologies": [
+        "Istio",
+        "GitHub Actions",
+        "Oracle Cloud",
+        " Triton Inference Server",
+        "Zero Trust",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-10",
+      "end_date": "2023-05",
+      "duration": "2022-10 – 2023-05",
+      "duration_months": 7,
+      "description": "Built automated backup solution using GitLab CI, ensuring 500% data protection\nEstablished chaos engineering practices using TensorFlow Serving, improving system resilience\nEstablished GitOps workflows using Azure, improving deployment frequency by 65%\nImplemented container orchestration using Pulumi, managing 1000+ containers",
+      "technologies": [
+        "Kale",
+        "Azure",
+        "TensorFlow Serving",
+        "Pulumi",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2023",
+      "gpa": "3.94",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Mr hit administration country half eat blue interest stop find\" — NeurIPS 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Aguirre Inc Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "Bash",
+    "Crossplane",
+    "Ansible",
+    "ArgoCD",
+    "Pulumi",
+    "CDK",
+    "Buildah",
+    "Kubernetes",
+    "K3s",
+    "Skopeo",
+    "Docker",
+    "Azure DevOps",
+    "GitLab CI",
+    "Jenkins",
+    "CircleCI",
+    "Datadog",
+    "ELK Stack",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "Hetzner",
+    "DigitalOcean",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    "Kale",
+    "Platform Engineering",
+    "Incident Management",
+    "Zero Trust",
+    "MLOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Vercel",
+    "Apple"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2022,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:54:12.134996",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

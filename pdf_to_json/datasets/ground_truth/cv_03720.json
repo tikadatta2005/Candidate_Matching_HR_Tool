@@ -1,0 +1,295 @@
+{
+  "full_name": "Natalie Taylor",
+  "email": "natalie.taylor@gmail.com",
+  "location": "East Kathleenhaven, France",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Natalie Taylor",
+    "email": "natalie.taylor@gmail.com",
+    "phone": "451-763-9451",
+    "location": "East Kathleenhaven, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/natalietaylor",
+    "portfolio_url": "https://natalietaylor.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in C, Bash, and Metasploit. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built security automation using Wireshark, reducing incident response time by 41%\nBuilt secure CI/CD pipeline using C, preventing 10000+ security issues\nDeveloped threat intelligence platform using Azure Sentinel, tracking 100+ threats\nBuilt security automation using Wireshark, reducing incident response time by 40%",
+      "technologies": [
+        "C",
+        "Azure Sentinel",
+        "Wireshark"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2022-08",
+      "end_date": "2023-02",
+      "duration": "2022-08 – 2023-02",
+      "duration_months": 6,
+      "description": "Created security awareness training using Snort, reducing phishing clicks by 16%\nConducted penetration testing using Zero Trust Architecture, identifying 500+ vulnerabilities\nBuilt incident response automation using Nmap, reducing recovery time by 57%",
+      "technologies": [
+        "Snort",
+        "Nmap",
+        "Zero Trust Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-02",
+      "duration": "2018-06 – 2022-02",
+      "duration_months": 44,
+      "description": "Implemented identity management using C, securing 1000+ user identities\nCreated vulnerability management program using MongoDB, reducing CVEs by 57%",
+      "technologies": [
+        "Elasticsearch",
+        "PowerShell",
+        "MongoDB",
+        "Threat Modeling",
+        "C",
+        "AWS Security Hub"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": "3.96",
+      "activities": "Security Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed SIEM Integration using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "C",
+        "Suricata"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Incident Response Platform with Metasploit and C, serving 10,000+ daily active users",
+      "technologies": [
+        "Metasploit",
+        "C",
+        "Suricata"
+      ],
+      "url": "https://github.com/natalietaylor/autoscale-monitor",
+      "date": "2022"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Security Audit System with C and Suricata, serving 10,000+ daily active users",
+      "technologies": [
+        "Suricata",
+        "OWASP ZAP",
+        "C"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "Bash",
+    "Metasploit",
+    "OWASP ZAP",
+    "Snort",
+    "Suricata",
+    "Splunk",
+    "Hashicorp Vault",
+    "Redis",
+    "Elasticsearch",
+    "MongoDB",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SOC2 Compliance",
+    "Incident Response",
+    "Threat Modeling",
+    "SAST/DAST",
+    "OWASP Top 10"
+  ],
+  "companies": [
+    "Airbnb",
+    "Cloudflare",
+    "Uber"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "Penetration Tester",
+    "Security Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3720,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:11:52.746258",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

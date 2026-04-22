@@ -1,0 +1,301 @@
+{
+  "full_name": "Alvin Palmer",
+  "email": "alvin.palmer@outlook.com",
+  "location": "Markton, USA",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alvin Palmer",
+    "email": "alvin.palmer@outlook.com",
+    "phone": "+1-439-553-1169x5152",
+    "location": "Markton, USA",
+    "linkedin_url": "https://linkedin.com/in/alvin-palmer",
+    "github_url": "https://github.com/alvinpalmer",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 5 years of experience designing and implementing scalable solutions using YAML, Bash, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Established chaos engineering practices using Linkerd, improving system resilience\nEstablished GitOps workflows using Terraform, improving deployment frequency by 24%\nImplemented log aggregation using Terraform, processing 50000+ logs/day",
+      "technologies": [
+        "Terraform",
+        "Hetzner",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-04",
+      "end_date": "2025-07",
+      "duration": "2021-04 – 2025-07",
+      "duration_months": 51,
+      "description": "Built disaster recovery solution using VictoriaMetrics, achieving RTO of 365ms\nCreated monitoring and alerting system using VictoriaMetrics, reducing MTTR by 45%\nCreated monitoring and alerting system using VictoriaMetrics, reducing MTTR by 70%\nImplemented log aggregation using GitLab CI, processing 100+ logs/day",
+      "technologies": [
+        "Datadog",
+        "GitLab CI",
+        "VictoriaMetrics",
+        "CDK"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.06",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Observability Dashboard using Python and YAML, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cunningham, Johnson and Salinas Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "Python",
+    "CDK",
+    "Crossplane",
+    "Ansible",
+    "Terraform",
+    "K3s",
+    "Envoy",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Tekton",
+    "Opsgenie",
+    "Datadog",
+    "PagerDuty",
+    "Hetzner",
+    "AWS",
+    " Triton Inference Server",
+    "Seldon",
+    "TorchServe",
+    "TensorFlow Serving",
+    "MLflow",
+    "SRE Practices",
+    "GitOps",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "ParseLab",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "UIUC"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2785,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:01:24.201373",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

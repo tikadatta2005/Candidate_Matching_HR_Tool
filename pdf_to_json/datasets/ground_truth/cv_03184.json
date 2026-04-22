@@ -1,0 +1,344 @@
+{
+  "full_name": "Morgan Smith",
+  "email": "morgan.smith@outlook.com",
+  "location": "Barnesfurt, Japan",
+  "years_of_experience": 10.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Morgan Smith",
+    "email": "morgan.smith@outlook.com",
+    "phone": "974-247-3098x110",
+    "location": "Barnesfurt, Japan",
+    "linkedin_url": "https://linkedin.com/in/morgan-smith",
+    "github_url": "https://github.com/morgansmith",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, Rust, and YAML. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Created monitoring and alerting system using Pulumi, reducing MTTR by 63%\nDesigned and implemented infrastructure as code using Thanos, managing 100000+ servers\nEstablished GitOps workflows using AWS, improving deployment frequency by 20%",
+      "technologies": [
+        "Thanos",
+        " Triton Inference Server",
+        "Pulumi",
+        "AWS",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-07",
+      "end_date": "2023-01",
+      "duration": "2021-07 – 2023-01",
+      "duration_months": 18,
+      "description": "Implemented log aggregation using Python, processing 1000+ logs/day\nBuilt CI/CD pipelines using Thanos, reducing deployment time from 14s to 439ms\nCreated self-service provisioning portal using Python, serving 10000+ engineers\nImplemented security scanning using Thanos, identifying 100+ vulnerabilities",
+      "technologies": [
+        "VictoriaMetrics",
+        "Thanos",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-01",
+      "end_date": "2021-05",
+      "duration": "2018-01 – 2021-05",
+      "duration_months": 40,
+      "description": "Designed and implemented infrastructure as code using CircleCI, managing 1000+ servers\nBuilt CI/CD pipelines using CircleCI, reducing deployment time from 10s to 123ms",
+      "technologies": [
+        "PagerDuty",
+        "Istio",
+        "CircleCI",
+        "Oracle Cloud",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-09",
+      "end_date": "2017-09",
+      "duration": "2014-09 – 2017-09",
+      "duration_months": 36,
+      "description": "Built automated backup solution using Crossplane, ensuring 5000% data protection\nBuilt CI/CD pipelines using Zero Trust, reducing deployment time from 9s to 120ms",
+      "technologies": [
+        "Zero Trust",
+        "GitOps",
+        "Crossplane",
+        "GCP",
+        "Kubeflow",
+        "Kale"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Developed Chaos Engineering Framework using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "Bash"
+      ],
+      "url": "https://github.com/morgansmith/token-bucket-limiter",
+      "date": "2020"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented CI/CD Pipeline using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Bash"
+      ],
+      "url": "https://github.com/morgansmith/datapipe-cli",
+      "date": "2025"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed Monitoring System leveraging PowerShell microservices architecture with YAML for caching",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "YAML",
+    "Bash",
+    "Crossplane",
+    "Terraform",
+    "Skopeo",
+    "Buildah",
+    "Tekton",
+    "Argo Workflows",
+    "Jenkins",
+    "PagerDuty",
+    "Prometheus",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Azure",
+    "DigitalOcean",
+    "AWS",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Seldon",
+    "TorchServe",
+    "GitOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "Snowflake",
+    "Uber",
+    "Anthropic",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3184,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:05:53.975388",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

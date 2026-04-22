@@ -1,0 +1,310 @@
+{
+  "full_name": "Lindsey Thompson",
+  "email": "lindsey.thompson@thompson.dev",
+  "location": "Daviston, Japan",
+  "years_of_experience": 6.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lindsey Thompson",
+    "email": "lindsey.thompson@thompson.dev",
+    "phone": "257-935-3236x6185",
+    "location": "Daviston, Japan",
+    "linkedin_url": "https://linkedin.com/in/lindsey-thompson",
+    "github_url": null,
+    "portfolio_url": "https://lindseythompson.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Rust, YAML.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Created monitoring and alerting system using Platform Engineering, reducing MTTR by 64%\nCreated monitoring and alerting system using Skopeo, reducing MTTR by 17%\nBuilt automated backup solution using Pulumi, ensuring 50000% data protection\nBuilt CI/CD pipelines using Prometheus, reducing deployment time from 29s to 86ms",
+      "technologies": [
+        "Platform Engineering",
+        "Pulumi",
+        "Skopeo",
+        "Prometheus"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-09",
+      "end_date": "2022-05",
+      "duration": "2019-09 – 2022-05",
+      "duration_months": 32,
+      "description": "Built disaster recovery solution using ArgoCD, achieving RTO of 332ms\nBuilt disaster recovery solution using ArgoCD, achieving RTO of 345ms\nImplemented security scanning using GitHub Actions, identifying 100+ vulnerabilities",
+      "technologies": [
+        "ArgoCD",
+        "Azure DevOps",
+        "GitHub Actions",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed and implemented Container Registry with YAML, integrating with Python for seamless data flow",
+      "technologies": [
+        "Rust",
+        "Python",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created CI/CD Pipeline leveraging PowerShell for core functionality and Python for optimization",
+      "technologies": [
+        "YAML",
+        "Python",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Built GitOps Workflow with Python and YAML, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "Python",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "YAML",
+    "Python",
+    "Crossplane",
+    "ArgoCD",
+    "CloudFormation",
+    "Terraform",
+    "Linkerd",
+    "Docker",
+    "Buildah",
+    "Tekton",
+    "Azure DevOps",
+    "GitLab CI",
+    "Argo Workflows",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "Azure",
+    "Hetzner",
+    "MLflow",
+    " Triton Inference Server",
+    "MLOps",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Supabase",
+    "Block"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 839,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:44:19.715902",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

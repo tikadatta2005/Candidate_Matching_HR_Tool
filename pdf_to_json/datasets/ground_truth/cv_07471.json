@@ -1,0 +1,346 @@
+{
+  "full_name": "Anna Mayo",
+  "email": "anna.mayo@outlook.com",
+  "location": "Paulaville, Germany",
+  "years_of_experience": 12.0,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Anna Mayo",
+    "email": "anna.mayo@outlook.com",
+    "phone": "455-729-7035",
+    "location": "Paulaville, Germany",
+    "linkedin_url": "https://linkedin.com/in/anna-mayo",
+    "github_url": "https://github.com/annamayo",
+    "portfolio_url": "https://annamayo.dev"
+  },
+  "summary": "Principal devops / sre / mlops architect with 12+ years defining technical strategy for enterprise transformations. Subject matter expert in Bash, YAML, Helm.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Built automated backup solution using Chaos Engineering, ensuring 10000% data protection\nCreated self-service provisioning portal using Azure, serving 500+ engineers",
+      "technologies": [
+        "Incident Management",
+        "Azure",
+        "Chaos Engineering",
+        "MLOps",
+        "VictoriaMetrics"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-02",
+      "end_date": "2022-10",
+      "duration": "2020-02 – 2022-10",
+      "duration_months": 32,
+      "description": "Built CI/CD pipelines using TensorFlow Serving, reducing deployment time from 17s to 110ms\nOptimized cloud infrastructure using Docker, reducing costs by 29%",
+      "technologies": [
+        "Docker",
+        "Datadog",
+        "Grafana",
+        "Oracle Cloud",
+        "CloudFormation",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-03",
+      "end_date": "2020-01",
+      "duration": "2018-03 – 2020-01",
+      "duration_months": 22,
+      "description": "Created monitoring and alerting system using GitLab CI, reducing MTTR by 40%\nBuilt CI/CD pipelines using ArgoCD, reducing deployment time from 24s to 424ms\nBuilt CI/CD pipelines using PagerDuty, reducing deployment time from 29s to 335ms",
+      "technologies": [
+        "ArgoCD",
+        "PagerDuty",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2013-10",
+      "end_date": "2018-02",
+      "duration": "2013-10 – 2018-02",
+      "duration_months": 52,
+      "description": "Built CI/CD pipelines using Azure DevOps, reducing deployment time from 15s to 203ms\nImplemented log aggregation using Azure DevOps, processing 100000+ logs/day\nDesigned and implemented infrastructure as code using YAML, managing 5000+ servers",
+      "technologies": [
+        "Platform Engineering",
+        "GitLab CI",
+        "Bash",
+        "Azure DevOps",
+        "DigitalOcean",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2012",
+      "gpa": "2.97",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Auto-scaling Solution leveraging Kubernetes microservices architecture with Bash for caching",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Kubernetes"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "YAML",
+    "Helm",
+    "Pulumi",
+    "Ansible",
+    "CloudFormation",
+    "Crossplane",
+    "Kubernetes",
+    "Envoy",
+    "GitLab CI",
+    "Tekton",
+    "Jenkins",
+    "Opsgenie",
+    "Prometheus",
+    "Thanos",
+    "Azure",
+    "Oracle Cloud",
+    "MLflow",
+    "Seldon",
+    "Incident Management",
+    "GitOps",
+    "Chaos Engineering",
+    "MLOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Tesla",
+    "Shopify",
+    "Shopify",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "TU Delft",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7471,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:52:38.857587",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

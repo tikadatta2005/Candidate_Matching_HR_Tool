@@ -1,0 +1,302 @@
+{
+  "full_name": "Ronald Warner",
+  "email": "ronald.warner@yahoo.com",
+  "location": "Mcbridefort, Australia",
+  "years_of_experience": 1.2,
+  "seniority_level": "junior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ronald Warner",
+    "email": "ronald.warner@yahoo.com",
+    "phone": "001-324-745-4759x7113",
+    "location": "Mcbridefort, Australia",
+    "linkedin_url": "https://linkedin.com/in/ronald-warner",
+    "github_url": "https://github.com/ronaldwarner",
+    "portfolio_url": "https://ronaldwarner.dev"
+  },
+  "summary": "Junior devops / sre / mlops developer with 1 years of experience building applications using HCL, Python, Bash. Committed to writing clean, maintainable code.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Created monitoring and alerting system using Bash, reducing MTTR by 56%\nDesigned and implemented infrastructure as code using SRE Practices, managing 1000+ servers\nImplemented security scanning using Bash, identifying 50000+ vulnerabilities\nDesigned and implemented infrastructure as code using TorchServe, managing 10000+ servers",
+      "technologies": [
+        "Bash",
+        "SRE Practices",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2025",
+      "gpa": "3.74",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Kubernetes Cluster using Bash and YAML, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Python"
+      ],
+      "url": "https://github.com/ronaldwarner/token-bucket-limiter",
+      "date": "2019"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Designed and implemented Chaos Engineering Framework with HCL, integrating with Bash for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "HCL"
+      ],
+      "url": "https://github.com/ronaldwarner/ml-model-registry",
+      "date": "2024"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created Auto-scaling Solution leveraging Go for core functionality and HCL for optimization",
+      "technologies": [
+        "Go",
+        "Bash",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Python",
+    "Bash",
+    "YAML",
+    "Go",
+    "Ansible",
+    "ArgoCD",
+    "Terraform",
+    "Envoy",
+    "K3s",
+    "Linkerd",
+    "Azure DevOps",
+    "GitHub Actions",
+    "CircleCI",
+    "Tekton",
+    "Thanos",
+    "Datadog",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "Linode",
+    "Oracle Cloud",
+    "Azure",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Kale",
+    "Seldon",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "Airbnb"
+  ],
+  "job_titles": [
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2393,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:57:17.005121",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

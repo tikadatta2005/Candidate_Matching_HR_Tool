@@ -1,0 +1,412 @@
+{
+  "full_name": "Cynthia Walter",
+  "email": "cynthia.walter@outlook.com",
+  "location": "West Albert, Japan",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Cynthia Walter",
+    "email": "cynthia.walter@outlook.com",
+    "phone": "+1-962-838-5340x21873",
+    "location": "West Albert, Japan",
+    "linkedin_url": "https://linkedin.com/in/cynthia-walter",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Python, YAML, HCL.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Built disaster recovery solution using Podman, achieving RTO of 116ms\nImplemented security scanning using Prometheus, identifying 10000+ vulnerabilities\nBuilt automated backup solution using Istio, ensuring 10000% data protection",
+      "technologies": [
+        "Prometheus",
+        "ArgoCD",
+        "Istio",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-04",
+      "end_date": "2024-04",
+      "duration": "2023-04 – 2024-04",
+      "duration_months": 12,
+      "description": "Created self-service provisioning portal using Envoy, serving 50000+ engineers\nImplemented container orchestration using GitOps, managing 500+ containers",
+      "technologies": [
+        "Crossplane",
+        "ELK Stack",
+        "GitOps",
+        "Envoy",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-08",
+      "end_date": "2023-02",
+      "duration": "2021-08 – 2023-02",
+      "duration_months": 18,
+      "description": "Built CI/CD pipelines using Kubeflow, reducing deployment time from 20s to 264ms\nEstablished chaos engineering practices using Docker, improving system resilience",
+      "technologies": [
+        "Kubeflow",
+        "Hetzner",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-10",
+      "end_date": "2021-04",
+      "duration": "2019-10 – 2021-04",
+      "duration_months": 18,
+      "description": "Implemented container orchestration using Kubeflow, managing 1000+ containers\nCreated monitoring and alerting system using Kubeflow, reducing MTTR by 50%\nImplemented security scanning using  Triton Inference Server, identifying 1000+ vulnerabilities\nImplemented security scanning using  Triton Inference Server, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Kubeflow",
+        " Triton Inference Server",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.40",
+      "activities": null
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Built Log Aggregation Platform using Python and HCL, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed and implemented Infrastructure as Code with PowerShell, integrating with Python for seamless data flow",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    },
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2024",
+      "credential_id": "FY23OY71"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Martin, Wallace and Bailey Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lara LLC Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "YAML",
+    "HCL",
+    "PowerShell",
+    "Ansible",
+    "CDK",
+    "ArgoCD",
+    "Helm",
+    "Terraform",
+    "Skopeo",
+    "K3s",
+    "Istio",
+    "Podman",
+    "CircleCI",
+    "GitLab CI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "PagerDuty",
+    "Datadog",
+    "Prometheus",
+    "ELK Stack",
+    "Thanos",
+    "Linode",
+    "Oracle Cloud",
+    "GCP",
+    "Alibaba Cloud",
+    "Hetzner",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Seldon",
+    "Infrastructure as Code",
+    "GitOps"
+  ],
+  "companies": [
+    "Twilio",
+    "Spotify",
+    "Palantir",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "UIUC",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5348,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:28:58.373447",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

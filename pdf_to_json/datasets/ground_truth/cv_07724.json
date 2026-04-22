@@ -1,0 +1,259 @@
+{
+  "full_name": "Jackie Jackson",
+  "email": "jackie.jackson@gmail.com",
+  "location": "East Kayla, UAE",
+  "years_of_experience": 1.0,
+  "seniority_level": "junior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jackie Jackson",
+    "email": "jackie.jackson@gmail.com",
+    "phone": "(242)616-1217x568",
+    "location": "East Kayla, UAE",
+    "linkedin_url": "https://linkedin.com/in/jackie-jackson",
+    "github_url": "https://github.com/jackiejackson",
+    "portfolio_url": "https://jackiejackson.dev"
+  },
+  "summary": "Junior engineer with 1 years working with Kotlin. Demonstrated ability to learn quickly and contribute to team projects.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Created authentication and authorization system using Ruby, securing 100+ user accounts\nImplemented caching layer with Python, reducing database load by 51%\nBuilt automated CI/CD pipelines with Python, reducing deployment time by 65%\nDesigned and implemented microservices architecture using Ruby, handling 50000+ concurrent users",
+      "technologies": [
+        "CockroachDB",
+        "Python",
+        "Ruby"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2023",
+      "gpa": "3.95",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Created Data Sync Platform leveraging ASP.NET for core functionality and Ruby for optimization",
+      "technologies": [
+        "Node.js",
+        "ASP.NET",
+        "Ruby"
+      ],
+      "url": "https://github.com/jackiejackson/feature-store",
+      "date": "2021"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed Cache Layer using Ruby, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Ruby",
+        "Spring Boot",
+        "Kotlin"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed and implemented API Gateway with Node.js, integrating with LlamaIndex for seamless data flow",
+      "technologies": [
+        "LlamaIndex",
+        "Spring Boot",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Gray-Johnson Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Node.js",
+    "Ruby",
+    "Spring Boot",
+    "LlamaIndex",
+    "ASP.NET",
+    "Elasticsearch",
+    "PlanetScale",
+    "Supabase",
+    "gRPC",
+    "GitHub Actions",
+    "RabbitMQ",
+    "Nginx",
+    "DigitalOcean",
+    "Render",
+    "Railway",
+    "Replicate",
+    "OpenAI API",
+    "CI/CD",
+    "Scrum"
+  ],
+  "companies": [
+    "Salesforce"
+  ],
+  "job_titles": [
+    "API Developer"
+  ],
+  "universities": [
+    "TU Delft",
+    "NUS"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7724,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:58:14.103243",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

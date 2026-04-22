@@ -1,0 +1,282 @@
+{
+  "full_name": "Daniel Martin",
+  "email": "daniel.martin@yahoo.com",
+  "location": "Webstermouth, Brazil",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "QA / Testing",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Daniel Martin",
+    "email": "daniel.martin@yahoo.com",
+    "phone": "927-212-1519",
+    "location": "Webstermouth, Brazil",
+    "linkedin_url": "https://linkedin.com/in/daniel-martin",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead qa / testing professional with 10 years driving technical strategy and team excellence. Expert in C#, JavaScript, Ruby with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Developed BDD framework using Azure, writing 5000+ scenarios\nImplemented exploratory testing using Appium, discovering 10000+ edge cases",
+      "technologies": [
+        "Azure",
+        "Appium",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2020-11",
+      "end_date": "2025-01",
+      "duration": "2020-11 – 2025-01",
+      "duration_months": 50,
+      "description": "Created test reporting dashboard using PyTest, tracking 100+ test metrics\nDeveloped BDD framework using MySQL, writing 100+ scenarios\nCreated performance testing suite using BDD, identifying 5000+ bottlenecks\nImplemented CI/CD testing using PyTest, catching 10000+ defects pre-production",
+      "technologies": [
+        "C#",
+        "MySQL",
+        "BDD",
+        "PyTest",
+        "Ruby",
+        "JMeter"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2016-01",
+      "end_date": "2020-06",
+      "duration": "2016-01 – 2020-06",
+      "duration_months": 53,
+      "description": "Implemented shift-left testing using Selenium, reducing bug escape rate by 62%\nImplemented shift-left testing using Test Automation, reducing bug escape rate by 49%\nDeveloped API testing framework using CI/CD Testing, testing 500+ endpoints\nImplemented exploratory testing using Test Automation, discovering 5000+ edge cases",
+      "technologies": [
+        "Selenium",
+        "CI/CD Testing",
+        "Test Automation",
+        "Security Testing",
+        "Postman"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": "3.12",
+      "activities": "Quality Assurance"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Built Performance Testing Suite with TestNG and C#, serving 10,000+ daily active users",
+      "technologies": [
+        "TestNG",
+        "JUnit",
+        "C#"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Load Testing using Java, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Ruby",
+        "JavaScript",
+        "Java"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Rodriguez Group Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "JavaScript",
+    "Ruby",
+    "Java",
+    "Playwright",
+    "Selenium",
+    "TestNG",
+    "JUnit",
+    "Postman",
+    "Docker",
+    "MongoDB",
+    "PostgreSQL",
+    "MySQL",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Security Testing",
+    "Agile Testing",
+    "Test Planning"
+  ],
+  "companies": [
+    "Nvidia",
+    "Snowflake",
+    "Supabase"
+  ],
+  "job_titles": [
+    "SDET",
+    "Test Automation Engineer",
+    "Test Automation Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3006,
+    "tier": "T2",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:03:55.000612",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

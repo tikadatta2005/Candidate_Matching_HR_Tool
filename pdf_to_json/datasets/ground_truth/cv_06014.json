@@ -1,0 +1,270 @@
+{
+  "full_name": "Robert Gregory",
+  "email": "robert.gregory@outlook.com",
+  "location": "Thomashaven, Brazil",
+  "years_of_experience": 4.1,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Robert Gregory",
+    "email": "robert.gregory@outlook.com",
+    "phone": "001-256-692-0308x8249",
+    "location": "Thomashaven, Brazil",
+    "linkedin_url": "https://linkedin.com/in/robert-gregory",
+    "github_url": null,
+    "portfolio_url": "https://robertgregory.dev"
+  },
+  "summary": "Results-driven cybersecurity professional with 4 years of experience designing and implementing scalable solutions using PowerShell, Bash, Go. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Created security awareness training using Redis, reducing phishing clicks by 33%\nBuilt incident response automation using SOC2 Compliance, reducing recovery time by 62%\nBuilt secure CI/CD pipeline using SOC2 Compliance, preventing 1000+ security issues\nBuilt secure CI/CD pipeline using SOC2 Compliance, preventing 500+ security issues",
+      "technologies": [
+        "Azure Sentinel",
+        "SOC2 Compliance",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-08",
+      "end_date": "2023-05",
+      "duration": "2021-08 – 2023-05",
+      "duration_months": 21,
+      "description": "Implemented SIEM solution using Rust, processing 5000+ logs/day\nConducted penetration testing using Sigma, identifying 5000+ vulnerabilities\nImplemented encryption solution using Figma, protecting 10000+ records",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Nessus",
+        "Sigma"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Security Research"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Developed Vulnerability Scanner using OWASP ZAP, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "OWASP ZAP",
+        "Sigma",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "date": "2024",
+      "credential_id": "AW78FU26"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "Go",
+    "Rust",
+    "Python",
+    "OWASP ZAP",
+    "Sigma",
+    "Burp Suite",
+    "Nessus",
+    "CrowdStrike",
+    "Splunk",
+    "Nmap",
+    "Wireshark",
+    "PostgreSQL",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Incident Response",
+    "Zero Trust Architecture",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "Apple",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6014,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:34:13.865704",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

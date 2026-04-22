@@ -1,0 +1,305 @@
+{
+  "full_name": "Dustin Lane",
+  "email": "dustin.lane@yahoo.com",
+  "location": "Port Emilystad, USA",
+  "years_of_experience": 10.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dustin Lane",
+    "email": "dustin.lane@yahoo.com",
+    "phone": "764-967-9146x9542",
+    "location": "Port Emilystad, USA",
+    "linkedin_url": "https://linkedin.com/in/dustin-lane",
+    "github_url": "https://github.com/dustinlane",
+    "portfolio_url": "https://dustinlane.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in YAML, PowerShell, Ansible. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Established GitOps workflows using Istio, improving deployment frequency by 41%\nBuilt disaster recovery solution using Pulumi, achieving RTO of 54ms\nCreated monitoring and alerting system using Istio, reducing MTTR by 34%\nImplemented security scanning using Pulumi, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "TorchServe",
+        "Go",
+        "Istio",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-11",
+      "end_date": "2024-02",
+      "duration": "2019-11 – 2024-02",
+      "duration_months": 51,
+      "description": "Built automated backup solution using Thanos, ensuring 500% data protection\nOptimized cloud infrastructure using Infrastructure as Code, reducing costs by 45%\nImplemented log aggregation using Thanos, processing 100000+ logs/day\nImplemented log aggregation using Infrastructure as Code, processing 1000+ logs/day",
+      "technologies": [
+        "Jenkins",
+        "Linode",
+        "Infrastructure as Code",
+        "Thanos",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-04",
+      "end_date": "2019-06",
+      "duration": "2015-04 – 2019-06",
+      "duration_months": 50,
+      "description": "Built automated backup solution using Kubeflow, ensuring 5000% data protection\nCreated monitoring and alerting system using GitOps, reducing MTTR by 30%",
+      "technologies": [
+        "Kubeflow",
+        "GitOps",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.54",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Truth his agent argue improve eat recognize already affect\" — EMNLP 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "Ansible",
+    "Terraform",
+    "Crossplane",
+    "ArgoCD",
+    "Buildah",
+    "Istio",
+    "Skopeo",
+    "Docker",
+    "Tekton",
+    "GitLab CI",
+    "CircleCI",
+    "Jenkins",
+    "GitHub Actions",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Thanos",
+    "ELK Stack",
+    "Linode",
+    "Alibaba Cloud",
+    "Hetzner",
+    "MLflow",
+    "TensorFlow Serving",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Meta",
+    "AgentForge",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7459,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:52:23.493861",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

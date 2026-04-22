@@ -1,0 +1,328 @@
+{
+  "full_name": "Victoria Swanson",
+  "email": "victoria.swanson@gmail.com",
+  "location": "South Brookeshire, USA",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Victoria Swanson",
+    "email": "victoria.swanson@gmail.com",
+    "phone": "418.915.6054",
+    "location": "South Brookeshire, USA",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Bash, Python, Go with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Implemented security scanning using K3s, identifying 10000+ vulnerabilities\nBuilt automated backup solution using Azure DevOps, ensuring 50000% data protection\nImplemented container orchestration using ArgoCD, managing 100000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "K3s",
+        "Azure DevOps",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2022-09",
+      "duration": "2020-07 – 2022-09",
+      "duration_months": 26,
+      "description": "Built automated backup solution using Pulumi, ensuring 5000% data protection\nCreated self-service provisioning portal using Pulumi, serving 1000+ engineers\nImplemented security scanning using Opsgenie, identifying 100000+ vulnerabilities\nBuilt CI/CD pipelines using Pulumi, reducing deployment time from 6s to 347ms",
+      "technologies": [
+        "PagerDuty",
+        "Go",
+        "Pulumi",
+        "Kale",
+        "Opsgenie"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-09",
+      "end_date": "2020-06",
+      "duration": "2018-09 – 2020-06",
+      "duration_months": 21,
+      "description": "Built CI/CD pipelines using GitHub Actions, reducing deployment time from 17s to 198ms\nEstablished GitOps workflows using AWS, improving deployment frequency by 62%",
+      "technologies": [
+        "PowerShell",
+        "AWS",
+        "Kale",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.61",
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.77",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Created CI/CD Pipeline leveraging Bash for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Built Disaster Recovery System with Bash and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Implemented Secrets Management using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2023",
+      "credential_id": "AH59GG47"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Webb PLC Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "Go",
+    "CDK",
+    "Terraform",
+    "Crossplane",
+    "Helm",
+    "Buildah",
+    "Podman",
+    "Docker",
+    "GitLab CI",
+    "CircleCI",
+    "Prometheus",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "GCP",
+    "Azure",
+    " Triton Inference Server",
+    "TorchServe",
+    "SRE Practices",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "Amazon",
+    "Salesforce",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1249,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:47:44.505794",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

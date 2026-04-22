@@ -1,0 +1,294 @@
+{
+  "full_name": "Jonathan Dunlap",
+  "email": "jonathan.dunlap@protonmail.com",
+  "location": "Elizabethport, Netherlands",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jonathan Dunlap",
+    "email": "jonathan.dunlap@protonmail.com",
+    "phone": "001-733-790-2383x4088",
+    "location": "Elizabethport, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/jonathan-dunlap",
+    "github_url": "https://github.com/jonathandunlap",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Scala, Julia, XGBoost.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Developed computer vision models using Computer Vision, achieving 42% accuracy\nCreated recommendation system using Redshift, increasing user engagement by 61%\nBuilt real-time analytics dashboard using Redshift, used by 50000+ stakeholders",
+      "technologies": [
+        "Azure ML",
+        "Redshift",
+        "Lambda Labs",
+        "Computer Vision"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2020-08",
+      "end_date": "2024-05",
+      "duration": "2020-08 – 2024-05",
+      "duration_months": 45,
+      "description": "Built end-to-end ML pipeline using NLP, processing 500+ samples daily\nDeveloped data visualization tools using SQL, used by 1000+ analysts",
+      "technologies": [
+        "NLP",
+        "OpenCV",
+        "Hugging Face Endpoints",
+        "SQL",
+        "Polars"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2018-09",
+      "end_date": "2020-06",
+      "duration": "2018-09 – 2020-06",
+      "duration_months": 21,
+      "description": "Established MLOps practices using Polars, reducing model deployment time by 54%\nDeveloped ML models using Polars, improving prediction accuracy by 38%",
+      "technologies": [
+        "Julia",
+        "Polars",
+        "Azure ML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": "3.91",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Built NLP Text Analyzer with Databricks and Scala, serving 10,000+ daily active users",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "Databricks"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Created A/B Testing Framework leveraging Scala for core functionality and Julia for optimization",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "Julia"
+      ],
+      "url": "https://github.com/jonathandunlap/log-aggregator",
+      "date": "2019"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Built A/B Testing Framework using Julia and Dagster, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "Dagster"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Season write various training visit start another figure various everything\" — NeurIPS 2023",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Buck, Bonilla and Allen Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "Julia",
+    "XGBoost",
+    "Scikit-learn",
+    "Dagster",
+    "Dask",
+    "Pinecone",
+    "Qdrant",
+    "PostgreSQL",
+    "Snowflake",
+    "Databricks",
+    "Lambda Labs",
+    "Azure ML",
+    "Computer Vision",
+    "NLP",
+    "Vector Databases",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "Datadog",
+    "Notion",
+    "Uber"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "ML Engineer",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7921,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:02:48.460692",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

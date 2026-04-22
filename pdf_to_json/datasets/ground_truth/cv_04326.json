@@ -1,0 +1,327 @@
+{
+  "full_name": "Hannah Henry",
+  "email": "hannah.henry@henry.dev",
+  "location": "Zacharyfort, Netherlands",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Hannah Henry",
+    "email": "hannah.henry@henry.dev",
+    "phone": "648-218-0205",
+    "location": "Zacharyfort, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/hannah-henry",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Python, PowerShell, YAML with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Established chaos engineering practices using Alibaba Cloud, improving system resilience\nImplemented log aggregation using Alibaba Cloud, processing 1000+ logs/day\nBuilt automated backup solution using Alibaba Cloud, ensuring 100% data protection",
+      "technologies": [
+        "Pulumi",
+        "Jenkins",
+        "Alibaba Cloud",
+        "Rust",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-11",
+      "end_date": "2024-05",
+      "duration": "2023-11 – 2024-05",
+      "duration_months": 6,
+      "description": "Built automated backup solution using Go, ensuring 50000% data protection\nImplemented security scanning using Kubernetes, identifying 100+ vulnerabilities\nImplemented container orchestration using Kubernetes, managing 1000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "Skopeo",
+        "Go",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-01",
+      "end_date": "2023-09",
+      "duration": "2022-01 – 2023-09",
+      "duration_months": 20,
+      "description": "Created monitoring and alerting system using Jenkins, reducing MTTR by 50%\nCreated monitoring and alerting system using Jenkins, reducing MTTR by 54%\nEstablished GitOps workflows using Azure DevOps, improving deployment frequency by 29%",
+      "technologies": [
+        "Jenkins",
+        "Hetzner",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Go",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "YAML",
+    "ArgoCD",
+    "CDK",
+    "Crossplane",
+    "Pulumi",
+    "Docker",
+    "Linkerd",
+    "Envoy",
+    "Kubernetes",
+    "Podman",
+    "Jenkins",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "GitLab CI",
+    "PagerDuty",
+    "Grafana",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "Datadog",
+    "DigitalOcean",
+    "Azure",
+    "Alibaba Cloud",
+    "TensorFlow Serving",
+    "MLflow",
+    "MLOps",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "Netflix",
+    "Notion",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "MLOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4326,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:18:43.253978",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

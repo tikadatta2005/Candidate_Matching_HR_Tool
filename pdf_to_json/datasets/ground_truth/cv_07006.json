@@ -1,0 +1,299 @@
+{
+  "full_name": "Michael Colon",
+  "email": "michael.colon@colon.dev",
+  "location": "Port Sharonmouth, Australia",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Colon",
+    "email": "michael.colon@colon.dev",
+    "phone": "746-750-8849",
+    "location": "Port Sharonmouth, Australia",
+    "linkedin_url": "https://linkedin.com/in/michael-colon",
+    "github_url": "https://github.com/michaelcolon",
+    "portfolio_url": "https://michaelcolon.dev"
+  },
+  "summary": "Senior backend engineering engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Python, Node.js, Ruby with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2024-10",
+      "end_date": "Present",
+      "duration": "2024-10 – Present",
+      "duration_months": 17,
+      "description": "Architected and built RESTful APIs serving 1000+ requests/day using Event-Driven Architecture, reducing response time by 35%\nDesigned and implemented message queue system using Event-Driven Architecture, processing 50000+ messages/hour\nBuilt automated CI/CD pipelines with Event-Driven Architecture, reducing deployment time by 63%",
+      "technologies": [
+        "Go",
+        "Event-Driven Architecture",
+        "Heroku",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2023-03",
+      "end_date": "2024-10",
+      "duration": "2023-03 – 2024-10",
+      "duration_months": 19,
+      "description": "Designed and implemented message queue system using MongoDB, processing 5000+ messages/hour\nArchitected and built RESTful APIs serving 10000+ requests/day using C#, reducing response time by 35%\nCreated authentication and authorization system using C#, securing 100+ user accounts",
+      "technologies": [
+        "C#",
+        "Elasticsearch",
+        "OpenAI API",
+        "Vercel",
+        "MongoDB",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-01",
+      "duration": "2022-06 – 2023-01",
+      "duration_months": 7,
+      "description": "Built automated CI/CD pipelines with SQLite, reducing deployment time by 65%\nCreated authentication and authorization system using SQLite, securing 500+ user accounts",
+      "technologies": [
+        "SQLite",
+        "TypeScript",
+        "MySQL",
+        "REST API Design"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2019-12",
+      "end_date": "2022-06",
+      "duration": "2019-12 – 2022-06",
+      "duration_months": 30,
+      "description": "Built event-driven architecture using RAG Architecture, processing 5000+ events daily\nArchitected and built RESTful APIs serving 5000+ requests/day using Node.js, reducing response time by 48%",
+      "technologies": [
+        "LLM Integration",
+        "RAG Architecture",
+        "MySQL",
+        "Node.js",
+        "TDD",
+        "Git"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Taylor PLC Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Node.js",
+    "Ruby",
+    "LangChain",
+    "Actix",
+    "ASP.NET",
+    "Supabase",
+    "MongoDB",
+    "Kubernetes",
+    "gRPC",
+    "Terraform",
+    "Cloudflare",
+    "AWS",
+    "Replicate",
+    "Google Gemini",
+    "Anthropic",
+    "Azure OpenAI",
+    "TDD",
+    "Agile",
+    "LLM Integration",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Anthropic",
+    "Shopify",
+    "Block"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Backend Developer",
+    "AI Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7006,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:42:07.493085",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

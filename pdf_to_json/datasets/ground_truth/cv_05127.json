@@ -1,0 +1,332 @@
+{
+  "full_name": "Donna Brown",
+  "email": "donna.brown@protonmail.com",
+  "location": "Lake Peggyshire, Germany",
+  "years_of_experience": 10.5,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Donna Brown",
+    "email": "donna.brown@protonmail.com",
+    "phone": "705.400.6862x737",
+    "location": "Lake Peggyshire, Germany",
+    "linkedin_url": "https://linkedin.com/in/donna-brown",
+    "github_url": "https://github.com/donnabrown",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in PHP, Java, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Designed and implemented message queue system using Scrum, processing 100+ messages/hour\nLed migration from monolithic to microservices using ASP.NET, improving system scalability by 32%\nImplemented caching layer with ASP.NET, reducing database load by 24%\nOptimized database queries using Scrum, improving query performance by 34%",
+      "technologies": [
+        "Java",
+        "TDD",
+        "Scrum",
+        "Anthropic",
+        "ASP.NET",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2018-08",
+      "end_date": "2022-10",
+      "duration": "2018-08 – 2022-10",
+      "duration_months": 50,
+      "description": "Developed real-time data processing pipeline using CI/CD, handling 100000+ queries/second\nDesigned and implemented message queue system using CI/CD, processing 100000+ messages/hour",
+      "technologies": [
+        "CI/CD",
+        "Claude API",
+        "Microservices",
+        "Cloudflare",
+        "Nginx",
+        "Replicate"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2014-12",
+      "end_date": "2018-05",
+      "duration": "2014-12 – 2018-05",
+      "duration_months": 41,
+      "description": "Architected and built RESTful APIs serving 10000+ requests/day using Azure, reducing response time by 22%\nImplemented caching layer with Google Gemini, reducing database load by 39%",
+      "technologies": [
+        "OpenAI API",
+        "Azure",
+        "Google Gemini",
+        "Gin",
+        "Rust",
+        "Spring Boot"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2013",
+      "gpa": "3.55",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed and implemented Data Sync Platform with Gin, integrating with Rails for seamless data flow",
+      "technologies": [
+        "Java",
+        "Gin",
+        "Rails"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented User Management API using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PHP",
+        "Rust",
+        "LangChain"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": null
+    },
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Indeed election drop yeah majority\" — EMNLP 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cunningham, Mcfarland and Lamb Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Java",
+    "Rust",
+    "Gin",
+    "LangChain",
+    "Rails",
+    "Elasticsearch",
+    "SQLite",
+    "Docker",
+    "Git",
+    "Kafka",
+    "Fly.io",
+    "GCP",
+    "Vercel",
+    "DigitalOcean",
+    "AWS Bedrock",
+    "Anthropic",
+    "Azure OpenAI",
+    "REST API Design",
+    "Microservices",
+    "Agile",
+    "CI/CD",
+    "GraphQL"
+  ],
+  "companies": [
+    "ScaleGrid",
+    "PromptStack",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "Backend Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5127,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:27:13.843228",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

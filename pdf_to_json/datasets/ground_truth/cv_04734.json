@@ -1,0 +1,346 @@
+{
+  "full_name": "James Hendrix",
+  "email": "james.hendrix@hendrix.dev",
+  "location": "Lake Dustin, Singapore",
+  "years_of_experience": 14.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Hendrix",
+    "email": "james.hendrix@hendrix.dev",
+    "phone": "+1-899-218-9277x5790",
+    "location": "Lake Dustin, Singapore",
+    "linkedin_url": "https://linkedin.com/in/james-hendrix",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Distinguished technologist with 14 years shaping devops / sre / mlops practice. Deep expertise in Python, Rust, HCL and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Built CI/CD pipelines using Thanos, reducing deployment time from 3s to 73ms\nCreated self-service provisioning portal using Thanos, serving 100+ engineers\nImplemented container orchestration using Rust, managing 50000+ containers\nImplemented log aggregation using Rust, processing 500+ logs/day",
+      "technologies": [
+        "Rust",
+        "Tekton",
+        "Thanos"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-12",
+      "end_date": "2022-01",
+      "duration": "2019-12 – 2022-01",
+      "duration_months": 25,
+      "description": "Implemented container orchestration using Linode, managing 50000+ containers\nCreated monitoring and alerting system using Alibaba Cloud, reducing MTTR by 15%\nEstablished GitOps workflows using Buildah, improving deployment frequency by 57%",
+      "technologies": [
+        "Buildah",
+        "Alibaba Cloud",
+        "Linode",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2015-10",
+      "end_date": "2019-09",
+      "duration": "2015-10 – 2019-09",
+      "duration_months": 47,
+      "description": "Designed and implemented infrastructure as code using Opsgenie, managing 500+ servers\nImplemented security scanning using Python, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "YAML",
+        "Hetzner",
+        "Opsgenie",
+        "Python",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2011-03",
+      "end_date": "2015-08",
+      "duration": "2011-03 – 2015-08",
+      "duration_months": 53,
+      "description": "Created monitoring and alerting system using Bash, reducing MTTR by 62%\nBuilt disaster recovery solution using Azure, achieving RTO of 405ms",
+      "technologies": [
+        "Linkerd",
+        "Azure",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2009",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2008",
+      "gpa": "3.04",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Obrien, Osborn and Lamb Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "HCL",
+    "CDK",
+    "Helm",
+    "CloudFormation",
+    "ArgoCD",
+    "Terraform",
+    "Linkerd",
+    "Docker",
+    "Skopeo",
+    "K3s",
+    "Buildah",
+    "GitHub Actions",
+    "Argo Workflows",
+    "CircleCI",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Azure",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "TensorFlow Serving",
+    "MLflow",
+    "Kubeflow",
+    "TorchServe",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "InfraCore",
+    "Airbnb",
+    "Apple",
+    "Meta"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "MLOps Engineer",
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4734,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:23:13.552779",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

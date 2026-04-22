@@ -1,0 +1,295 @@
+{
+  "full_name": "Larry Warner",
+  "email": "larry.warner@yahoo.com",
+  "location": "Davidview, UK",
+  "years_of_experience": 6.5,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Larry Warner",
+    "email": "larry.warner@yahoo.com",
+    "phone": "+1-680-324-2743",
+    "location": "Davidview, UK",
+    "linkedin_url": "https://linkedin.com/in/larry-warner",
+    "github_url": "https://github.com/larrywarner",
+    "portfolio_url": "https://larrywarner.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, Rust, and C#. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Built event-driven architecture using FastAPI, processing 5000+ events daily\nDesigned and implemented microservices architecture using Docker, handling 10000+ concurrent users\nBuilt automated CI/CD pipelines with Docker, reducing deployment time by 58%\nImplemented caching layer with FastAPI, reducing database load by 44%",
+      "technologies": [
+        "Docker",
+        "CockroachDB",
+        "FastAPI"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-07",
+      "end_date": "2023-06",
+      "duration": "2022-07 – 2023-06",
+      "duration_months": 11,
+      "description": "Designed and implemented message queue system using CI/CD, processing 500+ messages/hour\nDeveloped real-time data processing pipeline using CI/CD, handling 50000+ records/second\nBuilt automated CI/CD pipelines with SQLite, reducing deployment time by 22%\nBuilt event-driven architecture using Actix, processing 5000+ events daily",
+      "technologies": [
+        "Vercel",
+        "Actix",
+        "gRPC",
+        "CI/CD",
+        "SQLite"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-02",
+      "end_date": "2022-01",
+      "duration": "2019-02 – 2022-01",
+      "duration_months": 35,
+      "description": "Designed and implemented message queue system using Gin, processing 100+ messages/hour\nCreated authentication and authorization system using Gin, securing 500+ user accounts\nArchitected and built RESTful APIs serving 100000+ requests/day using Gin, reducing response time by 32%\nDeveloped real-time data processing pipeline using Jenkins, handling 500+ records/second",
+      "technologies": [
+        "Gin",
+        "Helm",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented User Management API with ASP.NET, integrating with Rust for seamless data flow",
+      "technologies": [
+        "ASP.NET",
+        "Rust",
+        "C#"
+      ],
+      "url": "https://github.com/larrywarner/health-check-service",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Use return soldier mention they sit\" — ICML 2025",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "C#",
+    "Rails",
+    "ASP.NET",
+    "CockroachDB",
+    "PlanetScale",
+    "Cassandra",
+    "PostgreSQL",
+    "Redis",
+    "Jenkins",
+    "Terraform",
+    "Heroku",
+    "Render",
+    "Railway",
+    "Vercel",
+    "Anthropic",
+    "AWS Bedrock",
+    "LLM Integration",
+    "Agile",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Notion",
+    "Confluent",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Software Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "University of Washington",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3794,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:12:43.264457",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

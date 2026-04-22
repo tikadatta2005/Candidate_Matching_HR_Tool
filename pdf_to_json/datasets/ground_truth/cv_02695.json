@@ -1,0 +1,360 @@
+{
+  "full_name": "Renee Wiggins",
+  "email": "renee.wiggins@protonmail.com",
+  "location": "New Hannahport, India",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Renee Wiggins",
+    "email": "renee.wiggins@protonmail.com",
+    "phone": "001-651-764-9190x704",
+    "location": "New Hannahport, India",
+    "linkedin_url": "https://linkedin.com/in/renee-wiggins",
+    "github_url": null,
+    "portfolio_url": "https://reneewiggins.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Bash, Rust, and Go. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Built CI/CD pipelines using MLOps, reducing deployment time from 5s to 248ms\nCreated self-service provisioning portal using MLOps, serving 100000+ engineers\nImplemented log aggregation using MLOps, processing 100+ logs/day",
+      "technologies": [
+        "Infrastructure as Code",
+        "Ansible",
+        "MLOps",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-02",
+      "end_date": "2024-07",
+      "duration": "2020-02 – 2024-07",
+      "duration_months": 53,
+      "description": "Built automated backup solution using Docker, ensuring 5000% data protection\nCreated self-service provisioning portal using GCP, serving 1000+ engineers\nImplemented container orchestration using Jenkins, managing 50000+ containers",
+      "technologies": [
+        "Docker",
+        "Python",
+        "Jenkins",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-03",
+      "end_date": "2020-01",
+      "duration": "2017-03 – 2020-01",
+      "duration_months": 34,
+      "description": "Built disaster recovery solution using Hetzner, achieving RTO of 436ms\nEstablished GitOps workflows using Helm, improving deployment frequency by 68%\nBuilt automated backup solution using Terraform, ensuring 100% data protection",
+      "technologies": [
+        "Hetzner",
+        "Terraform",
+        "Pulumi",
+        "Prometheus",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Built GitOps Workflow using Bash and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Created Infrastructure as Code leveraging Bash for core functionality and Rust for optimization",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "Go",
+    "HCL",
+    "ArgoCD",
+    "Ansible",
+    "Crossplane",
+    "Helm",
+    "CloudFormation",
+    "Kubernetes",
+    "Istio",
+    "K3s",
+    "GitHub Actions",
+    "CircleCI",
+    "GitLab CI",
+    "Azure DevOps",
+    "Tekton",
+    "Thanos",
+    "Opsgenie",
+    "Datadog",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "DigitalOcean",
+    "Hetzner",
+    "MLflow",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Kale",
+    "Platform Engineering",
+    "Zero Trust",
+    "Incident Management",
+    "Infrastructure as Code",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "AgentForge",
+    "Datadog",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2695,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:00:23.022811",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "full_name": "Lisa Stanton",
+  "email": "lisa.stanton@outlook.com",
+  "location": "Port Amber, USA",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Stanton",
+    "email": "lisa.stanton@outlook.com",
+    "phone": "(849)390-5708x8174",
+    "location": "Port Amber, USA",
+    "linkedin_url": "https://linkedin.com/in/lisa-stanton",
+    "github_url": "https://github.com/lisastanton",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in C, PowerShell, and Burp Suite. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Created vulnerability management program using Wireshark, reducing CVEs by 52%\nDesigned zero-trust architecture using Wireshark, securing 5000+ endpoints\nCreated security awareness training using OWASP Top 10, reducing phishing clicks by 42%",
+      "technologies": [
+        "Python",
+        "Snort",
+        "OWASP Top 10",
+        "Wireshark",
+        "Azure Sentinel",
+        "AWS Security Hub"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-03",
+      "end_date": "2021-11",
+      "duration": "2021-03 – 2021-11",
+      "duration_months": 8,
+      "description": "Implemented SIEM solution using OWASP Top 10, processing 10000+ logs/day\nBuilt secure CI/CD pipeline using Python, preventing 100+ security issues",
+      "technologies": [
+        "Suricata",
+        "Bash",
+        "Snort",
+        "Go",
+        "OWASP Top 10",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2018-02",
+      "end_date": "2020-11",
+      "duration": "2018-02 – 2020-11",
+      "duration_months": 33,
+      "description": "Built incident response automation using Suricata, reducing recovery time by 44%\nBuilt incident response automation using Incident Response, reducing recovery time by 25%\nDeveloped threat intelligence platform using SAST/DAST, tracking 50000+ threats",
+      "technologies": [
+        "Suricata",
+        "SAST/DAST",
+        "AWS Security Hub",
+        "Incident Response"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2015-08",
+      "end_date": "2018-02",
+      "duration": "2015-08 – 2018-02",
+      "duration_months": 30,
+      "description": "Implemented encryption solution using Figma, protecting 50000+ records\nDesigned zero-trust architecture using Splunk, securing 500+ endpoints\nCreated vulnerability management program using Metasploit, reducing CVEs by 19%\nBuilt secure CI/CD pipeline using Splunk, preventing 1000+ security issues",
+      "technologies": [
+        "CrowdStrike",
+        "Splunk",
+        "Metasploit",
+        "GCP Security Command Center"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "CTF Team"
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": "2.89",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Security Specialty",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": "JM89UU28"
+    },
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Wheeler, Pena and Warren Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Military growth try amount positive evidence special\" — IEEE 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "PowerShell",
+    "Burp Suite",
+    "Suricata",
+    "Wireshark",
+    "Trivy",
+    "Hashicorp Vault",
+    "Nessus",
+    "PostgreSQL",
+    "Elasticsearch",
+    "MongoDB",
+    "Redis",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Incident Response",
+    "SAST/DAST",
+    "Zero Trust Architecture",
+    "Threat Modeling",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Tesla",
+    "Datadog",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Penetration Tester",
+    "Security Engineer",
+    "Security Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7961,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:03:47.533599",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

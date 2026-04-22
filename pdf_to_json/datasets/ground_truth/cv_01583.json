@@ -1,0 +1,296 @@
+{
+  "full_name": "Shaun Knox",
+  "email": "shaun.knox@gmail.com",
+  "location": "Carlosburgh, Germany",
+  "years_of_experience": 7.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Shaun Knox",
+    "email": "shaun.knox@gmail.com",
+    "phone": "674.905.4586x6182",
+    "location": "Carlosburgh, Germany",
+    "linkedin_url": "https://linkedin.com/in/shaun-knox",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Go, Crossplane with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Built automated backup solution using Azure, ensuring 5000% data protection\nCreated self-service provisioning portal using Azure, serving 50000+ engineers",
+      "technologies": [
+        "Buildah",
+        "Kale",
+        "Prometheus",
+        "TensorFlow Serving",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-04",
+      "end_date": "2022-06",
+      "duration": "2018-04 – 2022-06",
+      "duration_months": 50,
+      "description": "Implemented log aggregation using Azure DevOps, processing 1000+ logs/day\nCreated self-service provisioning portal using Prometheus, serving 1000+ engineers\nDesigned and implemented infrastructure as code using Zero Trust, managing 5000+ servers\nBuilt disaster recovery solution using Azure DevOps, achieving RTO of 491ms",
+      "technologies": [
+        "Prometheus",
+        "Grafana",
+        "Zero Trust",
+        "Azure DevOps",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": "3.61",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Created Secrets Management leveraging PowerShell for core functionality and Oracle Cloud for optimization",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Oracle Cloud"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Media think physical economy rise page may community debate\" — EMNLP 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Crossplane",
+    "CloudFormation",
+    "Pulumi",
+    "CDK",
+    "ArgoCD",
+    "Linkerd",
+    "Istio",
+    "Envoy",
+    "GitLab CI",
+    "Tekton",
+    "GitHub Actions",
+    "Datadog",
+    "Thanos",
+    "Opsgenie",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Seldon",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TorchServe",
+    "Incident Management",
+    "GitOps",
+    "MLOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1583,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:50:33.365960",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

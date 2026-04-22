@@ -1,0 +1,260 @@
+{
+  "full_name": "Jeffrey Reyes",
+  "email": "jeffrey.reyes@reyes.dev",
+  "location": "South Robert, Australia",
+  "years_of_experience": 2.3,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jeffrey Reyes",
+    "email": "jeffrey.reyes@reyes.dev",
+    "phone": "312.817.8888",
+    "location": "South Robert, Australia",
+    "linkedin_url": "https://linkedin.com/in/jeffrey-reyes",
+    "github_url": "https://github.com/jeffreyreyes",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven cybersecurity professional with 2 years of experience designing and implementing scalable solutions using C, PowerShell, Rust. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Implemented identity management using Bash, securing 10000+ user identities\nBuilt incident response automation using Bash, reducing recovery time by 34%",
+      "technologies": [
+        "Nessus",
+        "Bash",
+        "AWS Security Hub"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2023",
+      "gpa": "3.97",
+      "activities": "Security Research"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2023",
+      "gpa": "3.81",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented Incident Response Platform with OWASP ZAP, integrating with Metasploit for seamless data flow",
+      "technologies": [
+        "OWASP ZAP",
+        "Metasploit",
+        "C"
+      ],
+      "url": "https://github.com/jeffreyreyes/token-bucket-limiter",
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Penetration Testing Framework with Snort and Metasploit, serving 10,000+ daily active users",
+      "technologies": [
+        "Metasploit",
+        "Sigma",
+        "Snort"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed Security Awareness Training leveraging C microservices architecture with PowerShell for caching",
+      "technologies": [
+        "C",
+        "PowerShell",
+        "Burp Suite"
+      ],
+      "url": "https://github.com/jeffreyreyes/api-gateway",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "PowerShell",
+    "Rust",
+    "Snort",
+    "Sigma",
+    "Metasploit",
+    "OWASP ZAP",
+    "Burp Suite",
+    "Nmap",
+    "Splunk",
+    "CrowdStrike",
+    "Nessus",
+    "PostgreSQL",
+    "Redis",
+    "MongoDB",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "OWASP Top 10",
+    "Incident Response"
+  ],
+  "companies": [
+    "Figma"
+  ],
+  "job_titles": [
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3144,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:05:27.431370",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

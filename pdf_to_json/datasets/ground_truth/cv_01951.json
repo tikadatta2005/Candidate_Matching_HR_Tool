@@ -1,0 +1,296 @@
+{
+  "full_name": "Janet Rivera",
+  "email": "janet.rivera@rivera.dev",
+  "location": "Andradeshire, India",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Janet Rivera",
+    "email": "janet.rivera@rivera.dev",
+    "phone": "4847501439",
+    "location": "Andradeshire, India",
+    "linkedin_url": "https://linkedin.com/in/janet-rivera",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Bash, Python, HCL with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Designed and implemented infrastructure as code using CircleCI, managing 100000+ servers\nDesigned and implemented infrastructure as code using CircleCI, managing 5000+ servers\nOptimized cloud infrastructure using CircleCI, reducing costs by 34%\nImplemented security scanning using GitLab CI, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "CircleCI",
+        "GitLab CI",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Developed Observability Dashboard using HCL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Python",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Implemented Disaster Recovery System using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Marathon running",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "HCL",
+    "Rust",
+    "YAML",
+    "Terraform",
+    "CDK",
+    "Ansible",
+    "Helm",
+    "Pulumi",
+    "Linkerd",
+    "Envoy",
+    "Docker",
+    "Istio",
+    "Buildah",
+    "GitHub Actions",
+    "Tekton",
+    "Thanos",
+    "Opsgenie",
+    "Grafana",
+    "VictoriaMetrics",
+    "GCP",
+    "Azure",
+    "Seldon",
+    "Kubeflow",
+    "TorchServe",
+    "Platform Engineering",
+    "MLOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1951,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:37.046136",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

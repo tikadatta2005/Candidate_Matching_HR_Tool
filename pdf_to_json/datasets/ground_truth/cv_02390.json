@@ -1,0 +1,331 @@
+{
+  "full_name": "Nicole Harris",
+  "email": "nicole.harris@gmail.com",
+  "location": "Mcdonaldview, Canada",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicole Harris",
+    "email": "nicole.harris@gmail.com",
+    "phone": "(560)473-4784",
+    "location": "Mcdonaldview, Canada",
+    "linkedin_url": "https://linkedin.com/in/nicole-harris",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, YAML, and Bash. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Implemented log aggregation using Envoy, processing 10000+ logs/day\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 100+ servers\nBuilt disaster recovery solution using Jenkins, achieving RTO of 304ms\nImplemented log aggregation using TensorFlow Serving, processing 100+ logs/day",
+      "technologies": [
+        "TensorFlow Serving",
+        "Helm",
+        "Jenkins",
+        "Envoy"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-03",
+      "end_date": "2023-04",
+      "duration": "2020-03 – 2023-04",
+      "duration_months": 37,
+      "description": "Built CI/CD pipelines using Seldon, reducing deployment time from 15s to 361ms\nBuilt disaster recovery solution using CircleCI, achieving RTO of 177ms\nBuilt disaster recovery solution using SRE Practices, achieving RTO of 485ms\nEstablished chaos engineering practices using SRE Practices, improving system resilience",
+      "technologies": [
+        "CircleCI",
+        "Seldon",
+        "GCP",
+        "SRE Practices"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-08",
+      "end_date": "2020-02",
+      "duration": "2018-08 – 2020-02",
+      "duration_months": 18,
+      "description": "Built disaster recovery solution using Linkerd, achieving RTO of 314ms\nBuilt CI/CD pipelines using DigitalOcean, reducing deployment time from 28s to 301ms",
+      "technologies": [
+        "DigitalOcean",
+        "GCP",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-10",
+      "end_date": "2018-04",
+      "duration": "2015-10 – 2018-04",
+      "duration_months": 30,
+      "description": "Built disaster recovery solution using Jenkins, achieving RTO of 207ms\nImplemented container orchestration using Kubeflow, managing 100000+ containers",
+      "technologies": [
+        "Jenkins",
+        "Kubeflow",
+        "TorchServe",
+        "Kale",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Built Log Aggregation Platform with YAML and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "Bash",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Kubernetes Cluster using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Bash",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Monitoring System leveraging YAML microservices architecture with Python for caching",
+      "technologies": [
+        "Python",
+        "Bash",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Finally evening player back artist south decade design discussion use\" — EMNLP 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "YAML",
+    "Bash",
+    "Ansible",
+    "Helm",
+    "Kubernetes",
+    "Envoy",
+    "Istio",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Tekton",
+    "Thanos",
+    "Grafana",
+    "Opsgenie",
+    "Datadog",
+    "ELK Stack",
+    "Hetzner",
+    "Linode",
+    "MLflow",
+    "TensorFlow Serving",
+    "Infrastructure as Code",
+    "MLOps",
+    "Zero Trust",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "ModelShip",
+    "Stripe",
+    "CloudNova",
+    "Uber"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "Platform Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2390,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:57:15.554275",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

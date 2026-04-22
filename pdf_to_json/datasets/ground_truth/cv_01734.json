@@ -1,0 +1,356 @@
+{
+  "full_name": "Katherine Flores",
+  "email": "katherine.flores@gmail.com",
+  "location": "Maryfort, Germany",
+  "years_of_experience": 7.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Katherine Flores",
+    "email": "katherine.flores@gmail.com",
+    "phone": "(718)605-8393x4083",
+    "location": "Maryfort, Germany",
+    "linkedin_url": "https://linkedin.com/in/katherine-flores",
+    "github_url": "https://github.com/katherineflores",
+    "portfolio_url": "https://katherineflores.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Bash, HCL.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Implemented security scanning using Skopeo, identifying 100000+ vulnerabilities\nCreated monitoring and alerting system using Ansible, reducing MTTR by 54%\nImplemented log aggregation using Skopeo, processing 10000+ logs/day\nBuilt CI/CD pipelines using Hetzner, reducing deployment time from 21s to 223ms",
+      "technologies": [
+        "Docker",
+        "Ansible",
+        "GCP",
+        "Skopeo",
+        "Podman",
+        "Hetzner"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-12",
+      "end_date": "2021-09",
+      "duration": "2019-12 – 2021-09",
+      "duration_months": 21,
+      "description": "Built automated backup solution using CDK, ensuring 100% data protection\nBuilt disaster recovery solution using CDK, achieving RTO of 449ms",
+      "technologies": [
+        "PowerShell",
+        "CDK",
+        "Rust",
+        "Linode",
+        "Kubeflow",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-07",
+      "end_date": "2019-07",
+      "duration": "2018-07 – 2019-07",
+      "duration_months": 12,
+      "description": "Optimized cloud infrastructure using Datadog, reducing costs by 43%\nImplemented security scanning using Bash, identifying 100000+ vulnerabilities\nBuilt automated backup solution using HCL, ensuring 500% data protection",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "Datadog",
+        "CloudFormation"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": "3.13",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented Infrastructure as Code using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "PowerShell",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed CI/CD Pipeline leveraging PowerShell microservices architecture with Bash for caching",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Created Container Registry leveraging HCL for core functionality and Bash for optimization",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": "https://github.com/katherineflores/resume-parser",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "HCL",
+    "Pulumi",
+    "Helm",
+    "Docker",
+    "Buildah",
+    "Istio",
+    "CircleCI",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Prometheus",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "PagerDuty",
+    "Grafana",
+    "AWS",
+    "Azure",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Hetzner",
+    "TorchServe",
+    "Kale",
+    "TensorFlow Serving",
+    "Seldon",
+    "Kubeflow",
+    "Zero Trust",
+    "GitOps",
+    "Incident Management",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "Palantir",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1734,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:51:49.441356",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

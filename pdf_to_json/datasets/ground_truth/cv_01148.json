@@ -1,0 +1,284 @@
+{
+  "full_name": "Tammy Pena",
+  "email": "tammy.pena@pena.dev",
+  "location": "Smithhaven, Australia",
+  "years_of_experience": 10.6,
+  "seniority_level": "lead",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tammy Pena",
+    "email": "tammy.pena@pena.dev",
+    "phone": "(926)773-6648x53207",
+    "location": "Smithhaven, Australia",
+    "linkedin_url": "https://linkedin.com/in/tammy-pena",
+    "github_url": "https://github.com/tammypena",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in C#, Ruby, and Selenium. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Developed BDD framework using MongoDB, writing 1000+ scenarios\nImplemented shift-left testing using PyTest, reducing bug escape rate by 68%\nCreated test reporting dashboard using MongoDB, tracking 5000+ test metrics",
+      "technologies": [
+        "MySQL",
+        "JMeter",
+        "MongoDB",
+        "GCP",
+        "Cypress",
+        "PyTest"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2018-09",
+      "end_date": "2022-02",
+      "duration": "2018-09 – 2022-02",
+      "duration_months": 41,
+      "description": "Implemented CI/CD testing using Postman, catching 500+ defects pre-production\nBuilt accessibility testing using Postman, ensuring compliance for 10000+ pages\nBuilt accessibility testing using Postman, ensuring compliance for 100000+ pages",
+      "technologies": [
+        "Jira",
+        "Cypress",
+        "Postman"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2015-06",
+      "end_date": "2018-08",
+      "duration": "2015-06 – 2018-08",
+      "duration_months": 38,
+      "description": "Implemented shift-left testing using Python, reducing bug escape rate by 39%\nImplemented shift-left testing using Python, reducing bug escape rate by 30%\nCreated test data management using Python, generating 100+ test records",
+      "technologies": [
+        "Cypress",
+        "TDD",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SoapUI",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BrowserStack",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Created Test Automation Framework leveraging Appium for core functionality and C# for optimization",
+      "technologies": [
+        "Appium",
+        "Ruby",
+        "C#"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Implemented Accessibility Testing using Ruby, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Selenium",
+        "Appium",
+        "Ruby"
+      ],
+      "url": "https://github.com/tammypena/event-sourcing-engine",
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Developed Mobile Testing using Appium, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "C#",
+        "Appium",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Marathon running",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Ruby",
+    "Selenium",
+    "Appium",
+    "SoapUI",
+    "Git",
+    "BrowserStack",
+    "Jira",
+    "MySQL",
+    "Redis",
+    "MongoDB",
+    "PostgreSQL",
+    "Azure",
+    "GCP",
+    "Performance Testing",
+    "BDD",
+    "Test Planning",
+    "CI/CD Testing"
+  ],
+  "companies": [
+    "Airbnb",
+    "Snowflake",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "QA Engineer",
+    "SDET",
+    "QA Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1148,
+    "tier": "T1",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T12:46:52.328239",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

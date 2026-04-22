@@ -1,0 +1,377 @@
+{
+  "full_name": "Kristy Snyder",
+  "email": "kristy.snyder@yahoo.com",
+  "location": "Duncanstad, UAE",
+  "years_of_experience": 10.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kristy Snyder",
+    "email": "kristy.snyder@yahoo.com",
+    "phone": "810.923.4969",
+    "location": "Duncanstad, UAE",
+    "linkedin_url": "https://linkedin.com/in/kristy-snyder",
+    "github_url": "https://github.com/kristysnyder",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Rust, HCL, YAML. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Built disaster recovery solution using Incident Management, achieving RTO of 431ms\nCreated self-service provisioning portal using Datadog, serving 500+ engineers\nOptimized cloud infrastructure using Datadog, reducing costs by 49%",
+      "technologies": [
+        "Incident Management",
+        "Linode",
+        "Datadog"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-07",
+      "end_date": "2022-07",
+      "duration": "2020-07 – 2022-07",
+      "duration_months": 24,
+      "description": "Created monitoring and alerting system using Incident Management, reducing MTTR by 38%\nCreated self-service provisioning portal using Skopeo, serving 500+ engineers\nBuilt CI/CD pipelines using Python, reducing deployment time from 10s to 376ms",
+      "technologies": [
+        "Seldon",
+        "Kubernetes",
+        "Skopeo",
+        "Zero Trust",
+        "Python",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2020-06",
+      "duration": "2019-03 – 2020-06",
+      "duration_months": 15,
+      "description": "Created monitoring and alerting system using Ansible, reducing MTTR by 36%\nBuilt CI/CD pipelines using Ansible, reducing deployment time from 16s to 174ms\nCreated monitoring and alerting system using Ansible, reducing MTTR by 44%",
+      "technologies": [
+        "Buildah",
+        "GitLab CI",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2015-02",
+      "end_date": "2019-03",
+      "duration": "2015-02 – 2019-03",
+      "duration_months": 49,
+      "description": "Optimized cloud infrastructure using ELK Stack, reducing costs by 29%\nImplemented container orchestration using CloudFormation, managing 1000+ containers\nBuilt CI/CD pipelines using Azure DevOps, reducing deployment time from 5s to 225ms\nBuilt CI/CD pipelines using ELK Stack, reducing deployment time from 13s to 335ms",
+      "technologies": [
+        "ELK Stack",
+        "Azure DevOps",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": "3.79",
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2019",
+      "credential_id": "HT06FA66"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Perez-Moore Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2022",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "YAML",
+    "Terraform",
+    "Helm",
+    "ArgoCD",
+    "Pulumi",
+    "CDK",
+    "Istio",
+    "Skopeo",
+    "CircleCI",
+    "Jenkins",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Tekton",
+    "Datadog",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Thanos",
+    "Hetzner",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "MLflow",
+    "Seldon",
+    "Kubeflow",
+    " Triton Inference Server",
+    "Kale",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "MLOps",
+    "Incident Management",
+    "GitOps"
+  ],
+  "companies": [
+    "Netflix",
+    "DataPulse",
+    "Supabase",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9479,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:25:16.686307",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

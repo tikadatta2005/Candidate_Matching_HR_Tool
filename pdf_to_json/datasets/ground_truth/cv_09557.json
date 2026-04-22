@@ -1,0 +1,301 @@
+{
+  "full_name": "Judith Bishop",
+  "email": "judith.bishop@outlook.com",
+  "location": "West Deborah, Singapore",
+  "years_of_experience": 8.0,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Judith Bishop",
+    "email": "judith.bishop@outlook.com",
+    "phone": "+1-699-430-8766x5987",
+    "location": "West Deborah, Singapore",
+    "linkedin_url": "https://linkedin.com/in/judith-bishop",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in cybersecurity with expertise in Go, C, Bash. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Implemented security monitoring using C, detecting 100+ threats\nBuilt incident response automation using Metasploit, reducing recovery time by 62%",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "C",
+        "OWASP ZAP",
+        "Metasploit",
+        "Elasticsearch"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2021-03",
+      "end_date": "2024-11",
+      "duration": "2021-03 – 2024-11",
+      "duration_months": 44,
+      "description": "Built security automation using Suricata, reducing incident response time by 19%\nBuilt secure CI/CD pipeline using Hashicorp Vault, preventing 10000+ security issues",
+      "technologies": [
+        "Sigma",
+        "Hashicorp Vault",
+        "Suricata"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2017-07",
+      "end_date": "2020-10",
+      "duration": "2017-07 – 2020-10",
+      "duration_months": 39,
+      "description": "Developed threat intelligence platform using Trivy, tracking 5000+ threats\nDeveloped threat intelligence platform using Trivy, tracking 100+ threats",
+      "technologies": [
+        "Rust",
+        "Trivy",
+        "OWASP Top 10"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": "3.68",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Created Encryption Utility leveraging Bash for core functionality and Snort for optimization",
+      "technologies": [
+        "Burp Suite",
+        "Snort",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Access Control System leveraging Sigma microservices architecture with Burp Suite for caching",
+      "technologies": [
+        "Sigma",
+        "Burp Suite",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Mitchell-Lewis Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Guess we suffer moment beautiful level out live\" — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "C",
+    "Bash",
+    "Rust",
+    "Sigma",
+    "Burp Suite",
+    "Snort",
+    "Metasploit",
+    "Suricata",
+    "Hashicorp Vault",
+    "Nmap",
+    "CrowdStrike",
+    "SonarQube",
+    "Elasticsearch",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "SAST/DAST",
+    "OWASP Top 10",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Tesla",
+    "Nvidia",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "SOC Analyst",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9557,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:26:01.151864",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "full_name": "Jeremy Alvarez",
+  "email": "jeremy.alvarez@outlook.com",
+  "location": "Pattersonmouth, Netherlands",
+  "years_of_experience": 10.7,
+  "seniority_level": "lead",
+  "primary_domain": "General IT",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jeremy Alvarez",
+    "email": "jeremy.alvarez@outlook.com",
+    "phone": "455.848.1471",
+    "location": "Pattersonmouth, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/jeremy-alvarez",
+    "github_url": "https://github.com/jeremyalvarez",
+    "portfolio_url": "https://jeremyalvarez.dev"
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, Python, and Active Directory. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Implemented identity management using Azure, securing 1000+ accounts\nBuilt monitoring dashboards using Azure, tracking 1000+ metrics\nBuilt automation scripts using Change Management, saving 13+ hours/month",
+      "technologies": [
+        "MySQL",
+        "Change Management",
+        "SharePoint",
+        "Network Security",
+        "Azure",
+        "Nagios"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "IT Specialist",
+      "title": "IT Specialist",
+      "start_date": "2019-07",
+      "end_date": "2022-05",
+      "duration": "2019-07 – 2022-05",
+      "duration_months": 34,
+      "description": "Implemented patch management using SharePoint, patching 50000+ systems\nImplemented backup and recovery using VMware, achieving 500% data protection",
+      "technologies": [
+        "Office 365",
+        "SharePoint",
+        "AWS",
+        "VMware",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2015-01",
+      "end_date": "2019-01",
+      "duration": "2015-01 – 2019-01",
+      "duration_months": 48,
+      "description": "Created network monitoring using VBA, detecting 100+ incidents\nCreated IT documentation using System Administration, serving 500+ employees",
+      "technologies": [
+        "System Administration",
+        "PowerShell",
+        "Help Desk",
+        "SolarWinds",
+        "VBA"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": "3.05",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SharePoint",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Office 365",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Intune",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Network Security",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ITIL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Change Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Help Desk",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "System Administration",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Backup Solution leveraging Python for core functionality and SharePoint for optimization",
+      "technologies": [
+        "Active Directory",
+        "Python",
+        "SharePoint"
+      ],
+      "url": "https://github.com/jeremyalvarez/datapipe-cli",
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented User Provisioning using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PowerShell",
+        "Active Directory",
+        "SharePoint"
+      ],
+      "url": "https://github.com/jeremyalvarez/deployment-dashboard",
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Implemented Compliance Dashboard using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Office 365",
+        "Exchange",
+        "PowerShell"
+      ],
+      "url": "https://github.com/jeremyalvarez/graph-query-builder",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Active Directory",
+    "SharePoint",
+    "Exchange",
+    "Office 365",
+    "Docker",
+    "Intune",
+    "PostgreSQL",
+    "MySQL",
+    "SQL Server",
+    "Google Workspace",
+    "AWS",
+    "Network Security",
+    "ITIL",
+    "Change Management"
+  ],
+  "companies": [
+    "Datadog",
+    "Airbnb",
+    "Notion"
+  ],
+  "job_titles": [
+    "Network Administrator",
+    "IT Specialist",
+    "Help Desk Analyst"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1596,
+    "tier": "T1",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T12:50:40.310051",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

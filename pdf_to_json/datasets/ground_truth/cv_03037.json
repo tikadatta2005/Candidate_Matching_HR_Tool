@@ -1,0 +1,376 @@
+{
+  "full_name": "David Johnson",
+  "email": "david.johnson@protonmail.com",
+  "location": "East Albert, Singapore",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Johnson",
+    "email": "david.johnson@protonmail.com",
+    "phone": "698.368.8635",
+    "location": "East Albert, Singapore",
+    "linkedin_url": "https://linkedin.com/in/david-johnson",
+    "github_url": "https://github.com/davidjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in YAML, HCL, and Go. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Established GitOps workflows using CircleCI, improving deployment frequency by 62%\nOptimized cloud infrastructure using CircleCI, reducing costs by 28%\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 1000+ servers",
+      "technologies": [
+        "ArgoCD",
+        "TensorFlow Serving",
+        "GitHub Actions",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-04",
+      "end_date": "2024-10",
+      "duration": "2024-04 – 2024-10",
+      "duration_months": 6,
+      "description": "Implemented log aggregation using GitHub Actions, processing 100000+ logs/day\nBuilt disaster recovery solution using Kubeflow, achieving RTO of 403ms",
+      "technologies": [
+        "Kubeflow",
+        "Jenkins",
+        "GitHub Actions",
+        "Envoy",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-03",
+      "end_date": "2024-04",
+      "duration": "2021-03 – 2024-04",
+      "duration_months": 37,
+      "description": "Designed and implemented infrastructure as code using Chaos Engineering, managing 100000+ servers\nOptimized cloud infrastructure using Azure, reducing costs by 53%",
+      "technologies": [
+        "Chaos Engineering",
+        "Oracle Cloud",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-02",
+      "end_date": "2021-03",
+      "duration": "2020-02 – 2021-03",
+      "duration_months": 13,
+      "description": "Created monitoring and alerting system using  Triton Inference Server, reducing MTTR by 39%\nBuilt automated backup solution using Alibaba Cloud, ensuring 5000% data protection\nImplemented log aggregation using  Triton Inference Server, processing 10000+ logs/day\nBuilt automated backup solution using Pulumi, ensuring 50000% data protection",
+      "technologies": [
+        "Pulumi",
+        " Triton Inference Server",
+        "Seldon",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2019-09",
+      "duration": "2019-03 – 2019-09",
+      "duration_months": 6,
+      "description": "Optimized cloud infrastructure using Rust, reducing costs by 30%\nDesigned and implemented infrastructure as code using Rust, managing 1000+ servers",
+      "technologies": [
+        "Rust",
+        "Kubernetes",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": "2.87",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Test her last fine letter return already house yet\" — NeurIPS 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "Go",
+    "Helm",
+    "CloudFormation",
+    "Terraform",
+    "Pulumi",
+    "ArgoCD",
+    "Buildah",
+    "Envoy",
+    "Linkerd",
+    "Kubernetes",
+    "Podman",
+    "CircleCI",
+    "Azure DevOps",
+    "Jenkins",
+    "Prometheus",
+    "Thanos",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "AWS",
+    "Linode",
+    "Oracle Cloud",
+    "GCP",
+    " Triton Inference Server",
+    "TorchServe",
+    "MLflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "MLOps"
+  ],
+  "companies": [
+    "Notion",
+    "TechFlow AI",
+    "Tesla",
+    "Vercel",
+    "Uber"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE",
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3037,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:04:15.609146",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

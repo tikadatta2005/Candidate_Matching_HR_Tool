@@ -1,0 +1,279 @@
+{
+  "full_name": "Todd Smith",
+  "email": "todd.smith@yahoo.com",
+  "location": "Mckinneyside, UAE",
+  "years_of_experience": 2.7,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Todd Smith",
+    "email": "todd.smith@yahoo.com",
+    "phone": "840-233-4418",
+    "location": "Mckinneyside, UAE",
+    "linkedin_url": "https://linkedin.com/in/todd-smith",
+    "github_url": "https://github.com/toddsmith",
+    "portfolio_url": "https://toddsmith.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Bash, Rust, and Go. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Built incident response automation using Bash, reducing recovery time by 66%\nImplemented SIEM solution using Python, processing 10000+ logs/day\nBuilt incident response automation using Trivy, reducing recovery time by 17%\nImplemented security monitoring using Snort, detecting 100000+ threats",
+      "technologies": [
+        "GCP Security Command Center",
+        "Trivy",
+        "Snort",
+        "Nessus",
+        "Bash",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-05",
+      "end_date": "2025-06",
+      "duration": "2023-05 – 2025-06",
+      "duration_months": 25,
+      "description": "Implemented identity management using CrowdStrike, securing 100+ user identities\nDeveloped threat intelligence platform using CrowdStrike, tracking 5000+ threats",
+      "technologies": [
+        "Incident Response",
+        "AWS Security Hub",
+        "CrowdStrike",
+        "OWASP ZAP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2024",
+      "gpa": "3.00",
+      "activities": "CTF Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Malware Detection using Python and OWASP ZAP, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "OWASP ZAP",
+        "Suricata",
+        "Python"
+      ],
+      "url": "https://github.com/toddsmith/autoscale-monitor",
+      "date": "2022"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Built Incident Response Platform with Rust and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "C",
+        "Go"
+      ],
+      "url": "https://github.com/toddsmith/vector-search-api",
+      "date": "2020"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Malware Detection using Rust and C, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Rust",
+        "C",
+        "OWASP ZAP"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "Go",
+    "Python",
+    "C",
+    "Snort",
+    "Suricata",
+    "OWASP ZAP",
+    "CrowdStrike",
+    "Hashicorp Vault",
+    "Nmap",
+    "Wireshark",
+    "Trivy",
+    "MongoDB",
+    "Redis",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "OWASP Top 10",
+    "Incident Response"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Shopify"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6251,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:36:06.897718",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

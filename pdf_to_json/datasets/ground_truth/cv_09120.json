@@ -1,0 +1,288 @@
+{
+  "full_name": "Misty Trujillo",
+  "email": "misty.trujillo@protonmail.com",
+  "location": "South Amandachester, UK",
+  "years_of_experience": 5.5,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Misty Trujillo",
+    "email": "misty.trujillo@protonmail.com",
+    "phone": "838.448.7944",
+    "location": "South Amandachester, UK",
+    "linkedin_url": "https://linkedin.com/in/misty-trujillo",
+    "github_url": "https://github.com/mistytrujillo",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in SQL, Go, LightGBM.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Built end-to-end ML pipeline using A/B Testing, processing 5000+ samples daily\nCreated feature engineering pipeline using MLOps, reducing preprocessing time by 24%",
+      "technologies": [
+        "A/B Testing",
+        "ChromaDB",
+        "PyTorch",
+        "Hugging Face",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2020-07",
+      "end_date": "2024-01",
+      "duration": "2020-07 – 2024-01",
+      "duration_months": 42,
+      "description": "Designed data warehousing solution using Go, enabling analytics on 5000+ records\nEstablished MLOps practices using Go, reducing model deployment time by 31%\nBuilt end-to-end ML pipeline using Go, processing 50000+ samples daily\nBuilt real-time analytics dashboard using Hugging Face, used by 100000+ stakeholders",
+      "technologies": [
+        "Hugging Face",
+        "LightGBM",
+        "Databricks",
+        "Azure ML",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": "3.15",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Designed Data Quality Monitor leveraging LightGBM microservices architecture with Go for caching",
+      "technologies": [
+        "SQL",
+        "Go",
+        "LightGBM"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built Anomaly Detection System using Feature Engineering and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "SQL",
+        "Go",
+        "Feature Engineering"
+      ],
+      "url": "https://github.com/mistytrujillo/resume-parser",
+      "date": "2019"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Built ML Model Training Pipeline using SQL and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "SQL",
+        "Go",
+        "GCP Vertex AI"
+      ],
+      "url": "https://github.com/mistytrujillo/prompt-playground",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Article address should under company expert general rise\" — CVPR 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Friend fall model third rather age interest think this science\" — ICML 2023",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Go",
+    "LightGBM",
+    "LlamaIndex",
+    "NumPy",
+    "Dagster",
+    "ChromaDB",
+    "BigQuery",
+    "Qdrant",
+    "Weaviate",
+    "GCP Vertex AI",
+    "Bedrock",
+    "Azure ML",
+    "Databricks",
+    "NLP",
+    "Vector Databases",
+    "Feature Engineering",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9120,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:21:52.173690",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "full_name": "Kenneth Blair",
+  "email": "kenneth.blair@protonmail.com",
+  "location": "Port Claudiahaven, USA",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kenneth Blair",
+    "email": "kenneth.blair@protonmail.com",
+    "phone": "+1-907-706-3369",
+    "location": "Port Claudiahaven, USA",
+    "linkedin_url": "https://linkedin.com/in/kenneth-blair",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, Python, Crossplane.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Built CI/CD pipelines using K3s, reducing deployment time from 22s to 140ms\nImplemented log aggregation using K3s, processing 100000+ logs/day\nImplemented security scanning using K3s, identifying 50000+ vulnerabilities\nCreated self-service provisioning portal using TorchServe, serving 5000+ engineers",
+      "technologies": [
+        "TorchServe",
+        "HCL",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-03",
+      "end_date": "2023-05",
+      "duration": "2020-03 – 2023-05",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using Terraform, serving 500+ engineers\nCreated monitoring and alerting system using Jenkins, reducing MTTR by 50%\nImplemented log aggregation using Thanos, processing 10000+ logs/day\nBuilt automated backup solution using Terraform, ensuring 5000% data protection",
+      "technologies": [
+        "Python",
+        "Jenkins",
+        "Terraform",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-03",
+      "end_date": "2019-12",
+      "duration": "2018-03 – 2019-12",
+      "duration_months": 21,
+      "description": "Established chaos engineering practices using YAML, improving system resilience\nImplemented security scanning using Istio, identifying 100+ vulnerabilities\nImplemented security scanning using Istio, identifying 500+ vulnerabilities\nBuilt disaster recovery solution using Alibaba Cloud, achieving RTO of 245ms",
+      "technologies": [
+        "Alibaba Cloud",
+        "HCL",
+        "Envoy",
+        "YAML",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Martinez Inc Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "Crossplane",
+    "CDK",
+    "Terraform",
+    "Buildah",
+    "K3s",
+    "Linkerd",
+    "Envoy",
+    "Podman",
+    "Tekton",
+    "Azure DevOps",
+    "CircleCI",
+    "GitHub Actions",
+    "Jenkins",
+    "Opsgenie",
+    "Thanos",
+    "Grafana",
+    "GCP",
+    "Azure",
+    "Alibaba Cloud",
+    "TensorFlow Serving",
+    "MLflow",
+    "TorchServe",
+    "Kubeflow",
+    " Triton Inference Server",
+    "Zero Trust",
+    "GitOps"
+  ],
+  "companies": [
+    "Airbnb",
+    "InfraCore",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Platform Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 701,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:43:09.543549",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

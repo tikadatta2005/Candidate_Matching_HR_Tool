@@ -1,0 +1,347 @@
+{
+  "full_name": "Bruce Michael",
+  "email": "bruce.michael@yahoo.com",
+  "location": "Matthewston, India",
+  "years_of_experience": 2.9,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Bruce Michael",
+    "email": "bruce.michael@yahoo.com",
+    "phone": "347.823.9926x961",
+    "location": "Matthewston, India",
+    "linkedin_url": "https://linkedin.com/in/bruce-michael",
+    "github_url": "https://github.com/brucemichael",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 3 years of experience designing and implementing scalable solutions using HCL, Rust, PowerShell. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Implemented log aggregation using Linkerd, processing 100000+ logs/day\nImplemented log aggregation using Linkerd, processing 5000+ logs/day\nOptimized cloud infrastructure using Linkerd, reducing costs by 56%\nOptimized cloud infrastructure using Azure, reducing costs by 67%",
+      "technologies": [
+        "GitHub Actions",
+        "Thanos",
+        "Linkerd",
+        "CDK",
+        "PowerShell",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-12",
+      "end_date": "2023-09",
+      "duration": "2022-12 – 2023-09",
+      "duration_months": 9,
+      "description": "Created monitoring and alerting system using Datadog, reducing MTTR by 29%\nBuilt automated backup solution using Skopeo, ensuring 100000% data protection",
+      "technologies": [
+        "Skopeo",
+        "Docker",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": "3.33",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed Observability Dashboard using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed Log Aggregation Platform using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Built Infrastructure as Code with Bash and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "Python"
+      ],
+      "url": "https://github.com/brucemichael/smartcache",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Network really pull other coach\" — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "PowerShell",
+    "Python",
+    "Bash",
+    "CloudFormation",
+    "Helm",
+    "CDK",
+    "Skopeo",
+    "Envoy",
+    "Jenkins",
+    "CircleCI",
+    "GitLab CI",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Opsgenie",
+    "Prometheus",
+    "Datadog",
+    "PagerDuty",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "GCP",
+    "Azure",
+    "Seldon",
+    "Kale",
+    "GitOps",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "Airbnb",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "NUS"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5971,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:33:54.098565",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "full_name": "Robert Brown",
+  "email": "robert.brown@outlook.com",
+  "location": "North Danielview, USA",
+  "years_of_experience": 3.9,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Robert Brown",
+    "email": "robert.brown@outlook.com",
+    "phone": "541-288-4216",
+    "location": "North Danielview, USA",
+    "linkedin_url": "https://linkedin.com/in/robert-brown",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 4 years of experience designing and implementing scalable solutions using Python, Scala, R. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Developed ML models using ChromaDB, improving prediction accuracy by 22%\nImplemented A/B testing framework using Fine-tuning, running 50000+ experiments",
+      "technologies": [
+        "Weights & Biases",
+        "ChromaDB",
+        "Neo4j",
+        "Vector Databases",
+        "Fine-tuning",
+        "Airflow"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-12",
+      "end_date": "2023-08",
+      "duration": "2021-12 – 2023-08",
+      "duration_months": 20,
+      "description": "Implemented NLP solution using MLOps, processing 500+ text documents daily\nBuilt end-to-end ML pipeline using Python, processing 100+ samples daily\nBuilt end-to-end ML pipeline using MLOps, processing 50000+ samples daily\nImplemented NLP solution using Scala, processing 10000+ text documents daily",
+      "technologies": [
+        "MLOps",
+        "R",
+        "LlamaIndex",
+        "Python",
+        "Scala"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Computer Vision System using Scala and R, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "MATLAB",
+        "R",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Feature Store using Scala, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "MATLAB",
+        "Scala",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jordan-Hall Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Scala",
+    "R",
+    "MATLAB",
+    "XGBoost",
+    "TensorFlow",
+    "Neptune",
+    "Dagster",
+    "NumPy",
+    "Airflow",
+    "Polars",
+    "Pinecone",
+    "Qdrant",
+    "Lambda Labs",
+    "GCP Vertex AI",
+    "Bedrock",
+    "Feature Engineering",
+    "Fine-tuning",
+    "Computer Vision",
+    "MLOps",
+    "NLP"
+  ],
+  "companies": [
+    "ScaleGrid",
+    "Block"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 645,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:42:41.661033",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

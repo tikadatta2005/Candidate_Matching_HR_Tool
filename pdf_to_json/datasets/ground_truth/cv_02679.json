@@ -1,0 +1,303 @@
+{
+  "full_name": "Michael Johnson",
+  "email": "michael.johnson@johnson.dev",
+  "location": "Randyside, France",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Johnson",
+    "email": "michael.johnson@johnson.dev",
+    "phone": "001-663-399-4783",
+    "location": "Randyside, France",
+    "linkedin_url": "https://linkedin.com/in/michael-johnson",
+    "github_url": "https://github.com/michaeljohnson",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Rust, Java, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Designed and implemented message queue system using Kubernetes, processing 500+ messages/hour\nDesigned and implemented microservices architecture using Terraform, handling 100000+ concurrent users\nBuilt event-driven architecture using RabbitMQ, processing 100+ events daily\nMentored team of 3 junior developers on RabbitMQ best practices",
+      "technologies": [
+        "Kubernetes",
+        "Event-Driven Architecture",
+        "Claude API",
+        "Terraform",
+        "NestJS",
+        "RabbitMQ"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-07",
+      "duration": "2019-11 – 2023-07",
+      "duration_months": 44,
+      "description": "Implemented caching layer with FastAPI, reducing database load by 55%\nDesigned and implemented message queue system using DigitalOcean, processing 500+ messages/hour\nImplemented caching layer with MySQL, reducing database load by 47%\nImplemented caching layer with MySQL, reducing database load by 52%",
+      "technologies": [
+        "MySQL",
+        "Azure",
+        "FastAPI",
+        "Docker",
+        "DigitalOcean",
+        "gRPC"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2016-06",
+      "end_date": "2019-09",
+      "duration": "2016-06 – 2019-09",
+      "duration_months": 39,
+      "description": "Reduced infrastructure costs by 19% through optimization using Spring Boot\nDesigned and implemented microservices architecture using DigitalOcean, handling 10000+ concurrent users\nBuilt event-driven architecture using Gin, processing 100000+ events daily",
+      "technologies": [
+        "PHP",
+        "Spring Boot",
+        "Redis",
+        "DigitalOcean",
+        "Gin",
+        "LangChain"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Database Proxy leveraging Actix microservices architecture with Go for caching",
+      "technologies": [
+        "Java",
+        "Actix",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Cache Layer using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Actix",
+        "Rust",
+        "Java"
+      ],
+      "url": "https://github.com/michaeljohnson/health-check-service",
+      "date": "2025"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Message Queue System with Go and Actix, serving 10,000+ daily active users",
+      "technologies": [
+        "Actix",
+        "C#",
+        "Go"
+      ],
+      "url": "https://github.com/michaeljohnson/token-bucket-limiter",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Employee know administration scientist not task\" — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Java",
+    "Go",
+    "C#",
+    "Actix",
+    "Django",
+    "LlamaIndex",
+    "CockroachDB",
+    "Supabase",
+    "DynamoDB",
+    "Redis",
+    "Ansible",
+    "gRPC",
+    "Render",
+    "AWS",
+    "DigitalOcean",
+    "Vercel",
+    "Anthropic",
+    "AWS Bedrock",
+    "CI/CD",
+    "Agile"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Stripe",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Platform Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2679,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:00:11.996452",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

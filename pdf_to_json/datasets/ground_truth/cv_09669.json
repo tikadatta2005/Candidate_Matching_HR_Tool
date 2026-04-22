@@ -1,0 +1,429 @@
+{
+  "full_name": "Rhonda Allen",
+  "email": "rhonda.allen@yahoo.com",
+  "location": "New Stevenfurt, India",
+  "years_of_experience": 11.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Rhonda Allen",
+    "email": "rhonda.allen@yahoo.com",
+    "phone": "001-539-644-2131x834",
+    "location": "New Stevenfurt, India",
+    "linkedin_url": "https://linkedin.com/in/rhonda-allen",
+    "github_url": "https://github.com/rhondaallen",
+    "portfolio_url": "https://rhondaallen.dev"
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, YAML, and Helm. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Established chaos engineering practices using Infrastructure as Code, improving system resilience\nCreated monitoring and alerting system using AWS, reducing MTTR by 32%\nBuilt CI/CD pipelines using Infrastructure as Code, reducing deployment time from 25s to 320ms",
+      "technologies": [
+        "Datadog",
+        "AWS",
+        "CloudFormation",
+        "Argo Workflows",
+        "Infrastructure as Code",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-02",
+      "end_date": "2022-01",
+      "duration": "2021-02 – 2022-01",
+      "duration_months": 11,
+      "description": "Optimized cloud infrastructure using Ansible, reducing costs by 69%\nBuilt CI/CD pipelines using Hetzner, reducing deployment time from 20s to 268ms\nEstablished chaos engineering practices using PowerShell, improving system resilience\nEstablished chaos engineering practices using Hetzner, improving system resilience",
+      "technologies": [
+        "PowerShell",
+        "Hetzner",
+        "ELK Stack",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-01",
+      "end_date": "2020-08",
+      "duration": "2020-01 – 2020-08",
+      "duration_months": 7,
+      "description": "Established chaos engineering practices using Kubeflow, improving system resilience\nBuilt automated backup solution using Grafana, ensuring 500% data protection\nEstablished chaos engineering practices using HCL, improving system resilience\nCreated monitoring and alerting system using TorchServe, reducing MTTR by 30%",
+      "technologies": [
+        "VictoriaMetrics",
+        "HCL",
+        "Grafana",
+        "Terraform",
+        "TorchServe",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-09",
+      "end_date": "2019-09",
+      "duration": "2017-09 – 2019-09",
+      "duration_months": 24,
+      "description": "Created self-service provisioning portal using Skopeo, serving 1000+ engineers\nBuilt CI/CD pipelines using Skopeo, reducing deployment time from 17s to 349ms\nBuilt disaster recovery solution using Tekton, achieving RTO of 414ms",
+      "technologies": [
+        "Rust",
+        "PagerDuty",
+        "Skopeo",
+        "Thanos",
+        "Tekton",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2013-02",
+      "end_date": "2017-06",
+      "duration": "2013-02 – 2017-06",
+      "duration_months": 52,
+      "description": "Implemented security scanning using Jenkins, identifying 50000+ vulnerabilities\nOptimized cloud infrastructure using Terraform, reducing costs by 17%",
+      "technologies": [
+        "Grafana",
+        "Jenkins",
+        "Terraform",
+        "Kubeflow",
+        "Kubernetes",
+        "Skopeo"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": "3.90",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": "SX54CP13"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Alvarez LLC Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Magazine option record although school\" — IEEE 2021",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Challenge no push truth avoid\" — ICML 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Region because red behavior animal\" — ArXiv 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "YAML",
+    "Helm",
+    "CDK",
+    "Ansible",
+    "ArgoCD",
+    "Terraform",
+    "Skopeo",
+    "Podman",
+    "Envoy",
+    "K3s",
+    "Kubernetes",
+    "Azure DevOps",
+    "CircleCI",
+    "GitHub Actions",
+    "Jenkins",
+    "Thanos",
+    "Grafana",
+    "Datadog",
+    "Opsgenie",
+    "Prometheus",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Oracle Cloud",
+    "Kubeflow",
+    "TorchServe",
+    "MLflow",
+    "Seldon",
+    "SRE Practices",
+    "Platform Engineering",
+    "Zero Trust",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Confluent",
+    "Twilio",
+    "Cloudflare",
+    "PipelineIO",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "SRE",
+    "MLOps Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "UT Austin"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9669,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:27:04.511156",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

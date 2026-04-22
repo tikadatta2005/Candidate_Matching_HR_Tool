@@ -1,0 +1,330 @@
+{
+  "full_name": "Kim Conley",
+  "email": "kim.conley@protonmail.com",
+  "location": "New Amyland, Japan",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kim Conley",
+    "email": "kim.conley@protonmail.com",
+    "phone": "(281)654-2382x9196",
+    "location": "New Amyland, Japan",
+    "linkedin_url": "https://linkedin.com/in/kim-conley",
+    "github_url": "https://github.com/kimconley",
+    "portfolio_url": "https://kimconley.dev"
+  },
+  "summary": "Senior backend engineering engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Node.js, TypeScript, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Led migration from monolithic to microservices using CI/CD, improving system scalability by 48%\nBuilt automated CI/CD pipelines with Python, reducing deployment time by 60%\nCreated authentication and authorization system using CI/CD, securing 100+ user accounts\nMentored team of 8 junior developers on Python best practices",
+      "technologies": [
+        "Python",
+        "Event-Driven Architecture",
+        "CI/CD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-09",
+      "end_date": "2025-03",
+      "duration": "2022-09 – 2025-03",
+      "duration_months": 30,
+      "description": "Led migration from monolithic to microservices using gRPC, improving system scalability by 46%\nBuilt event-driven architecture using AWS, processing 50000+ events daily\nMentored team of 8 junior developers on AWS best practices\nOptimized database queries using Redis, improving query performance by 54%",
+      "technologies": [
+        "Azure OpenAI",
+        "gRPC",
+        "CI/CD",
+        "AWS",
+        "Redis"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2018-05",
+      "end_date": "2022-07",
+      "duration": "2018-05 – 2022-07",
+      "duration_months": 50,
+      "description": "Optimized database queries using PostgreSQL, improving query performance by 52%\nBuilt automated CI/CD pipelines with FastAPI, reducing deployment time by 29%",
+      "technologies": [
+        "FastAPI",
+        "gRPC",
+        "PostgreSQL",
+        "Replicate"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.34",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": "3.60",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Microservices Platform leveraging TypeScript microservices architecture with Gin for caching",
+      "technologies": [
+        "Gin",
+        "TypeScript",
+        "Flask"
+      ],
+      "url": "https://github.com/kimconley/graph-query-builder",
+      "date": "2021"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Implemented REST API Framework using Node.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Node.js",
+        "Flask",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "TypeScript",
+    "Python",
+    "Java",
+    "Gin",
+    "FastAPI",
+    "Flask",
+    "CockroachDB",
+    "PostgreSQL",
+    "Supabase",
+    "Elasticsearch",
+    "Jenkins",
+    "RabbitMQ",
+    "Terraform",
+    "Ansible",
+    "Kafka",
+    "Fly.io",
+    "Vercel",
+    "AWS Bedrock",
+    "OpenAI API",
+    "GraphQL",
+    "RAG Architecture",
+    "CI/CD",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Vercel",
+    "InfraCore",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Platform Engineer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "NUS",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3979,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:14:49.506304",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

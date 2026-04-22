@@ -1,0 +1,273 @@
+{
+  "full_name": "Alexander Mccormick",
+  "email": "alexander.mccormick@yahoo.com",
+  "location": "Josephport, Canada",
+  "years_of_experience": 6.0,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alexander Mccormick",
+    "email": "alexander.mccormick@yahoo.com",
+    "phone": "(693)767-7851",
+    "location": "Josephport, Canada",
+    "linkedin_url": "https://linkedin.com/in/alexander-mccormick",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, Bash, and Metasploit. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Designed zero-trust architecture using MongoDB, securing 100+ endpoints\nImplemented identity management using MongoDB, securing 5000+ user identities\nBuilt security automation using Snort, reducing incident response time by 66%\nImplemented SIEM solution using MongoDB, processing 10000+ logs/day",
+      "technologies": [
+        "PostgreSQL",
+        "Azure Sentinel",
+        "MongoDB",
+        "Snort"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-01",
+      "end_date": "2024-10",
+      "duration": "2023-01 – 2024-10",
+      "duration_months": 21,
+      "description": "Designed zero-trust architecture using SAST/DAST, securing 100+ endpoints\nImplemented encryption solution using Vue, protecting 1000+ records",
+      "technologies": [
+        "Wireshark",
+        "SAST/DAST",
+        "Go",
+        "Hashicorp Vault"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2019-10",
+      "end_date": "2022-09",
+      "duration": "2019-10 – 2022-09",
+      "duration_months": 35,
+      "description": "Created security awareness training using Wireshark, reducing phishing clicks by 40%\nImplemented encryption solution using React, protecting 100000+ records\nDesigned zero-trust architecture using MongoDB, securing 100000+ endpoints",
+      "technologies": [
+        "Threat Modeling",
+        "Zero Trust Architecture",
+        "Sigma",
+        "Wireshark",
+        "MongoDB",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "2.92",
+      "activities": "CTF Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Incident Response Platform using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Burp Suite",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Metasploit",
+    "Sigma",
+    "Burp Suite",
+    "Snort",
+    "Nessus",
+    "Wireshark",
+    "Hashicorp Vault",
+    "Trivy",
+    "PostgreSQL",
+    "MongoDB",
+    "Elasticsearch",
+    "Redis",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Zero Trust Architecture",
+    "OWASP Top 10",
+    "Threat Modeling",
+    "SOC2 Compliance",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "Uber",
+    "ParseLab",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "SOC Analyst",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2945,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:03:13.271202",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

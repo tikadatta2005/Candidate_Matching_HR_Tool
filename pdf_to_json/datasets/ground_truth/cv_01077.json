@@ -1,0 +1,365 @@
+{
+  "full_name": "Debra Gallagher",
+  "email": "debra.gallagher@gallagher.dev",
+  "location": "South Melinda, UK",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Debra Gallagher",
+    "email": "debra.gallagher@gallagher.dev",
+    "phone": "(725)538-0966x4147",
+    "location": "South Melinda, UK",
+    "linkedin_url": "https://linkedin.com/in/debra-gallagher",
+    "github_url": "https://github.com/debragallagher",
+    "portfolio_url": "https://debragallagher.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Go, Bash.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Established chaos engineering practices using Envoy, improving system resilience\nImplemented security scanning using Tekton, identifying 1000+ vulnerabilities\nImplemented container orchestration using ArgoCD, managing 100+ containers\nBuilt CI/CD pipelines using ArgoCD, reducing deployment time from 2s to 143ms",
+      "technologies": [
+        "ArgoCD",
+        "Docker",
+        "Tekton",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-09",
+      "end_date": "2025-05",
+      "duration": "2023-09 – 2025-05",
+      "duration_months": 20,
+      "description": "Established chaos engineering practices using Datadog, improving system resilience\nEstablished GitOps workflows using CircleCI, improving deployment frequency by 22%\nCreated monitoring and alerting system using Datadog, reducing MTTR by 46%\nEstablished GitOps workflows using CircleCI, improving deployment frequency by 59%",
+      "technologies": [
+        "Opsgenie",
+        "CircleCI",
+        "GitOps",
+        "Datadog",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-07",
+      "end_date": "2023-04",
+      "duration": "2020-07 – 2023-04",
+      "duration_months": 33,
+      "description": "Built automated backup solution using Opsgenie, ensuring 100% data protection\nImplemented log aggregation using Envoy, processing 500+ logs/day\nImplemented container orchestration using Opsgenie, managing 500+ containers\nBuilt disaster recovery solution using MLOps, achieving RTO of 499ms",
+      "technologies": [
+        "Envoy",
+        "GitLab CI",
+        "MLOps",
+        "HCL",
+        " Triton Inference Server",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-03",
+      "end_date": "2020-05",
+      "duration": "2018-03 – 2020-05",
+      "duration_months": 26,
+      "description": "Established chaos engineering practices using CircleCI, improving system resilience\nEstablished chaos engineering practices using TensorFlow Serving, improving system resilience\nBuilt disaster recovery solution using Kubernetes, achieving RTO of 448ms\nImplemented log aggregation using Azure DevOps, processing 500+ logs/day",
+      "technologies": [
+        "Bash",
+        "TensorFlow Serving",
+        "GitOps",
+        "Kubernetes",
+        "CircleCI",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.73",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Created Container Registry leveraging Python for core functionality and PowerShell for optimization",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created Infrastructure as Code leveraging Python for core functionality and PowerShell for optimization",
+      "technologies": [
+        "Go",
+        "PowerShell",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Bash",
+    "Python",
+    "Helm",
+    "CloudFormation",
+    "K3s",
+    "Envoy",
+    "Linkerd",
+    "Podman",
+    "Istio",
+    "Jenkins",
+    "GitHub Actions",
+    "GitLab CI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Datadog",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "AWS",
+    "Alibaba Cloud",
+    "MLflow",
+    " Triton Inference Server",
+    "Kubeflow",
+    "MLOps",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "GitOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "Amazon",
+    "ScaleGrid",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1077,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:46:16.550121",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

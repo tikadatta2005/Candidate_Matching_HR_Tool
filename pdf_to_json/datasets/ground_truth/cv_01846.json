@@ -1,0 +1,279 @@
+{
+  "full_name": "Christopher Mason",
+  "email": "christopher.mason@mason.dev",
+  "location": "South Barbaraland, Germany",
+  "years_of_experience": 5.9,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christopher Mason",
+    "email": "christopher.mason@mason.dev",
+    "phone": "(937)473-4850x3027",
+    "location": "South Barbaraland, Germany",
+    "linkedin_url": "https://linkedin.com/in/christopher-mason",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in cybersecurity with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Python, C.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Implemented encryption solution using React, protecting 5000+ records\nDeveloped threat intelligence platform using Nessus, tracking 50000+ threats\nImplemented identity management using Metasploit, securing 100+ user identities",
+      "technologies": [
+        "Metasploit",
+        "Nessus",
+        "AWS Security Hub",
+        "Bash",
+        "OWASP ZAP",
+        "Sigma"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2019-12",
+      "end_date": "2023-03",
+      "duration": "2019-12 – 2023-03",
+      "duration_months": 39,
+      "description": "Designed zero-trust architecture using OWASP ZAP, securing 100000+ endpoints\nCreated security awareness training using SAST/DAST, reducing phishing clicks by 68%",
+      "technologies": [
+        "SAST/DAST",
+        "Nessus",
+        "OWASP ZAP",
+        "AWS Security Hub"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Security Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented SIEM Integration using C, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Metasploit",
+        "C",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Built Penetration Testing Framework with Burp Suite and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "C",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built Security Compliance Tool using Burp Suite and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "C",
+    "Rust",
+    "Sigma",
+    "Burp Suite",
+    "OWASP ZAP",
+    "Metasploit",
+    "CrowdStrike",
+    "SonarQube",
+    "Elasticsearch",
+    "Redis",
+    "MongoDB",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "Incident Response",
+    "SOC2 Compliance",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Vercel"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1846,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:52:45.568589",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

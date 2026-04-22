@@ -1,0 +1,288 @@
+{
+  "full_name": "Michelle Garza",
+  "email": "michelle.garza@outlook.com",
+  "location": "Castilloburgh, India",
+  "years_of_experience": 2.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michelle Garza",
+    "email": "michelle.garza@outlook.com",
+    "phone": "001-317-762-6240",
+    "location": "Castilloburgh, India",
+    "linkedin_url": "https://linkedin.com/in/michelle-garza",
+    "github_url": "https://github.com/michellegarza",
+    "portfolio_url": "https://michellegarza.dev"
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 3 years of experience designing and implementing scalable solutions using Go, Bash, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Created monitoring and alerting system using Alibaba Cloud, reducing MTTR by 46%\nOptimized cloud infrastructure using Istio, reducing costs by 24%",
+      "technologies": [
+        "Istio",
+        "Alibaba Cloud",
+        "AWS",
+        "YAML",
+        "Ansible",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Created Container Registry leveraging Python for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Observability Dashboard using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Python"
+      ],
+      "url": "https://github.com/michellegarza/ml-model-registry",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Python",
+    "Helm",
+    "Terraform",
+    "CloudFormation",
+    "Pulumi",
+    "Podman",
+    "Docker",
+    "Buildah",
+    "Argo Workflows",
+    "Tekton",
+    "Jenkins",
+    "Grafana",
+    "Thanos",
+    "Linode",
+    "Oracle Cloud",
+    "GCP",
+    "Azure",
+    "DigitalOcean",
+    "TorchServe",
+    "MLflow",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "MLOps",
+    "Infrastructure as Code",
+    "GitOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Snowflake"
+  ],
+  "job_titles": [
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5777,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:32:22.389209",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

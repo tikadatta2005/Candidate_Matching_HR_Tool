@@ -1,0 +1,253 @@
+{
+  "full_name": "Lisa Carroll",
+  "email": "lisa.carroll@outlook.com",
+  "location": "Thomasshire, Singapore",
+  "years_of_experience": 4.0,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Lisa Carroll",
+    "email": "lisa.carroll@outlook.com",
+    "phone": "260-973-9748",
+    "location": "Thomasshire, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/lisacarroll",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 4 years building production systems. Skilled in Julia, Scala, R with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Implemented A/B testing framework using R, running 100+ experiments\nImplemented A/B testing framework using R, running 10000+ experiments",
+      "technologies": [
+        "R",
+        "Airflow",
+        "SQL",
+        "Databricks",
+        "RAG"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-10",
+      "end_date": "2023-11",
+      "duration": "2021-10 – 2023-11",
+      "duration_months": 25,
+      "description": "Built ML model serving infrastructure using LlamaIndex, handling 100+ predictions/day\nCreated feature engineering pipeline using XGBoost, reducing preprocessing time by 29%\nEstablished MLOps practices using LlamaIndex, reducing model deployment time by 64%",
+      "technologies": [
+        "Python",
+        "Feature Engineering",
+        "XGBoost",
+        "Azure ML",
+        "LlamaIndex",
+        "OpenCV"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": "2.89",
+      "activities": "Data Science Club"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Created MLOps Platform leveraging Julia for core functionality and Scala for optimization",
+      "technologies": [
+        "Julia",
+        "Scala",
+        "Python"
+      ],
+      "url": "https://github.com/lisacarroll/health-check-service",
+      "date": "2021"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Created Anomaly Detection System leveraging Python for core functionality and R for optimization",
+      "technologies": [
+        "R",
+        "Julia",
+        "Python"
+      ],
+      "url": "https://github.com/lisacarroll/smartcache",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hoffman PLC Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Scala",
+    "R",
+    "Python",
+    "PyTorch",
+    "OpenAI API",
+    "Pandas",
+    "NumPy",
+    "Neo4j",
+    "Redshift",
+    "GCP Vertex AI",
+    "Lambda Labs",
+    "NLP",
+    "Prompt Engineering",
+    "Fine-tuning"
+  ],
+  "companies": [
+    "Confluent",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6906,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:41:14.198200",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

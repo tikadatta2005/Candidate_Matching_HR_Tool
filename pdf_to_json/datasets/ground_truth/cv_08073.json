@@ -1,0 +1,307 @@
+{
+  "full_name": "Samuel Snyder",
+  "email": "samuel.snyder@snyder.dev",
+  "location": "West David, Canada",
+  "years_of_experience": 6.9,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Samuel Snyder",
+    "email": "samuel.snyder@snyder.dev",
+    "phone": "001-677-230-9692x8618",
+    "location": "West David, Canada",
+    "linkedin_url": "https://linkedin.com/in/samuel-snyder",
+    "github_url": null,
+    "portfolio_url": "https://samuelsnyder.dev"
+  },
+  "summary": "Senior backend engineering engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Ruby, PHP, Kotlin with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Implemented caching layer with Cassandra, reducing database load by 63%\nDeveloped real-time data processing pipeline using Cassandra, handling 10000+ messages/second\nCreated authentication and authorization system using Google Gemini, securing 100000+ user accounts",
+      "technologies": [
+        "Google Gemini",
+        "AWS",
+        "Rails",
+        "Elasticsearch",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2021-06",
+      "end_date": "2022-04",
+      "duration": "2021-06 – 2022-04",
+      "duration_months": 10,
+      "description": "Designed and implemented message queue system using Neon, processing 100+ messages/hour\nOptimized database queries using Neon, improving query performance by 60%\nCreated authentication and authorization system using Event-Driven Architecture, securing 500+ user accounts",
+      "technologies": [
+        "CockroachDB",
+        "Azure OpenAI",
+        "Python",
+        "Event-Driven Architecture",
+        "AWS Bedrock",
+        "Neon"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2018-12",
+      "end_date": "2021-02",
+      "duration": "2018-12 – 2021-02",
+      "duration_months": 26,
+      "description": "Designed and implemented message queue system using Node.js, processing 100+ messages/hour\nDesigned and implemented microservices architecture using Java, handling 10000+ concurrent users\nOptimized database queries using Node.js, improving query performance by 16%",
+      "technologies": [
+        "Node.js",
+        "Ruby",
+        "Agile",
+        "Java"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.34",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Management house firm often civil realize surface never\" — ICML 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "PHP",
+    "Kotlin",
+    "Java",
+    "Python",
+    "Flask",
+    "Actix",
+    "NestJS",
+    "PlanetScale",
+    "Supabase",
+    "Elasticsearch",
+    "SQLite",
+    "GitHub Actions",
+    "ArgoCD",
+    "Nginx",
+    "Azure",
+    "Heroku",
+    "Render",
+    "Railway",
+    "Fly.io",
+    "Hugging Face",
+    "Claude API",
+    "Anthropic",
+    "Scrum",
+    "CI/CD",
+    "Microservices"
+  ],
+  "companies": [
+    "OpenAI",
+    "Spotify",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "API Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8073,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:06:15.683777",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

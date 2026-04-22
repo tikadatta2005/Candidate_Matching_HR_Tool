@@ -1,0 +1,280 @@
+{
+  "full_name": "Robert Wallace",
+  "email": "robert.wallace@outlook.com",
+  "location": "West Kimberlyburgh, Netherlands",
+  "years_of_experience": 4.7,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Robert Wallace",
+    "email": "robert.wallace@outlook.com",
+    "phone": "399.854.3161",
+    "location": "West Kimberlyburgh, Netherlands",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://robertwallace.dev"
+  },
+  "summary": "Mid-level backend engineering specialist with 5 years building production systems. Skilled in Rust, Python, Spring Boot with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Created authentication and authorization system using CockroachDB, securing 50000+ user accounts\nOptimized database queries using CockroachDB, improving query performance by 30%",
+      "technologies": [
+        "Fly.io",
+        "LangChain",
+        "Go",
+        "CockroachDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2024-05",
+      "end_date": "2025-05",
+      "duration": "2024-05 – 2025-05",
+      "duration_months": 12,
+      "description": "Reduced infrastructure costs by 20% through optimization using FastAPI\nDeveloped real-time data processing pipeline using Kotlin, handling 1000+ requests/second",
+      "technologies": [
+        "Gin",
+        "Azure OpenAI",
+        "FastAPI",
+        "Kotlin"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-02",
+      "end_date": "2023-12",
+      "duration": "2021-02 – 2023-12",
+      "duration_months": 34,
+      "description": "Designed and implemented microservices architecture using Neon, handling 100000+ concurrent users\nDesigned and implemented microservices architecture using Event-Driven Architecture, handling 50000+ concurrent users\nMentored team of 2 junior developers on DigitalOcean best practices",
+      "technologies": [
+        "DigitalOcean",
+        "LangChain",
+        "Event-Driven Architecture",
+        "Neon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.66",
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Implemented Message Queue System using FastAPI, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "FastAPI",
+        "Spring Boot",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "Spring Boot",
+    "Express.js",
+    "FastAPI",
+    "Cassandra",
+    "Supabase",
+    "Elasticsearch",
+    "MongoDB",
+    "Neon",
+    "gRPC",
+    "Docker",
+    "Cloudflare",
+    "Azure",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "Google Gemini",
+    "Scrum",
+    "Agile",
+    "TDD",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "CloudNova",
+    "PromptStack",
+    "Twilio"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Backend Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2987,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:03:42.318406",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

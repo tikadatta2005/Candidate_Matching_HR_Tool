@@ -1,0 +1,286 @@
+{
+  "full_name": "Amber Cooke",
+  "email": "amber.cooke@protonmail.com",
+  "location": "Davidport, India",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Amber Cooke",
+    "email": "amber.cooke@protonmail.com",
+    "phone": "267-646-7203",
+    "location": "Davidport, India",
+    "linkedin_url": "https://linkedin.com/in/amber-cooke",
+    "github_url": "https://github.com/ambercooke",
+    "portfolio_url": null
+  },
+  "summary": "Lead cybersecurity professional with 9 years driving technical strategy and team excellence. Expert in Go, Bash, OWASP ZAP with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Conducted penetration testing using Azure Sentinel, identifying 50000+ vulnerabilities\nCreated security awareness training using Wireshark, reducing phishing clicks by 26%\nBuilt incident response automation using Go, reducing recovery time by 58%",
+      "technologies": [
+        "Azure Sentinel",
+        "Python",
+        "Wireshark",
+        "Bash",
+        "Hashicorp Vault",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2020-10",
+      "end_date": "2022-01",
+      "duration": "2020-10 – 2022-01",
+      "duration_months": 15,
+      "description": "Implemented SIEM solution using Metasploit, processing 500+ logs/day\nImplemented identity management using Bash, securing 50000+ user identities",
+      "technologies": [
+        "Snort",
+        "Wireshark",
+        "SAST/DAST",
+        "Metasploit",
+        "Bash",
+        "GCP Security Command Center"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2016-06",
+      "end_date": "2020-09",
+      "duration": "2016-06 – 2020-09",
+      "duration_months": 51,
+      "description": "Created vulnerability management program using Trivy, reducing CVEs by 42%\nBuilt incident response automation using PostgreSQL, reducing recovery time by 55%\nCreated security awareness training using Go, reducing phishing clicks by 50%",
+      "technologies": [
+        "Go",
+        "PostgreSQL",
+        "Trivy",
+        "Splunk"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.27",
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Created Security Compliance Tool leveraging Snort for core functionality and Sigma for optimization",
+      "technologies": [
+        "OWASP ZAP",
+        "Snort",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "date": "2021",
+      "credential_id": "HB09GC34"
+    },
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2022",
+      "credential_id": "UI64GP95"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Film institution student film data\" — CVPR 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Allen, Duffy and Hart Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "OWASP ZAP",
+    "Sigma",
+    "Snort",
+    "Wireshark",
+    "Trivy",
+    "Redis",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Zero Trust Architecture",
+    "OWASP Top 10",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "OpenAI",
+    "InfraCore",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "Security Engineer",
+    "Security Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9587,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:26:18.013255",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

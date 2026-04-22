@@ -1,0 +1,387 @@
+{
+  "full_name": "James Medina",
+  "email": "james.medina@outlook.com",
+  "location": "Castilloborough, UK",
+  "years_of_experience": 10.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "James Medina",
+    "email": "james.medina@outlook.com",
+    "phone": "486-398-7164x629",
+    "location": "Castilloborough, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/jamesmedina",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, Rust, and YAML. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Established GitOps workflows using Podman, improving deployment frequency by 29%\nImplemented security scanning using Bash, identifying 5000+ vulnerabilities\nEstablished chaos engineering practices using Helm, improving system resilience",
+      "technologies": [
+        "GCP",
+        "Helm",
+        "PagerDuty",
+        "Bash",
+        "Podman"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-04",
+      "end_date": "2022-01",
+      "duration": "2020-04 – 2022-01",
+      "duration_months": 21,
+      "description": "Established chaos engineering practices using Skopeo, improving system resilience\nImplemented security scanning using Pulumi, identifying 100000+ vulnerabilities\nImplemented container orchestration using Platform Engineering, managing 100000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "Thanos",
+        "Skopeo",
+        "Pulumi",
+        "Platform Engineering",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2016-01",
+      "end_date": "2019-10",
+      "duration": "2016-01 – 2019-10",
+      "duration_months": 45,
+      "description": "Implemented security scanning using Hetzner, identifying 500+ vulnerabilities\nImplemented container orchestration using Docker, managing 500+ containers\nImplemented log aggregation using Ansible, processing 5000+ logs/day\nOptimized cloud infrastructure using Istio, reducing costs by 64%",
+      "technologies": [
+        "Docker",
+        "Istio",
+        "Envoy",
+        "Hetzner",
+        "Ansible",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2013-11",
+      "end_date": "2015-07",
+      "duration": "2013-11 – 2015-07",
+      "duration_months": 20,
+      "description": "Implemented security scanning using Podman, identifying 100000+ vulnerabilities\nBuilt automated backup solution using Azure DevOps, ensuring 50000% data protection\nOptimized cloud infrastructure using Azure DevOps, reducing costs by 64%",
+      "technologies": [
+        "Azure DevOps",
+        "Prometheus",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": "2.87",
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": null
+    },
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2019",
+      "credential_id": "WM60AI53"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "YAML",
+    "CDK",
+    "Pulumi",
+    "Crossplane",
+    "CloudFormation",
+    "Ansible",
+    "Linkerd",
+    "K3s",
+    "Envoy",
+    "Skopeo",
+    "Buildah",
+    "Argo Workflows",
+    "Jenkins",
+    "GitHub Actions",
+    "Grafana",
+    "Prometheus",
+    "ELK Stack",
+    "PagerDuty",
+    "Datadog",
+    "Alibaba Cloud",
+    "Hetzner",
+    "AWS",
+    "Kale",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Seldon",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Notion",
+    "Supabase",
+    "Notion",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "SRE",
+    "MLOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "UIUC",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2511,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:58:18.044110",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

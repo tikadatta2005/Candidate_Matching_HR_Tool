@@ -1,0 +1,413 @@
+{
+  "full_name": "Lisa Green",
+  "email": "lisa.green@yahoo.com",
+  "location": "Adamport, Japan",
+  "years_of_experience": 18.0,
+  "seniority_level": "executive",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Green",
+    "email": "lisa.green@yahoo.com",
+    "phone": "647-633-6635x7209",
+    "location": "Adamport, Japan",
+    "linkedin_url": "https://linkedin.com/in/lisa-green",
+    "github_url": "https://github.com/lisagreen",
+    "portfolio_url": null
+  },
+  "summary": "Distinguished technologist with 18 years shaping devops / sre / mlops practice. Deep expertise in Python, Go, HCL and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Created monitoring and alerting system using Python, reducing MTTR by 26%\nBuilt automated backup solution using Bash, ensuring 100% data protection\nCreated self-service provisioning portal using AWS, serving 500+ engineers\nBuilt disaster recovery solution using CloudFormation, achieving RTO of 269ms",
+      "technologies": [
+        "Python",
+        "CloudFormation",
+        "GCP",
+        "Opsgenie",
+        "Bash",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2017-09",
+      "end_date": "2022-02",
+      "duration": "2017-09 – 2022-02",
+      "duration_months": 53,
+      "description": "Built disaster recovery solution using VictoriaMetrics, achieving RTO of 196ms\nImplemented log aggregation using ELK Stack, processing 1000+ logs/day\nEstablished GitOps workflows using Podman, improving deployment frequency by 60%\nDesigned and implemented infrastructure as code using Podman, managing 1000+ servers",
+      "technologies": [
+        "VictoriaMetrics",
+        "Jenkins",
+        " Triton Inference Server",
+        "ELK Stack",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2014-05",
+      "end_date": "2017-07",
+      "duration": "2014-05 – 2017-07",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using Kubernetes, serving 5000+ engineers\nBuilt disaster recovery solution using TensorFlow Serving, achieving RTO of 177ms",
+      "technologies": [
+        "Kubernetes",
+        "Terraform",
+        "Rust",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2011-02",
+      "end_date": "2014-03",
+      "duration": "2011-02 – 2014-03",
+      "duration_months": 37,
+      "description": "Built CI/CD pipelines using K3s, reducing deployment time from 8s to 109ms\nCreated monitoring and alerting system using Datadog, reducing MTTR by 24%",
+      "technologies": [
+        "Datadog",
+        "Pulumi",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2006-12",
+      "end_date": "2010-09",
+      "duration": "2006-12 – 2010-09",
+      "duration_months": 45,
+      "description": "Built disaster recovery solution using Hetzner, achieving RTO of 147ms\nBuilt automated backup solution using AWS, ensuring 50000% data protection\nDesigned and implemented infrastructure as code using AWS, managing 1000+ servers",
+      "technologies": [
+        "Hetzner",
+        "CircleCI",
+        "Incident Management",
+        "AWS",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2006",
+      "gpa": "3.34",
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2005",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Built Container Registry with Go and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "Go"
+      ],
+      "url": "https://github.com/lisagreen/ml-model-registry",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "HCL",
+    "PowerShell",
+    "ArgoCD",
+    "Crossplane",
+    "CDK",
+    "Pulumi",
+    "Istio",
+    "Kubernetes",
+    "CircleCI",
+    "Jenkins",
+    "Tekton",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Datadog",
+    "Thanos",
+    "ELK Stack",
+    "Prometheus",
+    "Grafana",
+    "Hetzner",
+    "AWS",
+    "Linode",
+    "DigitalOcean",
+    "GCP",
+    "Kubeflow",
+    "MLflow",
+    "Seldon",
+    " Triton Inference Server",
+    "Zero Trust",
+    "Platform Engineering",
+    "MLOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "DeployFast",
+    "Tesla",
+    "Figma",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "SRE",
+    "Release Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5511,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:30:16.277869",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

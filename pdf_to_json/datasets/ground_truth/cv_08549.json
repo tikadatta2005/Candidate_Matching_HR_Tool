@@ -1,0 +1,316 @@
+{
+  "full_name": "Joseph Thornton",
+  "email": "joseph.thornton@protonmail.com",
+  "location": "Edwardshaven, UK",
+  "years_of_experience": 6.0,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Joseph Thornton",
+    "email": "joseph.thornton@protonmail.com",
+    "phone": "001-674-546-9154x86574",
+    "location": "Edwardshaven, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/josephthornton",
+    "portfolio_url": "https://josephthornton.dev"
+  },
+  "summary": "Senior qa / testing engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Python, C#, JavaScript with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Built mobile testing automation using PostgreSQL, testing on 50000+ devices\nDeveloped BDD framework using CI/CD Testing, writing 100+ scenarios\nDeveloped BDD framework using PyTest, writing 500+ scenarios",
+      "technologies": [
+        "Azure",
+        "PyTest",
+        "CI/CD Testing",
+        "C#",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2022-12",
+      "end_date": "2024-02",
+      "duration": "2022-12 – 2024-02",
+      "duration_months": 14,
+      "description": "Built security testing automation using Security Testing, finding 1000+ vulnerabilities\nCreated performance testing suite using SoapUI, identifying 50000+ bottlenecks\nCreated performance testing suite using Test Planning, identifying 1000+ bottlenecks",
+      "technologies": [
+        "Redis",
+        "SoapUI",
+        "Security Testing",
+        "Test Planning",
+        "MySQL"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2019-08",
+      "end_date": "2022-11",
+      "duration": "2019-08 – 2022-11",
+      "duration_months": 39,
+      "description": "Built security testing automation using Test Planning, finding 100000+ vulnerabilities\nImplemented CI/CD testing using AWS, catching 5000+ defects pre-production\nImplemented exploratory testing using SoapUI, discovering 500+ edge cases",
+      "technologies": [
+        "Jira",
+        "TestNG",
+        "Test Planning",
+        "AWS",
+        "SoapUI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.24",
+      "activities": "Testing Community"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sauce Labs",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Regression Suite using Selenium and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "JavaScript",
+        "Selenium",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Mobile Testing using C# and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "Appium",
+        "C#"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed API Testing leveraging Python microservices architecture with Ruby for caching",
+      "technologies": [
+        "Selenium",
+        "Python",
+        "Ruby"
+      ],
+      "url": "https://github.com/josephthornton/api-gateway",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "ISTQB Certified Tester",
+      "issuer": "ISTQB",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "C#",
+    "JavaScript",
+    "Ruby",
+    "Java",
+    "Selenium",
+    "Appium",
+    "Docker",
+    "Sauce Labs",
+    "Git",
+    "Redis",
+    "MySQL",
+    "AWS",
+    "Azure",
+    "GCP",
+    "TDD",
+    "Test Planning",
+    "BDD",
+    "Agile Testing",
+    "Test Automation"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "CodeCraft Studios",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Software QA Engineer",
+    "QA Engineer",
+    "QA Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8549,
+    "tier": "T5",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T14:16:22.766370",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

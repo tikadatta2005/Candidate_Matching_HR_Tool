@@ -1,0 +1,301 @@
+{
+  "full_name": "Joseph Jones",
+  "email": "joseph.jones@jones.dev",
+  "location": "South Tracy, Netherlands",
+  "years_of_experience": 6.5,
+  "seniority_level": "senior",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joseph Jones",
+    "email": "joseph.jones@jones.dev",
+    "phone": "5203160890",
+    "location": "South Tracy, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/joseph-jones",
+    "github_url": "https://github.com/josephjones",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, HTML, and React. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Built interactive data visualizations using Jest, serving 500+ daily users\nDeveloped design system using Agile, standardizing UI across 100000+ applications",
+      "technologies": [
+        "Vite",
+        "Prettier",
+        "Supabase",
+        "Agile",
+        "PostgreSQL",
+        "Jest"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2020-08",
+      "end_date": "2022-12",
+      "duration": "2020-08 – 2022-12",
+      "duration_months": 28,
+      "description": "Created progressive web app using Netlify, increasing user engagement by 39%\nImplemented state management solution using Bootstrap, reducing API calls by 18%\nIntegrated third-party APIs using Supabase, reducing integration time by 40%",
+      "technologies": [
+        "Git",
+        "Netlify",
+        "HTML",
+        "ESLint",
+        "Supabase",
+        "Bootstrap"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "React Developer",
+      "title": "React Developer",
+      "start_date": "2019-07",
+      "end_date": "2020-08",
+      "duration": "2019-07 – 2020-08",
+      "duration_months": 13,
+      "description": "Built reusable component library using Storybook, used by 5000+ developers\nCreated progressive web app using Component-Driven Development, increasing user engagement by 38%\nImplemented state management solution using Storybook, reducing API calls by 43%",
+      "technologies": [
+        "Storybook",
+        "Cloudflare Pages",
+        "Component-Driven Development",
+        "Render"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HTML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Angular",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ESLint",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Storybook",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vite",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "IndexedDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Accessibility (WCAG)",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Created E-commerce Platform leveraging React for core functionality and Python for optimization",
+      "technologies": [
+        "Python",
+        "HTML",
+        "React"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed Form Builder leveraging React microservices architecture with Python for caching",
+      "technologies": [
+        "React",
+        "HTML",
+        "Python"
+      ],
+      "url": "https://github.com/josephjones/event-sourcing-engine",
+      "date": "2025"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Built Content Management UI using Angular and React, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "React",
+        "HTML",
+        "Angular"
+      ],
+      "url": "https://github.com/josephjones/graph-query-builder",
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google UX Design Certificate",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "HTML",
+    "React",
+    "Angular",
+    "ESLint",
+    "Playwright",
+    "Git",
+    "Storybook",
+    "Vite",
+    "Firebase",
+    "Supabase",
+    "IndexedDB",
+    "MongoDB",
+    "Vercel",
+    "Cloudflare Pages",
+    "Render",
+    "Accessibility (WCAG)",
+    "Component-Driven Development",
+    "Responsive Design"
+  ],
+  "companies": [
+    "Meta",
+    "Cloudflare",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Frontend Developer",
+    "Frontend Developer",
+    "React Developer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8152,
+    "tier": "T4",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T14:08:05.657959",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

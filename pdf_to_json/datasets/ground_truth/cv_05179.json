@@ -1,0 +1,320 @@
+{
+  "full_name": "Amy Mccoy",
+  "email": "amy.mccoy@mccoy.dev",
+  "location": "West Craigland, USA",
+  "years_of_experience": 12.8,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Amy Mccoy",
+    "email": "amy.mccoy@mccoy.dev",
+    "phone": "+1-752-907-8126x433",
+    "location": "West Craigland, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/amymccoy",
+    "portfolio_url": "https://amymccoy.dev"
+  },
+  "summary": "Principal backend engineering architect with 13+ years defining technical strategy for enterprise transformations. Subject matter expert in Node.js, Kotlin, Rust.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Developed real-time data processing pipeline using Kafka, handling 1000+ transactions/second\nReduced infrastructure costs by 59% through optimization using DynamoDB\nBuilt automated CI/CD pipelines with Nginx, reducing deployment time by 69%",
+      "technologies": [
+        "Kafka",
+        "Redis",
+        "DynamoDB",
+        "Nginx"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-02",
+      "duration": "2019-11 – 2023-02",
+      "duration_months": 39,
+      "description": "Designed and implemented microservices architecture using NestJS, handling 100+ concurrent users\nBuilt event-driven architecture using Cloudflare, processing 5000+ events daily\nOptimized database queries using Flask, improving query performance by 36%\nBuilt event-driven architecture using NestJS, processing 100000+ events daily",
+      "technologies": [
+        "NestJS",
+        "Django",
+        "TypeScript",
+        "Cloudflare",
+        "Actix",
+        "Flask"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2017-08",
+      "end_date": "2019-05",
+      "duration": "2017-08 – 2019-05",
+      "duration_months": 21,
+      "description": "Architected and built RESTful APIs serving 1000+ requests/day using ArgoCD, reducing response time by 65%\nBuilt event-driven architecture using Azure OpenAI, processing 10000+ events daily\nReduced infrastructure costs by 63% through optimization using TypeScript\nArchitected and built RESTful APIs serving 10000+ requests/day using TypeScript, reducing response time by 18%",
+      "technologies": [
+        "Azure OpenAI",
+        "Rails",
+        "TypeScript",
+        "ArgoCD",
+        "Render",
+        "Elasticsearch"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2015-10",
+      "end_date": "2017-05",
+      "duration": "2015-10 – 2017-05",
+      "duration_months": 19,
+      "description": "Reduced infrastructure costs by 35% through optimization using Railway\nMentored team of 5 junior developers on Replicate best practices\nCreated authentication and authorization system using FastAPI, securing 100000+ user accounts",
+      "technologies": [
+        "DigitalOcean",
+        "Replicate",
+        "Railway",
+        "Ruby",
+        "FastAPI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2012-01",
+      "end_date": "2015-04",
+      "duration": "2012-01 – 2015-04",
+      "duration_months": 39,
+      "description": "Reduced infrastructure costs by 35% through optimization using Spring Boot\nDesigned and implemented message queue system using AWS, processing 100+ messages/hour\nCreated authentication and authorization system using Spring Boot, securing 100+ user accounts",
+      "technologies": [
+        "Spring Boot",
+        "GCP",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "Kotlin",
+    "Rust",
+    "Django",
+    "FastAPI",
+    "DynamoDB",
+    "Cassandra",
+    "Supabase",
+    "Elasticsearch",
+    "MySQL",
+    "Helm",
+    "Docker",
+    "RabbitMQ",
+    "Kafka",
+    "Terraform",
+    "AWS",
+    "Fly.io",
+    "Azure",
+    "Azure OpenAI",
+    "Hugging Face",
+    "GraphQL",
+    "CI/CD"
+  ],
+  "companies": [
+    "ParseLab",
+    "Palantir",
+    "Quantum Edge",
+    "Confluent",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Software Engineer",
+    "Server-Side Developer",
+    "Server-Side Developer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5179,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:27:38.912963",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

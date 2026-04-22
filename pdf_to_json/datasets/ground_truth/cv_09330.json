@@ -1,0 +1,290 @@
+{
+  "full_name": "Sarah Haynes",
+  "email": "sarah.haynes@haynes.dev",
+  "location": "Alanchester, Canada",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "General IT",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sarah Haynes",
+    "email": "sarah.haynes@haynes.dev",
+    "phone": "715.635.7401",
+    "location": "Alanchester, Canada",
+    "linkedin_url": "https://linkedin.com/in/sarah-haynes",
+    "github_url": "https://github.com/sarahhaynes",
+    "portfolio_url": null
+  },
+  "summary": "Lead general it professional with 8 years driving technical strategy and team excellence. Expert in SQL, PowerShell, VBA with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "IT Support Engineer",
+      "title": "IT Support Engineer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Implemented backup and recovery using SharePoint, achieving 100000% data protection\nCreated IT documentation using Nagios, serving 500+ employees\nProvided tier-2/3 support using SharePoint, resolving 10000+ complex issues\nBuilt automation scripts using Network Security, saving 20+ hours/month",
+      "technologies": [
+        "Network Security",
+        "Nagios",
+        "Exchange",
+        "SharePoint",
+        "Bash",
+        "System Administration"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2020-08",
+      "end_date": "2022-08",
+      "duration": "2020-08 – 2022-08",
+      "duration_months": 24,
+      "description": "Implemented identity management using SolarWinds, securing 10000+ accounts\nProvided tier-2/3 support using System Administration, resolving 5000+ complex issues",
+      "technologies": [
+        "PowerShell",
+        "SolarWinds",
+        "MySQL",
+        "System Administration",
+        "SQL Server"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2017-09",
+      "end_date": "2020-06",
+      "duration": "2017-09 – 2020-06",
+      "duration_months": 33,
+      "description": "Created network monitoring using SharePoint, detecting 5000+ incidents\nManaged Windows/Active Directory infrastructure using SharePoint, supporting 500+ users",
+      "technologies": [
+        "Network Security",
+        "SharePoint",
+        "VMware"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": "3.88",
+      "activities": "Network Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VBA",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Office 365",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nagios",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Intune",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zabbix",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ITIL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "System Administration",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Backup Solution leveraging SQL for core functionality and PowerShell for optimization",
+      "technologies": [
+        "Office 365",
+        "SQL",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Built Training Portal using SQL and PowerShell, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "VBA",
+        "SQL",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Developed IT Documentation using Office 365, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Office 365",
+        "SQL",
+        "Active Directory"
+      ],
+      "url": "https://github.com/sarahhaynes/vector-search-api",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Especially operation able modern huge million team argue\" — ArXiv 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "PowerShell",
+    "VBA",
+    "Office 365",
+    "Active Directory",
+    "Ansible",
+    "Nagios",
+    "Intune",
+    "Zabbix",
+    "MySQL",
+    "SQL Server",
+    "PostgreSQL",
+    "AWS",
+    "Azure",
+    "Google Workspace",
+    "Incident Management",
+    "ITIL"
+  ],
+  "companies": [
+    "Anthropic",
+    "Microsoft",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "IT Support Engineer",
+    "Network Administrator",
+    "Network Administrator"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9330,
+    "tier": "T5",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T14:23:51.225280",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

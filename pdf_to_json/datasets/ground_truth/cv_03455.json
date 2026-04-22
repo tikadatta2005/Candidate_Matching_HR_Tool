@@ -1,0 +1,359 @@
+{
+  "full_name": "Casey Riggs",
+  "email": "casey.riggs@yahoo.com",
+  "location": "Port Michaelview, Singapore",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Casey Riggs",
+    "email": "casey.riggs@yahoo.com",
+    "phone": "001-471-900-3666x063",
+    "location": "Port Michaelview, Singapore",
+    "linkedin_url": "https://linkedin.com/in/casey-riggs",
+    "github_url": "https://github.com/caseyriggs",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in Go, Python, HCL with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Implemented container orchestration using Go, managing 100+ containers\nBuilt automated backup solution using SRE Practices, ensuring 5000% data protection",
+      "technologies": [
+        "SRE Practices",
+        "Go",
+        "Buildah",
+        "GitLab CI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-03",
+      "end_date": "2023-07",
+      "duration": "2022-03 – 2023-07",
+      "duration_months": 16,
+      "description": "Implemented container orchestration using Seldon, managing 100+ containers\nOptimized cloud infrastructure using AWS, reducing costs by 37%\nBuilt automated backup solution using Seldon, ensuring 500% data protection",
+      "technologies": [
+        "MLOps",
+        "Ansible",
+        "AWS",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-03",
+      "end_date": "2021-11",
+      "duration": "2019-03 – 2021-11",
+      "duration_months": 32,
+      "description": "Designed and implemented infrastructure as code using MLOps, managing 1000+ servers\nBuilt disaster recovery solution using PagerDuty, achieving RTO of 433ms\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 40%\nEstablished GitOps workflows using Pulumi, improving deployment frequency by 32%",
+      "technologies": [
+        "PowerShell",
+        "Pulumi",
+        "MLOps",
+        "Infrastructure as Code",
+        "ELK Stack",
+        "PagerDuty"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2015-01",
+      "end_date": "2018-11",
+      "duration": "2015-01 – 2018-11",
+      "duration_months": 46,
+      "description": "Created monitoring and alerting system using TorchServe, reducing MTTR by 54%\nBuilt automated backup solution using PagerDuty, ensuring 100000% data protection\nImplemented container orchestration using Kubeflow, managing 50000+ containers",
+      "technologies": [
+        "Kubeflow",
+        "ArgoCD",
+        "PagerDuty",
+        "CircleCI",
+        "TorchServe",
+        "Thanos"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Investment whole article occur tend well power response\" — NeurIPS 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "HCL",
+    "PowerShell",
+    "CloudFormation",
+    "CDK",
+    "Helm",
+    "Terraform",
+    "Crossplane",
+    "Podman",
+    "Istio",
+    "Argo Workflows",
+    "GitLab CI",
+    "GitHub Actions",
+    "Jenkins",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Datadog",
+    "Thanos",
+    "GCP",
+    "Azure",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "TensorFlow Serving",
+    "TorchServe",
+    " Triton Inference Server",
+    "MLflow",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Incident Management",
+    "Zero Trust",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "Datadog",
+    "Snowflake",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "MLOps Engineer",
+    "Platform Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3455,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:08:54.538451",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

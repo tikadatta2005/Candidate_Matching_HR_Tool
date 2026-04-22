@@ -1,0 +1,294 @@
+{
+  "full_name": "Karen Taylor",
+  "email": "karen.taylor@gmail.com",
+  "location": "Rodriguezmouth, India",
+  "years_of_experience": 5.5,
+  "seniority_level": "senior",
+  "primary_domain": "Product Management",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Karen Taylor",
+    "email": "karen.taylor@gmail.com",
+    "phone": "+1-289-275-6447x598",
+    "location": "Rodriguezmouth, India",
+    "linkedin_url": "https://linkedin.com/in/karen-taylor",
+    "github_url": "https://github.com/karentaylor",
+    "portfolio_url": "https://karentaylor.dev"
+  },
+  "summary": "Senior product management engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Python, R, SQL with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Senior Product Manager",
+      "title": "Senior Product Manager",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Built customer feedback system using GCP, collecting 1000+ insights\nCreated product backlog using Jira, managing 50000+ user stories\nCreated product backlog using AWS, managing 500+ user stories\nImplemented user onboarding using AWS, improving retention by 59%",
+      "technologies": [
+        "GCP",
+        "Jira",
+        "Snowflake",
+        "AWS",
+        "BigQuery"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Technical PM",
+      "title": "Technical PM",
+      "start_date": "2020-03",
+      "end_date": "2023-11",
+      "duration": "2020-03 – 2023-11",
+      "duration_months": 44,
+      "description": "Led agile product development using Roadmap Planning, delivering 10000+ sprints\nImplemented user onboarding using Google Analytics, improving retention by 19%\nBuilt customer feedback system using Roadmap Planning, collecting 100+ insights",
+      "technologies": [
+        "Roadmap Planning",
+        "Google Analytics",
+        "SQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": "2.87",
+      "activities": "Product Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Productboard",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Notion",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Roadmunk",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Confluence",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tableau",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Mixpanel",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Figma",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Miro",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Analytics",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Product Discovery",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OKRs",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "User Research",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed Analytics Dashboard leveraging Roadmunk microservices architecture with Confluence for caching",
+      "technologies": [
+        "Roadmunk",
+        "Python",
+        "Confluence"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Implemented OKR Tracking using Productboard, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "JavaScript",
+        "R",
+        "Productboard"
+      ],
+      "url": "https://github.com/karentaylor/resume-parser",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Roberts PLC Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "R",
+    "SQL",
+    "JavaScript",
+    "Productboard",
+    "Notion",
+    "Roadmunk",
+    "Confluence",
+    "Tableau",
+    "Mixpanel",
+    "Figma",
+    "Miro",
+    "Google Analytics",
+    "PostgreSQL",
+    "MySQL",
+    "Snowflake",
+    "BigQuery",
+    "GCP",
+    "Azure",
+    "AWS",
+    "Product Discovery",
+    "A/B Testing",
+    "OKRs",
+    "User Research",
+    "Agile"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Senior Product Manager",
+    "Technical PM"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8206,
+    "tier": "T4",
+    "domain": "product_management",
+    "generated_at": "2026-03-18T14:09:17.380409",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "full_name": "Lisa Flores",
+  "email": "lisa.flores@gmail.com",
+  "location": "Gilbertfort, Brazil",
+  "years_of_experience": 8.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Flores",
+    "email": "lisa.flores@gmail.com",
+    "phone": "001-801-918-1693x4910",
+    "location": "Gilbertfort, Brazil",
+    "linkedin_url": "https://linkedin.com/in/lisa-flores",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Bash, Python, and Rust. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Established GitOps workflows using Zero Trust, improving deployment frequency by 62%\nImplemented log aggregation using Zero Trust, processing 5000+ logs/day\nEstablished GitOps workflows using Zero Trust, improving deployment frequency by 60%\nImplemented log aggregation using Incident Management, processing 1000+ logs/day",
+      "technologies": [
+        "Crossplane",
+        "Zero Trust",
+        "ArgoCD",
+        "Incident Management",
+        "Oracle Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-12",
+      "end_date": "2024-05",
+      "duration": "2021-12 – 2024-05",
+      "duration_months": 29,
+      "description": "Built automated backup solution using Datadog, ensuring 10000% data protection\nImplemented log aggregation using K3s, processing 5000+ logs/day",
+      "technologies": [
+        "Datadog",
+        "Thanos",
+        "Buildah",
+        "HCL",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-05",
+      "end_date": "2021-07",
+      "duration": "2020-05 – 2021-07",
+      "duration_months": 14,
+      "description": "Implemented security scanning using Azure DevOps, identifying 500+ vulnerabilities\nBuilt disaster recovery solution using Linode, achieving RTO of 92ms\nOptimized cloud infrastructure using Hetzner, reducing costs by 25%\nEstablished GitOps workflows using Ansible, improving deployment frequency by 58%",
+      "technologies": [
+        "Ansible",
+        "Azure DevOps",
+        "Hetzner",
+        "Linode"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2016-04",
+      "end_date": "2020-04",
+      "duration": "2016-04 – 2020-04",
+      "duration_months": 48,
+      "description": "Established chaos engineering practices using Infrastructure as Code, improving system resilience\nBuilt automated backup solution using Skopeo, ensuring 100% data protection\nImplemented container orchestration using AWS, managing 1000+ containers",
+      "technologies": [
+        "Infrastructure as Code",
+        "Skopeo",
+        "GitLab CI",
+        "Kale",
+        "AWS",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": "2.89",
+      "activities": null
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Built Kubernetes Cluster with Bash and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Williams Inc Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "Rust",
+    "Go",
+    "ArgoCD",
+    "Terraform",
+    "Ansible",
+    "CDK",
+    "Buildah",
+    "K3s",
+    "Envoy",
+    "Podman",
+    "Istio",
+    "Argo Workflows",
+    "GitLab CI",
+    "Jenkins",
+    "Azure DevOps",
+    "CircleCI",
+    "Grafana",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Linode",
+    "Hetzner",
+    "Azure",
+    "AWS",
+    "Alibaba Cloud",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "DataPulse",
+    "Cloudflare",
+    "Uber",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2233,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:55:56.688800",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

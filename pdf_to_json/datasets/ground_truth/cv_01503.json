@@ -1,0 +1,305 @@
+{
+  "full_name": "Jason Sanders",
+  "email": "jason.sanders@yahoo.com",
+  "location": "West Shawn, Germany",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jason Sanders",
+    "email": "jason.sanders@yahoo.com",
+    "phone": "2238361655",
+    "location": "West Shawn, Germany",
+    "linkedin_url": "https://linkedin.com/in/jason-sanders",
+    "github_url": "https://github.com/jasonsanders",
+    "portfolio_url": "https://jasonsanders.dev"
+  },
+  "summary": "Mid-level backend engineering specialist with 4 years building production systems. Skilled in PHP, Python, Kotlin with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built automated CI/CD pipelines with Gin, reducing deployment time by 20%\nDesigned and implemented microservices architecture using Gin, handling 10000+ concurrent users\nDesigned and implemented message queue system using Gin, processing 1000+ messages/hour\nArchitected and built RESTful APIs serving 10000+ requests/day using Gin, reducing response time by 16%",
+      "technologies": [
+        "Gin",
+        "Azure",
+        "Java"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-04",
+      "end_date": "2025-08",
+      "duration": "2023-04 – 2025-08",
+      "duration_months": 28,
+      "description": "Architected and built RESTful APIs serving 5000+ requests/day using Rust, reducing response time by 29%\nMentored team of 7 junior developers on Google Gemini best practices\nReduced infrastructure costs by 43% through optimization using Rust\nReduced infrastructure costs by 62% through optimization using Rust",
+      "technologies": [
+        "Rust",
+        "Google Gemini",
+        "Claude API",
+        "Nginx",
+        "Elasticsearch"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2021-10",
+      "end_date": "2022-10",
+      "duration": "2021-10 – 2022-10",
+      "duration_months": 12,
+      "description": "Developed real-time data processing pipeline using Ansible, handling 10000+ messages/second\nReduced infrastructure costs by 56% through optimization using Ansible\nDeveloped real-time data processing pipeline using Claude API, handling 10000+ messages/second",
+      "technologies": [
+        "SQLite",
+        "Spring Boot",
+        "Ansible",
+        "Claude API"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.25",
+      "activities": null
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Python",
+    "Kotlin",
+    "Java",
+    "Gin",
+    "FastAPI",
+    "Rails",
+    "MySQL",
+    "SQLite",
+    "Elasticsearch",
+    "DynamoDB",
+    "Cassandra",
+    "GitHub Actions",
+    "Jenkins",
+    "Helm",
+    "Azure",
+    "Railway",
+    "Render",
+    "Anthropic",
+    "OpenAI API",
+    "AWS Bedrock",
+    "CI/CD",
+    "Scrum",
+    "Agile",
+    "Microservices"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "CodeCraft Studios",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "LLM Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "McGill University",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1503,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:49:53.068298",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

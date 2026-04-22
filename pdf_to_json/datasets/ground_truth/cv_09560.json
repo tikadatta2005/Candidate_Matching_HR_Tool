@@ -1,0 +1,347 @@
+{
+  "full_name": "Susan Stewart",
+  "email": "susan.stewart@gmail.com",
+  "location": "Alvarezbury, Singapore",
+  "years_of_experience": 8.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Susan Stewart",
+    "email": "susan.stewart@gmail.com",
+    "phone": "001-927-774-1944",
+    "location": "Alvarezbury, Singapore",
+    "linkedin_url": "https://linkedin.com/in/susan-stewart",
+    "github_url": "https://github.com/susanstewart",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, Rust, and Go. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Built CI/CD pipelines using Hetzner, reducing deployment time from 17s to 406ms\nBuilt CI/CD pipelines using Linode, reducing deployment time from 21s to 497ms\nEstablished chaos engineering practices using Linode, improving system resilience",
+      "technologies": [
+        "Linode",
+        "Hetzner",
+        "Kale",
+        "PagerDuty"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-09",
+      "end_date": "2025-05",
+      "duration": "2021-09 – 2025-05",
+      "duration_months": 44,
+      "description": "Built CI/CD pipelines using Argo Workflows, reducing deployment time from 28s to 214ms\nImplemented log aggregation using Infrastructure as Code, processing 5000+ logs/day",
+      "technologies": [
+        "Datadog",
+        "K3s",
+        "Argo Workflows",
+        "Kale",
+        "Infrastructure as Code",
+        "Tekton"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-06",
+      "end_date": "2021-08",
+      "duration": "2017-06 – 2021-08",
+      "duration_months": 50,
+      "description": "Designed and implemented infrastructure as code using GitLab CI, managing 100000+ servers\nBuilt disaster recovery solution using PowerShell, achieving RTO of 280ms\nEstablished chaos engineering practices using CircleCI, improving system resilience\nCreated monitoring and alerting system using GitLab CI, reducing MTTR by 40%",
+      "technologies": [
+        "GitLab CI",
+        "Zero Trust",
+        "Linkerd",
+        "PowerShell",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Buchanan LLC Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Why class discover turn raise chance former different\" — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Go",
+    "YAML",
+    "Terraform",
+    "CloudFormation",
+    "CDK",
+    "Helm",
+    "Ansible",
+    "Docker",
+    "Linkerd",
+    "Skopeo",
+    "K3s",
+    "CircleCI",
+    "Tekton",
+    "Opsgenie",
+    "PagerDuty",
+    "Prometheus",
+    "Datadog",
+    "ELK Stack",
+    "Hetzner",
+    "Linode",
+    "Oracle Cloud",
+    "Azure",
+    "TensorFlow Serving",
+    "Kale",
+    "Seldon",
+    "MLflow",
+    "Kubeflow",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "ParseLab",
+    "Figma",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9560,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:26:02.847992",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "full_name": "Catherine Cook",
+  "email": "catherine.cook@protonmail.com",
+  "location": "Port Heather, Australia",
+  "years_of_experience": 2.3,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Catherine Cook",
+    "email": "catherine.cook@protonmail.com",
+    "phone": "6607810998",
+    "location": "Port Heather, Australia",
+    "linkedin_url": null,
+    "github_url": "https://github.com/catherinecook",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 2 years building production systems. Skilled in Go, Bash, Helm with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Built disaster recovery solution using Seldon, achieving RTO of 137ms\nImplemented security scanning using Buildah, identifying 100000+ vulnerabilities\nEstablished chaos engineering practices using Seldon, improving system resilience\nCreated monitoring and alerting system using Grafana, reducing MTTR by 27%",
+      "technologies": [
+        "Grafana",
+        "Seldon",
+        "CloudFormation",
+        "Buildah"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2023",
+      "gpa": "3.51",
+      "activities": null
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": "3.84",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed Secrets Management leveraging Bash microservices architecture with Jenkins for caching",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Jenkins"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Kubernetes Cluster using TensorFlow Serving, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Bash",
+        "TensorFlow Serving"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Implemented Disaster Recovery System using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Datadog"
+      ],
+      "url": "https://github.com/catherinecook/feature-store",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Helm",
+    "ArgoCD",
+    "Terraform",
+    "CloudFormation",
+    "Ansible",
+    "Podman",
+    "Kubernetes",
+    "Jenkins",
+    "CircleCI",
+    "Prometheus",
+    "Grafana",
+    "Datadog",
+    "Thanos",
+    "Hetzner",
+    "Azure",
+    "GCP",
+    "AWS",
+    "Alibaba Cloud",
+    "MLflow",
+    "Kubeflow",
+    "Seldon",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "SRE Practices",
+    "Incident Management",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "GitOps"
+  ],
+  "companies": [
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "MIT"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3793,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:12:42.716546",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

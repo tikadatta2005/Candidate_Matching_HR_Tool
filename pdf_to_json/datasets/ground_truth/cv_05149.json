@@ -1,0 +1,291 @@
+{
+  "full_name": "Holly Johnson",
+  "email": "holly.johnson@yahoo.com",
+  "location": "Warrenport, USA",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Holly Johnson",
+    "email": "holly.johnson@yahoo.com",
+    "phone": "934.290.2506x273",
+    "location": "Warrenport, USA",
+    "linkedin_url": "https://linkedin.com/in/holly-johnson",
+    "github_url": "https://github.com/hollyjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in C#, Ruby, Spring Boot.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Led migration from monolithic to microservices using FastAPI, improving system scalability by 31%\nReduced infrastructure costs by 40% through optimization using PostgreSQL\nBuilt event-driven architecture using FastAPI, processing 100000+ events daily",
+      "technologies": [
+        "FastAPI",
+        "Flask",
+        "Spring Boot",
+        "Heroku",
+        "PostgreSQL",
+        "TDD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-12",
+      "end_date": "2023-10",
+      "duration": "2019-12 – 2023-10",
+      "duration_months": 46,
+      "description": "Developed real-time data processing pipeline using Actix, handling 10000+ messages/second\nImplemented caching layer with Fly.io, reducing database load by 35%\nImplemented caching layer with LangChain, reducing database load by 66%",
+      "technologies": [
+        "Fly.io",
+        "Actix",
+        "Express.js",
+        "LangChain"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2018-12",
+      "end_date": "2019-12",
+      "duration": "2018-12 – 2019-12",
+      "duration_months": 12,
+      "description": "Created authentication and authorization system using DigitalOcean, securing 100000+ user accounts\nDesigned and implemented microservices architecture using Flask, handling 50000+ concurrent users\nDeveloped real-time data processing pipeline using DigitalOcean, handling 5000+ documents/second\nBuilt automated CI/CD pipelines with DigitalOcean, reducing deployment time by 43%",
+      "technologies": [
+        "Flask",
+        "DigitalOcean",
+        "PlanetScale"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Ruby",
+    "Spring Boot",
+    "NestJS",
+    "Gin",
+    "Neon",
+    "Elasticsearch",
+    "Ansible",
+    "gRPC",
+    "ArgoCD",
+    "Docker",
+    "Terraform",
+    "Railway",
+    "Heroku",
+    "Render",
+    "AWS Bedrock",
+    "Anthropic",
+    "Hugging Face",
+    "OpenAI API",
+    "TDD",
+    "GraphQL",
+    "Microservices"
+  ],
+  "companies": [
+    "Tesla",
+    "Quantum Edge",
+    "Apple"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "API Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "McGill University",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5149,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:27:24.509018",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

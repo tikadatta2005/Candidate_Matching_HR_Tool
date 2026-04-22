@@ -1,0 +1,323 @@
+{
+  "full_name": "Jennifer Scott",
+  "email": "jennifer.scott@outlook.com",
+  "location": "Lake Valerieland, UK",
+  "years_of_experience": 7.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Scott",
+    "email": "jennifer.scott@outlook.com",
+    "phone": "8176229766",
+    "location": "Lake Valerieland, UK",
+    "linkedin_url": "https://linkedin.com/in/jennifer-scott",
+    "github_url": "https://github.com/jenniferscott",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Rust, Go, HCL with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built automated backup solution using ELK Stack, ensuring 5000% data protection\nImplemented container orchestration using Envoy, managing 10000+ containers",
+      "technologies": [
+        "ELK Stack",
+        "GitOps",
+        "Envoy"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-08",
+      "end_date": "2023-06",
+      "duration": "2019-08 – 2023-06",
+      "duration_months": 46,
+      "description": "Designed and implemented infrastructure as code using Linode, managing 5000+ servers\nCreated monitoring and alerting system using Linode, reducing MTTR by 46%\nEstablished GitOps workflows using Grafana, improving deployment frequency by 32%\nImplemented container orchestration using Linode, managing 50000+ containers",
+      "technologies": [
+        "Grafana",
+        "Terraform",
+        "Linode",
+        "GitOps",
+        "Prometheus",
+        "PagerDuty"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-10",
+      "end_date": "2019-06",
+      "duration": "2018-10 – 2019-06",
+      "duration_months": 8,
+      "description": "Implemented log aggregation using Kubeflow, processing 1000+ logs/day\nBuilt automated backup solution using Opsgenie, ensuring 100% data protection",
+      "technologies": [
+        "DigitalOcean",
+        "SRE Practices",
+        "Linkerd",
+        "ELK Stack",
+        "Kubeflow",
+        "Opsgenie"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Disaster Recovery System using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Rust",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lin-Young Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "HCL",
+    "PowerShell",
+    "YAML",
+    "Pulumi",
+    "Ansible",
+    "ArgoCD",
+    "Skopeo",
+    "Kubernetes",
+    "Linkerd",
+    "CircleCI",
+    "Azure DevOps",
+    "GitLab CI",
+    "Datadog",
+    "Thanos",
+    "Hetzner",
+    "Oracle Cloud",
+    "AWS",
+    "DigitalOcean",
+    "Kubeflow",
+    "TorchServe",
+    "Kale",
+    "Zero Trust",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "PromptStack",
+    "DataPulse",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9811,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:28:25.278715",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

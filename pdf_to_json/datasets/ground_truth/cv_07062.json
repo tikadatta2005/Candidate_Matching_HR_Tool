@@ -1,0 +1,263 @@
+{
+  "full_name": "John Carter",
+  "email": "john.carter@carter.dev",
+  "location": "West Juliehaven, Germany",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Carter",
+    "email": "john.carter@carter.dev",
+    "phone": "(483)320-2474",
+    "location": "West Juliehaven, Germany",
+    "linkedin_url": "https://linkedin.com/in/john-carter",
+    "github_url": "https://github.com/johncarter",
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in Julia, Python, R with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Designed data warehousing solution using Statistical Modeling, enabling analytics on 10000+ records\nImplemented A/B testing framework using MLflow, running 100000+ experiments\nDeveloped data visualization tools using Statistical Modeling, used by 500+ analysts",
+      "technologies": [
+        "Scikit-learn",
+        "MLflow",
+        "PostgreSQL",
+        "Statistical Modeling"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2021-09",
+      "end_date": "2022-05",
+      "duration": "2021-09 – 2022-05",
+      "duration_months": 8,
+      "description": "Developed computer vision models using RAG, achieving 18% accuracy\nBuilt end-to-end ML pipeline using RAG, processing 50000+ samples daily\nDeveloped computer vision models using DVC, achieving 34% accuracy\nDeveloped data visualization tools using DVC, used by 50000+ analysts",
+      "technologies": [
+        "DVC",
+        "Kubeflow",
+        "Weights & Biases",
+        "RAG"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2018-04",
+      "end_date": "2021-06",
+      "duration": "2018-04 – 2021-06",
+      "duration_months": 38,
+      "description": "Created feature engineering pipeline using Vector Databases, reducing preprocessing time by 30%\nBuilt real-time analytics dashboard using GCP Vertex AI, used by 5000+ stakeholders\nBuilt end-to-end ML pipeline using Databricks, processing 50000+ samples daily",
+      "technologies": [
+        "Vector Databases",
+        "GCP Vertex AI",
+        "Databricks",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": "3.16",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Dark visit any event add fact do fill\" — ArXiv 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Python",
+    "R",
+    "Scala",
+    "LlamaIndex",
+    "Scikit-learn",
+    "Neptune",
+    "Dagster",
+    "BigQuery",
+    "PostgreSQL",
+    "Databricks",
+    "Weaviate",
+    "Bedrock",
+    "GCP Vertex AI",
+    "Azure ML",
+    "Databricks",
+    "NLP",
+    "MLOps",
+    "Vector Databases",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "Palantir",
+    "SkillBridge",
+    "Google"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "NLP Engineer",
+    "Data Analyst"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "MIT"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7062,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:43:21.207823",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

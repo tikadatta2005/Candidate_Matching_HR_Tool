@@ -1,0 +1,310 @@
+{
+  "full_name": "Charles Benjamin",
+  "email": "charles.benjamin@gmail.com",
+  "location": "Adamborough, Brazil",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Charles Benjamin",
+    "email": "charles.benjamin@gmail.com",
+    "phone": "983-286-8612x358",
+    "location": "Adamborough, Brazil",
+    "linkedin_url": "https://linkedin.com/in/charles-benjamin",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, Rust, and Terraform. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built CI/CD pipelines using Buildah, reducing deployment time from 14s to 209ms\nCreated monitoring and alerting system using AWS, reducing MTTR by 43%\nBuilt automated backup solution using Linode, ensuring 1000% data protection",
+      "technologies": [
+        "Istio",
+        "AWS",
+        "Linode",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-11",
+      "end_date": "2025-03",
+      "duration": "2021-11 – 2025-03",
+      "duration_months": 40,
+      "description": "Implemented container orchestration using SRE Practices, managing 5000+ containers\nEstablished chaos engineering practices using Crossplane, improving system resilience\nImplemented log aggregation using SRE Practices, processing 500+ logs/day\nImplemented log aggregation using Crossplane, processing 50000+ logs/day",
+      "technologies": [
+        "Python",
+        "Crossplane",
+        "ELK Stack",
+        "SRE Practices"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-08",
+      "duration": "2017-05 – 2021-08",
+      "duration_months": 51,
+      "description": "Implemented security scanning using Kubernetes, identifying 500+ vulnerabilities\nBuilt CI/CD pipelines using MLOps, reducing deployment time from 28s to 216ms\nImplemented log aggregation using Kubernetes, processing 100000+ logs/day",
+      "technologies": [
+        "MLOps",
+        "Buildah",
+        "Kubernetes",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Built Container Registry using Python and Istio, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "Rust",
+        "Istio"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Built CI/CD Pipeline with GitLab CI and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "Rust",
+        "GitLab CI"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "Terraform",
+    "Pulumi",
+    "Ansible",
+    "CloudFormation",
+    "Podman",
+    "Linkerd",
+    "GitHub Actions",
+    "Argo Workflows",
+    "CircleCI",
+    "Azure DevOps",
+    "GitLab CI",
+    "Grafana",
+    "PagerDuty",
+    "Opsgenie",
+    "Datadog",
+    "AWS",
+    "Alibaba Cloud",
+    "Azure",
+    "MLflow",
+    " Triton Inference Server",
+    "TorchServe",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Snowflake",
+    "Supabase",
+    "Google"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2765,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:01:10.254494",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

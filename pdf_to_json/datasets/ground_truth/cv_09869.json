@@ -1,0 +1,292 @@
+{
+  "full_name": "Stacy Black",
+  "email": "stacy.black@gmail.com",
+  "location": "East Kellyfurt, Singapore",
+  "years_of_experience": 3.5,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stacy Black",
+    "email": "stacy.black@gmail.com",
+    "phone": "8548768246",
+    "location": "East Kellyfurt, Singapore",
+    "linkedin_url": "https://linkedin.com/in/stacy-black",
+    "github_url": null,
+    "portfolio_url": "https://stacyblack.dev"
+  },
+  "summary": "Experienced software engineer with expertise in MATLAB, Julia, and LangChain. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built end-to-end ML pipeline using LightGBM, processing 10000+ samples daily\nCreated feature engineering pipeline using OpenAI API, reducing preprocessing time by 59%\nBuilt end-to-end ML pipeline using OpenAI API, processing 1000+ samples daily",
+      "technologies": [
+        "NumPy",
+        "OpenAI API",
+        "LightGBM"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2023-05",
+      "end_date": "2025-03",
+      "duration": "2023-05 – 2025-03",
+      "duration_months": 22,
+      "description": "Designed data warehousing solution using JAX, enabling analytics on 1000+ records\nDesigned data warehousing solution using JAX, enabling analytics on 5000+ records",
+      "technologies": [
+        "XGBoost",
+        "Statistical Modeling",
+        "AWS SageMaker",
+        "JAX"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2022-02",
+      "end_date": "2023-04",
+      "duration": "2022-02 – 2023-04",
+      "duration_months": 14,
+      "description": "Developed data visualization tools using Weights & Biases, used by 5000+ analysts\nBuilt real-time analytics dashboard using Weights & Biases, used by 500+ stakeholders\nCreated recommendation system using Computer Vision, increasing user engagement by 65%",
+      "technologies": [
+        "Weaviate",
+        "Computer Vision",
+        "Weights & Biases"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": "2.96",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Built Anomaly Detection System using MATLAB and Julia, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "MATLAB",
+        "Julia",
+        "Fine-tuning"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built A/B Testing Framework using MATLAB and Julia, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "MATLAB",
+        "Julia",
+        "AWS SageMaker"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Julia",
+    "LangChain",
+    "Hugging Face",
+    "LightGBM",
+    "Claude API",
+    "MLflow",
+    "Spark",
+    "Neo4j",
+    "Databricks",
+    "Pinecone",
+    "Weaviate",
+    "Azure ML",
+    "Lambda Labs",
+    "Fine-tuning",
+    "LLM Evaluation",
+    "RAG",
+    "Deep Learning",
+    "Vector Databases"
+  ],
+  "companies": [
+    "Meta",
+    "Block",
+    "Netflix"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "NLP Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9869,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:28:57.862038",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

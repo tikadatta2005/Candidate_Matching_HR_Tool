@@ -1,0 +1,299 @@
+{
+  "full_name": "Meagan Johnston",
+  "email": "meagan.johnston@gmail.com",
+  "location": "Garyburgh, India",
+  "years_of_experience": 3.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Meagan Johnston",
+    "email": "meagan.johnston@gmail.com",
+    "phone": "(493)295-7875x2070",
+    "location": "Garyburgh, India",
+    "linkedin_url": "https://linkedin.com/in/meagan-johnston",
+    "github_url": "https://github.com/meaganjohnston",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 3 years building production systems. Skilled in Python, HCL, YAML with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Designed and implemented infrastructure as code using CDK, managing 10000+ servers\nImplemented log aggregation using CDK, processing 1000+ logs/day\nBuilt disaster recovery solution using CDK, achieving RTO of 298ms",
+      "technologies": [
+        "CDK",
+        " Triton Inference Server",
+        "Ansible",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Created Kubernetes Cluster leveraging Python for core functionality and HCL for optimization",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Python"
+      ],
+      "url": "https://github.com/meaganjohnston/prompt-playground",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "HCL",
+    "YAML",
+    "CDK",
+    "Crossplane",
+    "Terraform",
+    "Pulumi",
+    "CloudFormation",
+    "Istio",
+    "Envoy",
+    "Podman",
+    "GitLab CI",
+    "Tekton",
+    "Azure DevOps",
+    "CircleCI",
+    "Jenkins",
+    "Opsgenie",
+    "Grafana",
+    "VictoriaMetrics",
+    "Hetzner",
+    "Linode",
+    "GCP",
+    "Oracle Cloud",
+    "Seldon",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kubeflow",
+    "MLflow",
+    "GitOps",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Release Engineer"
+  ],
+  "universities": [
+    "UT Austin",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 845,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:44:22.671152",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

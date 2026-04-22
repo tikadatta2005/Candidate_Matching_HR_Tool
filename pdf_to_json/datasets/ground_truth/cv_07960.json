@@ -1,0 +1,389 @@
+{
+  "full_name": "Victoria Lane",
+  "email": "victoria.lane@lane.dev",
+  "location": "Pollardmouth, UK",
+  "years_of_experience": 13.6,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Victoria Lane",
+    "email": "victoria.lane@lane.dev",
+    "phone": "553-595-2550x75426",
+    "location": "Pollardmouth, UK",
+    "linkedin_url": "https://linkedin.com/in/victoria-lane",
+    "github_url": "https://github.com/victorialane",
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in HCL, Rust, PowerShell with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Built automated backup solution using Grafana, ensuring 500% data protection\nEstablished GitOps workflows using Grafana, improving deployment frequency by 49%\nImplemented log aggregation using VictoriaMetrics, processing 10000+ logs/day",
+      "technologies": [
+        "GitOps",
+        "Grafana",
+        "VictoriaMetrics",
+        "Kubeflow",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-09",
+      "end_date": "2023-02",
+      "duration": "2018-09 – 2023-02",
+      "duration_months": 53,
+      "description": "Built CI/CD pipelines using Linkerd, reducing deployment time from 27s to 78ms\nBuilt disaster recovery solution using Linkerd, achieving RTO of 185ms\nCreated self-service provisioning portal using Oracle Cloud, serving 100+ engineers",
+      "technologies": [
+        "Infrastructure as Code",
+        "Linkerd",
+        "Zero Trust",
+        "Oracle Cloud",
+        "CloudFormation",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-07",
+      "end_date": "2018-09",
+      "duration": "2015-07 – 2018-09",
+      "duration_months": 38,
+      "description": "Established chaos engineering practices using GitOps, improving system resilience\nImplemented security scanning using Alibaba Cloud, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Alibaba Cloud",
+        "Ansible",
+        "Kale",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2014-02",
+      "end_date": "2015-01",
+      "duration": "2014-02 – 2015-01",
+      "duration_months": 11,
+      "description": "Implemented security scanning using Azure DevOps, identifying 500+ vulnerabilities\nBuilt CI/CD pipelines using Go, reducing deployment time from 3s to 196ms\nImplemented log aggregation using MLflow, processing 1000+ logs/day\nBuilt automated backup solution using Jenkins, ensuring 500% data protection",
+      "technologies": [
+        "Jenkins",
+        "Azure DevOps",
+        "MLflow",
+        "Kale",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2011-09",
+      "end_date": "2013-12",
+      "duration": "2011-09 – 2013-12",
+      "duration_months": 27,
+      "description": "Created monitoring and alerting system using Azure, reducing MTTR by 48%\nBuilt CI/CD pipelines using Azure, reducing deployment time from 12s to 189ms\nCreated self-service provisioning portal using Grafana, serving 1000+ engineers",
+      "technologies": [
+        "Grafana",
+        "Helm",
+        "Buildah",
+        "PagerDuty",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Developed Observability Dashboard using HCL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "HCL",
+        "Rust"
+      ],
+      "url": "https://github.com/victorialane/task-scheduler",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "PowerShell",
+    "ArgoCD",
+    "Crossplane",
+    "Helm",
+    "CDK",
+    "Pulumi",
+    "Skopeo",
+    "Kubernetes",
+    "Docker",
+    "Linkerd",
+    "Envoy",
+    "GitHub Actions",
+    "CircleCI",
+    "Jenkins",
+    "Grafana",
+    "PagerDuty",
+    "Datadog",
+    "ELK Stack",
+    "Prometheus",
+    "GCP",
+    "Azure",
+    "DigitalOcean",
+    "Kubeflow",
+    " Triton Inference Server",
+    "MLflow",
+    "TorchServe",
+    "Kale",
+    "Incident Management",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Twilio",
+    "Snowflake",
+    "Palantir",
+    "HashiCorp",
+    "Vercel"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer",
+    "Release Engineer",
+    "Platform Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7960,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:03:46.077863",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

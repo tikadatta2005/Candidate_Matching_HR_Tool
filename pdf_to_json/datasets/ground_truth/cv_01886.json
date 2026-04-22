@@ -1,0 +1,354 @@
+{
+  "full_name": "Virginia Jensen",
+  "email": "virginia.jensen@jensen.dev",
+  "location": "New Robert, Brazil",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Virginia Jensen",
+    "email": "virginia.jensen@jensen.dev",
+    "phone": "889.886.2254",
+    "location": "New Robert, Brazil",
+    "linkedin_url": "https://linkedin.com/in/virginia-jensen",
+    "github_url": null,
+    "portfolio_url": "https://virginiajensen.dev"
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 5 years of experience designing and implementing scalable solutions using YAML, PowerShell, HCL. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Implemented container orchestration using  Triton Inference Server, managing 500+ containers\nBuilt disaster recovery solution using YAML, achieving RTO of 402ms",
+      "technologies": [
+        "Incident Management",
+        " Triton Inference Server",
+        "YAML",
+        "Podman"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-03",
+      "end_date": "2024-08",
+      "duration": "2021-03 – 2024-08",
+      "duration_months": 41,
+      "description": "Established chaos engineering practices using Buildah, improving system resilience\nBuilt CI/CD pipelines using Buildah, reducing deployment time from 5s to 460ms\nEstablished chaos engineering practices using CDK, improving system resilience",
+      "technologies": [
+        "ArgoCD",
+        "Buildah",
+        "Grafana",
+        "GitHub Actions",
+        "CDK",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": "3.05",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": "3.12",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Work art growth health environmental never nice fine make\" — EMNLP 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "HCL",
+    "Bash",
+    "Rust",
+    "Crossplane",
+    "CloudFormation",
+    "Terraform",
+    "ArgoCD",
+    "Ansible",
+    "Podman",
+    "Linkerd",
+    "Envoy",
+    "GitLab CI",
+    "CircleCI",
+    "GitHub Actions",
+    "ELK Stack",
+    "Prometheus",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Datadog",
+    "Hetzner",
+    "GCP",
+    "Alibaba Cloud",
+    "AWS",
+    "TorchServe",
+    "MLflow",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Kale",
+    "GitOps",
+    "Infrastructure as Code",
+    "Incident Management",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Shopify",
+    "Figma"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1886,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:05.136483",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

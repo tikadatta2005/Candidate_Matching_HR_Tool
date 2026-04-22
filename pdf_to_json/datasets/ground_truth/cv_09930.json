@@ -1,0 +1,281 @@
+{
+  "full_name": "Kyle Mitchell PhD",
+  "email": "kyle.mitchell.phd@phd.dev",
+  "location": "Whitakerside, Germany",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kyle Mitchell PhD",
+    "email": "kyle.mitchell.phd@phd.dev",
+    "phone": "+1-364-520-0089x436",
+    "location": "Whitakerside, Germany",
+    "linkedin_url": "https://linkedin.com/in/kyle-mitchell-phd",
+    "github_url": "https://github.com/kylemitchellphd",
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Go, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Implemented SIEM solution using Wireshark, processing 100+ logs/day\nImplemented security monitoring using Elasticsearch, detecting 50000+ threats\nBuilt secure CI/CD pipeline using SonarQube, preventing 50000+ security issues",
+      "technologies": [
+        "SonarQube",
+        "Elasticsearch",
+        "Wireshark"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2019-04",
+      "end_date": "2022-02",
+      "duration": "2019-04 – 2022-02",
+      "duration_months": 34,
+      "description": "Implemented SIEM solution using CrowdStrike, processing 1000+ logs/day\nDeveloped threat intelligence platform using Hashicorp Vault, tracking 100+ threats\nConducted penetration testing using Azure Sentinel, identifying 1000+ vulnerabilities\nImplemented identity management using Wireshark, securing 100+ user identities",
+      "technologies": [
+        "Azure Sentinel",
+        "Wireshark",
+        "PostgreSQL",
+        "Hashicorp Vault",
+        "CrowdStrike"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Ethical Hacking Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Implemented Incident Response Platform using Metasploit, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Metasploit",
+        "Sigma",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Threat Intelligence Feed with Bash and Sigma, serving 10,000+ daily active users",
+      "technologies": [
+        "Sigma",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Access Control System using Sigma, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Sigma",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": "https://github.com/kylemitchellphd/chatbot-framework",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2020",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Bash",
+    "Metasploit",
+    "Sigma",
+    "Splunk",
+    "Nessus",
+    "Nmap",
+    "Trivy",
+    "Elasticsearch",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "SOC2 Compliance",
+    "Zero Trust Architecture",
+    "SAST/DAST",
+    "Incident Response",
+    "OWASP Top 10"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Security Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9930,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:29:32.814890",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

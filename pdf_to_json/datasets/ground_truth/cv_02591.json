@@ -1,0 +1,382 @@
+{
+  "full_name": "Cody Krueger",
+  "email": "cody.krueger@krueger.dev",
+  "location": "Bryantown, UAE",
+  "years_of_experience": 11.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Cody Krueger",
+    "email": "cody.krueger@krueger.dev",
+    "phone": "(204)329-7581",
+    "location": "Bryantown, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/codykrueger",
+    "portfolio_url": "https://codykrueger.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 12 years driving technical strategy and team excellence. Expert in Go, PowerShell, YAML with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Created self-service provisioning portal using Azure, serving 5000+ engineers\nDesigned and implemented infrastructure as code using Jenkins, managing 5000+ servers\nOptimized cloud infrastructure using Jenkins, reducing costs by 38%",
+      "technologies": [
+        "Jenkins",
+        "Azure",
+        "Thanos",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-04",
+      "end_date": "2023-03",
+      "duration": "2020-04 – 2023-03",
+      "duration_months": 35,
+      "description": "Designed and implemented infrastructure as code using Chaos Engineering, managing 100000+ servers\nBuilt automated backup solution using Helm, ensuring 100% data protection\nImplemented container orchestration using Helm, managing 1000+ containers",
+      "technologies": [
+        "MLOps",
+        "Chaos Engineering",
+        "Hetzner",
+        "Linkerd",
+        "Helm",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-03",
+      "end_date": "2020-04",
+      "duration": "2018-03 – 2020-04",
+      "duration_months": 25,
+      "description": "Established GitOps workflows using GitOps, improving deployment frequency by 45%\nCreated self-service provisioning portal using TorchServe, serving 500+ engineers",
+      "technologies": [
+        "TorchServe",
+        "Buildah",
+        "GitOps",
+        "Opsgenie",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2014-02",
+      "end_date": "2018-02",
+      "duration": "2014-02 – 2018-02",
+      "duration_months": 48,
+      "description": "Designed and implemented infrastructure as code using DigitalOcean, managing 500+ servers\nCreated self-service provisioning portal using Pulumi, serving 500+ engineers\nImplemented container orchestration using DigitalOcean, managing 5000+ containers\nDesigned and implemented infrastructure as code using Incident Management, managing 1000+ servers",
+      "technologies": [
+        "MLflow",
+        "Kale",
+        "Pulumi",
+        "Incident Management",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Infrastructure as Code with HCL and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Auto-scaling Solution leveraging Rust for core functionality and Go for optimization",
+      "technologies": [
+        "Rust",
+        "Go",
+        "HCL"
+      ],
+      "url": "https://github.com/codykrueger/datapipe-cli",
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed and implemented Kubernetes Cluster with PowerShell, integrating with Rust for seamless data flow",
+      "technologies": [
+        "PowerShell",
+        "HCL",
+        "Rust"
+      ],
+      "url": "https://github.com/codykrueger/graph-query-builder",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Luna, Hernandez and Mccall Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "YAML",
+    "Rust",
+    "HCL",
+    "Crossplane",
+    "ArgoCD",
+    "Pulumi",
+    "Helm",
+    "Terraform",
+    "Podman",
+    "Kubernetes",
+    "Docker",
+    "Argo Workflows",
+    "GitHub Actions",
+    "CircleCI",
+    "Jenkins",
+    "Tekton",
+    "PagerDuty",
+    "ELK Stack",
+    "Opsgenie",
+    "Thanos",
+    "VictoriaMetrics",
+    "Azure",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Kale",
+    "TorchServe",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Uber",
+    "Confluent",
+    "CodeReview.io",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2591,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:59:13.145870",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

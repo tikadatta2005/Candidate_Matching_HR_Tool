@@ -1,0 +1,372 @@
+{
+  "full_name": "Maria Rice",
+  "email": "maria.rice@protonmail.com",
+  "location": "Bellborough, Brazil",
+  "years_of_experience": 10.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Maria Rice",
+    "email": "maria.rice@protonmail.com",
+    "phone": "(670)432-5683x7499",
+    "location": "Bellborough, Brazil",
+    "linkedin_url": "https://linkedin.com/in/maria-rice",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, PowerShell, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Created monitoring and alerting system using Python, reducing MTTR by 33%\nEstablished GitOps workflows using Zero Trust, improving deployment frequency by 21%\nImplemented log aggregation using Python, processing 10000+ logs/day\nCreated monitoring and alerting system using Tekton, reducing MTTR by 44%",
+      "technologies": [
+        "Tekton",
+        "Python",
+        "Zero Trust"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-07",
+      "end_date": "2021-07",
+      "duration": "2018-07 – 2021-07",
+      "duration_months": 36,
+      "description": "Optimized cloud infrastructure using PowerShell, reducing costs by 59%\nEstablished GitOps workflows using Incident Management, improving deployment frequency by 55%\nImplemented security scanning using PowerShell, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Envoy",
+        "SRE Practices",
+        "Incident Management",
+        "HCL",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-03",
+      "end_date": "2018-04",
+      "duration": "2015-03 – 2018-04",
+      "duration_months": 37,
+      "description": "Implemented log aggregation using Docker, processing 50000+ logs/day\nImplemented container orchestration using Docker, managing 50000+ containers\nBuilt disaster recovery solution using Docker, achieving RTO of 243ms\nDesigned and implemented infrastructure as code using Docker, managing 100+ servers",
+      "technologies": [
+        "YAML",
+        "PagerDuty",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2014-08",
+      "end_date": "2015-02",
+      "duration": "2014-08 – 2015-02",
+      "duration_months": 6,
+      "description": "Built automated backup solution using Go, ensuring 50000% data protection\nImplemented log aggregation using Ansible, processing 1000+ logs/day\nEstablished chaos engineering practices using Go, improving system resilience\nCreated monitoring and alerting system using CDK, reducing MTTR by 52%",
+      "technologies": [
+        "Ansible",
+        "TensorFlow Serving",
+        "CDK",
+        "Go",
+        "PagerDuty",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "3.39",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Disaster Recovery System using PowerShell and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "PowerShell",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Campaign professional such computer nice with analysis\" — CVPR 2020",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Rust",
+    "Python",
+    "Bash",
+    "Crossplane",
+    "ArgoCD",
+    "Ansible",
+    "Linkerd",
+    "Buildah",
+    "K3s",
+    "Kubernetes",
+    "Skopeo",
+    "Jenkins",
+    "Argo Workflows",
+    "Tekton",
+    "VictoriaMetrics",
+    "Thanos",
+    "ELK Stack",
+    "Azure",
+    "Hetzner",
+    "Linode",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    " Triton Inference Server",
+    "Kubeflow",
+    "MLflow",
+    "Seldon",
+    "Zero Trust",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Twilio",
+    "DataPulse",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "SRE",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6202,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:42.848798",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

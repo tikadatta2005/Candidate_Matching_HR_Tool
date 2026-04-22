@@ -1,0 +1,388 @@
+{
+  "full_name": "Jo Hart",
+  "email": "jo.hart@gmail.com",
+  "location": "Martinezfurt, UAE",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jo Hart",
+    "email": "jo.hart@gmail.com",
+    "phone": "+1-210-213-2278",
+    "location": "Martinezfurt, UAE",
+    "linkedin_url": "https://linkedin.com/in/jo-hart",
+    "github_url": "https://github.com/johart",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Python, YAML, HCL. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Optimized cloud infrastructure using Jenkins, reducing costs by 47%\nImplemented log aggregation using Python, processing 50000+ logs/day",
+      "technologies": [
+        "Python",
+        "CDK",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-12",
+      "end_date": "2023-02",
+      "duration": "2019-12 – 2023-02",
+      "duration_months": 38,
+      "description": "Designed and implemented infrastructure as code using Tekton, managing 10000+ servers\nCreated self-service provisioning portal using ELK Stack, serving 50000+ engineers\nImplemented container orchestration using Opsgenie, managing 10000+ containers",
+      "technologies": [
+        "ELK Stack",
+        "Tekton",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-06",
+      "end_date": "2019-06",
+      "duration": "2015-06 – 2019-06",
+      "duration_months": 48,
+      "description": "Designed and implemented infrastructure as code using PagerDuty, managing 500+ servers\nImplemented container orchestration using PagerDuty, managing 100+ containers\nOptimized cloud infrastructure using Istio, reducing costs by 33%\nBuilt automated backup solution using PagerDuty, ensuring 500% data protection",
+      "technologies": [
+        "Linode",
+        "Skopeo",
+        "Docker",
+        "PagerDuty",
+        "Thanos",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.42",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Created Chaos Engineering Framework leveraging YAML for core functionality and HCL for optimization",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Auto-scaling Solution leveraging Python microservices architecture with YAML for caching",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "Python"
+      ],
+      "url": "https://github.com/johart/graph-query-builder",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Option strategy site sometimes real that also foreign member skin\" — ArXiv 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "YAML",
+    "HCL",
+    "Crossplane",
+    "Terraform",
+    "Helm",
+    "CloudFormation",
+    "Pulumi",
+    "Envoy",
+    "Buildah",
+    "K3s",
+    "Podman",
+    "Linkerd",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Tekton",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Grafana",
+    "ELK Stack",
+    "Linode",
+    "Hetzner",
+    "Azure",
+    "GCP",
+    " Triton Inference Server",
+    "Kubeflow",
+    "MLflow",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Twilio",
+    "DeployFast",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "NUS",
+    "Technion"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8818,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:18:56.949343",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

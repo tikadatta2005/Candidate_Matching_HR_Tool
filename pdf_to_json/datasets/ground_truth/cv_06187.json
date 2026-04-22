@@ -1,0 +1,365 @@
+{
+  "full_name": "Brianna Turner",
+  "email": "brianna.turner@turner.dev",
+  "location": "Montesberg, UAE",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brianna Turner",
+    "email": "brianna.turner@turner.dev",
+    "phone": "568-711-9243x706",
+    "location": "Montesberg, UAE",
+    "linkedin_url": "https://linkedin.com/in/brianna-turner",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in Go, Bash, Rust with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Built CI/CD pipelines using CircleCI, reducing deployment time from 12s to 119ms\nImplemented security scanning using Bash, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "Bash",
+        "Kubernetes",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-10",
+      "end_date": "2021-10",
+      "duration": "2017-10 – 2021-10",
+      "duration_months": 48,
+      "description": "Built disaster recovery solution using Datadog, achieving RTO of 69ms\nCreated monitoring and alerting system using Datadog, reducing MTTR by 49%",
+      "technologies": [
+        "Podman",
+        "Skopeo",
+        "Go",
+        "Datadog",
+        "Azure DevOps",
+        "ELK Stack"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Created Kubernetes Cluster leveraging Python for core functionality and Bash for optimization",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built Kubernetes Cluster using YAML and Rust, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "YAML",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented Monitoring System with Bash, integrating with Python for seamless data flow",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Williams, Hamilton and Khan Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Rust",
+    "YAML",
+    "Python",
+    "CDK",
+    "Terraform",
+    "Helm",
+    "ArgoCD",
+    "Ansible",
+    "Istio",
+    "Docker",
+    "Linkerd",
+    "Podman",
+    "Buildah",
+    "CircleCI",
+    "GitHub Actions",
+    "Prometheus",
+    "ELK Stack",
+    "Thanos",
+    "Datadog",
+    "Opsgenie",
+    "DigitalOcean",
+    "Linode",
+    "Azure",
+    "TorchServe",
+    "Seldon",
+    "Kubeflow",
+    "Zero Trust",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "Figma",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "NUS",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6187,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:35.789319",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

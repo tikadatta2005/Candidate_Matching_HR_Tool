@@ -1,0 +1,321 @@
+{
+  "full_name": "Jared Flores Jr.",
+  "email": "jared.flores.jr.@outlook.com",
+  "location": "Blakeport, UK",
+  "years_of_experience": 9.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jared Flores Jr.",
+    "email": "jared.flores.jr.@outlook.com",
+    "phone": "+1-739-623-2341x411",
+    "location": "Blakeport, UK",
+    "linkedin_url": "https://linkedin.com/in/jared-flores-jr.",
+    "github_url": "https://github.com/jaredfloresjr",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 9 years driving technical strategy and team excellence. Expert in Go, PowerShell, Terraform with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Implemented log aggregation using Hetzner, processing 1000+ logs/day\nEstablished chaos engineering practices using Hetzner, improving system resilience\nCreated self-service provisioning portal using Hetzner, serving 50000+ engineers\nOptimized cloud infrastructure using Buildah, reducing costs by 36%",
+      "technologies": [
+        "CloudFormation",
+        "Hetzner",
+        "Buildah"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-07",
+      "end_date": "2022-12",
+      "duration": "2018-07 – 2022-12",
+      "duration_months": 53,
+      "description": "Built automated backup solution using Thanos, ensuring 100% data protection\nBuilt disaster recovery solution using Thanos, achieving RTO of 88ms\nImplemented security scanning using K3s, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Jenkins",
+        "Incident Management",
+        "SRE Practices",
+        "K3s",
+        "Thanos",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-07",
+      "end_date": "2018-06",
+      "duration": "2017-07 – 2018-06",
+      "duration_months": 11,
+      "description": "Established chaos engineering practices using Rust, improving system resilience\nImplemented security scanning using VictoriaMetrics, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-10",
+      "end_date": "2017-01",
+      "duration": "2015-10 – 2017-01",
+      "duration_months": 15,
+      "description": "Built CI/CD pipelines using Argo Workflows, reducing deployment time from 13s to 307ms\nCreated self-service provisioning portal using Argo Workflows, serving 5000+ engineers\nEstablished chaos engineering practices using MLflow, improving system resilience",
+      "technologies": [
+        "Kubernetes",
+        "Argo Workflows",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Science central level yard agreement trial\" — ACM 2020",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2020",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Terraform",
+    "Crossplane",
+    "Linkerd",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions",
+    "GitLab CI",
+    "Argo Workflows",
+    "Datadog",
+    "Opsgenie",
+    "Thanos",
+    "Prometheus",
+    "DigitalOcean",
+    "Hetzner",
+    "Kubeflow",
+    "Kale",
+    "TorchServe",
+    "MLflow",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Notion",
+    "Notion",
+    "Cloudflare",
+    "Figma"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8935,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:20:04.389805",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

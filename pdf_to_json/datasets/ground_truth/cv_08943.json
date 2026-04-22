@@ -1,0 +1,294 @@
+{
+  "full_name": "Michael Daniel",
+  "email": "michael.daniel@protonmail.com",
+  "location": "Castillostad, Australia",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Daniel",
+    "email": "michael.daniel@protonmail.com",
+    "phone": "(788)645-3945",
+    "location": "Castillostad, Australia",
+    "linkedin_url": "https://linkedin.com/in/michael-daniel",
+    "github_url": "https://github.com/michaeldaniel",
+    "portfolio_url": "https://michaeldaniel.dev"
+  },
+  "summary": "Senior qa / testing engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Ruby, JavaScript, C# with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Built security testing automation using Azure, finding 1000+ vulnerabilities\nBuilt security testing automation using Test Automation, finding 1000+ vulnerabilities\nImplemented shift-left testing using Docker, reducing bug escape rate by 20%",
+      "technologies": [
+        "Docker",
+        "Test Automation",
+        "Azure",
+        "Java",
+        "BrowserStack",
+        "Playwright"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2022-02",
+      "end_date": "2024-01",
+      "duration": "2022-02 – 2024-01",
+      "duration_months": 23,
+      "description": "Created test data management using Appium, generating 50000+ test records\nImplemented shift-left testing using Java, reducing bug escape rate by 54%",
+      "technologies": [
+        "TDD",
+        "Selenium",
+        "Java",
+        "Appium",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2020-06",
+      "end_date": "2021-12",
+      "duration": "2020-06 – 2021-12",
+      "duration_months": 18,
+      "description": "Developed API testing framework using Git, testing 100000+ endpoints\nCreated test data management using Redis, generating 10000+ test records",
+      "technologies": [
+        "Performance Testing",
+        "Redis",
+        "TestNG",
+        "Appium",
+        "Git",
+        "Sauce Labs"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": "3.76",
+      "activities": "Quality Assurance"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SoapUI",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Java",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed Mobile Testing leveraging PyTest microservices architecture with Ruby for caching",
+      "technologies": [
+        "Ruby",
+        "PyTest",
+        "C#"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Created Security Testing leveraging PyTest for core functionality and Selenium for optimization",
+      "technologies": [
+        "Selenium",
+        "JavaScript",
+        "PyTest"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — IEEE 2021",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "JavaScript",
+    "C#",
+    "Selenium",
+    "JUnit",
+    "PyTest",
+    "TestNG",
+    "SoapUI",
+    "Git",
+    "MongoDB",
+    "MySQL",
+    "Redis",
+    "GCP",
+    "Azure",
+    "AWS",
+    "Test Automation",
+    "TDD",
+    "Security Testing",
+    "Performance Testing"
+  ],
+  "companies": [
+    "Figma",
+    "DataPulse",
+    "Apple"
+  ],
+  "job_titles": [
+    "QA Lead",
+    "Software QA Engineer",
+    "QA Lead"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8943,
+    "tier": "T5",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T14:20:08.532762",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

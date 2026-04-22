@@ -1,0 +1,394 @@
+{
+  "full_name": "John Brown",
+  "email": "john.brown@brown.dev",
+  "location": "Lake Franciscoburgh, Canada",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Brown",
+    "email": "john.brown@brown.dev",
+    "phone": "+1-701-962-7684x5740",
+    "location": "Lake Franciscoburgh, Canada",
+    "linkedin_url": "https://linkedin.com/in/john-brown",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Python, Go, HCL.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Built automated backup solution using TensorFlow Serving, ensuring 100000% data protection\nEstablished chaos engineering practices using Crossplane, improving system resilience\nDesigned and implemented infrastructure as code using Alibaba Cloud, managing 500+ servers\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 5000+ servers",
+      "technologies": [
+        "Istio",
+        "TensorFlow Serving",
+        "Crossplane",
+        "Linkerd",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-02",
+      "end_date": "2023-09",
+      "duration": "2023-02 – 2023-09",
+      "duration_months": 7,
+      "description": "Established GitOps workflows using Argo Workflows, improving deployment frequency by 34%\nOptimized cloud infrastructure using MLOps, reducing costs by 54%",
+      "technologies": [
+        "Argo Workflows",
+        "Infrastructure as Code",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-11",
+      "end_date": "2022-12",
+      "duration": "2019-11 – 2022-12",
+      "duration_months": 37,
+      "description": "Implemented log aggregation using CircleCI, processing 5000+ logs/day\nCreated self-service provisioning portal using TorchServe, serving 5000+ engineers\nBuilt disaster recovery solution using Argo Workflows, achieving RTO of 451ms\nImplemented log aggregation using TorchServe, processing 500+ logs/day",
+      "technologies": [
+        "Argo Workflows",
+        "CircleCI",
+        "GitHub Actions",
+        "TorchServe",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.85",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Created Container Registry leveraging Go for core functionality and HCL for optimization",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created Auto-scaling Solution leveraging HCL for core functionality and Go for optimization",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created Observability Dashboard leveraging HCL for core functionality and Go for optimization",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Long-Woods Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "HCL",
+    "YAML",
+    "CloudFormation",
+    "Helm",
+    "CDK",
+    "ArgoCD",
+    "Buildah",
+    "Skopeo",
+    "K3s",
+    "Envoy",
+    "Kubernetes",
+    "Jenkins",
+    "GitLab CI",
+    "CircleCI",
+    "Grafana",
+    "Datadog",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "GCP",
+    "TorchServe",
+    "TensorFlow Serving",
+    "MLflow",
+    "Kale",
+    "Kubeflow",
+    "GitOps",
+    "Infrastructure as Code",
+    "Zero Trust",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Twilio",
+    "CodeCraft Studios",
+    "Vercel"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9941,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:29:39.089469",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

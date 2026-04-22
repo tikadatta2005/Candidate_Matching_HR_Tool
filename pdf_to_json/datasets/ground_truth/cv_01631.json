@@ -1,0 +1,385 @@
+{
+  "full_name": "Robert Sanchez",
+  "email": "robert.sanchez@outlook.com",
+  "location": "Jenniferfurt, Singapore",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Robert Sanchez",
+    "email": "robert.sanchez@outlook.com",
+    "phone": "566.539.8464x84427",
+    "location": "Jenniferfurt, Singapore",
+    "linkedin_url": "https://linkedin.com/in/robert-sanchez",
+    "github_url": "https://github.com/robertsanchez",
+    "portfolio_url": "https://robertsanchez.dev"
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in Java, Node.js, Express.js with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Implemented caching layer with gRPC, reducing database load by 70%\nOptimized database queries using Spring Boot, improving query performance by 42%\nLed migration from monolithic to microservices using Nginx, improving system scalability by 42%\nImplemented caching layer with CI/CD, reducing database load by 17%",
+      "technologies": [
+        "CI/CD",
+        "MySQL",
+        "Spring Boot",
+        "Nginx",
+        "gRPC",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2021-08",
+      "end_date": "2023-05",
+      "duration": "2021-08 – 2023-05",
+      "duration_months": 21,
+      "description": "Developed real-time data processing pipeline using GitHub Actions, handling 500+ queries/second\nLed migration from monolithic to microservices using PlanetScale, improving system scalability by 59%",
+      "technologies": [
+        "Django",
+        "DynamoDB",
+        "GitHub Actions",
+        "LLM Integration",
+        "Kafka",
+        "PlanetScale"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2019-01",
+      "end_date": "2021-06",
+      "duration": "2019-01 – 2021-06",
+      "duration_months": 29,
+      "description": "Designed and implemented message queue system using Gin, processing 500+ messages/hour\nImplemented caching layer with Flask, reducing database load by 24%",
+      "technologies": [
+        "RabbitMQ",
+        "Agile",
+        "Flask",
+        "Gin"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2017-07",
+      "end_date": "2019-01",
+      "duration": "2017-07 – 2019-01",
+      "duration_months": 18,
+      "description": "Created authentication and authorization system using ASP.NET, securing 500+ user accounts\nBuilt event-driven architecture using Helm, processing 100000+ events daily\nLed migration from monolithic to microservices using ASP.NET, improving system scalability by 32%",
+      "technologies": [
+        "Helm",
+        "OpenAI API",
+        "ASP.NET",
+        "C#"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2015-11",
+      "end_date": "2017-02",
+      "duration": "2015-11 – 2017-02",
+      "duration_months": 15,
+      "description": "Developed real-time data processing pipeline using Neon, handling 500+ requests/second\nDeveloped real-time data processing pipeline using Neon, handling 100+ events/second\nDeveloped real-time data processing pipeline using Terraform, handling 5000+ transactions/second",
+      "technologies": [
+        "Neon",
+        "GraphQL",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "2.82",
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Developed Database Proxy using Flask, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Flask",
+        "Node.js",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed and implemented Auth Service with LlamaIndex, integrating with ASP.NET for seamless data flow",
+      "technologies": [
+        "ASP.NET",
+        "Java",
+        "LlamaIndex"
+      ],
+      "url": "https://github.com/robertsanchez/graph-query-builder",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Capital dream back run indicate law coach will\" — ArXiv 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Node.js",
+    "Express.js",
+    "LlamaIndex",
+    "Spring Boot",
+    "Flask",
+    "ASP.NET",
+    "PlanetScale",
+    "Elasticsearch",
+    "PostgreSQL",
+    "Neon",
+    "Nginx",
+    "Jenkins",
+    "Docker",
+    "Git",
+    "DigitalOcean",
+    "Cloudflare",
+    "Azure",
+    "Fly.io",
+    "Google Gemini",
+    "Azure OpenAI",
+    "OpenAI API",
+    "Replicate",
+    "Claude API",
+    "Scrum",
+    "Event-Driven Architecture",
+    "REST API Design",
+    "TDD"
+  ],
+  "companies": [
+    "Cloudflare",
+    "PipelineIO",
+    "Microsoft",
+    "Google",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "API Developer",
+    "Backend Developer",
+    "LLM Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1631,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:50:58.372158",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "full_name": "Bradley Wells",
+  "email": "bradley.wells@yahoo.com",
+  "location": "South Cory, France",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Bradley Wells",
+    "email": "bradley.wells@yahoo.com",
+    "phone": "871.387.8282",
+    "location": "South Cory, France",
+    "linkedin_url": "https://linkedin.com/in/bradley-wells",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in PHP, Rust, TypeScript with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built event-driven architecture using Jenkins, processing 10000+ events daily\nReduced infrastructure costs by 15% through optimization using Jenkins\nDeveloped real-time data processing pipeline using Jenkins, handling 100000+ documents/second",
+      "technologies": [
+        "ASP.NET",
+        "Fly.io",
+        "Jenkins",
+        "CockroachDB",
+        "Heroku",
+        "Git"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2024-07",
+      "end_date": "2025-04",
+      "duration": "2024-07 – 2025-04",
+      "duration_months": 9,
+      "description": "Designed and implemented message queue system using C#, processing 100000+ messages/hour\nBuilt automated CI/CD pipelines with C#, reducing deployment time by 31%\nMentored team of 7 junior developers on Ansible best practices\nArchitected and built RESTful APIs serving 500+ requests/day using C#, reducing response time by 45%",
+      "technologies": [
+        "C#",
+        "Ansible",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-10",
+      "end_date": "2024-04",
+      "duration": "2020-10 – 2024-04",
+      "duration_months": 42,
+      "description": "Designed and implemented message queue system using Event-Driven Architecture, processing 50000+ messages/hour\nCreated authentication and authorization system using Cloudflare, securing 100000+ user accounts\nReduced infrastructure costs by 21% through optimization using GitHub Actions\nDesigned and implemented microservices architecture using Render, handling 500+ concurrent users",
+      "technologies": [
+        "Terraform",
+        "Event-Driven Architecture",
+        "Render",
+        "DigitalOcean",
+        "Cloudflare",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-03",
+      "end_date": "2020-04",
+      "duration": "2017-03 – 2020-04",
+      "duration_months": 37,
+      "description": "Designed and implemented message queue system using ArgoCD, processing 100+ messages/hour\nMentored team of 5 junior developers on Scrum best practices",
+      "technologies": [
+        "Ansible",
+        "ArgoCD",
+        "DigitalOcean",
+        "Kotlin",
+        "GraphQL",
+        "Scrum"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented File Processing Service with TypeScript, integrating with Actix for seamless data flow",
+      "technologies": [
+        "TypeScript",
+        "PHP",
+        "Actix"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Rust",
+    "TypeScript",
+    "FastAPI",
+    "Rails",
+    "Actix",
+    "Express.js",
+    "PostgreSQL",
+    "Supabase",
+    "CockroachDB",
+    "MongoDB",
+    "Elasticsearch",
+    "Nginx",
+    "Jenkins",
+    "Terraform",
+    "ArgoCD",
+    "gRPC",
+    "Cloudflare",
+    "Fly.io",
+    "Vercel",
+    "OpenAI API",
+    "Replicate",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Google Gemini",
+    "RAG Architecture",
+    "CI/CD",
+    "Scrum",
+    "Microservices",
+    "TDD"
+  ],
+  "companies": [
+    "Palantir",
+    "Supabase",
+    "ScaleGrid",
+    "Block"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Backend Developer",
+    "API Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8376,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:13:09.682142",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

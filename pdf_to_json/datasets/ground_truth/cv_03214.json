@@ -1,0 +1,304 @@
+{
+  "full_name": "John Johnson",
+  "email": "john.johnson@yahoo.com",
+  "location": "West Amber, Singapore",
+  "years_of_experience": 3.1,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Johnson",
+    "email": "john.johnson@yahoo.com",
+    "phone": "+1-385-517-4444",
+    "location": "West Amber, Singapore",
+    "linkedin_url": "https://linkedin.com/in/john-johnson",
+    "github_url": "https://github.com/johnjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven backend engineering professional with 3 years of experience designing and implementing scalable solutions using Go, Kotlin, PHP. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Optimized database queries using Redis, improving query performance by 68%\nArchitected and built RESTful APIs serving 500+ requests/day using Microservices, reducing response time by 23%",
+      "technologies": [
+        "PostgreSQL",
+        "Microservices",
+        "CI/CD",
+        "Redis",
+        "Azure OpenAI",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-11",
+      "end_date": "2025-05",
+      "duration": "2023-11 – 2025-05",
+      "duration_months": 18,
+      "description": "Reduced infrastructure costs by 17% through optimization using Kotlin\nDesigned and implemented message queue system using Microservices, processing 50000+ messages/hour\nCreated authentication and authorization system using Scrum, securing 10000+ user accounts\nBuilt event-driven architecture using Kotlin, processing 10000+ events daily",
+      "technologies": [
+        "Scrum",
+        "Kotlin",
+        "Nginx",
+        "Microservices",
+        "Spring Boot"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-10",
+      "end_date": "2023-10",
+      "duration": "2022-10 – 2023-10",
+      "duration_months": 12,
+      "description": "Designed and implemented message queue system using Actix, processing 1000+ messages/hour\nCreated authentication and authorization system using Supabase, securing 100+ user accounts\nArchitected and built RESTful APIs serving 1000+ requests/day using Actix, reducing response time by 43%\nBuilt automated CI/CD pipelines with Scrum, reducing deployment time by 47%",
+      "technologies": [
+        "Supabase",
+        "Kubernetes",
+        "Actix",
+        "Terraform",
+        "Scrum"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": "3.17",
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Created REST API Framework leveraging PHP for core functionality and FastAPI for optimization",
+      "technologies": [
+        "Go",
+        "FastAPI",
+        "PHP"
+      ],
+      "url": "https://github.com/johnjohnson/health-check-service",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Google DevFest 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Kotlin",
+    "PHP",
+    "Java",
+    "Rust",
+    "FastAPI",
+    "NestJS",
+    "Spring Boot",
+    "LlamaIndex",
+    "Rails",
+    "MongoDB",
+    "DynamoDB",
+    "Elasticsearch",
+    "Kubernetes",
+    "GitHub Actions",
+    "Docker",
+    "GCP",
+    "AWS",
+    "Cloudflare",
+    "Vercel",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Hugging Face",
+    "Microservices",
+    "Event-Driven Architecture",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Vercel",
+    "OpenAI",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "LLM Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3214,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:06:13.868215",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

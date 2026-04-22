@@ -1,0 +1,225 @@
+{
+  "full_name": "Dr. Andrew Walsh",
+  "email": "dr..andrew.walsh@gmail.com",
+  "location": "Fisherport, USA",
+  "years_of_experience": 3.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dr. Andrew Walsh",
+    "email": "dr..andrew.walsh@gmail.com",
+    "phone": "(234)947-0944x4274",
+    "location": "Fisherport, USA",
+    "linkedin_url": "https://linkedin.com/in/dr.-andrew-walsh",
+    "github_url": "https://github.com/drandrewwalsh",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Java, TypeScript, and FastAPI. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Implemented caching layer with Cloudflare, reducing database load by 54%\nDeveloped real-time data processing pipeline using Replicate, handling 100+ messages/second\nDesigned and implemented microservices architecture using Elasticsearch, handling 100+ concurrent users",
+      "technologies": [
+        "Replicate",
+        "Elasticsearch",
+        "Cloudflare",
+        "gRPC",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-07",
+      "end_date": "2024-04",
+      "duration": "2022-07 – 2024-04",
+      "duration_months": 21,
+      "description": "Developed real-time data processing pipeline using FastAPI, handling 10000+ events/second\nDesigned and implemented message queue system using Vercel, processing 50000+ messages/hour\nCreated authentication and authorization system using Jenkins, securing 1000+ user accounts\nDesigned and implemented message queue system using Git, processing 100000+ messages/hour",
+      "technologies": [
+        "Fly.io",
+        "Jenkins",
+        "Hugging Face",
+        "Git",
+        "FastAPI",
+        "Vercel"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": "3.22",
+      "activities": "Hackathon Winner"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Wilson-Yoder Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "TypeScript",
+    "FastAPI",
+    "LlamaIndex",
+    "Supabase",
+    "MySQL",
+    "Git",
+    "RabbitMQ",
+    "ArgoCD",
+    "Jenkins",
+    "Azure",
+    "Heroku",
+    "Anthropic",
+    "AWS Bedrock",
+    "TDD",
+    "LLM Integration"
+  ],
+  "companies": [
+    "AgentForge",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4278,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:18:10.805175",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

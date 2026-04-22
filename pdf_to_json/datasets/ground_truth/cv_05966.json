@@ -1,0 +1,250 @@
+{
+  "full_name": "Kristi Kramer",
+  "email": "kristi.kramer@gmail.com",
+  "location": "Howardville, France",
+  "years_of_experience": 5.1,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kristi Kramer",
+    "email": "kristi.kramer@gmail.com",
+    "phone": "(844)953-0422x156",
+    "location": "Howardville, France",
+    "linkedin_url": "https://linkedin.com/in/kristi-kramer",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Rust, C, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built security automation using PostgreSQL, reducing incident response time by 24%\nCreated vulnerability management program using Go, reducing CVEs by 61%\nDesigned zero-trust architecture using Wireshark, securing 10000+ endpoints\nBuilt incident response automation using Trivy, reducing recovery time by 70%",
+      "technologies": [
+        "Snort",
+        "Wireshark",
+        "Bash",
+        "Go",
+        "PostgreSQL",
+        "Trivy"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2020-11",
+      "end_date": "2023-05",
+      "duration": "2020-11 – 2023-05",
+      "duration_months": 30,
+      "description": "Implemented SIEM solution using GCP Security Command Center, processing 100+ logs/day\nBuilt secure CI/CD pipeline using C, preventing 500+ security issues",
+      "technologies": [
+        "GCP Security Command Center",
+        "Nessus",
+        "C"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed SIEM Integration leveraging Metasploit microservices architecture with Python for caching",
+      "technologies": [
+        "C",
+        "Metasploit",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C",
+    "Python",
+    "Go",
+    "Burp Suite",
+    "Snort",
+    "Metasploit",
+    "OWASP ZAP",
+    "Hashicorp Vault",
+    "Trivy",
+    "Redis",
+    "PostgreSQL",
+    "MongoDB",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "SOC2 Compliance",
+    "Incident Response"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "Security Architect"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5966,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:33:51.981015",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

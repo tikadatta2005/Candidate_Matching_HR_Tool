@@ -1,0 +1,297 @@
+{
+  "full_name": "James Ellis",
+  "email": "james.ellis@outlook.com",
+  "location": "East Erika, Singapore",
+  "years_of_experience": 0.7,
+  "seniority_level": "intern",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Ellis",
+    "email": "james.ellis@outlook.com",
+    "phone": "600-692-1101x93839",
+    "location": "East Erika, Singapore",
+    "linkedin_url": "https://linkedin.com/in/james-ellis",
+    "github_url": "https://github.com/jamesellis",
+    "portfolio_url": null
+  },
+  "summary": "Recent graduate with coursework in Rust and passion for learning. Ready to bring fresh perspective to Cybersecurity challenges.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Created security awareness training using Incident Response, reducing phishing clicks by 40%\nDeveloped threat intelligence platform using PowerShell, tracking 50000+ threats\nImplemented encryption solution using Angular, protecting 500+ records",
+      "technologies": [
+        "PowerShell",
+        "Metasploit",
+        "Incident Response"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2026",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2025",
+      "gpa": "3.23",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Threat Intelligence Feed using Metasploit and Sigma, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Burp Suite",
+        "Sigma",
+        "Metasploit"
+      ],
+      "url": "https://github.com/jamesellis/event-sourcing-engine",
+      "date": "2024"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Vulnerability Scanner with Metasploit, integrating with Sigma for seamless data flow",
+      "technologies": [
+        "Snort",
+        "Sigma",
+        "Metasploit"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Malware Detection leveraging Python microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "Snort",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jenkins, Molina and Ruiz Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "C",
+    "Python",
+    "Snort",
+    "Suricata",
+    "Metasploit",
+    "Sigma",
+    "Burp Suite",
+    "Wireshark",
+    "SonarQube",
+    "Hashicorp Vault",
+    "Splunk",
+    "Trivy",
+    "Elasticsearch",
+    "MongoDB",
+    "Redis",
+    "PostgreSQL",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "SAST/DAST",
+    "OWASP Top 10",
+    "SOC2 Compliance",
+    "Incident Response",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Twilio"
+  ],
+  "job_titles": [
+    "Security Architect"
+  ],
+  "universities": [
+    "Stanford University",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5206,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:27:51.685136",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "full_name": "Nicole Miller",
+  "email": "nicole.miller@miller.dev",
+  "location": "Garciamouth, UAE",
+  "years_of_experience": 9.6,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicole Miller",
+    "email": "nicole.miller@miller.dev",
+    "phone": "219.785.0452",
+    "location": "Garciamouth, UAE",
+    "linkedin_url": "https://linkedin.com/in/nicole-miller",
+    "github_url": "https://github.com/nicolemiller",
+    "portfolio_url": "https://nicolemiller.dev"
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in C#, Rust, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Designed and implemented message queue system using Spring Boot, processing 500+ messages/hour\nReduced infrastructure costs by 42% through optimization using MySQL\nMentored team of 8 junior developers on MySQL best practices",
+      "technologies": [
+        "PostgreSQL",
+        "Spring Boot",
+        "Kubernetes",
+        "PlanetScale",
+        "MySQL"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-07",
+      "end_date": "2022-01",
+      "duration": "2021-07 – 2022-01",
+      "duration_months": 6,
+      "description": "Built automated CI/CD pipelines with Agile, reducing deployment time by 31%\nImplemented caching layer with Render, reducing database load by 57%\nDesigned and implemented microservices architecture using Render, handling 50000+ concurrent users\nLed migration from monolithic to microservices using Spring Boot, improving system scalability by 59%",
+      "technologies": [
+        "OpenAI API",
+        "Agile",
+        "Render",
+        "Spring Boot"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-05",
+      "end_date": "2021-07",
+      "duration": "2019-05 – 2021-07",
+      "duration_months": 26,
+      "description": "Mentored team of 5 junior developers on CI/CD best practices\nReduced infrastructure costs by 21% through optimization using FastAPI\nLed migration from monolithic to microservices using CI/CD, improving system scalability by 45%",
+      "technologies": [
+        "CI/CD",
+        "FastAPI",
+        "Ruby"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2018-03",
+      "end_date": "2018-11",
+      "duration": "2018-03 – 2018-11",
+      "duration_months": 8,
+      "description": "Created authentication and authorization system using Flask, securing 50000+ user accounts\nCreated authentication and authorization system using Flask, securing 1000+ user accounts\nMentored team of 5 junior developers on AWS best practices",
+      "technologies": [
+        "AWS",
+        "LangChain",
+        "Azure",
+        "Flask"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2015-05",
+      "end_date": "2017-12",
+      "duration": "2015-05 – 2017-12",
+      "duration_months": 31,
+      "description": "Led migration from monolithic to microservices using GraphQL, improving system scalability by 70%\nOptimized database queries using Heroku, improving query performance by 60%\nCreated authentication and authorization system using LLM Integration, securing 10000+ user accounts\nDesigned and implemented microservices architecture using C#, handling 100+ concurrent users",
+      "technologies": [
+        "AWS Bedrock",
+        "LLM Integration",
+        "Heroku",
+        "MySQL",
+        "GraphQL",
+        "C#"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2014",
+      "gpa": "3.03",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Cache Layer using Django and Spring Boot, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Django",
+        "Spring Boot",
+        "Ruby"
+      ],
+      "url": "https://github.com/nicolemiller/chatbot-framework",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Craig, Mahoney and Davis Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Rust",
+    "Go",
+    "Python",
+    "Ruby",
+    "Django",
+    "Spring Boot",
+    "MongoDB",
+    "CockroachDB",
+    "Kafka",
+    "Ansible",
+    "Vercel",
+    "AWS",
+    "Railway",
+    "OpenAI API",
+    "Google Gemini",
+    "AWS Bedrock",
+    "Microservices",
+    "GraphQL",
+    "CI/CD"
+  ],
+  "companies": [
+    "Nvidia",
+    "Confluent",
+    "Cloudflare",
+    "CloudNova",
+    "Block"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Software Engineer",
+    "Platform Engineer",
+    "Server-Side Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5043,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:26:35.268431",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

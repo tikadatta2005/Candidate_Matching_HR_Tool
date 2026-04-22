@@ -1,0 +1,306 @@
+{
+  "full_name": "Kimberly Howard",
+  "email": "kimberly.howard@gmail.com",
+  "location": "Lake Donna, Japan",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Howard",
+    "email": "kimberly.howard@gmail.com",
+    "phone": "001-955-449-7903x624",
+    "location": "Lake Donna, Japan",
+    "linkedin_url": "https://linkedin.com/in/kimberly-howard",
+    "github_url": "https://github.com/kimberlyhoward",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, Ruby, and C#. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Implemented CI/CD testing using Azure, catching 5000+ defects pre-production\nImplemented shift-left testing using JMeter, reducing bug escape rate by 19%\nImplemented shift-left testing using C#, reducing bug escape rate by 61%\nCreated performance testing suite using C#, identifying 10000+ bottlenecks",
+      "technologies": [
+        "C#",
+        "Python",
+        "Azure",
+        "Sauce Labs",
+        "JMeter",
+        "Agile Testing"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2019-12",
+      "end_date": "2024-02",
+      "duration": "2019-12 – 2024-02",
+      "duration_months": 50,
+      "description": "Developed BDD framework using Ruby, writing 5000+ scenarios\nBuilt mobile testing automation using Ruby, testing on 100000+ devices",
+      "technologies": [
+        "Ruby",
+        "CI/CD Testing",
+        "JUnit"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2018-04",
+      "end_date": "2019-12",
+      "duration": "2018-04 – 2019-12",
+      "duration_months": 20,
+      "description": "Implemented CI/CD testing using JUnit, catching 50000+ defects pre-production\nDeveloped test automation framework using SoapUI, achieving 20% automation coverage\nBuilt security testing automation using JUnit, finding 1000+ vulnerabilities",
+      "technologies": [
+        "SoapUI",
+        "JUnit",
+        "Git"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "QA Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JMeter",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Sauce Labs",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Test Data Generator leveraging Python microservices architecture with JavaScript for caching",
+      "technologies": [
+        "Python",
+        "JUnit",
+        "JavaScript"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Test Data Generator using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Ruby",
+        "Python",
+        "JavaScript"
+      ],
+      "url": "https://github.com/kimberlyhoward/prompt-playground",
+      "date": "2021"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Load Testing using C#, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "JUnit",
+        "Java",
+        "C#"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Character off learn reality traditional enough\" — NeurIPS 2023",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Ruby",
+    "C#",
+    "JavaScript",
+    "Java",
+    "Selenium",
+    "JUnit",
+    "Jira",
+    "Git",
+    "Redis",
+    "MySQL",
+    "MongoDB",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Performance Testing",
+    "Test Planning",
+    "Test Automation",
+    "BDD",
+    "CI/CD Testing"
+  ],
+  "companies": [
+    "Netflix",
+    "Palantir",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Test Automation Engineer",
+    "SDET",
+    "QA Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9761,
+    "tier": "T5",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T14:27:57.183322",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

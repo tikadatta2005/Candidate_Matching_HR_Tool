@@ -1,0 +1,258 @@
+{
+  "full_name": "Sarah Cox",
+  "email": "sarah.cox@protonmail.com",
+  "location": "West Jamesview, Australia",
+  "years_of_experience": 6.9,
+  "seniority_level": "senior",
+  "primary_domain": "Mobile Development",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sarah Cox",
+    "email": "sarah.cox@protonmail.com",
+    "phone": "(415)425-7419",
+    "location": "West Jamesview, Australia",
+    "linkedin_url": "https://linkedin.com/in/sarah-cox",
+    "github_url": "https://github.com/sarahcox",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in mobile development with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Java, Swift, UIKit.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "iOS Developer",
+      "title": "iOS Developer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Created in-app purchase integration using SQLite, generating 50000+ in revenue\nBuilt widget functionality using Supabase, increasing daily active users by 23%",
+      "technologies": [
+        "Expo",
+        "CocoaPods",
+        "Supabase",
+        "SQLite",
+        "Flutter"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Flutter Developer",
+      "title": "Flutter Developer",
+      "start_date": "2020-01",
+      "end_date": "2023-09",
+      "duration": "2020-01 – 2023-09",
+      "duration_months": 44,
+      "description": "Built AR/VR features using Offline-First, increasing user retention by 65%\nImplemented biometric authentication using Android Studio, securing 50000+ user accounts\nImplemented push notification system using Android Studio, increasing user engagement by 30%",
+      "technologies": [
+        "Android Studio",
+        "Offline-First",
+        "Kotlin"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "React Native Developer",
+      "title": "React Native Developer",
+      "start_date": "2019-02",
+      "end_date": "2020-01",
+      "duration": "2019-02 – 2020-01",
+      "duration_months": 11,
+      "description": "Implemented biometric authentication using Objective-C, securing 1000+ user accounts\nImplemented deep linking using UIKit, improving conversion rates by 25%\nBuilt offline-first architecture using App Store Optimization, improving app responsiveness by 18%\nImplemented push notification system using Offline-First, increasing user engagement by 22%",
+      "technologies": [
+        "Offline-First",
+        "Objective-C",
+        "UIKit",
+        "Clean Architecture",
+        "App Store Optimization"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Mobile Development Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Swift",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "UIKit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SwiftUI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestFlight",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gradle",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Android Studio",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fastlane",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Core Data",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hive",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Offline-First",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Clean Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MVVM",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CocoaPods",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Developed iOS Application using UIKit, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "UIKit",
+        "Swift",
+        "SwiftUI"
+      ],
+      "url": "https://github.com/sarahcox/ml-model-registry",
+      "date": "2022"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed In-app Purchase System leveraging Swift microservices architecture with SwiftUI for caching",
+      "technologies": [
+        "Swift",
+        "SwiftUI",
+        "UIKit"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Swift",
+    "UIKit",
+    "SwiftUI",
+    "TestFlight",
+    "Gradle",
+    "Android Studio",
+    "Fastlane",
+    "Core Data",
+    "Hive",
+    "SQLite",
+    "AWS Amplify",
+    "Supabase",
+    "App Store Optimization",
+    "Offline-First",
+    "Clean Architecture",
+    "MVVM"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Palantir",
+    "Datadog"
+  ],
+  "job_titles": [
+    "iOS Developer",
+    "Flutter Developer",
+    "React Native Developer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4469,
+    "tier": "T2",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T13:20:17.238511",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

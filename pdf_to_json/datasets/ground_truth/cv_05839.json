@@ -1,0 +1,337 @@
+{
+  "full_name": "Evan Wright",
+  "email": "evan.wright@gmail.com",
+  "location": "Williamsland, Japan",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Evan Wright",
+    "email": "evan.wright@gmail.com",
+    "phone": "001-675-586-5591x85877",
+    "location": "Williamsland, Japan",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Bash, HCL, and Ansible. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Optimized cloud infrastructure using  Triton Inference Server, reducing costs by 60%\nEstablished chaos engineering practices using Prometheus, improving system resilience\nBuilt CI/CD pipelines using YAML, reducing deployment time from 17s to 287ms",
+      "technologies": [
+        "Prometheus",
+        "YAML",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-08",
+      "end_date": "2024-09",
+      "duration": "2023-08 – 2024-09",
+      "duration_months": 13,
+      "description": "Created self-service provisioning portal using Zero Trust, serving 10000+ engineers\nCreated self-service provisioning portal using Zero Trust, serving 100000+ engineers\nBuilt automated backup solution using Podman, ensuring 100000% data protection\nDesigned and implemented infrastructure as code using Terraform, managing 100+ servers",
+      "technologies": [
+        "Terraform",
+        "CDK",
+        "Zero Trust",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-10",
+      "end_date": "2023-04",
+      "duration": "2020-10 – 2023-04",
+      "duration_months": 30,
+      "description": "Created monitoring and alerting system using MLflow, reducing MTTR by 26%\nEstablished chaos engineering practices using Linkerd, improving system resilience\nDesigned and implemented infrastructure as code using MLflow, managing 50000+ servers",
+      "technologies": [
+        "Buildah",
+        "Linkerd",
+        "MLflow",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": "3.07",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Implemented Container Registry using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "GitHub Actions"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Developed CI/CD Pipeline using GCP, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "GCP"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2023",
+      "credential_id": "WT13OP89"
+    },
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Wrong themselves yourself scientist different hot hair space pressure\" — CVPR 2025",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Ansible",
+    "ArgoCD",
+    "Skopeo",
+    "Buildah",
+    "Podman",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Tekton",
+    "Argo Workflows",
+    "Thanos",
+    "Grafana",
+    "Datadog",
+    "Opsgenie",
+    "GCP",
+    "Linode",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Infrastructure as Code",
+    "SRE Practices",
+    "Platform Engineering",
+    "Incident Management",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Twilio",
+    "SkillBridge",
+    "CodeCraft Studios"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "MIT"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5839,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:32:52.407298",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

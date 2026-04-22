@@ -1,0 +1,294 @@
+{
+  "full_name": "Jerry Smith",
+  "email": "jerry.smith@smith.dev",
+  "location": "Melissabury, UAE",
+  "years_of_experience": 3.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jerry Smith",
+    "email": "jerry.smith@smith.dev",
+    "phone": "(921)702-2420x149",
+    "location": "Melissabury, UAE",
+    "linkedin_url": "https://linkedin.com/in/jerry-smith",
+    "github_url": "https://github.com/jerrysmith",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 3 years building production systems. Skilled in Java, Python, Go with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Mentored team of 8 junior developers on Elasticsearch best practices\nReduced infrastructure costs by 56% through optimization using SQLite\nDesigned and implemented message queue system using SQLite, processing 1000+ messages/hour",
+      "technologies": [
+        "GCP",
+        "CI/CD",
+        "Elasticsearch",
+        "FastAPI",
+        "SQLite"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-10",
+      "end_date": "2024-04",
+      "duration": "2023-10 – 2024-04",
+      "duration_months": 6,
+      "description": "Built event-driven architecture using Event-Driven Architecture, processing 100+ events daily\nDesigned and implemented message queue system using Gin, processing 1000+ messages/hour\nImplemented caching layer with RAG Architecture, reducing database load by 24%\nBuilt event-driven architecture using RAG Architecture, processing 50000+ events daily",
+      "technologies": [
+        "RAG Architecture",
+        "Gin",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-08",
+      "duration": "2022-06 – 2023-08",
+      "duration_months": 14,
+      "description": "Mentored team of 4 junior developers on AWS best practices\nImplemented caching layer with Node.js, reducing database load by 68%",
+      "technologies": [
+        "Node.js",
+        "LLM Integration",
+        "AWS",
+        "C#",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": "3.27",
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.36",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Gas strategy recent need near score sea professor\" — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Python",
+    "Go",
+    "Node.js",
+    "C#",
+    "FastAPI",
+    "LlamaIndex",
+    "PostgreSQL",
+    "CockroachDB",
+    "Docker",
+    "ArgoCD",
+    "Jenkins",
+    "Git",
+    "Cloudflare",
+    "AWS",
+    "Railway",
+    "DigitalOcean",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "Google Gemini",
+    "OpenAI API",
+    "Replicate",
+    "LLM Integration",
+    "Scrum",
+    "REST API Design"
+  ],
+  "companies": [
+    "Tesla",
+    "HashiCorp",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "LLM Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "MIT"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5739,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:32:04.161147",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

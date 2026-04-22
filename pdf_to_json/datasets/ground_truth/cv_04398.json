@@ -1,0 +1,303 @@
+{
+  "full_name": "Linda Gonzales",
+  "email": "linda.gonzales@outlook.com",
+  "location": "Port Henryshire, UK",
+  "years_of_experience": 5.4,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Linda Gonzales",
+    "email": "linda.gonzales@outlook.com",
+    "phone": "+1-530-932-3110",
+    "location": "Port Henryshire, UK",
+    "linkedin_url": "https://linkedin.com/in/linda-gonzales",
+    "github_url": "https://github.com/lindagonzales",
+    "portfolio_url": "https://lindagonzales.dev"
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Ruby, Kotlin, Rust.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Architected and built RESTful APIs serving 500+ requests/day using OpenAI API, reducing response time by 22%\nMentored team of 7 junior developers on MySQL best practices\nCreated authentication and authorization system using ASP.NET, securing 500+ user accounts",
+      "technologies": [
+        "Render",
+        "OpenAI API",
+        "Event-Driven Architecture",
+        "gRPC",
+        "ASP.NET",
+        "MySQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-07",
+      "end_date": "2025-04",
+      "duration": "2023-07 – 2025-04",
+      "duration_months": 21,
+      "description": "Built event-driven architecture using Scrum, processing 500+ events daily\nImplemented caching layer with Google Gemini, reducing database load by 17%\nArchitected and built RESTful APIs serving 1000+ requests/day using Microservices, reducing response time by 53%",
+      "technologies": [
+        "Google Gemini",
+        "Microservices",
+        "Scrum"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-01",
+      "end_date": "2023-03",
+      "duration": "2020-01 – 2023-03",
+      "duration_months": 38,
+      "description": "Optimized database queries using AWS Bedrock, improving query performance by 40%\nDesigned and implemented message queue system using Ansible, processing 100000+ messages/hour\nImplemented caching layer with Ansible, reducing database load by 58%\nDesigned and implemented microservices architecture using RabbitMQ, handling 50000+ concurrent users",
+      "technologies": [
+        "AWS Bedrock",
+        "RabbitMQ",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Kotlin",
+    "Rust",
+    "Rails",
+    "Actix",
+    "PlanetScale",
+    "Neon",
+    "MongoDB",
+    "SQLite",
+    "Jenkins",
+    "Ansible",
+    "Git",
+    "Fly.io",
+    "Heroku",
+    "AWS",
+    "Replicate",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Claude API",
+    "Google Gemini",
+    "Microservices",
+    "TDD",
+    "REST API Design",
+    "Scrum",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Block",
+    "Datadog",
+    "Uber"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4398,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:19:31.431061",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

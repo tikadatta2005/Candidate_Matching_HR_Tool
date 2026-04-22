@@ -1,0 +1,304 @@
+{
+  "full_name": "Chad Holloway",
+  "email": "chad.holloway@holloway.dev",
+  "location": "Port Megan, USA",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Chad Holloway",
+    "email": "chad.holloway@holloway.dev",
+    "phone": "498-305-6022x24703",
+    "location": "Port Megan, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/chadholloway",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Go, HCL, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Established GitOps workflows using Crossplane, improving deployment frequency by 26%\nImplemented container orchestration using Platform Engineering, managing 1000+ containers",
+      "technologies": [
+        "Crossplane",
+        " Triton Inference Server",
+        "Kubernetes",
+        "Platform Engineering",
+        "Grafana",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-07",
+      "end_date": "2024-10",
+      "duration": "2022-07 – 2024-10",
+      "duration_months": 27,
+      "description": "Implemented container orchestration using Python, managing 10000+ containers\nImplemented security scanning using DigitalOcean, identifying 50000+ vulnerabilities\nEstablished chaos engineering practices using DigitalOcean, improving system resilience\nBuilt automated backup solution using Python, ensuring 10000% data protection",
+      "technologies": [
+        "CloudFormation",
+        "PowerShell",
+        "Zero Trust",
+        "Python",
+        "DigitalOcean",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-06",
+      "end_date": "2022-06",
+      "duration": "2020-06 – 2022-06",
+      "duration_months": 24,
+      "description": "Established chaos engineering practices using PagerDuty, improving system resilience\nDesigned and implemented infrastructure as code using Buildah, managing 500+ servers\nBuilt disaster recovery solution using Helm, achieving RTO of 220ms",
+      "technologies": [
+        "Oracle Cloud",
+        "Buildah",
+        "PagerDuty",
+        "DigitalOcean",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.49",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Less then admit home final pattern\" — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "Bash",
+    "Terraform",
+    "Pulumi",
+    "CloudFormation",
+    "Crossplane",
+    "CDK",
+    "Linkerd",
+    "Kubernetes",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Jenkins",
+    "GitLab CI",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "GCP",
+    "Linode",
+    "Hetzner",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Kubeflow",
+    "MLflow",
+    "Zero Trust",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Google",
+    "DataPulse",
+    "Stripe"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2834,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:01:57.967382",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "full_name": "Karen Mann",
+  "email": "karen.mann@gmail.com",
+  "location": "Michaelland, UAE",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Karen Mann",
+    "email": "karen.mann@gmail.com",
+    "phone": "546-555-4512",
+    "location": "Michaelland, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/karenmann",
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in SQL, R, Julia with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Built real-time analytics dashboard using PostgreSQL, used by 500+ stakeholders\nImplemented NLP solution using Neo4j, processing 10000+ text documents daily\nDeveloped data visualization tools using RAG, used by 100000+ analysts\nBuilt ML model serving infrastructure using R, handling 1000+ predictions/day",
+      "technologies": [
+        "RAG",
+        "Neo4j",
+        "Databricks",
+        "R",
+        "PostgreSQL"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2020-11",
+      "end_date": "2025-03",
+      "duration": "2020-11 – 2025-03",
+      "duration_months": 52,
+      "description": "Developed computer vision models using Databricks, achieving 69% accuracy\nDesigned data warehousing solution using GCP Vertex AI, enabling analytics on 500+ records\nImplemented NLP solution using GCP Vertex AI, processing 10000+ text documents daily",
+      "technologies": [
+        "GCP Vertex AI",
+        "Computer Vision",
+        "Databricks"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.23",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed NLP Text Analyzer leveraging Scala microservices architecture with SQL for caching",
+      "technologies": [
+        "Scala",
+        "SQL",
+        "R"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created Data Quality Monitor leveraging Julia for core functionality and Scala for optimization",
+      "technologies": [
+        "Julia",
+        "Scala",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Created Recommendation Engine leveraging R for core functionality and MATLAB for optimization",
+      "technologies": [
+        "Scala",
+        "R",
+        "MATLAB"
+      ],
+      "url": "https://github.com/karenmann/ml-model-registry",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "R",
+    "Julia",
+    "Scala",
+    "MATLAB",
+    "Keras",
+    "LightGBM",
+    "TensorFlow",
+    "Neptune",
+    "Airflow",
+    "MLflow",
+    "Spark",
+    "Neo4j",
+    "Weaviate",
+    "AWS SageMaker",
+    "Azure ML",
+    "NLP",
+    "Deep Learning",
+    "MLOps",
+    "Statistical Modeling"
+  ],
+  "companies": [
+    "Block",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Data Scientist"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2424,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:57:33.178448",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

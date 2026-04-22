@@ -1,0 +1,291 @@
+{
+  "full_name": "Jane Huynh",
+  "email": "jane.huynh@yahoo.com",
+  "location": "Phillipsland, USA",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jane Huynh",
+    "email": "jane.huynh@yahoo.com",
+    "phone": "472-592-8832",
+    "location": "Phillipsland, USA",
+    "linkedin_url": "https://linkedin.com/in/jane-huynh",
+    "github_url": "https://github.com/janehuynh",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in frontend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in JavaScript, Python, Dart.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Web Developer",
+      "title": "Web Developer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Implemented state management solution using Render, reducing API calls by 47%\nCreated accessible UI components using Vite, achieving WCAG AA compliance\nImplemented state management solution using MongoDB, reducing API calls by 66%",
+      "technologies": [
+        "PostgreSQL",
+        "Jest",
+        "Vite",
+        "Render",
+        "MongoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Web Developer",
+      "title": "Web Developer",
+      "start_date": "2019-09",
+      "end_date": "2023-01",
+      "duration": "2019-09 – 2023-01",
+      "duration_months": 40,
+      "description": "Created progressive web app using Cypress, increasing user engagement by 16%\nOptimized frontend bundle size using Responsive Design, reducing load time by 15%",
+      "technologies": [
+        "Cypress",
+        "PostgreSQL",
+        "Render",
+        "Responsive Design"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Design Team Lead"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Angular",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vite",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Storybook",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ESLint",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "IndexedDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Progressive Web Apps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Accessibility (WCAG)",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Created Progressive Web App leveraging JavaScript for core functionality and Tailwind CSS for optimization",
+      "technologies": [
+        "Dart",
+        "Tailwind CSS",
+        "JavaScript"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Implemented Content Management UI using Dart, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Angular",
+        "Dart",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Meta Front-End Developer Certificate",
+      "issuer": "Meta",
+      "date": "2019",
+      "credential_id": "DC22NE07"
+    },
+    {
+      "name": "React Certified Developer",
+      "issuer": "React",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Burns, Mendoza and Thornton Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "JavaScript",
+    "Python",
+    "Dart",
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "Angular",
+    "Vite",
+    "Storybook",
+    "ESLint",
+    "Jest",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase",
+    "IndexedDB",
+    "Supabase",
+    "Netlify",
+    "AWS Amplify",
+    "Progressive Web Apps",
+    "Responsive Design",
+    "Accessibility (WCAG)",
+    "Component-Driven Development",
+    "Agile"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Web Developer",
+    "Web Developer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4472,
+    "tier": "T2",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:20:19.325060",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

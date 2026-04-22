@@ -1,0 +1,264 @@
+{
+  "full_name": "Kevin Smith",
+  "email": "kevin.smith@protonmail.com",
+  "location": "Jessebury, Australia",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kevin Smith",
+    "email": "kevin.smith@protonmail.com",
+    "phone": "484-334-4294",
+    "location": "Jessebury, Australia",
+    "linkedin_url": "https://linkedin.com/in/kevin-smith",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Java, C#, and JavaScript. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Implemented CI/CD testing using Sauce Labs, catching 10000+ defects pre-production\nCreated performance testing suite using Playwright, identifying 500+ bottlenecks",
+      "technologies": [
+        "Playwright",
+        "Sauce Labs",
+        "Ruby",
+        "CI/CD Testing"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-06",
+      "duration": "2019-11 – 2023-06",
+      "duration_months": 43,
+      "description": "Created test data management using Agile Testing, generating 500+ test records\nImplemented CI/CD testing using Jira, catching 5000+ defects pre-production\nCreated performance testing suite using Postman, identifying 10000+ bottlenecks",
+      "technologies": [
+        "Agile Testing",
+        "JavaScript",
+        "Jira",
+        "TDD",
+        "Postman"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2018-01",
+      "end_date": "2019-07",
+      "duration": "2018-01 – 2019-07",
+      "duration_months": 18,
+      "description": "Built mobile testing automation using PostgreSQL, testing on 10000+ devices\nImplemented exploratory testing using AWS, discovering 10000+ edge cases\nImplemented shift-left testing using PostgreSQL, reducing bug escape rate by 54%\nImplemented shift-left testing using AWS, reducing bug escape rate by 35%",
+      "technologies": [
+        "Selenium",
+        "PostgreSQL",
+        "AWS",
+        "Test Automation",
+        "PyTest",
+        "Security Testing"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built BDD Framework with Ruby and Java, serving 10,000+ daily active users",
+      "technologies": [
+        "Appium",
+        "Java",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built API Testing with Selenium and JavaScript, serving 10,000+ daily active users",
+      "technologies": [
+        "Java",
+        "JavaScript",
+        "Selenium"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "C#",
+    "JavaScript",
+    "Ruby",
+    "Selenium",
+    "Appium",
+    "Git",
+    "Postman",
+    "MySQL",
+    "MongoDB",
+    "Redis",
+    "PostgreSQL",
+    "Azure",
+    "AWS",
+    "BDD",
+    "TDD"
+  ],
+  "companies": [
+    "Google",
+    "Apple",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "SDET",
+    "QA Engineer",
+    "QA Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5838,
+    "tier": "T3",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:32:51.985880",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

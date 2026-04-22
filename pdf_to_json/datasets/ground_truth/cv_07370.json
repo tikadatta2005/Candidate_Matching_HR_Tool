@@ -1,0 +1,286 @@
+{
+  "full_name": "Nicole Ray",
+  "email": "nicole.ray@gmail.com",
+  "location": "Hillfort, Netherlands",
+  "years_of_experience": 3.1,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Nicole Ray",
+    "email": "nicole.ray@gmail.com",
+    "phone": "001-344-755-8701x48164",
+    "location": "Hillfort, Netherlands",
+    "linkedin_url": null,
+    "github_url": "https://github.com/nicoleray",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 3 years of experience designing and implementing scalable solutions using SQL, Julia, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Established MLOps practices using SQL, reducing model deployment time by 18%\nCreated recommendation system using Qdrant, increasing user engagement by 37%\nBuilt real-time analytics dashboard using ChromaDB, used by 100+ stakeholders\nDeveloped computer vision models using Feature Engineering, achieving 62% accuracy",
+      "technologies": [
+        "Feature Engineering",
+        "ChromaDB",
+        "Dagster",
+        "Qdrant",
+        "XGBoost",
+        "SQL"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2022-10",
+      "end_date": "2023-06",
+      "duration": "2022-10 – 2023-06",
+      "duration_months": 8,
+      "description": "Created recommendation system using Pandas, increasing user engagement by 32%\nBuilt end-to-end ML pipeline using Airflow, processing 100+ samples daily\nEstablished MLOps practices using JAX, reducing model deployment time by 33%\nImplemented NLP solution using Pandas, processing 500+ text documents daily",
+      "technologies": [
+        "JAX",
+        "ChromaDB",
+        "Pandas",
+        "Snowflake",
+        "MATLAB",
+        "Airflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Recommendation Engine using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "Python",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Feature Store leveraging Python microservices architecture with SQL for caching",
+      "technologies": [
+        "SQL",
+        "Julia",
+        "Python"
+      ],
+      "url": "https://github.com/nicoleray/deployment-dashboard",
+      "date": "2021"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Developed MLOps Platform using Julia, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "SQL",
+        "Python",
+        "Julia"
+      ],
+      "url": "https://github.com/nicoleray/autoscale-monitor",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Gutierrez Group Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Julia",
+    "Python",
+    "OpenCV",
+    "JAX",
+    "LangChain",
+    "Scikit-learn",
+    "Weights & Biases",
+    "MLflow",
+    "Spark",
+    "Dask",
+    "Pinecone",
+    "Snowflake",
+    "PostgreSQL",
+    "MongoDB",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "LLM Evaluation",
+    "NLP",
+    "Feature Engineering",
+    "MLOps",
+    "Computer Vision"
+  ],
+  "companies": [
+    "Airbnb",
+    "Notion"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7370,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:50:17.813713",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

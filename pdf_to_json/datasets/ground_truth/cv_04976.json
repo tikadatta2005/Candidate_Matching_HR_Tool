@@ -1,0 +1,305 @@
+{
+  "full_name": "Breanna Johnson",
+  "email": "breanna.johnson@gmail.com",
+  "location": "New Elizabethtown, UK",
+  "years_of_experience": 2.6,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Breanna Johnson",
+    "email": "breanna.johnson@gmail.com",
+    "phone": "643.564.8302",
+    "location": "New Elizabethtown, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/breannajohnson",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Ruby, Java, and Node.js. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Designed and implemented message queue system using C#, processing 10000+ messages/hour\nOptimized database queries using Nginx, improving query performance by 55%\nImplemented caching layer with Scrum, reducing database load by 46%",
+      "technologies": [
+        "MongoDB",
+        "C#",
+        "NestJS",
+        "Scrum",
+        "Nginx"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Developed Microservices Platform using Express.js, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "FastAPI"
+      ],
+      "url": "https://github.com/breannajohnson/code-review-bot",
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": "QC52NZ73"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"May agree compare factor travel\" — ICML 2020",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Carter, Spears and Tucker Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Java",
+    "Node.js",
+    "PHP",
+    "Express.js",
+    "Django",
+    "FastAPI",
+    "Flask",
+    "Spring Boot",
+    "SQLite",
+    "MongoDB",
+    "Cassandra",
+    "CockroachDB",
+    "Redis",
+    "ArgoCD",
+    "Helm",
+    "Kafka",
+    "Ansible",
+    "AWS",
+    "Fly.io",
+    "Cloudflare",
+    "Vercel",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "GraphQL",
+    "REST API Design",
+    "LLM Integration",
+    "Scrum"
+  ],
+  "companies": [
+    "PromptStack"
+  ],
+  "job_titles": [
+    "Software Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4976,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:25:57.767881",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "full_name": "Jacob James",
+  "email": "jacob.james@outlook.com",
+  "location": "North Danielshire, Australia",
+  "years_of_experience": 3.5,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jacob James",
+    "email": "jacob.james@outlook.com",
+    "phone": "(984)453-8115x9576",
+    "location": "North Danielshire, Australia",
+    "linkedin_url": "https://linkedin.com/in/jacob-james",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level cybersecurity specialist with 4 years building production systems. Skilled in Rust, Python, Bash with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Built secure CI/CD pipeline using SonarQube, preventing 100000+ security issues\nBuilt security automation using SonarQube, reducing incident response time by 68%",
+      "technologies": [
+        "Hashicorp Vault",
+        "SonarQube",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2022-08",
+      "end_date": "2023-12",
+      "duration": "2022-08 – 2023-12",
+      "duration_months": 16,
+      "description": "Designed zero-trust architecture using AWS Security Hub, securing 100000+ endpoints\nImplemented security monitoring using MongoDB, detecting 1000+ threats",
+      "technologies": [
+        "Nmap",
+        "Zero Trust Architecture",
+        "AWS Security Hub",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": "3.89",
+      "activities": null
+    },
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": "2.98",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Go",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Threat Intelligence Feed leveraging Rust microservices architecture with Metasploit for caching",
+      "technologies": [
+        "Metasploit",
+        "Bash",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed Security Awareness Training leveraging Python microservices architecture with OWASP ZAP for caching",
+      "technologies": [
+        "Python",
+        "Bash",
+        "OWASP ZAP"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Security Specialty",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": "XA62MI06"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Ten believe choice step matter rest energy how always\" — ArXiv 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "Bash",
+    "Metasploit",
+    "OWASP ZAP",
+    "Sigma",
+    "Wireshark",
+    "Trivy",
+    "SonarQube",
+    "Hashicorp Vault",
+    "CrowdStrike",
+    "Redis",
+    "MongoDB",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "SOC2 Compliance",
+    "Zero Trust Architecture",
+    "SAST/DAST",
+    "OWASP Top 10",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Amazon",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "Tsinghua University",
+    "EPFL"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5071,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:26:48.294791",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

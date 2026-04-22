@@ -1,0 +1,299 @@
+{
+  "full_name": "Ryan Russell",
+  "email": "ryan.russell@protonmail.com",
+  "location": "South Christineberg, UAE",
+  "years_of_experience": 4.1,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ryan Russell",
+    "email": "ryan.russell@protonmail.com",
+    "phone": "+1-444-527-8735x5404",
+    "location": "South Christineberg, UAE",
+    "linkedin_url": "https://linkedin.com/in/ryan-russell",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using C#, Node.js, Spring Boot. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Designed and implemented message queue system using ASP.NET, processing 500+ messages/hour\nCreated authentication and authorization system using PHP, securing 100+ user accounts\nImplemented caching layer with ASP.NET, reducing database load by 35%\nImplemented caching layer with ASP.NET, reducing database load by 33%",
+      "technologies": [
+        "PHP",
+        "ASP.NET",
+        "Agile"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-02",
+      "end_date": "2025-02",
+      "duration": "2022-02 – 2025-02",
+      "duration_months": 36,
+      "description": "Created authentication and authorization system using Heroku, securing 5000+ user accounts\nDesigned and implemented microservices architecture using Heroku, handling 100+ concurrent users\nMentored team of 7 junior developers on Agile best practices\nArchitected and built RESTful APIs serving 50000+ requests/day using Agile, reducing response time by 60%",
+      "technologies": [
+        "FastAPI",
+        "Heroku",
+        "Agile"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.72",
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented API Gateway using Flask, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rails",
+        "Node.js",
+        "Flask"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Thornton, Brown and Reynolds Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Node.js",
+    "Spring Boot",
+    "NestJS",
+    "FastAPI",
+    "Rails",
+    "Flask",
+    "MongoDB",
+    "CockroachDB",
+    "SQLite",
+    "Helm",
+    "Jenkins",
+    "Kafka",
+    "Railway",
+    "Heroku",
+    "GCP",
+    "Azure",
+    "Vercel",
+    "Claude API",
+    "Google Gemini",
+    "REST API Design",
+    "Scrum",
+    "Agile",
+    "TDD",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Confluent",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1272,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:47:56.448651",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

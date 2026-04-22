@@ -1,0 +1,304 @@
+{
+  "full_name": "Ryan Estrada",
+  "email": "ryan.estrada@yahoo.com",
+  "location": "Mackenziefort, India",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ryan Estrada",
+    "email": "ryan.estrada@yahoo.com",
+    "phone": "(629)345-5244x84064",
+    "location": "Mackenziefort, India",
+    "linkedin_url": "https://linkedin.com/in/ryan-estrada",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Kotlin, TypeScript, Java with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Built event-driven architecture using Python, processing 1000+ events daily\nDesigned and implemented message queue system using Elasticsearch, processing 5000+ messages/hour\nLed migration from monolithic to microservices using Node.js, improving system scalability by 66%",
+      "technologies": [
+        "Django",
+        "Gin",
+        "Elasticsearch",
+        "Node.js",
+        "DynamoDB",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2018-08",
+      "end_date": "2023-01",
+      "duration": "2018-08 – 2023-01",
+      "duration_months": 53,
+      "description": "Optimized database queries using Fly.io, improving query performance by 41%\nBuilt automated CI/CD pipelines with REST API Design, reducing deployment time by 43%\nDesigned and implemented message queue system using RabbitMQ, processing 1000+ messages/hour",
+      "technologies": [
+        "GraphQL",
+        "Nginx",
+        "REST API Design",
+        "Fly.io",
+        "RabbitMQ"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented User Management API using Django, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Django",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Built Microservices Platform with TypeScript and Django, serving 10,000+ daily active users",
+      "technologies": [
+        "TypeScript",
+        "Django",
+        "Spring Boot"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2019",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — IEEE 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "TypeScript",
+    "Java",
+    "Go",
+    "Spring Boot",
+    "Django",
+    "Rails",
+    "CockroachDB",
+    "Neon",
+    "ArgoCD",
+    "Kubernetes",
+    "Render",
+    "DigitalOcean",
+    "AWS",
+    "OpenAI API",
+    "Replicate",
+    "CI/CD",
+    "TDD",
+    "REST API Design",
+    "Agile",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Apple",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8667,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:17:30.425654",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

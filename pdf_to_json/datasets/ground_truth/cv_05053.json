@@ -1,0 +1,365 @@
+{
+  "full_name": "Lisa Mccoy",
+  "email": "lisa.mccoy@mccoy.dev",
+  "location": "New Justinport, USA",
+  "years_of_experience": 3.9,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Mccoy",
+    "email": "lisa.mccoy@mccoy.dev",
+    "phone": "+1-342-846-4740x0056",
+    "location": "New Justinport, USA",
+    "linkedin_url": "https://linkedin.com/in/lisa-mccoy",
+    "github_url": "https://github.com/lisamccoy",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Bash, Python, YAML with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Established chaos engineering practices using Kale, improving system resilience\nOptimized cloud infrastructure using Kale, reducing costs by 18%\nImplemented log aggregation using Kale, processing 50000+ logs/day",
+      "technologies": [
+        "Zero Trust",
+        "MLflow",
+        "Oracle Cloud",
+        "Kale",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-01",
+      "end_date": "2022-11",
+      "duration": "2022-01 – 2022-11",
+      "duration_months": 10,
+      "description": "Built automated backup solution using Prometheus, ensuring 100000% data protection\nEstablished chaos engineering practices using PowerShell, improving system resilience\nImplemented container orchestration using Oracle Cloud, managing 100000+ containers",
+      "technologies": [
+        "Oracle Cloud",
+        "PowerShell",
+        "Prometheus",
+        "PagerDuty",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": "3.89",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Secrets Management using Go and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Container Registry with YAML and HCL, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented GitOps Workflow using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Bash"
+      ],
+      "url": "https://github.com/lisamccoy/health-check-service",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "YAML",
+    "HCL",
+    "Go",
+    "Helm",
+    "Crossplane",
+    "ArgoCD",
+    "Pulumi",
+    "Terraform",
+    "Kubernetes",
+    "K3s",
+    "Podman",
+    "Docker",
+    "Jenkins",
+    "Argo Workflows",
+    "Datadog",
+    "VictoriaMetrics",
+    "Grafana",
+    "Thanos",
+    "ELK Stack",
+    "GCP",
+    "DigitalOcean",
+    "Linode",
+    " Triton Inference Server",
+    "Seldon",
+    "TensorFlow Serving",
+    "Kale",
+    "TorchServe",
+    "Infrastructure as Code",
+    "GitOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "AgentForge",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "MIT"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5053,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:26:39.886679",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

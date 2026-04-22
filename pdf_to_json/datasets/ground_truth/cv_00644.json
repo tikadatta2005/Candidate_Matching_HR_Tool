@@ -1,0 +1,299 @@
+{
+  "full_name": "Jordan Ewing",
+  "email": "jordan.ewing@gmail.com",
+  "location": "Kimmouth, Brazil",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jordan Ewing",
+    "email": "jordan.ewing@gmail.com",
+    "phone": "001-948-396-3406",
+    "location": "Kimmouth, Brazil",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Java, Kotlin, and Rust. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Led migration from monolithic to microservices using MongoDB, improving system scalability by 31%\nCreated authentication and authorization system using Gin, securing 1000+ user accounts",
+      "technologies": [
+        "Gin",
+        "LlamaIndex",
+        "Flask",
+        "Django",
+        "PHP",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-08",
+      "duration": "2018-06 – 2022-08",
+      "duration_months": 50,
+      "description": "Created authentication and authorization system using Google Gemini, securing 5000+ user accounts\nBuilt event-driven architecture using Google Gemini, processing 100000+ events daily\nBuilt event-driven architecture using Elasticsearch, processing 100+ events daily\nBuilt automated CI/CD pipelines with FastAPI, reducing deployment time by 63%",
+      "technologies": [
+        "Gin",
+        "Google Gemini",
+        "Elasticsearch",
+        "Anthropic",
+        "FastAPI",
+        "gRPC"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.05",
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Implemented Payment Processing System using Kotlin, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Kotlin",
+        "Java",
+        "Actix"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Designed and implemented File Processing Service with Django, integrating with Java for seamless data flow",
+      "technologies": [
+        "Java",
+        "Django",
+        "Kotlin"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Taylor Inc Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Kotlin",
+    "Rust",
+    "Ruby",
+    "TypeScript",
+    "ASP.NET",
+    "Django",
+    "NestJS",
+    "Actix",
+    "Neon",
+    "Elasticsearch",
+    "MySQL",
+    "ArgoCD",
+    "Kubernetes",
+    "Jenkins",
+    "Railway",
+    "DigitalOcean",
+    "Fly.io",
+    "Hugging Face",
+    "Replicate",
+    "OpenAI API",
+    "Azure OpenAI",
+    "Scrum",
+    "TDD",
+    "RAG Architecture",
+    "CI/CD"
+  ],
+  "companies": [
+    "Notion",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 644,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:42:41.229948",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "full_name": "Sarah Wilcox",
+  "email": "sarah.wilcox@gmail.com",
+  "location": "Michaelstad, Germany",
+  "years_of_experience": 9.4,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Sarah Wilcox",
+    "email": "sarah.wilcox@gmail.com",
+    "phone": "(479)517-2148x688",
+    "location": "Michaelstad, Germany",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Python, and TypeScript. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Mentored team of 8 junior developers on LangChain best practices\nLed migration from monolithic to microservices using Scrum, improving system scalability by 53%\nDesigned and implemented message queue system using Docker, processing 500+ messages/hour\nDeveloped real-time data processing pipeline using REST API Design, handling 5000+ records/second",
+      "technologies": [
+        "Heroku",
+        "LangChain",
+        "Docker",
+        "Scrum",
+        "REST API Design"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-05",
+      "end_date": "2021-05",
+      "duration": "2020-05 – 2021-05",
+      "duration_months": 12,
+      "description": "Architected and built RESTful APIs serving 500+ requests/day using CockroachDB, reducing response time by 54%\nDesigned and implemented microservices architecture using FastAPI, handling 100000+ concurrent users\nDesigned and implemented message queue system using AWS, processing 10000+ messages/hour\nLed migration from monolithic to microservices using AWS, improving system scalability by 19%",
+      "technologies": [
+        "Express.js",
+        "FastAPI",
+        "GCP",
+        "AWS",
+        "CockroachDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2016-01",
+      "end_date": "2020-02",
+      "duration": "2016-01 – 2020-02",
+      "duration_months": 49,
+      "description": "Created authentication and authorization system using Terraform, securing 5000+ user accounts\nOptimized database queries using Claude API, improving query performance by 15%\nOptimized database queries using Claude API, improving query performance by 24%",
+      "technologies": [
+        "Claude API",
+        "Rails",
+        "RAG Architecture",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": "3.90",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2014",
+      "gpa": "3.18",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Developed Event Streaming Service using TypeScript, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "TypeScript",
+        "C#",
+        "LangChain"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "TypeScript",
+    "C#",
+    "Kotlin",
+    "Express.js",
+    "NestJS",
+    "LangChain",
+    "Elasticsearch",
+    "SQLite",
+    "MongoDB",
+    "CockroachDB",
+    "Helm",
+    "Kubernetes",
+    "Terraform",
+    "Git",
+    "gRPC",
+    "GCP",
+    "Fly.io",
+    "Claude API",
+    "OpenAI API",
+    "Anthropic",
+    "RAG Architecture",
+    "TDD",
+    "Microservices",
+    "GraphQL"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Confluent",
+    "Vercel"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Platform Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "UIUC",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3404,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:08:20.223754",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

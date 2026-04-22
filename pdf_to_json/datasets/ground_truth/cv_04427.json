@@ -1,0 +1,331 @@
+{
+  "full_name": "John Campbell",
+  "email": "john.campbell@outlook.com",
+  "location": "Lake Shelby, Canada",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Campbell",
+    "email": "john.campbell@outlook.com",
+    "phone": "376-296-1901x692",
+    "location": "Lake Shelby, Canada",
+    "linkedin_url": "https://linkedin.com/in/john-campbell",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in cybersecurity with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Rust, Python.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Implemented SIEM solution using SOC2 Compliance, processing 10000+ logs/day\nBuilt incident response automation using Nessus, reducing recovery time by 65%",
+      "technologies": [
+        "Elasticsearch",
+        "C",
+        "SOC2 Compliance",
+        "Wireshark",
+        "SAST/DAST",
+        "Nessus"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2022-06",
+      "end_date": "2023-04",
+      "duration": "2022-06 – 2023-04",
+      "duration_months": 10,
+      "description": "Implemented security monitoring using Azure Sentinel, detecting 5000+ threats\nImplemented security monitoring using OWASP Top 10, detecting 500+ threats\nImplemented identity management using Zero Trust Architecture, securing 50000+ user identities",
+      "technologies": [
+        "OWASP Top 10",
+        "Redis",
+        "Azure Sentinel",
+        "CrowdStrike",
+        "Zero Trust Architecture",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2019-11",
+      "end_date": "2022-05",
+      "duration": "2019-11 – 2022-05",
+      "duration_months": 30,
+      "description": "Built secure CI/CD pipeline using Zero Trust Architecture, preventing 5000+ security issues\nCreated vulnerability management program using Suricata, reducing CVEs by 41%",
+      "technologies": [
+        "OWASP Top 10",
+        "Suricata",
+        "Threat Modeling",
+        "Splunk",
+        "Sigma",
+        "Zero Trust Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2018-08",
+      "end_date": "2019-09",
+      "duration": "2018-08 – 2019-09",
+      "duration_months": 13,
+      "description": "Implemented identity management using Nmap, securing 100000+ user identities\nCreated security awareness training using Azure Sentinel, reducing phishing clicks by 58%\nImplemented identity management using SAST/DAST, securing 1000+ user identities\nConducted penetration testing using Python, identifying 100+ vulnerabilities",
+      "technologies": [
+        "SAST/DAST",
+        "Nmap",
+        "Azure Sentinel",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Cyber Defense Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Created Vulnerability Scanner leveraging Sigma for core functionality and PowerShell for optimization",
+      "technologies": [
+        "Rust",
+        "Sigma",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Developed Threat Intelligence Feed using Sigma, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "C",
+        "Rust",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Implemented Security Dashboard using Sigma, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2022",
+      "credential_id": "WC09AT24"
+    },
+    {
+      "name": "AWS Certified Security Specialty",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Python",
+    "C",
+    "OWASP ZAP",
+    "Sigma",
+    "Suricata",
+    "Metasploit",
+    "Nmap",
+    "Nessus",
+    "MongoDB",
+    "PostgreSQL",
+    "Elasticsearch",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "Zero Trust Architecture",
+    "SOC2 Compliance",
+    "SAST/DAST",
+    "Incident Response"
+  ],
+  "companies": [
+    "CloudNova",
+    "ScaleGrid",
+    "CodeCraft Studios",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "SOC Analyst",
+    "Penetration Tester",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4427,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:19:50.534655",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

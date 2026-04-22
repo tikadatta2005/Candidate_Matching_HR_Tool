@@ -1,0 +1,256 @@
+{
+  "full_name": "Jonathan Hudson",
+  "email": "jonathan.hudson@hudson.dev",
+  "location": "Lake Christophermouth, Netherlands",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jonathan Hudson",
+    "email": "jonathan.hudson@hudson.dev",
+    "phone": "885.450.0445x0729",
+    "location": "Lake Christophermouth, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/jonathan-hudson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in cybersecurity with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, PowerShell, Python.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Built security automation using Elasticsearch, reducing incident response time by 58%\nImplemented identity management using Threat Modeling, securing 10000+ user identities",
+      "technologies": [
+        "Threat Modeling",
+        "Elasticsearch",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2021-05",
+      "end_date": "2023-10",
+      "duration": "2021-05 – 2023-10",
+      "duration_months": 29,
+      "description": "Developed threat intelligence platform using GCP Security Command Center, tracking 5000+ threats\nCreated security awareness training using GCP Security Command Center, reducing phishing clicks by 18%\nBuilt incident response automation using OWASP ZAP, reducing recovery time by 32%",
+      "technologies": [
+        "Go",
+        "GCP Security Command Center",
+        "Metasploit",
+        "OWASP ZAP",
+        "SOC2 Compliance"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2020-03",
+      "end_date": "2021-05",
+      "duration": "2020-03 – 2021-05",
+      "duration_months": 14,
+      "description": "Developed threat intelligence platform using Redis, tracking 50000+ threats\nCreated security awareness training using Redis, reducing phishing clicks by 41%",
+      "technologies": [
+        "Hashicorp Vault",
+        "Redis",
+        "OWASP ZAP",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Hiking",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hall, White and Herring Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Python",
+    "Snort",
+    "Suricata",
+    "Metasploit",
+    "Splunk",
+    "Trivy",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Redis",
+    "MongoDB",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "SAST/DAST",
+    "OWASP Top 10",
+    "Threat Modeling",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Confluent",
+    "Supabase",
+    "Shopify"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Security Engineer",
+    "Security Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1770,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:52:06.932874",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

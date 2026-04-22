@@ -1,0 +1,307 @@
+{
+  "full_name": "Richard Alvarez",
+  "email": "richard.alvarez@gmail.com",
+  "location": "Caitlinton, France",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Richard Alvarez",
+    "email": "richard.alvarez@gmail.com",
+    "phone": "889.299.4984x40602",
+    "location": "Caitlinton, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/richardalvarez",
+    "portfolio_url": "https://richardalvarez.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Bash, Python.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Built CI/CD pipelines using Chaos Engineering, reducing deployment time from 27s to 369ms\nBuilt disaster recovery solution using Chaos Engineering, achieving RTO of 155ms\nImplemented container orchestration using Incident Management, managing 100000+ containers",
+      "technologies": [
+        "Incident Management",
+        "Go",
+        "Chaos Engineering",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-10",
+      "duration": "2019-11 – 2023-10",
+      "duration_months": 47,
+      "description": "Built automated backup solution using Pulumi, ensuring 100% data protection\nBuilt disaster recovery solution using GitOps, achieving RTO of 295ms\nBuilt automated backup solution using GitOps, ensuring 5000% data protection\nBuilt automated backup solution using GitOps, ensuring 50000% data protection",
+      "technologies": [
+        "Buildah",
+        "GitOps",
+        "PowerShell",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.77",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Python",
+    "ArgoCD",
+    "Pulumi",
+    "Helm",
+    "Terraform",
+    "Ansible",
+    "Skopeo",
+    "K3s",
+    "Istio",
+    "Envoy",
+    "Kubernetes",
+    "Azure DevOps",
+    "GitLab CI",
+    "Jenkins",
+    "Argo Workflows",
+    "CircleCI",
+    "Prometheus",
+    "Grafana",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "GCP",
+    "Hetzner",
+    "MLflow",
+    "TensorFlow Serving",
+    "Kale",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "CloudNova",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2644,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:59:48.719316",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

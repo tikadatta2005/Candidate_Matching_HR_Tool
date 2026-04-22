@@ -1,0 +1,294 @@
+{
+  "full_name": "Erica Glenn",
+  "email": "erica.glenn@gmail.com",
+  "location": "New Ronaldville, Netherlands",
+  "years_of_experience": 1.4,
+  "seniority_level": "junior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Erica Glenn",
+    "email": "erica.glenn@gmail.com",
+    "phone": "404-420-0207",
+    "location": "New Ronaldville, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/erica-glenn",
+    "github_url": "https://github.com/ericaglenn",
+    "portfolio_url": null
+  },
+  "summary": "Junior engineer with 1 years working with Go. Demonstrated ability to learn quickly and contribute to team projects.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Created vulnerability management program using Hashicorp Vault, reducing CVEs by 47%\nDeveloped threat intelligence platform using SAST/DAST, tracking 1000+ threats\nDesigned zero-trust architecture using Suricata, securing 50000+ endpoints",
+      "technologies": [
+        "OWASP ZAP",
+        "Hashicorp Vault",
+        "Bash",
+        "Go",
+        "Suricata",
+        "SAST/DAST"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2024-05",
+      "end_date": "2025-03",
+      "duration": "2024-05 – 2025-03",
+      "duration_months": 10,
+      "description": "Built secure CI/CD pipeline using Sigma, preventing 1000+ security issues\nBuilt security automation using Sigma, reducing incident response time by 18%\nConducted penetration testing using Zero Trust Architecture, identifying 1000+ vulnerabilities\nCreated security awareness training using GCP Security Command Center, reducing phishing clicks by 41%",
+      "technologies": [
+        "PowerShell",
+        "Sigma",
+        "GCP Security Command Center",
+        "Zero Trust Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2024",
+      "gpa": "3.00",
+      "activities": "Cyber Defense Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed SIEM Integration leveraging Suricata microservices architecture with Rust for caching",
+      "technologies": [
+        "Sigma",
+        "Suricata",
+        "Rust"
+      ],
+      "url": "https://github.com/ericaglenn/log-aggregator",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2021",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cox-Watts Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jensen, Walker and Maldonado Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Tell sit top arrive watch day couple information group\" — EMNLP 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Rust",
+    "Bash",
+    "C",
+    "Suricata",
+    "Sigma",
+    "OWASP ZAP",
+    "SonarQube",
+    "CrowdStrike",
+    "Trivy",
+    "Nmap",
+    "Splunk",
+    "PostgreSQL",
+    "MongoDB",
+    "Elasticsearch",
+    "Redis",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "SOC2 Compliance",
+    "Incident Response",
+    "OWASP Top 10",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Block",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Security Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8817,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:18:56.505220",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "full_name": "Eric Perez",
+  "email": "eric.perez@perez.dev",
+  "location": "North Karenland, India",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Eric Perez",
+    "email": "eric.perez@perez.dev",
+    "phone": "293-845-7161x56336",
+    "location": "North Karenland, India",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in HCL, Rust, YAML with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Created monitoring and alerting system using SRE Practices, reducing MTTR by 20%\nImplemented container orchestration using Helm, managing 100000+ containers\nImplemented security scanning using Azure DevOps, identifying 100+ vulnerabilities\nImplemented log aggregation using Azure DevOps, processing 100+ logs/day",
+      "technologies": [
+        "SRE Practices",
+        "CircleCI",
+        "Helm",
+        " Triton Inference Server",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-09",
+      "end_date": "2022-12",
+      "duration": "2020-09 – 2022-12",
+      "duration_months": 27,
+      "description": "Built CI/CD pipelines using Opsgenie, reducing deployment time from 24s to 355ms\nCreated monitoring and alerting system using Opsgenie, reducing MTTR by 36%",
+      "technologies": [
+        "Docker",
+        "Buildah",
+        "Opsgenie",
+        "Datadog",
+        "Azure DevOps",
+        "HCL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Built Infrastructure as Code with YAML and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "YAML",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Secrets Management with HCL and YAML, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Created Kubernetes Cluster leveraging Rust for core functionality and YAML for optimization",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2020",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Rate defense conference again three market interview\" — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "YAML",
+    "Go",
+    "ArgoCD",
+    "Ansible",
+    "Pulumi",
+    "Helm",
+    "CloudFormation",
+    "Istio",
+    "Docker",
+    "Skopeo",
+    "Kubernetes",
+    "Argo Workflows",
+    "Azure DevOps",
+    "Datadog",
+    "PagerDuty",
+    "Thanos",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "Azure",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "AWS",
+    "Seldon",
+    "Kale",
+    "MLflow",
+    "Incident Management",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "GitOps"
+  ],
+  "companies": [
+    "Uber",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2869,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:02:21.223741",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

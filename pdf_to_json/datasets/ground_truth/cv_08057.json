@@ -1,0 +1,306 @@
+{
+  "full_name": "Ronald Mata",
+  "email": "ronald.mata@yahoo.com",
+  "location": "Howellburgh, Australia",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ronald Mata",
+    "email": "ronald.mata@yahoo.com",
+    "phone": "(375)998-2750",
+    "location": "Howellburgh, Australia",
+    "linkedin_url": "https://linkedin.com/in/ronald-mata",
+    "github_url": null,
+    "portfolio_url": "https://ronaldmata.dev"
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using TypeScript, Rust, Kotlin. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Created authentication and authorization system using Rails, securing 5000+ user accounts\nBuilt event-driven architecture using RabbitMQ, processing 50000+ events daily\nOptimized database queries using Java, improving query performance by 52%",
+      "technologies": [
+        "OpenAI API",
+        "ArgoCD",
+        "RabbitMQ",
+        "Java",
+        "Rails"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2021-12",
+      "end_date": "2023-10",
+      "duration": "2021-12 – 2023-10",
+      "duration_months": 22,
+      "description": "Designed and implemented microservices architecture using Git, handling 5000+ concurrent users\nImplemented caching layer with LLM Integration, reducing database load by 23%",
+      "technologies": [
+        "Railway",
+        "GitHub Actions",
+        "LLM Integration",
+        "Git"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Hackathon Winner"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Auth Service using Actix, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Actix",
+        "TypeScript",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Data Sync Platform leveraging Flask microservices architecture with TypeScript for caching",
+      "technologies": [
+        "Flask",
+        "Kotlin",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed and implemented Search Engine with Actix, integrating with Rust for seamless data flow",
+      "technologies": [
+        "Rust",
+        "Actix",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Flores PLC Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Rust",
+    "Kotlin",
+    "Django",
+    "Flask",
+    "LangChain",
+    "Actix",
+    "Cassandra",
+    "Supabase",
+    "CockroachDB",
+    "MySQL",
+    "Ansible",
+    "Helm",
+    "Git",
+    "GCP",
+    "AWS",
+    "Fly.io",
+    "Azure",
+    "AWS Bedrock",
+    "Anthropic",
+    "OpenAI API",
+    "Google Gemini",
+    "Azure OpenAI",
+    "CI/CD",
+    "Microservices"
+  ],
+  "companies": [
+    "Anthropic",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8057,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:05:55.182959",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

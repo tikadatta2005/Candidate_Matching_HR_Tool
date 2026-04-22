@@ -1,0 +1,301 @@
+{
+  "full_name": "Steven Porter",
+  "email": "steven.porter@yahoo.com",
+  "location": "South Josemouth, UAE",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Steven Porter",
+    "email": "steven.porter@yahoo.com",
+    "phone": "983-835-2809",
+    "location": "South Josemouth, UAE",
+    "linkedin_url": "https://linkedin.com/in/steven-porter",
+    "github_url": null,
+    "portfolio_url": "https://stevenporter.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Scala, MATLAB, and Julia. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Developed computer vision models using Bedrock, achieving 70% accuracy\nDeveloped computer vision models using NLP, achieving 58% accuracy",
+      "technologies": [
+        "Dask",
+        "Bedrock",
+        "NLP",
+        "ChromaDB",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2021-11",
+      "end_date": "2024-11",
+      "duration": "2021-11 – 2024-11",
+      "duration_months": 36,
+      "description": "Created feature engineering pipeline using Computer Vision, reducing preprocessing time by 41%\nImplemented A/B testing framework using Computer Vision, running 100000+ experiments\nBuilt ML model serving infrastructure using RAG, handling 50000+ predictions/day\nImplemented NLP solution using Keras, processing 100+ text documents daily",
+      "technologies": [
+        "Pandas",
+        "RAG",
+        "Computer Vision",
+        "Keras",
+        "MongoDB",
+        "Bedrock"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-08",
+      "end_date": "2021-09",
+      "duration": "2017-08 – 2021-09",
+      "duration_months": 49,
+      "description": "Developed ML models using Weights & Biases, improving prediction accuracy by 17%\nBuilt ML model serving infrastructure using Claude API, handling 10000+ predictions/day\nDeveloped ML models using Claude API, improving prediction accuracy by 36%\nBuilt ML model serving infrastructure using Claude API, handling 500+ predictions/day",
+      "technologies": [
+        "Weights & Biases",
+        "Azure ML",
+        "Claude API"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented NLP Text Analyzer with Julia, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "MATLAB",
+        "Scala",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Anomaly Detection System using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Developed Anomaly Detection System using Julia, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Julia",
+        "MATLAB",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": "YC06MB52"
+    },
+    {
+      "name": "Microsoft Certified: Azure Data Scientist",
+      "issuer": "Microsoft",
+      "date": "2023",
+      "credential_id": "JT12AM42"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Google DevFest 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "MATLAB",
+    "Julia",
+    "Hugging Face",
+    "OpenAI API",
+    "PyTorch",
+    "LlamaIndex",
+    "Keras",
+    "NumPy",
+    "Dask",
+    "Airflow",
+    "MongoDB",
+    "Neo4j",
+    "Qdrant",
+    "Hugging Face Endpoints",
+    "AWS SageMaker",
+    "Bedrock",
+    "MLOps",
+    "Vector Databases",
+    "Deep Learning"
+  ],
+  "companies": [
+    "Netflix",
+    "SkillBridge",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Data Scientist",
+    "Data Analyst",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4746,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:23:21.277308",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

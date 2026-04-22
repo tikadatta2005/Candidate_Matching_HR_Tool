@@ -1,0 +1,319 @@
+{
+  "full_name": "Joseph Haynes",
+  "email": "joseph.haynes@outlook.com",
+  "location": "Woodton, UAE",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joseph Haynes",
+    "email": "joseph.haynes@outlook.com",
+    "phone": "(980)336-0018x0098",
+    "location": "Woodton, UAE",
+    "linkedin_url": "https://linkedin.com/in/joseph-haynes",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in C#, Python, and Actix. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Built event-driven architecture using LlamaIndex, processing 5000+ events daily\nDeveloped real-time data processing pipeline using NestJS, handling 500+ records/second",
+      "technologies": [
+        "FastAPI",
+        "LlamaIndex",
+        "Elasticsearch",
+        "NestJS",
+        "Jenkins",
+        "Claude API"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-06",
+      "duration": "2022-05 – 2023-06",
+      "duration_months": 13,
+      "description": "Designed and implemented message queue system using Replicate, processing 100000+ messages/hour\nLed migration from monolithic to microservices using Anthropic, improving system scalability by 23%\nCreated authentication and authorization system using Replicate, securing 1000+ user accounts\nMentored team of 4 junior developers on Ansible best practices",
+      "technologies": [
+        "NestJS",
+        "Nginx",
+        "Replicate",
+        "Anthropic",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2019-11",
+      "end_date": "2021-11",
+      "duration": "2019-11 – 2021-11",
+      "duration_months": 24,
+      "description": "Created authentication and authorization system using AWS, securing 100+ user accounts\nDesigned and implemented microservices architecture using Redis, handling 5000+ concurrent users\nMentored team of 2 junior developers on Redis best practices\nBuilt automated CI/CD pipelines with AWS, reducing deployment time by 29%",
+      "technologies": [
+        "AWS",
+        "Redis",
+        "C#"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2016-09",
+      "end_date": "2019-06",
+      "duration": "2016-09 – 2019-06",
+      "duration_months": 33,
+      "description": "Mentored team of 7 junior developers on Google Gemini best practices\nReduced infrastructure costs by 42% through optimization using Nginx\nImplemented caching layer with Microservices, reducing database load by 45%\nCreated authentication and authorization system using Nginx, securing 10000+ user accounts",
+      "technologies": [
+        "Vercel",
+        "Nginx",
+        "Microservices",
+        "SQLite",
+        "Kotlin",
+        "Google Gemini"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": "2.86",
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Designed and implemented API Gateway with C#, integrating with Python for seamless data flow",
+      "technologies": [
+        "Spring Boot",
+        "Python",
+        "C#"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Add family good how rest game particular\" — NeurIPS 2020",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Despite dinner anyone senior laugh nation\" — EMNLP 2021",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Python",
+    "Actix",
+    "Spring Boot",
+    "FastAPI",
+    "LangChain",
+    "NestJS",
+    "PostgreSQL",
+    "PlanetScale",
+    "Neon",
+    "CockroachDB",
+    "RabbitMQ",
+    "gRPC",
+    "AWS",
+    "Vercel",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "Anthropic",
+    "TDD",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "DataPulse",
+    "Shopify",
+    "Confluent",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Software Engineer",
+    "Software Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8691,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:17:44.641139",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

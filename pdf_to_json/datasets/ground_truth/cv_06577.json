@@ -1,0 +1,276 @@
+{
+  "full_name": "Eric Hodges",
+  "email": "eric.hodges@outlook.com",
+  "location": "Lake Luistown, Canada",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Hodges",
+    "email": "eric.hodges@outlook.com",
+    "phone": "474-704-2610x3419",
+    "location": "Lake Luistown, Canada",
+    "linkedin_url": "https://linkedin.com/in/eric-hodges",
+    "github_url": "https://github.com/erichodges",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in MATLAB, R, and Scala. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Designed data warehousing solution using Python, enabling analytics on 5000+ records\nBuilt real-time analytics dashboard using Weights & Biases, used by 50000+ stakeholders\nDeveloped computer vision models using Weights & Biases, achieving 29% accuracy",
+      "technologies": [
+        "LangChain",
+        "Python",
+        "Weights & Biases",
+        "SQL"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-12",
+      "duration": "2019-11 – 2023-12",
+      "duration_months": 49,
+      "description": "Developed data visualization tools using LangChain, used by 10000+ analysts\nEstablished MLOps practices using Deep Learning, reducing model deployment time by 45%\nBuilt end-to-end ML pipeline using Vector Databases, processing 500+ samples daily\nBuilt real-time analytics dashboard using LangChain, used by 500+ stakeholders",
+      "technologies": [
+        "LangChain",
+        "Vector Databases",
+        "Keras",
+        "Bedrock",
+        "Deep Learning"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": "3.14",
+      "activities": "Kaggle Competition"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": "3.77",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Created Computer Vision System leveraging MATLAB for core functionality and Go for optimization",
+      "technologies": [
+        "Scala",
+        "Go",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Google DevFest 2020",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "R",
+    "Scala",
+    "Go",
+    "Python",
+    "XGBoost",
+    "JAX",
+    "Scikit-learn",
+    "LangChain",
+    "MLflow",
+    "DVC",
+    "Databricks",
+    "Weaviate",
+    "Pinecone",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "GCP Vertex AI",
+    "Feature Engineering",
+    "A/B Testing",
+    "NLP"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Tesla"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6577,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:38:39.039612",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "full_name": "Charles Conrad",
+  "email": "charles.conrad@yahoo.com",
+  "location": "Feliciaton, UK",
+  "years_of_experience": 5.9,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Charles Conrad",
+    "email": "charles.conrad@yahoo.com",
+    "phone": "001-562-425-2193x76852",
+    "location": "Feliciaton, UK",
+    "linkedin_url": "https://linkedin.com/in/charles-conrad",
+    "github_url": "https://github.com/charlesconrad",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, PowerShell, Ansible.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using CircleCI, serving 50000+ engineers\nBuilt automated backup solution using K3s, ensuring 10000% data protection\nDesigned and implemented infrastructure as code using Istio, managing 5000+ servers\nDesigned and implemented infrastructure as code using K3s, managing 50000+ servers",
+      "technologies": [
+        "K3s",
+        "CircleCI",
+        "Istio"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-11",
+      "end_date": "2022-08",
+      "duration": "2020-11 – 2022-08",
+      "duration_months": 21,
+      "description": "Implemented log aggregation using CDK, processing 100+ logs/day\nImplemented security scanning using Envoy, identifying 100000+ vulnerabilities\nEstablished chaos engineering practices using Envoy, improving system resilience",
+      "technologies": [
+        "Docker",
+        "K3s",
+        "CDK",
+        "Helm",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-06",
+      "end_date": "2020-06",
+      "duration": "2019-06 – 2020-06",
+      "duration_months": 12,
+      "description": "Established GitOps workflows using Grafana, improving deployment frequency by 23%\nCreated monitoring and alerting system using Argo Workflows, reducing MTTR by 22%\nEstablished chaos engineering practices using Argo Workflows, improving system resilience",
+      "technologies": [
+        "Kubernetes",
+        "CircleCI",
+        "Argo Workflows",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Style decision effort system trip director try\" — EMNLP 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Castro LLC Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Kelley, Erickson and Hudson Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Ansible",
+    "Terraform",
+    "Istio",
+    "Podman",
+    "Linkerd",
+    "Docker",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Argo Workflows",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "AWS",
+    "Hetzner",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Kale",
+    "SRE Practices",
+    "Incident Management",
+    "GitOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "PromptStack",
+    "HashiCorp",
+    "Tesla"
+  ],
+  "job_titles": [
+    "SRE",
+    "MLOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9356,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:24:06.153670",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

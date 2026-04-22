@@ -1,0 +1,333 @@
+{
+  "full_name": "Melissa Daniel",
+  "email": "melissa.daniel@outlook.com",
+  "location": "Thompsonborough, Singapore",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Melissa Daniel",
+    "email": "melissa.daniel@outlook.com",
+    "phone": "+1-894-741-0423x2008",
+    "location": "Thompsonborough, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/melissadaniel",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Kotlin, TypeScript, Django. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Led migration from monolithic to microservices using GCP, improving system scalability by 50%\nReduced infrastructure costs by 56% through optimization using TDD\nDeveloped real-time data processing pipeline using TDD, handling 100+ requests/second",
+      "technologies": [
+        "TDD",
+        "RAG Architecture",
+        "Azure",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-01",
+      "end_date": "2025-02",
+      "duration": "2022-01 – 2025-02",
+      "duration_months": 37,
+      "description": "Reduced infrastructure costs by 42% through optimization using Render\nArchitected and built RESTful APIs serving 50000+ requests/day using Spring Boot, reducing response time by 50%\nDesigned and implemented message queue system using Spring Boot, processing 100000+ messages/hour\nDesigned and implemented message queue system using PHP, processing 50000+ messages/hour",
+      "technologies": [
+        "PHP",
+        "Spring Boot",
+        "Rails",
+        "Render",
+        "Heroku"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2017-05",
+      "end_date": "2021-08",
+      "duration": "2017-05 – 2021-08",
+      "duration_months": 51,
+      "description": "Optimized database queries using DynamoDB, improving query performance by 66%\nCreated authentication and authorization system using DynamoDB, securing 50000+ user accounts\nDesigned and implemented message queue system using DynamoDB, processing 100000+ messages/hour\nImplemented caching layer with Helm, reducing database load by 66%",
+      "technologies": [
+        "DynamoDB",
+        "Flask",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Designed Microservices Platform leveraging TypeScript microservices architecture with LlamaIndex for caching",
+      "technologies": [
+        "TypeScript",
+        "Django",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Message Queue System using Kotlin, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Kotlin",
+        "TypeScript",
+        "Django"
+      ],
+      "url": "https://github.com/melissadaniel/health-check-service",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2025",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — MLH 2019",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Green Group Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "TypeScript",
+    "Django",
+    "Express.js",
+    "Flask",
+    "LlamaIndex",
+    "FastAPI",
+    "Neon",
+    "PostgreSQL",
+    "Redis",
+    "gRPC",
+    "Terraform",
+    "Git",
+    "Helm",
+    "Cloudflare",
+    "DigitalOcean",
+    "Vercel",
+    "Render",
+    "Hugging Face",
+    "Anthropic",
+    "Replicate",
+    "AWS Bedrock",
+    "OpenAI API",
+    "Scrum",
+    "LLM Integration",
+    "GraphQL",
+    "REST API Design",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Amazon",
+    "Confluent",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Backend Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2635,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:59:42.435212",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

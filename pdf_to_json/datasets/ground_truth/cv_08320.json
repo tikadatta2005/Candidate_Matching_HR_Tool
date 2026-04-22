@@ -1,0 +1,342 @@
+{
+  "full_name": "Matthew Perez",
+  "email": "matthew.perez@perez.dev",
+  "location": "Port Nancyshire, UK",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Matthew Perez",
+    "email": "matthew.perez@perez.dev",
+    "phone": "648-979-4008x837",
+    "location": "Port Nancyshire, UK",
+    "linkedin_url": "https://linkedin.com/in/matthew-perez",
+    "github_url": "https://github.com/matthewperez",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in HCL, PowerShell, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Implemented log aggregation using MLflow, processing 500+ logs/day\nDesigned and implemented infrastructure as code using Helm, managing 50000+ servers",
+      "technologies": [
+        " Triton Inference Server",
+        "Platform Engineering",
+        "Seldon",
+        "MLflow",
+        "HCL",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-12",
+      "end_date": "2022-12",
+      "duration": "2021-12 – 2022-12",
+      "duration_months": 12,
+      "description": "Established chaos engineering practices using Platform Engineering, improving system resilience\nOptimized cloud infrastructure using Skopeo, reducing costs by 69%\nOptimized cloud infrastructure using Platform Engineering, reducing costs by 38%\nImplemented container orchestration using Skopeo, managing 5000+ containers",
+      "technologies": [
+        "Skopeo",
+        "Python",
+        "Platform Engineering",
+        " Triton Inference Server",
+        "Linode"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-05",
+      "end_date": "2021-11",
+      "duration": "2020-05 – 2021-11",
+      "duration_months": 18,
+      "description": "Built automated backup solution using Kubernetes, ensuring 50000% data protection\nImplemented security scanning using AWS, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Kubernetes",
+        "AWS",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Proctor, Hernandez and Garcia Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "PowerShell",
+    "Bash",
+    "YAML",
+    "Python",
+    "Helm",
+    "CDK",
+    "CloudFormation",
+    "Crossplane",
+    "Pulumi",
+    "Envoy",
+    "Linkerd",
+    "Kubernetes",
+    "CircleCI",
+    "Argo Workflows",
+    "Jenkins",
+    "Tekton",
+    "Datadog",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "GCP",
+    "Oracle Cloud",
+    "Linode",
+    "MLflow",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "TorchServe",
+    " Triton Inference Server",
+    "MLOps",
+    "GitOps"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Quantum Edge",
+    "Datadog"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "EPFL"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8320,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:11:52.606169",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "full_name": "Stacy Moody",
+  "email": "stacy.moody@outlook.com",
+  "location": "Stevenbury, Germany",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stacy Moody",
+    "email": "stacy.moody@outlook.com",
+    "phone": "316-780-7799",
+    "location": "Stevenbury, Germany",
+    "linkedin_url": "https://linkedin.com/in/stacy-moody",
+    "github_url": "https://github.com/stacymoody",
+    "portfolio_url": "https://stacymoody.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, YAML, Python. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Implemented container orchestration using Ansible, managing 100+ containers\nCreated self-service provisioning portal using Ansible, serving 50000+ engineers\nOptimized cloud infrastructure using Azure DevOps, reducing costs by 65%",
+      "technologies": [
+        "Azure DevOps",
+        "Ansible",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-02",
+      "end_date": "2023-11",
+      "duration": "2022-02 – 2023-11",
+      "duration_months": 21,
+      "description": "Built disaster recovery solution using Linkerd, achieving RTO of 488ms\nBuilt CI/CD pipelines using  Triton Inference Server, reducing deployment time from 30s to 421ms\nBuilt automated backup solution using Linkerd, ensuring 500% data protection\nBuilt disaster recovery solution using Datadog, achieving RTO of 184ms",
+      "technologies": [
+        "Datadog",
+        " Triton Inference Server",
+        "Linkerd"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-03",
+      "end_date": "2021-08",
+      "duration": "2019-03 – 2021-08",
+      "duration_months": 29,
+      "description": "Implemented container orchestration using Platform Engineering, managing 100000+ containers\nEstablished chaos engineering practices using TensorFlow Serving, improving system resilience\nDesigned and implemented infrastructure as code using TorchServe, managing 100+ servers\nEstablished chaos engineering practices using TorchServe, improving system resilience",
+      "technologies": [
+        "TorchServe",
+        "HCL",
+        "Platform Engineering",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-05",
+      "end_date": "2019-02",
+      "duration": "2015-05 – 2019-02",
+      "duration_months": 45,
+      "description": "Established GitOps workflows using Linkerd, improving deployment frequency by 26%\nEstablished chaos engineering practices using Crossplane, improving system resilience",
+      "technologies": [
+        "Linkerd",
+        "Crossplane",
+        "DigitalOcean",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": "3.29",
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Cooking",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "YAML",
+    "Python",
+    "Bash",
+    "CDK",
+    "ArgoCD",
+    "Kubernetes",
+    "Podman",
+    "Envoy",
+    "GitHub Actions",
+    "CircleCI",
+    "Thanos",
+    "VictoriaMetrics",
+    "Prometheus",
+    "DigitalOcean",
+    "Hetzner",
+    "Linode",
+    "AWS",
+    "Alibaba Cloud",
+    "TorchServe",
+    "Kubeflow",
+    "Chaos Engineering",
+    "MLOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "DeployFast",
+    "Supabase",
+    "ScaleGrid",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8710,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:17:55.534836",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

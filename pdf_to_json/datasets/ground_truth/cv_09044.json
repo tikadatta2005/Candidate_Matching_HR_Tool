@@ -1,0 +1,326 @@
+{
+  "full_name": "Eric Levine",
+  "email": "eric.levine@levine.dev",
+  "location": "South Johnborough, Singapore",
+  "years_of_experience": 12.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Levine",
+    "email": "eric.levine@levine.dev",
+    "phone": "001-615-860-4931x213",
+    "location": "South Johnborough, Singapore",
+    "linkedin_url": "https://linkedin.com/in/eric-levine",
+    "github_url": null,
+    "portfolio_url": "https://ericlevine.dev"
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in PowerShell, Go, ArgoCD with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Implemented log aggregation using Podman, processing 100000+ logs/day\nOptimized cloud infrastructure using Helm, reducing costs by 53%",
+      "technologies": [
+        "Helm",
+        "GitLab CI",
+        "AWS",
+        "MLflow",
+        "Docker",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-07",
+      "end_date": "2022-05",
+      "duration": "2018-07 – 2022-05",
+      "duration_months": 46,
+      "description": "Implemented container orchestration using GitOps, managing 1000+ containers\nCreated self-service provisioning portal using CloudFormation, serving 5000+ engineers\nOptimized cloud infrastructure using K3s, reducing costs by 46%\nDesigned and implemented infrastructure as code using K3s, managing 100+ servers",
+      "technologies": [
+        "Prometheus",
+        "TorchServe",
+        "GitOps",
+        "AWS",
+        "K3s",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2013-12",
+      "end_date": "2018-06",
+      "duration": "2013-12 – 2018-06",
+      "duration_months": 54,
+      "description": "Built disaster recovery solution using Zero Trust, achieving RTO of 226ms\nBuilt disaster recovery solution using Zero Trust, achieving RTO of 296ms\nEstablished GitOps workflows using GitHub Actions, improving deployment frequency by 27%\nBuilt CI/CD pipelines using Zero Trust, reducing deployment time from 19s to 211ms",
+      "technologies": [
+        "HCL",
+        "Zero Trust",
+        "Incident Management",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": "2.84",
+      "activities": null
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": "3.22",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Infrastructure as Code with Go and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Brown-Norton Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Force because factor performance take movie prepare\" — ArXiv 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jackson-Schroeder Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "ArgoCD",
+    "Helm",
+    "Buildah",
+    "Linkerd",
+    "Docker",
+    "Kubernetes",
+    "Azure DevOps",
+    "Jenkins",
+    "Tekton",
+    "Argo Workflows",
+    "PagerDuty",
+    "Grafana",
+    "Azure",
+    "Alibaba Cloud",
+    "MLflow",
+    "TensorFlow Serving",
+    "Kubeflow",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "GitOps"
+  ],
+  "companies": [
+    "Tesla",
+    "HashiCorp",
+    "Notion"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Release Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9044,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:21:08.456676",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

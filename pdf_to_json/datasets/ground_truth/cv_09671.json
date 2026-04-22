@@ -1,0 +1,307 @@
+{
+  "full_name": "Michael Webb",
+  "email": "michael.webb@outlook.com",
+  "location": "Omarside, UAE",
+  "years_of_experience": 11.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Webb",
+    "email": "michael.webb@outlook.com",
+    "phone": "635-369-3653x3657",
+    "location": "Omarside, UAE",
+    "linkedin_url": "https://linkedin.com/in/michael-webb",
+    "github_url": "https://github.com/michaelwebb",
+    "portfolio_url": "https://michaelwebb.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Bash, Go, and ArgoCD. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Created self-service provisioning portal using Azure DevOps, serving 50000+ engineers\nOptimized cloud infrastructure using Opsgenie, reducing costs by 20%\nOptimized cloud infrastructure using Azure DevOps, reducing costs by 26%",
+      "technologies": [
+        "Opsgenie",
+        "K3s",
+        "MLflow",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-03",
+      "end_date": "2021-08",
+      "duration": "2017-03 – 2021-08",
+      "duration_months": 53,
+      "description": "Built CI/CD pipelines using YAML, reducing deployment time from 20s to 316ms\nEstablished chaos engineering practices using VictoriaMetrics, improving system resilience\nEstablished GitOps workflows using YAML, improving deployment frequency by 36%",
+      "technologies": [
+        "YAML",
+        "VictoriaMetrics",
+        "Podman"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2013-09",
+      "end_date": "2016-10",
+      "duration": "2013-09 – 2016-10",
+      "duration_months": 37,
+      "description": "Established chaos engineering practices using CircleCI, improving system resilience\nCreated self-service provisioning portal using CircleCI, serving 5000+ engineers\nBuilt CI/CD pipelines using Crossplane, reducing deployment time from 5s to 420ms\nEstablished chaos engineering practices using CircleCI, improving system resilience",
+      "technologies": [
+        "Alibaba Cloud",
+        "Crossplane",
+        "Docker",
+        "CircleCI",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": "2.83",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Johnson LLC Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Brown-Wilson Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "ArgoCD",
+    "CDK",
+    "Terraform",
+    "Istio",
+    "K3s",
+    "Buildah",
+    "Docker",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Thanos",
+    "Datadog",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "AWS",
+    "Hetzner",
+    "Oracle Cloud",
+    "Seldon",
+    "TensorFlow Serving",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Airbnb",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Platform Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Columbia University",
+    "Technion"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9671,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:27:06.243126",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

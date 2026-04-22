@@ -1,0 +1,320 @@
+{
+  "full_name": "Tyler Ibarra",
+  "email": "tyler.ibarra@gmail.com",
+  "location": "Port Kristinaland, Canada",
+  "years_of_experience": 11.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tyler Ibarra",
+    "email": "tyler.ibarra@gmail.com",
+    "phone": "3523882519",
+    "location": "Port Kristinaland, Canada",
+    "linkedin_url": "https://linkedin.com/in/tyler-ibarra",
+    "github_url": "https://github.com/tyleribarra",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in PowerShell, Go, Helm. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Built disaster recovery solution using Bash, achieving RTO of 365ms\nImplemented container orchestration using Bash, managing 50000+ containers\nCreated self-service provisioning portal using Bash, serving 10000+ engineers\nImplemented security scanning using Seldon, identifying 5000+ vulnerabilities",
+      "technologies": [
+        " Triton Inference Server",
+        "Seldon",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-06",
+      "duration": "2018-06 – 2022-06",
+      "duration_months": 48,
+      "description": "Implemented container orchestration using DigitalOcean, managing 100+ containers\nBuilt CI/CD pipelines using Chaos Engineering, reducing deployment time from 27s to 133ms",
+      "technologies": [
+        "Bash",
+        "Buildah",
+        "MLflow",
+        "Chaos Engineering",
+        "DigitalOcean",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2014-02",
+      "end_date": "2018-02",
+      "duration": "2014-02 – 2018-02",
+      "duration_months": 48,
+      "description": "Implemented container orchestration using VictoriaMetrics, managing 1000+ containers\nEstablished GitOps workflows using GitLab CI, improving deployment frequency by 16%\nImplemented container orchestration using VictoriaMetrics, managing 100000+ containers",
+      "technologies": [
+        "VictoriaMetrics",
+        "CloudFormation",
+        "GitLab CI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created Container Registry leveraging PowerShell for core functionality and Go for optimization",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Skopeo"
+      ],
+      "url": "https://github.com/tyleribarra/pdf-parser-toolkit",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Helm",
+    "ArgoCD",
+    "CDK",
+    "Skopeo",
+    "Podman",
+    "Jenkins",
+    "GitLab CI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Opsgenie",
+    "PagerDuty",
+    "Thanos",
+    "Oracle Cloud",
+    "GCP",
+    "Azure",
+    "AWS",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Kale",
+    "Zero Trust",
+    "Platform Engineering",
+    "Incident Management",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "InfraCore",
+    "Salesforce",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5818,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:32:42.119214",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

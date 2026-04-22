@@ -1,0 +1,303 @@
+{
+  "full_name": "Malik Smith",
+  "email": "malik.smith@smith.dev",
+  "location": "Brooksmouth, India",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Malik Smith",
+    "email": "malik.smith@smith.dev",
+    "phone": "8092273920",
+    "location": "Brooksmouth, India",
+    "linkedin_url": "https://linkedin.com/in/malik-smith",
+    "github_url": "https://github.com/maliksmith",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Kotlin, Go, Spring Boot.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Created authentication and authorization system using GitHub Actions, securing 1000+ user accounts\nDesigned and implemented message queue system using gRPC, processing 500+ messages/hour",
+      "technologies": [
+        "gRPC",
+        "Microservices",
+        "MySQL",
+        "PHP",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-03",
+      "end_date": "2022-11",
+      "duration": "2021-03 – 2022-11",
+      "duration_months": 20,
+      "description": "Led migration from monolithic to microservices using C#, improving system scalability by 65%\nDesigned and implemented message queue system using Supabase, processing 100000+ messages/hour\nDeveloped real-time data processing pipeline using Supabase, handling 10000+ queries/second\nDesigned and implemented microservices architecture using Actix, handling 5000+ concurrent users",
+      "technologies": [
+        "Actix",
+        "Supabase",
+        "C#",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-03",
+      "end_date": "2020-10",
+      "duration": "2020-03 – 2020-10",
+      "duration_months": 7,
+      "description": "Designed and implemented message queue system using Replicate, processing 500+ messages/hour\nLed migration from monolithic to microservices using Agile, improving system scalability by 16%\nBuilt automated CI/CD pipelines with Kafka, reducing deployment time by 26%\nArchitected and built RESTful APIs serving 100+ requests/day using Agile, reducing response time by 66%",
+      "technologies": [
+        "ArgoCD",
+        "Replicate",
+        "Kafka",
+        "Agile"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Go",
+    "Spring Boot",
+    "Gin",
+    "Rails",
+    "Flask",
+    "Elasticsearch",
+    "Redis",
+    "SQLite",
+    "MySQL",
+    "PostgreSQL",
+    "Kubernetes",
+    "Terraform",
+    "RabbitMQ",
+    "AWS",
+    "DigitalOcean",
+    "Vercel",
+    "Fly.io",
+    "Replicate",
+    "Google Gemini",
+    "Claude API",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Microservices",
+    "REST API Design"
+  ],
+  "companies": [
+    "Salesforce",
+    "Twilio",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "AI Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7775,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:59:26.226385",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

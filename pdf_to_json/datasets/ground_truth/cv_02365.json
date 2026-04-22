@@ -1,0 +1,269 @@
+{
+  "full_name": "Raymond Blackburn",
+  "email": "raymond.blackburn@gmail.com",
+  "location": "Ashleyfort, Germany",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Raymond Blackburn",
+    "email": "raymond.blackburn@gmail.com",
+    "phone": "712-507-0180",
+    "location": "Ashleyfort, Germany",
+    "linkedin_url": "https://linkedin.com/in/raymond-blackburn",
+    "github_url": "https://github.com/raymondblackburn",
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in C, Bash, Rust with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Designed zero-trust architecture using Bash, securing 50000+ endpoints\nImplemented encryption solution using Vue, protecting 1000+ records\nCreated security awareness training using Redis, reducing phishing clicks by 47%",
+      "technologies": [
+        "SonarQube",
+        "Bash",
+        "OWASP Top 10",
+        "GCP Security Command Center",
+        "Redis"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2020-07",
+      "end_date": "2021-11",
+      "duration": "2020-07 – 2021-11",
+      "duration_months": 16,
+      "description": "Implemented security monitoring using Snort, detecting 100+ threats\nCreated security awareness training using OWASP ZAP, reducing phishing clicks by 58%\nDeveloped threat intelligence platform using Trivy, tracking 100+ threats\nConducted penetration testing using Trivy, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "OWASP ZAP",
+        "Snort",
+        "Trivy",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2019-08",
+      "end_date": "2020-04",
+      "duration": "2019-08 – 2020-04",
+      "duration_months": 8,
+      "description": "Designed zero-trust architecture using Wireshark, securing 10000+ endpoints\nImplemented encryption solution using Figma, protecting 10000+ records\nImplemented SIEM solution using OWASP ZAP, processing 100+ logs/day",
+      "technologies": [
+        "Elasticsearch",
+        "OWASP ZAP",
+        "Wireshark",
+        "C"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Cyber Defense Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "Bash",
+    "Rust",
+    "Python",
+    "PowerShell",
+    "Snort",
+    "Metasploit",
+    "SonarQube",
+    "Nessus",
+    "Trivy",
+    "Nmap",
+    "Elasticsearch",
+    "Redis",
+    "PostgreSQL",
+    "MongoDB",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "OWASP Top 10",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Tesla",
+    "Cloudflare",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "Security Architect",
+    "Penetration Tester",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2365,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:57:02.418852",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

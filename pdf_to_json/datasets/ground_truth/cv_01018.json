@@ -1,0 +1,321 @@
+{
+  "full_name": "Gabriel Blake",
+  "email": "gabriel.blake@protonmail.com",
+  "location": "East Rebeccahaven, USA",
+  "years_of_experience": 2.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gabriel Blake",
+    "email": "gabriel.blake@protonmail.com",
+    "phone": "(905)930-2618x4025",
+    "location": "East Rebeccahaven, USA",
+    "linkedin_url": "https://linkedin.com/in/gabriel-blake",
+    "github_url": "https://github.com/gabrielblake",
+    "portfolio_url": "https://gabrielblake.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Python, HCL, and YAML. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Created monitoring and alerting system using CDK, reducing MTTR by 28%\nEstablished chaos engineering practices using Docker, improving system resilience\nEstablished GitOps workflows using CDK, improving deployment frequency by 38%",
+      "technologies": [
+        "Docker",
+        "PagerDuty",
+        "Linkerd",
+        "CDK",
+        "Hetzner"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-01",
+      "end_date": "2023-12",
+      "duration": "2023-01 – 2023-12",
+      "duration_months": 11,
+      "description": "Built CI/CD pipelines using Docker, reducing deployment time from 25s to 78ms\nImplemented log aggregation using CircleCI, processing 50000+ logs/day\nDesigned and implemented infrastructure as code using Buildah, managing 50000+ servers\nImplemented security scanning using Docker, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "CircleCI",
+        "Kubeflow",
+        "Helm",
+        "Docker",
+        "Tekton",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Container Registry using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Williams-Reilly Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "HCL",
+    "YAML",
+    "Pulumi",
+    "Crossplane",
+    "CDK",
+    "Terraform",
+    "Envoy",
+    "Podman",
+    "Kubernetes",
+    "Argo Workflows",
+    "Jenkins",
+    "VictoriaMetrics",
+    "Thanos",
+    "ELK Stack",
+    "Prometheus",
+    "PagerDuty",
+    "Azure",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "AWS",
+    "Oracle Cloud",
+    "MLflow",
+    " Triton Inference Server",
+    "Kale",
+    "TorchServe",
+    "MLOps",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Datadog",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1018,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:47.616632",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

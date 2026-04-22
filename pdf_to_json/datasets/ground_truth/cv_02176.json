@@ -1,0 +1,309 @@
+{
+  "full_name": "Mr. Justin Taylor MD",
+  "email": "mr..justin.taylor.md@outlook.com",
+  "location": "New Ashley, India",
+  "years_of_experience": 3.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mr. Justin Taylor MD",
+    "email": "mr..justin.taylor.md@outlook.com",
+    "phone": "613-990-0295x01147",
+    "location": "New Ashley, India",
+    "linkedin_url": "https://linkedin.com/in/mr.-justin-taylor-md",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Go, Node.js, and Python. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Developed real-time data processing pipeline using TDD, handling 10000+ users/second\nDeveloped real-time data processing pipeline using Helm, handling 100+ queries/second\nBuilt automated CI/CD pipelines with Cassandra, reducing deployment time by 62%\nLed migration from monolithic to microservices using Cassandra, improving system scalability by 41%",
+      "technologies": [
+        "TDD",
+        "Spring Boot",
+        "Helm",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built User Management API using Express.js and TypeScript, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Express.js",
+        "Node.js",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Cache Layer with TypeScript and C#, serving 10,000+ daily active users",
+      "technologies": [
+        "C#",
+        "TypeScript",
+        "ASP.NET"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Implemented User Management API using C#, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "C#",
+        "TypeScript",
+        "LangChain"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2022",
+      "credential_id": "PE55GM52"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Node.js",
+    "Python",
+    "TypeScript",
+    "C#",
+    "Express.js",
+    "FastAPI",
+    "LangChain",
+    "Actix",
+    "ASP.NET",
+    "Cassandra",
+    "Redis",
+    "SQLite",
+    "DynamoDB",
+    "Supabase",
+    "Helm",
+    "Terraform",
+    "Kafka",
+    "Vercel",
+    "DigitalOcean",
+    "Heroku",
+    "GCP",
+    "AWS Bedrock",
+    "OpenAI API",
+    "Agile",
+    "Microservices",
+    "RAG Architecture",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Software Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2176,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:55:28.329237",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

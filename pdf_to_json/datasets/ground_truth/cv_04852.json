@@ -1,0 +1,348 @@
+{
+  "full_name": "Dennis Pitts",
+  "email": "dennis.pitts@protonmail.com",
+  "location": "Moorehaven, India",
+  "years_of_experience": 12.1,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dennis Pitts",
+    "email": "dennis.pitts@protonmail.com",
+    "phone": "+1-380-650-5838",
+    "location": "Moorehaven, India",
+    "linkedin_url": "https://linkedin.com/in/dennis-pitts",
+    "github_url": "https://github.com/dennispitts",
+    "portfolio_url": "https://dennispitts.dev"
+  },
+  "summary": "Principal backend engineering architect with 12+ years defining technical strategy for enterprise transformations. Subject matter expert in C#, PHP, Java.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Designed and implemented microservices architecture using Railway, handling 100000+ concurrent users\nImplemented caching layer with Heroku, reducing database load by 56%\nOptimized database queries using Railway, improving query performance by 53%",
+      "technologies": [
+        "SQLite",
+        "Ruby",
+        "Python",
+        "Heroku",
+        "Railway"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-01",
+      "end_date": "2023-11",
+      "duration": "2023-01 – 2023-11",
+      "duration_months": 10,
+      "description": "Designed and implemented message queue system using GitHub Actions, processing 10000+ messages/hour\nOptimized database queries using DigitalOcean, improving query performance by 68%",
+      "technologies": [
+        "GitHub Actions",
+        "LangChain",
+        "Replicate",
+        "Jenkins",
+        "DigitalOcean",
+        "Nginx"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-12",
+      "end_date": "2022-11",
+      "duration": "2019-12 – 2022-11",
+      "duration_months": 35,
+      "description": "Architected and built RESTful APIs serving 500+ requests/day using GitHub Actions, reducing response time by 66%\nDesigned and implemented message queue system using NestJS, processing 500+ messages/hour\nImplemented caching layer with NestJS, reducing database load by 38%\nReduced infrastructure costs by 39% through optimization using Redis",
+      "technologies": [
+        "NestJS",
+        "C#",
+        "Redis",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-03",
+      "end_date": "2019-06",
+      "duration": "2015-03 – 2019-06",
+      "duration_months": 51,
+      "description": "Built event-driven architecture using ArgoCD, processing 10000+ events daily\nMentored team of 4 junior developers on Agile best practices",
+      "technologies": [
+        "ArgoCD",
+        "OpenAI API",
+        "Agile"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2013-01",
+      "end_date": "2014-11",
+      "duration": "2013-01 – 2014-11",
+      "duration_months": 22,
+      "description": "Created authentication and authorization system using Azure, securing 100+ user accounts\nBuilt automated CI/CD pipelines with RabbitMQ, reducing deployment time by 50%\nLed migration from monolithic to microservices using Supabase, improving system scalability by 17%",
+      "technologies": [
+        "Git",
+        "Azure",
+        "RabbitMQ",
+        "Supabase"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Created Auth Service leveraging Actix for core functionality and PHP for optimization",
+      "technologies": [
+        "Java",
+        "PHP",
+        "Actix"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Cache Layer using C# and Flask, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "C#",
+        "Flask",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Mitchell, Yoder and Mendoza Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "PHP",
+    "Java",
+    "Actix",
+    "Flask",
+    "Elasticsearch",
+    "Neon",
+    "DynamoDB",
+    "Git",
+    "Kubernetes",
+    "gRPC",
+    "Helm",
+    "DigitalOcean",
+    "Fly.io",
+    "Cloudflare",
+    "GCP",
+    "Vercel",
+    "OpenAI API",
+    "Replicate",
+    "Azure OpenAI",
+    "Anthropic",
+    "Claude API",
+    "GraphQL",
+    "LLM Integration"
+  ],
+  "companies": [
+    "ModelShip",
+    "Cloudflare",
+    "Uber",
+    "CloudNova",
+    "Block"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "LLM Engineer",
+    "Platform Engineer",
+    "Platform Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4852,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:24:35.046879",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

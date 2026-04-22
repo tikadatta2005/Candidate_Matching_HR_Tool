@@ -1,0 +1,314 @@
+{
+  "full_name": "Megan Schmitt",
+  "email": "megan.schmitt@schmitt.dev",
+  "location": "Anthonymouth, USA",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Megan Schmitt",
+    "email": "megan.schmitt@schmitt.dev",
+    "phone": "3525225234",
+    "location": "Anthonymouth, USA",
+    "linkedin_url": "https://linkedin.com/in/megan-schmitt",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using YAML, Rust, Go. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Built CI/CD pipelines using Oracle Cloud, reducing deployment time from 26s to 422ms\nOptimized cloud infrastructure using Oracle Cloud, reducing costs by 42%",
+      "technologies": [
+        "Tekton",
+        "Oracle Cloud",
+        "Python",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-11",
+      "end_date": "2024-11",
+      "duration": "2022-11 – 2024-11",
+      "duration_months": 24,
+      "description": "Optimized cloud infrastructure using Kubernetes, reducing costs by 28%\nBuilt disaster recovery solution using Bash, achieving RTO of 484ms",
+      "technologies": [
+        "Datadog",
+        "Kubernetes",
+        "Podman",
+        "Zero Trust",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-06",
+      "end_date": "2022-10",
+      "duration": "2021-06 – 2022-10",
+      "duration_months": 16,
+      "description": "Implemented container orchestration using Rust, managing 100000+ containers\nImplemented security scanning using Terraform, identifying 500+ vulnerabilities\nBuilt automated backup solution using Terraform, ensuring 100% data protection",
+      "technologies": [
+        "Incident Management",
+        "Rust",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sandoval-Peters Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "Go",
+    "PowerShell",
+    "Pulumi",
+    "ArgoCD",
+    "Istio",
+    "Podman",
+    "Azure DevOps",
+    "GitLab CI",
+    "Argo Workflows",
+    "Jenkins",
+    "PagerDuty",
+    "Datadog",
+    "Prometheus",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Seldon",
+    "TorchServe",
+    "MLflow",
+    "Kubeflow",
+    " Triton Inference Server",
+    "GitOps",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "Cloudflare",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5158,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:27:28.683060",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

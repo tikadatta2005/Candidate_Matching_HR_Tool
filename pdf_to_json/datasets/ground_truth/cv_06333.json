@@ -1,0 +1,280 @@
+{
+  "full_name": "Alicia Turner",
+  "email": "alicia.turner@turner.dev",
+  "location": "Port Heidifort, UAE",
+  "years_of_experience": 2.9,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alicia Turner",
+    "email": "alicia.turner@turner.dev",
+    "phone": "216.422.3567",
+    "location": "Port Heidifort, UAE",
+    "linkedin_url": "https://linkedin.com/in/alicia-turner",
+    "github_url": "https://github.com/aliciaturner",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 3 years building production systems. Skilled in Julia, SQL, Go with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2024-10",
+      "end_date": "Present",
+      "duration": "2024-10 – Present",
+      "duration_months": 17,
+      "description": "Implemented NLP solution using MLflow, processing 50000+ text documents daily\nDeveloped data visualization tools using Dask, used by 1000+ analysts\nBuilt ML model serving infrastructure using MLflow, handling 5000+ predictions/day\nBuilt ML model serving infrastructure using Neo4j, handling 500+ predictions/day",
+      "technologies": [
+        "MLflow",
+        "Airflow",
+        "Dask",
+        "Neo4j"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-04",
+      "end_date": "2024-10",
+      "duration": "2023-04 – 2024-10",
+      "duration_months": 18,
+      "description": "Created recommendation system using Computer Vision, increasing user engagement by 50%\nImplemented NLP solution using Airflow, processing 50000+ text documents daily",
+      "technologies": [
+        "Airflow",
+        "ChromaDB",
+        "Computer Vision"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created BI Dashboard leveraging Go for core functionality and Julia for optimization",
+      "technologies": [
+        "Go",
+        "Julia",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed A/B Testing Framework leveraging Julia microservices architecture with SQL for caching",
+      "technologies": [
+        "Go",
+        "SQL",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed Anomaly Detection System leveraging SQL microservices architecture with Go for caching",
+      "technologies": [
+        "Julia",
+        "Go",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": "NF23MQ45"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "SQL",
+    "Go",
+    "PyTorch",
+    "LangChain",
+    "OpenAI API",
+    "JAX",
+    "Pandas",
+    "Neptune",
+    "DVC",
+    "Dask",
+    "Weaviate",
+    "MongoDB",
+    "Databricks",
+    "Pinecone",
+    "AWS SageMaker",
+    "Lambda Labs",
+    "Feature Engineering",
+    "Deep Learning"
+  ],
+  "companies": [
+    "Salesforce",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6333,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:36:44.737486",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

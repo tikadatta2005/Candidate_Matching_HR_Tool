@@ -1,0 +1,343 @@
+{
+  "full_name": "John Moore",
+  "email": "john.moore@moore.dev",
+  "location": "Carolynmouth, Germany",
+  "years_of_experience": 9.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Moore",
+    "email": "john.moore@moore.dev",
+    "phone": "967-954-6425x4864",
+    "location": "Carolynmouth, Germany",
+    "linkedin_url": "https://linkedin.com/in/john-moore",
+    "github_url": "https://github.com/johnmoore",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in YAML, Python, PowerShell. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Created monitoring and alerting system using Tekton, reducing MTTR by 46%\nOptimized cloud infrastructure using Tekton, reducing costs by 46%\nBuilt automated backup solution using Kale, ensuring 10000% data protection\nCreated self-service provisioning portal using MLflow, serving 5000+ engineers",
+      "technologies": [
+        "Tekton",
+        "Azure",
+        "Kale",
+        "MLflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-04",
+      "end_date": "2022-06",
+      "duration": "2020-04 – 2022-06",
+      "duration_months": 26,
+      "description": "Built disaster recovery solution using Helm, achieving RTO of 427ms\nImplemented log aggregation using Podman, processing 100000+ logs/day\nBuilt disaster recovery solution using GitOps, achieving RTO of 267ms",
+      "technologies": [
+        "Podman",
+        "Helm",
+        "Prometheus",
+        "GitOps"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2016-05",
+      "end_date": "2020-02",
+      "duration": "2016-05 – 2020-02",
+      "duration_months": 45,
+      "description": "Implemented container orchestration using Prometheus, managing 5000+ containers\nImplemented container orchestration using Bash, managing 10000+ containers",
+      "technologies": [
+        "SRE Practices",
+        "Prometheus",
+        "Bash",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "3.77",
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Developed Disaster Recovery System using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Python"
+      ],
+      "url": "https://github.com/johnmoore/vector-search-api",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Agree point keep over central\" — ArXiv 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Like although authority professor chair\" — NeurIPS 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "PowerShell",
+    "Bash",
+    "Go",
+    "CDK",
+    "Helm",
+    "Crossplane",
+    "Terraform",
+    "Ansible",
+    "Docker",
+    "K3s",
+    "Linkerd",
+    "Envoy",
+    "Podman",
+    "Azure DevOps",
+    "GitLab CI",
+    "Opsgenie",
+    "Datadog",
+    "Prometheus",
+    "Linode",
+    "Alibaba Cloud",
+    "GCP",
+    "TorchServe",
+    "Seldon",
+    "Infrastructure as Code",
+    "SRE Practices",
+    "Incident Management"
+  ],
+  "companies": [
+    "Block",
+    "Figma",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6163,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:24.052482",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

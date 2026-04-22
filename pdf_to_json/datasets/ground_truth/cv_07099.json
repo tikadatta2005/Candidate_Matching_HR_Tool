@@ -1,0 +1,354 @@
+{
+  "full_name": "Scott Brooks",
+  "email": "scott.brooks@gmail.com",
+  "location": "Shannonview, Japan",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Scott Brooks",
+    "email": "scott.brooks@gmail.com",
+    "phone": "8149021501",
+    "location": "Shannonview, Japan",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, Python, PowerShell. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Established GitOps workflows using CloudFormation, improving deployment frequency by 45%\nImplemented container orchestration using VictoriaMetrics, managing 500+ containers\nBuilt CI/CD pipelines using GitLab CI, reducing deployment time from 23s to 180ms",
+      "technologies": [
+        "GitLab CI",
+        "Jenkins",
+        "Istio",
+        "VictoriaMetrics",
+        "CloudFormation",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-05",
+      "end_date": "2022-02",
+      "duration": "2021-05 – 2022-02",
+      "duration_months": 9,
+      "description": "Built automated backup solution using Terraform, ensuring 500% data protection\nEstablished chaos engineering practices using Go, improving system resilience",
+      "technologies": [
+        "Podman",
+        "CircleCI",
+        "Ansible",
+        "Terraform",
+        "Pulumi",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-08",
+      "end_date": "2021-02",
+      "duration": "2020-08 – 2021-02",
+      "duration_months": 6,
+      "description": "Implemented container orchestration using ELK Stack, managing 1000+ containers\nImplemented container orchestration using Crossplane, managing 1000+ containers",
+      "technologies": [
+        "MLflow",
+        "ELK Stack",
+        "DigitalOcean",
+        "Linkerd",
+        "Linode",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-01",
+      "end_date": "2020-04",
+      "duration": "2017-01 – 2020-04",
+      "duration_months": 39,
+      "description": "Built automated backup solution using VictoriaMetrics, ensuring 100000% data protection\nEstablished GitOps workflows using Prometheus, improving deployment frequency by 63%",
+      "technologies": [
+        "VictoriaMetrics",
+        "Prometheus",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.77",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.89",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed and implemented Infrastructure as Code with Go, integrating with Python for seamless data flow",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "PowerShell",
+    "CDK",
+    "Ansible",
+    "Pulumi",
+    "Crossplane",
+    "Linkerd",
+    "Envoy",
+    "Skopeo",
+    "Istio",
+    "Docker",
+    "CircleCI",
+    "Jenkins",
+    "Thanos",
+    "Datadog",
+    "PagerDuty",
+    "Opsgenie",
+    "Alibaba Cloud",
+    "Hetzner",
+    "DigitalOcean",
+    "AWS",
+    "TorchServe",
+    "Kale",
+    "Kubeflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Netflix",
+    "Confluent",
+    "NeuroLink Labs",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE",
+    "Infrastructure Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7099,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:44:11.530572",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

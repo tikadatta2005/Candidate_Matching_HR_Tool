@@ -1,0 +1,365 @@
+{
+  "full_name": "Larry Hughes",
+  "email": "larry.hughes@yahoo.com",
+  "location": "Bonillaborough, Australia",
+  "years_of_experience": 12.6,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Larry Hughes",
+    "email": "larry.hughes@yahoo.com",
+    "phone": "307.291.1705x759",
+    "location": "Bonillaborough, Australia",
+    "linkedin_url": "https://linkedin.com/in/larry-hughes",
+    "github_url": "https://github.com/larryhughes",
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 13+ years defining technical strategy for enterprise transformations. Subject matter expert in Python, PowerShell, Bash.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Implemented log aggregation using Pulumi, processing 10000+ logs/day\nOptimized cloud infrastructure using Pulumi, reducing costs by 37%\nImplemented log aggregation using Kubernetes, processing 100000+ logs/day",
+      "technologies": [
+        "Kubernetes",
+        "Pulumi",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-01",
+      "end_date": "2022-06",
+      "duration": "2019-01 – 2022-06",
+      "duration_months": 41,
+      "description": "Built CI/CD pipelines using PowerShell, reducing deployment time from 4s to 240ms\nCreated self-service provisioning portal using YAML, serving 100+ engineers\nDesigned and implemented infrastructure as code using GitLab CI, managing 1000+ servers",
+      "technologies": [
+        "Argo Workflows",
+        "PowerShell",
+        "YAML",
+        "GitLab CI",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2014-11",
+      "end_date": "2018-12",
+      "duration": "2014-11 – 2018-12",
+      "duration_months": 49,
+      "description": "Implemented log aggregation using Rust, processing 100000+ logs/day\nEstablished GitOps workflows using CloudFormation, improving deployment frequency by 49%\nCreated self-service provisioning portal using CloudFormation, serving 100000+ engineers\nBuilt CI/CD pipelines using CloudFormation, reducing deployment time from 25s to 290ms",
+      "technologies": [
+        "Seldon",
+        "CloudFormation",
+        "Rust",
+        "Ansible",
+        "TorchServe",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2013-01",
+      "end_date": "2014-08",
+      "duration": "2013-01 – 2014-08",
+      "duration_months": 19,
+      "description": "Built automated backup solution using Kubeflow, ensuring 5000% data protection\nImplemented security scanning using Skopeo, identifying 50000+ vulnerabilities\nImplemented security scanning using Prometheus, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Skopeo",
+        "Kubeflow",
+        "ELK Stack",
+        "SRE Practices",
+        "Prometheus"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2012",
+      "gpa": "3.06",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Developed Chaos Engineering Framework using HCL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "Python"
+      ],
+      "url": "https://github.com/larryhughes/log-aggregator",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Bash",
+    "HCL",
+    "CDK",
+    "Pulumi",
+    "Podman",
+    "Linkerd",
+    "Envoy",
+    "Kubernetes",
+    "CircleCI",
+    "Azure DevOps",
+    "GitLab CI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Opsgenie",
+    "Datadog",
+    "Grafana",
+    "Thanos",
+    "PagerDuty",
+    "Linode",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "GCP",
+    "AWS",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "GitOps",
+    "Incident Management",
+    "Zero Trust",
+    "MLOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "AgentForge",
+    "Uber",
+    "Figma",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "SRE",
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6690,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:39:31.856780",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

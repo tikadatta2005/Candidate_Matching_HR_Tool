@@ -1,0 +1,281 @@
+{
+  "full_name": "Lauren Miller",
+  "email": "lauren.miller@yahoo.com",
+  "location": "South Connor, UAE",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lauren Miller",
+    "email": "lauren.miller@yahoo.com",
+    "phone": "001-382-463-0359x940",
+    "location": "South Connor, UAE",
+    "linkedin_url": "https://linkedin.com/in/lauren-miller",
+    "github_url": "https://github.com/laurenmiller",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, Python, Crossplane. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Established chaos engineering practices using Seldon, improving system resilience\nImplemented container orchestration using Podman, managing 50000+ containers",
+      "technologies": [
+        "Crossplane",
+        "Podman",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-06",
+      "end_date": "2024-03",
+      "duration": "2020-06 – 2024-03",
+      "duration_months": 45,
+      "description": "Created monitoring and alerting system using Terraform, reducing MTTR by 31%\nImplemented log aggregation using Go, processing 1000+ logs/day",
+      "technologies": [
+        "Hetzner",
+        "Go",
+        "Terraform",
+        "SRE Practices"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-04",
+      "end_date": "2020-01",
+      "duration": "2017-04 – 2020-01",
+      "duration_months": 33,
+      "description": "Established chaos engineering practices using PagerDuty, improving system resilience\nEstablished chaos engineering practices using Opsgenie, improving system resilience\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 37%",
+      "technologies": [
+        "Opsgenie",
+        "ELK Stack",
+        "Ansible",
+        "PagerDuty",
+        "TorchServe"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": "2.99",
+      "activities": null
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": "3.01",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — IEEE 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Crossplane",
+    "Terraform",
+    "Skopeo",
+    "Buildah",
+    "Docker",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Thanos",
+    "ELK Stack",
+    "GCP",
+    "AWS",
+    "Alibaba Cloud",
+    "Kubeflow",
+    "Kale",
+    "TorchServe",
+    "Infrastructure as Code",
+    "MLOps",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Block",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4586,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:35.196007",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

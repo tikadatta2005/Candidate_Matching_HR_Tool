@@ -1,0 +1,309 @@
+{
+  "full_name": "George Smith",
+  "email": "george.smith@smith.dev",
+  "location": "West Douglas, France",
+  "years_of_experience": 11.4,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "George Smith",
+    "email": "george.smith@smith.dev",
+    "phone": "704.240.4691x31911",
+    "location": "West Douglas, France",
+    "linkedin_url": "https://linkedin.com/in/george-smith",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead data science / ml / ai professional with 11 years driving technical strategy and team excellence. Expert in R, MATLAB, Keras with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Developed computer vision models using Neo4j, achieving 16% accuracy\nDeveloped ML models using Claude API, improving prediction accuracy by 28%\nDeveloped data visualization tools using Computer Vision, used by 50000+ analysts\nImplemented NLP solution using Computer Vision, processing 1000+ text documents daily",
+      "technologies": [
+        "Azure ML",
+        "Computer Vision",
+        "Claude API",
+        "Bedrock",
+        "Spark",
+        "Neo4j"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2018-03",
+      "end_date": "2021-09",
+      "duration": "2018-03 – 2021-09",
+      "duration_months": 42,
+      "description": "Established MLOps practices using TensorFlow, reducing model deployment time by 57%\nEstablished MLOps practices using Azure ML, reducing model deployment time by 27%\nDeveloped computer vision models using Bedrock, achieving 17% accuracy\nBuilt real-time analytics dashboard using LangChain, used by 100+ stakeholders",
+      "technologies": [
+        "LangChain",
+        "TensorFlow",
+        "Hugging Face Endpoints",
+        "Neo4j",
+        "Bedrock",
+        "Azure ML"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2014-03",
+      "end_date": "2018-01",
+      "duration": "2014-03 – 2018-01",
+      "duration_months": 46,
+      "description": "Created feature engineering pipeline using Fine-tuning, reducing preprocessing time by 28%\nBuilt end-to-end ML pipeline using Fine-tuning, processing 5000+ samples daily\nDeveloped ML models using Weaviate, improving prediction accuracy by 18%\nImplemented NLP solution using Fine-tuning, processing 500+ text documents daily",
+      "technologies": [
+        "Polars",
+        "MongoDB",
+        "Fine-tuning",
+        "Hugging Face Endpoints",
+        "Deep Learning",
+        "Weaviate"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Data Science Club"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": "3.57",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed and implemented Data Quality Monitor with Qdrant, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "R",
+        "MATLAB",
+        "Qdrant"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Anomaly Detection System leveraging MATLAB microservices architecture with Qdrant for caching",
+      "technologies": [
+        "R",
+        "MATLAB",
+        "Qdrant"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Databricks Certified Data Engineer",
+      "issuer": "Databricks",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "MATLAB",
+    "Keras",
+    "Scikit-learn",
+    "LangChain",
+    "DVC",
+    "Pandas",
+    "Neptune",
+    "Dask",
+    "Airflow",
+    "Qdrant",
+    "Redshift",
+    "ChromaDB",
+    "Databricks",
+    "Bedrock",
+    "Azure ML",
+    "AWS SageMaker",
+    "GCP Vertex AI",
+    "Deep Learning",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "Confluent",
+    "Palantir",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Data Analyst",
+    "Research Scientist"
+  ],
+  "universities": [
+    "UT Austin",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5913,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:33:27.062526",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

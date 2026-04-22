@@ -1,0 +1,283 @@
+{
+  "full_name": "Victoria Coffey",
+  "email": "victoria.coffey@gmail.com",
+  "location": "Foleyport, Brazil",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Victoria Coffey",
+    "email": "victoria.coffey@gmail.com",
+    "phone": "+1-346-681-6212x151",
+    "location": "Foleyport, Brazil",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Julia, SQL, and MATLAB. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Built end-to-end ML pipeline using Weaviate, processing 1000+ samples daily\nImplemented NLP solution using Kubeflow, processing 500+ text documents daily\nImplemented NLP solution using Qdrant, processing 50000+ text documents daily",
+      "technologies": [
+        "Weaviate",
+        "Kubeflow",
+        "PostgreSQL",
+        "XGBoost",
+        "Qdrant",
+        "Feature Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2021-09",
+      "end_date": "2022-09",
+      "duration": "2021-09 – 2022-09",
+      "duration_months": 12,
+      "description": "Established MLOps practices using Python, reducing model deployment time by 32%\nBuilt real-time analytics dashboard using NumPy, used by 500+ stakeholders",
+      "technologies": [
+        "Hugging Face",
+        "LangChain",
+        "Redshift",
+        "NumPy",
+        "Python",
+        "AWS SageMaker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2018-02",
+      "end_date": "2021-06",
+      "duration": "2018-02 – 2021-06",
+      "duration_months": 40,
+      "description": "Built real-time analytics dashboard using Dask, used by 5000+ stakeholders\nDeveloped ML models using JAX, improving prediction accuracy by 44%\nDeveloped computer vision models using JAX, achieving 36% accuracy\nDeveloped data visualization tools using Dask, used by 500+ analysts",
+      "technologies": [
+        "Dask",
+        "PyTorch",
+        "Azure ML",
+        "JAX"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Implemented Feature Store using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "MATLAB",
+        "Julia",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created MLOps Platform leveraging MATLAB for core functionality and SQL for optimization",
+      "technologies": [
+        "Julia",
+        "MATLAB",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Card treat money manage off seek free form responsibility\" — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "SQL",
+    "MATLAB",
+    "OpenAI API",
+    "LightGBM",
+    "Claude API",
+    "Dask",
+    "Neptune",
+    "Neo4j",
+    "Redshift",
+    "Qdrant",
+    "Weaviate",
+    "Bedrock",
+    "Azure ML",
+    "Databricks",
+    "Hugging Face Endpoints",
+    "GCP Vertex AI",
+    "Statistical Modeling",
+    "NLP"
+  ],
+  "companies": [
+    "Airbnb",
+    "Twilio",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Research Scientist",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6547,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:38:24.334046",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

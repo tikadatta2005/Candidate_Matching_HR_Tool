@@ -1,0 +1,283 @@
+{
+  "full_name": "Mary Snyder",
+  "email": "mary.snyder@gmail.com",
+  "location": "West Anneview, Brazil",
+  "years_of_experience": 6.7,
+  "seniority_level": "senior",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mary Snyder",
+    "email": "mary.snyder@gmail.com",
+    "phone": "722.861.6613x7147",
+    "location": "West Anneview, Brazil",
+    "linkedin_url": "https://linkedin.com/in/mary-snyder",
+    "github_url": "https://github.com/marysnyder",
+    "portfolio_url": "https://marysnyder.dev"
+  },
+  "summary": "Senior frontend engineering engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Dart, HTML, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Web Developer",
+      "title": "Web Developer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Built reusable component library using ESLint, used by 5000+ developers\nImproved website accessibility score to 43% using Jest\nBuilt real-time collaboration features using Supabase, serving 100+ concurrent users\nCreated accessible UI components using Supabase, achieving WCAG AA compliance",
+      "technologies": [
+        "ESLint",
+        "Figma",
+        "Jest",
+        "Supabase"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2019-01",
+      "end_date": "2021-10",
+      "duration": "2019-01 – 2021-10",
+      "duration_months": 33,
+      "description": "Implemented state management solution using IndexedDB, reducing API calls by 43%\nOptimized frontend bundle size using IndexedDB, reducing load time by 49%",
+      "technologies": [
+        "IndexedDB",
+        "Accessibility (WCAG)",
+        "Playwright",
+        "Render"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HTML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Material UI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Astro",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Angular",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Svelte",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ESLint",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prettier",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented React Component Library with Astro, integrating with Dart for seamless data flow",
+      "technologies": [
+        "Astro",
+        "Dart",
+        "Material UI"
+      ],
+      "url": "https://github.com/marysnyder/code-review-bot",
+      "date": "2022"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented SPA Framework using Angular, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Angular",
+        "Python",
+        "Astro"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created E-commerce Platform leveraging HTML for core functionality and Svelte for optimization",
+      "technologies": [
+        "HTML",
+        "Svelte",
+        "Dart"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "HTML",
+    "Python",
+    "Material UI",
+    "Tailwind CSS",
+    "Astro",
+    "Angular",
+    "Svelte",
+    "Cypress",
+    "ESLint",
+    "Git",
+    "Prettier",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase",
+    "Render",
+    "Netlify",
+    "AWS Amplify",
+    "Vercel",
+    "Cloudflare Pages",
+    "Agile",
+    "Responsive Design",
+    "Component-Driven Development"
+  ],
+  "companies": [
+    "Airbnb",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Web Developer",
+    "Full-Stack Developer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7711,
+    "tier": "T4",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:57:56.913931",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

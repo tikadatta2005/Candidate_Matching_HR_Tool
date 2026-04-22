@@ -1,0 +1,345 @@
+{
+  "full_name": "Kelly Herman",
+  "email": "kelly.herman@outlook.com",
+  "location": "Port Matthewton, USA",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kelly Herman",
+    "email": "kelly.herman@outlook.com",
+    "phone": "961.856.7397",
+    "location": "Port Matthewton, USA",
+    "linkedin_url": "https://linkedin.com/in/kelly-herman",
+    "github_url": "https://github.com/kellyherman",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in YAML, HCL, PowerShell.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built CI/CD pipelines using Docker, reducing deployment time from 9s to 144ms\nImplemented container orchestration using Hetzner, managing 100000+ containers\nDesigned and implemented infrastructure as code using  Triton Inference Server, managing 50000+ servers\nEstablished GitOps workflows using Python, improving deployment frequency by 42%",
+      "technologies": [
+        "Hetzner",
+        "Docker",
+        "Python",
+        " Triton Inference Server",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-09",
+      "end_date": "2023-03",
+      "duration": "2022-09 – 2023-03",
+      "duration_months": 6,
+      "description": "Built automated backup solution using MLflow, ensuring 100% data protection\nImplemented container orchestration using YAML, managing 50000+ containers\nBuilt CI/CD pipelines using Kale, reducing deployment time from 23s to 389ms",
+      "technologies": [
+        "YAML",
+        "MLflow",
+        "VictoriaMetrics",
+        "Kale",
+        "Jenkins",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-05",
+      "end_date": "2022-06",
+      "duration": "2019-05 – 2022-06",
+      "duration_months": 37,
+      "description": "Implemented security scanning using Bash, identifying 500+ vulnerabilities\nImplemented security scanning using Go, identifying 100+ vulnerabilities\nImplemented container orchestration using Bash, managing 100000+ containers\nImplemented security scanning using Go, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "Go",
+        " Triton Inference Server",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.61",
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed GitOps Workflow using HCL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "YAML",
+        "HCL"
+      ],
+      "url": "https://github.com/kellyherman/deployment-dashboard",
+      "date": "2022"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Infrastructure as Code using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Built Chaos Engineering Framework using PowerShell and HCL, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "YAML"
+      ],
+      "url": "https://github.com/kellyherman/smartcache",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Sit billion capital how\" — ArXiv 2021",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "PowerShell",
+    "Helm",
+    "Terraform",
+    "Crossplane",
+    "CloudFormation",
+    "CDK",
+    "Envoy",
+    "Skopeo",
+    "Buildah",
+    "GitLab CI",
+    "GitHub Actions",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Datadog",
+    "Oracle Cloud",
+    "Hetzner",
+    "GCP",
+    "Seldon",
+    "TensorFlow Serving",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Block",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Release Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UT Austin",
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5583,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:30:50.129144",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

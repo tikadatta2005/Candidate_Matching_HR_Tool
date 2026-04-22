@@ -1,0 +1,290 @@
+{
+  "full_name": "Scott Russo",
+  "email": "scott.russo@outlook.com",
+  "location": "Rodriguezhaven, USA",
+  "years_of_experience": 6.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Scott Russo",
+    "email": "scott.russo@outlook.com",
+    "phone": "001-978-326-3880x3242",
+    "location": "Rodriguezhaven, USA",
+    "linkedin_url": "https://linkedin.com/in/scott-russo",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in YAML, Rust, and PowerShell. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Created monitoring and alerting system using Tekton, reducing MTTR by 29%\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 35%\nBuilt disaster recovery solution using PagerDuty, achieving RTO of 230ms\nCreated monitoring and alerting system using Tekton, reducing MTTR by 45%",
+      "technologies": [
+        "Infrastructure as Code",
+        "Linkerd",
+        "PagerDuty",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-09",
+      "end_date": "2022-06",
+      "duration": "2019-09 – 2022-06",
+      "duration_months": 33,
+      "description": "Built automated backup solution using TorchServe, ensuring 10000% data protection\nEstablished GitOps workflows using TorchServe, improving deployment frequency by 59%\nEstablished chaos engineering practices using Azure DevOps, improving system resilience",
+      "technologies": [
+        "TorchServe",
+        "Argo Workflows",
+        "Platform Engineering",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Auto-scaling Solution using Go and PowerShell, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "PowerShell",
+    "Go",
+    "HCL",
+    "ArgoCD",
+    "Helm",
+    "Envoy",
+    "Skopeo",
+    "Tekton",
+    "GitLab CI",
+    "CircleCI",
+    "Opsgenie",
+    "Thanos",
+    "ELK Stack",
+    "Oracle Cloud",
+    "Azure",
+    "TorchServe",
+    "Seldon",
+    "Kale",
+    "TensorFlow Serving",
+    "SRE Practices",
+    "Zero Trust",
+    "GitOps",
+    "MLOps"
+  ],
+  "companies": [
+    "Apple",
+    "Confluent"
+  ],
+  "job_titles": [
+    "SRE",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1690,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:51:27.965173",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

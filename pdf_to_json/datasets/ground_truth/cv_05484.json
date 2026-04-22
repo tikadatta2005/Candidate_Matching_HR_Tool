@@ -1,0 +1,360 @@
+{
+  "full_name": "Hector Fuller",
+  "email": "hector.fuller@fuller.dev",
+  "location": "Port Christinaland, France",
+  "years_of_experience": 9.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Hector Fuller",
+    "email": "hector.fuller@fuller.dev",
+    "phone": "473-313-2360",
+    "location": "Port Christinaland, France",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in Rust, Go, Bash with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Created monitoring and alerting system using YAML, reducing MTTR by 16%\nDesigned and implemented infrastructure as code using YAML, managing 100000+ servers\nBuilt CI/CD pipelines using YAML, reducing deployment time from 25s to 448ms\nDesigned and implemented infrastructure as code using Tekton, managing 1000+ servers",
+      "technologies": [
+        "YAML",
+        "Zero Trust",
+        "Infrastructure as Code",
+        "Tekton",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-09",
+      "end_date": "2024-10",
+      "duration": "2022-09 – 2024-10",
+      "duration_months": 25,
+      "description": "Established chaos engineering practices using Kubeflow, improving system resilience\nEstablished GitOps workflows using Envoy, improving deployment frequency by 30%",
+      "technologies": [
+        "Rust",
+        "ArgoCD",
+        "Envoy",
+        "Hetzner",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-11",
+      "end_date": "2022-09",
+      "duration": "2018-11 – 2022-09",
+      "duration_months": 46,
+      "description": "Established chaos engineering practices using DigitalOcean, improving system resilience\nEstablished chaos engineering practices using Thanos, improving system resilience\nDesigned and implemented infrastructure as code using DigitalOcean, managing 50000+ servers",
+      "technologies": [
+        "VictoriaMetrics",
+        "Zero Trust",
+        "Thanos",
+        "DigitalOcean",
+        "Podman",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2015-09",
+      "end_date": "2018-05",
+      "duration": "2015-09 – 2018-05",
+      "duration_months": 32,
+      "description": "Established chaos engineering practices using CircleCI, improving system resilience\nCreated self-service provisioning portal using CircleCI, serving 100+ engineers",
+      "technologies": [
+        "CircleCI",
+        "Buildah",
+        "Alibaba Cloud",
+        "Datadog",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed CI/CD Pipeline leveraging Rust microservices architecture with Go for caching",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2025",
+      "credential_id": "TF20ZC87"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "Bash",
+    "Terraform",
+    "Crossplane",
+    "Pulumi",
+    "Ansible",
+    "CloudFormation",
+    "Buildah",
+    "Docker",
+    "Linkerd",
+    "Tekton",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Thanos",
+    "Prometheus",
+    "Datadog",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Seldon",
+    "Chaos Engineering",
+    "Incident Management",
+    "SRE Practices",
+    "GitOps",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Stripe",
+    "AgentForge",
+    "Block",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "SRE",
+    "DevOps Engineer",
+    "SRE",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5484,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:30:03.589927",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

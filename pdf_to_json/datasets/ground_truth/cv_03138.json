@@ -1,0 +1,259 @@
+{
+  "full_name": "James Ibarra",
+  "email": "james.ibarra@ibarra.dev",
+  "location": "Danieltown, Netherlands",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Ibarra",
+    "email": "james.ibarra@ibarra.dev",
+    "phone": "+1-880-253-0361x004",
+    "location": "Danieltown, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/james-ibarra",
+    "github_url": "https://github.com/jamesibarra",
+    "portfolio_url": "https://jamesibarra.dev"
+  },
+  "summary": "Senior cybersecurity engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Go, Bash, Suricata with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Developed threat intelligence platform using OWASP ZAP, tracking 100000+ threats\nDesigned zero-trust architecture using OWASP ZAP, securing 100000+ endpoints",
+      "technologies": [
+        "Zero Trust Architecture",
+        "OWASP ZAP",
+        "OWASP Top 10",
+        "CrowdStrike",
+        "Burp Suite",
+        "Elasticsearch"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2020-07",
+      "end_date": "2022-02",
+      "duration": "2020-07 – 2022-02",
+      "duration_months": 19,
+      "description": "Built incident response automation using Python, reducing recovery time by 26%\nImplemented SIEM solution using Go, processing 5000+ logs/day",
+      "technologies": [
+        "GCP Security Command Center",
+        "Go",
+        "OWASP ZAP",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": "2.91",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": "2.98",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Encryption Utility using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Sigma",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/jamesibarra/datapipe-cli",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Google DevFest 2021",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Suricata",
+    "Sigma",
+    "Splunk",
+    "Nmap",
+    "Hashicorp Vault",
+    "Trivy",
+    "Nessus",
+    "Elasticsearch",
+    "Redis",
+    "PostgreSQL",
+    "MongoDB",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "Incident Response"
+  ],
+  "companies": [
+    "Nvidia",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Architect"
+  ],
+  "universities": [
+    "UIUC",
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3138,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:05:23.451143",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

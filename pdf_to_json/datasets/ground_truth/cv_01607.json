@@ -1,0 +1,315 @@
+{
+  "full_name": "Stephanie Hawkins",
+  "email": "stephanie.hawkins@outlook.com",
+  "location": "Karenfurt, UK",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stephanie Hawkins",
+    "email": "stephanie.hawkins@outlook.com",
+    "phone": "9765953908",
+    "location": "Karenfurt, UK",
+    "linkedin_url": "https://linkedin.com/in/stephanie-hawkins",
+    "github_url": "https://github.com/stephaniehawkins",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in TypeScript, Node.js, and Rust. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Built event-driven architecture using FastAPI, processing 50000+ events daily\nImplemented caching layer with Node.js, reducing database load by 39%\nArchitected and built RESTful APIs serving 10000+ requests/day using Django, reducing response time by 42%",
+      "technologies": [
+        "MongoDB",
+        "Django",
+        "Node.js",
+        "FastAPI",
+        "Flask"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-11",
+      "end_date": "2022-09",
+      "duration": "2019-11 – 2022-09",
+      "duration_months": 34,
+      "description": "Implemented caching layer with Terraform, reducing database load by 43%\nDesigned and implemented microservices architecture using RAG Architecture, handling 5000+ concurrent users\nImplemented caching layer with CockroachDB, reducing database load by 62%",
+      "technologies": [
+        "Terraform",
+        "Go",
+        "RAG Architecture",
+        "Spring Boot",
+        "CockroachDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2015-06",
+      "end_date": "2019-10",
+      "duration": "2015-06 – 2019-10",
+      "duration_months": 52,
+      "description": "Reduced infrastructure costs by 58% through optimization using Actix\nBuilt automated CI/CD pipelines with Docker, reducing deployment time by 43%\nBuilt event-driven architecture using MongoDB, processing 50000+ events daily\nDeveloped real-time data processing pipeline using Kubernetes, handling 100+ logs/second",
+      "technologies": [
+        "Actix",
+        "MongoDB",
+        "GitHub Actions",
+        "Kubernetes",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2012",
+      "gpa": "3.80",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Developed GraphQL Server using TypeScript, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "TypeScript",
+        "Node.js",
+        "FastAPI"
+      ],
+      "url": "https://github.com/stephaniehawkins/feature-store",
+      "date": "2021"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Implemented API Gateway using TypeScript, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Node.js",
+        "TypeScript",
+        "Django"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Hiking",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Node.js",
+    "Rust",
+    "FastAPI",
+    "Django",
+    "Express.js",
+    "PlanetScale",
+    "Redis",
+    "Supabase",
+    "Kafka",
+    "Git",
+    "Cloudflare",
+    "DigitalOcean",
+    "AWS",
+    "GCP",
+    "Fly.io",
+    "Replicate",
+    "OpenAI API",
+    "LLM Integration",
+    "REST API Design",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "OpenAI",
+    "Figma",
+    "Notion"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "API Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "NUS",
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1607,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:50:46.641897",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

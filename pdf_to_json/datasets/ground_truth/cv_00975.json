@@ -1,0 +1,346 @@
+{
+  "full_name": "Christopher Steele",
+  "email": "christopher.steele@gmail.com",
+  "location": "East Carl, Germany",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Christopher Steele",
+    "email": "christopher.steele@gmail.com",
+    "phone": "7268604509",
+    "location": "East Carl, Germany",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://christophersteele.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in PowerShell, Rust, Python with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Built CI/CD pipelines using ArgoCD, reducing deployment time from 16s to 184ms\nImplemented log aggregation using Datadog, processing 100000+ logs/day\nEstablished chaos engineering practices using PagerDuty, improving system resilience\nEstablished GitOps workflows using Zero Trust, improving deployment frequency by 52%",
+      "technologies": [
+        "Zero Trust",
+        "PagerDuty",
+        "ArgoCD",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-01",
+      "end_date": "2024-01",
+      "duration": "2020-01 – 2024-01",
+      "duration_months": 48,
+      "description": "Established GitOps workflows using GCP, improving deployment frequency by 16%\nImplemented log aggregation using Kubeflow, processing 100000+ logs/day\nCreated self-service provisioning portal using Kubeflow, serving 10000+ engineers\nEstablished GitOps workflows using Kubeflow, improving deployment frequency by 57%",
+      "technologies": [
+        "Oracle Cloud",
+        "Crossplane",
+        "GitHub Actions",
+        "Kubeflow",
+        "PowerShell",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2016-03",
+      "end_date": "2019-08",
+      "duration": "2016-03 – 2019-08",
+      "duration_months": 41,
+      "description": "Designed and implemented infrastructure as code using Docker, managing 500+ servers\nBuilt disaster recovery solution using Tekton, achieving RTO of 85ms",
+      "technologies": [
+        "Prometheus",
+        "Tekton",
+        "Opsgenie",
+        "MLOps",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-02",
+      "end_date": "2015-09",
+      "duration": "2015-02 – 2015-09",
+      "duration_months": 7,
+      "description": "Implemented security scanning using Incident Management, identifying 100000+ vulnerabilities\nEstablished GitOps workflows using Istio, improving deployment frequency by 42%\nImplemented log aggregation using AWS, processing 500+ logs/day\nEstablished GitOps workflows using Istio, improving deployment frequency by 23%",
+      "technologies": [
+        "CloudFormation",
+        "Incident Management",
+        "GitLab CI",
+        "Thanos",
+        "AWS",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": "2.96",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Python",
+    "Go",
+    "Pulumi",
+    "Helm",
+    "Ansible",
+    "Crossplane",
+    "K3s",
+    "Buildah",
+    "Podman",
+    "Docker",
+    "Tekton",
+    "GitLab CI",
+    "Argo Workflows",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Prometheus",
+    "DigitalOcean",
+    "GCP",
+    "TensorFlow Serving",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "MLOps",
+    "Zero Trust",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Shopify",
+    "InfraCore",
+    "Airbnb",
+    "Vercel"
+  ],
+  "job_titles": [
+    "SRE",
+    "Cloud Engineer",
+    "Platform Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 975,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:26.119902",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

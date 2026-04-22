@@ -1,0 +1,297 @@
+{
+  "full_name": "George Jones",
+  "email": "george.jones@gmail.com",
+  "location": "New Amyhaven, India",
+  "years_of_experience": 8.0,
+  "seniority_level": "lead",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "George Jones",
+    "email": "george.jones@gmail.com",
+    "phone": "5302984778",
+    "location": "New Amyhaven, India",
+    "linkedin_url": "https://linkedin.com/in/george-jones",
+    "github_url": "https://github.com/georgejones",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in frontend engineering with expertise in TypeScript, Python, CSS. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Web Developer",
+      "title": "Web Developer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Implemented automated testing framework using CSS, achieving 70% code coverage\nDeveloped design system using Dart, standardizing UI across 100+ applications\nOptimized frontend bundle size using Dart, reducing load time by 70%",
+      "technologies": [
+        "Dart",
+        "Render",
+        "JavaScript",
+        "CSS",
+        "Webpack"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2018-03",
+      "end_date": "2022-09",
+      "duration": "2018-03 – 2022-09",
+      "duration_months": 54,
+      "description": "Built reusable component library using Figma, used by 1000+ developers\nDeveloped design system using TypeScript, standardizing UI across 50000+ applications",
+      "technologies": [
+        "Firebase",
+        "Dart",
+        "Figma",
+        "Prettier",
+        "TypeScript"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "3.57",
+      "activities": "UI/UX Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CSS",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vue.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Storybook",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Webpack",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "IndexedDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Progressive Web Apps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Figma",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prettier",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed SPA Framework leveraging Vue.js microservices architecture with Python for caching",
+      "technologies": [
+        "Python",
+        "Vue.js",
+        "JavaScript"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Implemented Data Visualization Tool using Vue.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Vue.js",
+        "CSS",
+        "Tailwind CSS"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Gardner-Christian Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Python",
+    "CSS",
+    "Dart",
+    "JavaScript",
+    "Tailwind CSS",
+    "React",
+    "Vue.js",
+    "Cypress",
+    "Jest",
+    "Storybook",
+    "Webpack",
+    "PostgreSQL",
+    "MongoDB",
+    "IndexedDB",
+    "Supabase",
+    "AWS Amplify",
+    "Cloudflare Pages",
+    "Netlify",
+    "Vercel",
+    "Render",
+    "Progressive Web Apps",
+    "Component-Driven Development",
+    "Responsive Design"
+  ],
+  "companies": [
+    "Netflix",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "Web Developer",
+    "Full-Stack Developer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6201,
+    "tier": "T3",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:35:42.440407",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

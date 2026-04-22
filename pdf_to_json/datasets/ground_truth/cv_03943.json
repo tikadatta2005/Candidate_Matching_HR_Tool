@@ -1,0 +1,341 @@
+{
+  "full_name": "Scott Jones",
+  "email": "scott.jones@yahoo.com",
+  "location": "Port Saraland, Canada",
+  "years_of_experience": 9.5,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Scott Jones",
+    "email": "scott.jones@yahoo.com",
+    "phone": "(988)784-5775x029",
+    "location": "Port Saraland, Canada",
+    "linkedin_url": "https://linkedin.com/in/scott-jones",
+    "github_url": "https://github.com/scottjones",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Node.js, Go, and Rust. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Created authentication and authorization system using C#, securing 1000+ user accounts\nDeveloped real-time data processing pipeline using OpenAI API, handling 50000+ events/second\nBuilt event-driven architecture using OpenAI API, processing 500+ events daily",
+      "technologies": [
+        "C#",
+        "Render",
+        "Cassandra",
+        "OpenAI API"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-09",
+      "end_date": "2023-01",
+      "duration": "2020-09 – 2023-01",
+      "duration_months": 28,
+      "description": "Built event-driven architecture using Rust, processing 100+ events daily\nLed migration from monolithic to microservices using Express.js, improving system scalability by 50%\nDesigned and implemented microservices architecture using Rust, handling 1000+ concurrent users\nLed migration from monolithic to microservices using Scrum, improving system scalability by 60%",
+      "technologies": [
+        "Rails",
+        "Scrum",
+        "Express.js",
+        "Hugging Face",
+        "Rust",
+        "TypeScript"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2016-04",
+      "end_date": "2020-07",
+      "duration": "2016-04 – 2020-07",
+      "duration_months": 51,
+      "description": "Optimized database queries using Kotlin, improving query performance by 55%\nOptimized database queries using Docker, improving query performance by 64%",
+      "technologies": [
+        "CockroachDB",
+        "Kotlin",
+        "Actix",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.74",
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Notification Service leveraging Flask microservices architecture with Go for caching",
+      "technologies": [
+        "Flask",
+        "Node.js",
+        "Go"
+      ],
+      "url": "https://github.com/scottjones/autoscale-monitor",
+      "date": "2025"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built REST API Framework using Rust and Node.js, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Node.js",
+        "Rust",
+        "FastAPI"
+      ],
+      "url": "https://github.com/scottjones/real-time-analytics-engine",
+      "date": "2024"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Cache Layer using Rust and FastAPI, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "FastAPI",
+        "Node.js",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "Go",
+    "Rust",
+    "LangChain",
+    "FastAPI",
+    "Flask",
+    "FastAPI",
+    "NestJS",
+    "PlanetScale",
+    "Redis",
+    "PostgreSQL",
+    "DynamoDB",
+    "Supabase",
+    "ArgoCD",
+    "Jenkins",
+    "Kafka",
+    "Helm",
+    "Azure",
+    "DigitalOcean",
+    "Cloudflare",
+    "OpenAI API",
+    "Claude API",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Replicate",
+    "Microservices",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Figma",
+    "ParseLab",
+    "Block"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "API Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "University of Washington",
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3943,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:14:25.640987",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "full_name": "John Brock",
+  "email": "john.brock@gmail.com",
+  "location": "South Cynthia, Brazil",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Brock",
+    "email": "john.brock@gmail.com",
+    "phone": "392-485-1117x109",
+    "location": "South Cynthia, Brazil",
+    "linkedin_url": "https://linkedin.com/in/john-brock",
+    "github_url": "https://github.com/johnbrock",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PHP, C#, Node.js.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Mentored team of 7 junior developers on FastAPI best practices\nArchitected and built RESTful APIs serving 1000+ requests/day using Fly.io, reducing response time by 15%\nReduced infrastructure costs by 33% through optimization using Fly.io",
+      "technologies": [
+        "FastAPI",
+        "Python",
+        "Ruby",
+        "GraphQL",
+        "Fly.io"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-01",
+      "end_date": "2022-12",
+      "duration": "2022-01 – 2022-12",
+      "duration_months": 11,
+      "description": "Developed real-time data processing pipeline using CockroachDB, handling 500+ events/second\nImplemented caching layer with GraphQL, reducing database load by 50%\nDesigned and implemented microservices architecture using Redis, handling 1000+ concurrent users",
+      "technologies": [
+        "CockroachDB",
+        "Redis",
+        "Python",
+        "LlamaIndex",
+        "GraphQL",
+        "Elasticsearch"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-09",
+      "end_date": "2021-08",
+      "duration": "2020-09 – 2021-08",
+      "duration_months": 11,
+      "description": "Designed and implemented microservices architecture using Azure, handling 500+ concurrent users\nReduced infrastructure costs by 63% through optimization using ArgoCD\nBuilt automated CI/CD pipelines with DynamoDB, reducing deployment time by 15%\nReduced infrastructure costs by 43% through optimization using DynamoDB",
+      "technologies": [
+        "Rails",
+        "LlamaIndex",
+        "DynamoDB",
+        "Azure",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-02",
+      "end_date": "2020-09",
+      "duration": "2019-02 – 2020-09",
+      "duration_months": 19,
+      "description": "Developed real-time data processing pipeline using Rust, handling 50000+ logs/second\nDeveloped real-time data processing pipeline using ArgoCD, handling 50000+ documents/second",
+      "technologies": [
+        "Gin",
+        "ArgoCD",
+        "Rails",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed and implemented Message Queue System with PHP, integrating with Go for seamless data flow",
+      "technologies": [
+        "Go",
+        "Gin",
+        "PHP"
+      ],
+      "url": "https://github.com/johnbrock/deployment-dashboard",
+      "date": "2022"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Created Search Engine leveraging Flask for core functionality and FastAPI for optimization",
+      "technologies": [
+        "Flask",
+        "FastAPI",
+        "Node.js"
+      ],
+      "url": "https://github.com/johnbrock/code-review-bot",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "C#",
+    "Node.js",
+    "Go",
+    "Flask",
+    "Django",
+    "NestJS",
+    "FastAPI",
+    "Gin",
+    "CockroachDB",
+    "MongoDB",
+    "PlanetScale",
+    "SQLite",
+    "Elasticsearch",
+    "GitHub Actions",
+    "RabbitMQ",
+    "Ansible",
+    "GCP",
+    "Heroku",
+    "Vercel",
+    "Railway",
+    "Anthropic",
+    "Replicate",
+    "RAG Architecture",
+    "TDD",
+    "Agile",
+    "CI/CD"
+  ],
+  "companies": [
+    "Block",
+    "HashiCorp",
+    "CloudNova",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "Server-Side Developer",
+    "Platform Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5986,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:34:00.966184",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

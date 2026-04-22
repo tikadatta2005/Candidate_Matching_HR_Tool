@@ -1,0 +1,379 @@
+{
+  "full_name": "Wendy Martinez",
+  "email": "wendy.martinez@gmail.com",
+  "location": "Mendozafort, India",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Wendy Martinez",
+    "email": "wendy.martinez@gmail.com",
+    "phone": "(784)749-7466x2110",
+    "location": "Mendozafort, India",
+    "linkedin_url": "https://linkedin.com/in/wendy-martinez",
+    "github_url": "https://github.com/wendymartinez",
+    "portfolio_url": "https://wendymartinez.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in HCL, Bash, Rust.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Created monitoring and alerting system using CloudFormation, reducing MTTR by 38%\nBuilt CI/CD pipelines using CloudFormation, reducing deployment time from 15s to 438ms\nImplemented log aggregation using Linode, processing 500+ logs/day\nBuilt automated backup solution using CloudFormation, ensuring 5000% data protection",
+      "technologies": [
+        "CloudFormation",
+        "Jenkins",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-08",
+      "end_date": "2024-06",
+      "duration": "2023-08 – 2024-06",
+      "duration_months": 10,
+      "description": "Established GitOps workflows using Kubernetes, improving deployment frequency by 53%\nCreated self-service provisioning portal using Docker, serving 500+ engineers",
+      "technologies": [
+        "Docker",
+        "CloudFormation",
+        "Kubernetes",
+        "ELK Stack",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-08",
+      "end_date": "2023-02",
+      "duration": "2019-08 – 2023-02",
+      "duration_months": 42,
+      "description": "Established GitOps workflows using MLflow, improving deployment frequency by 67%\nImplemented security scanning using Thanos, identifying 10000+ vulnerabilities\nEstablished chaos engineering practices using Kale, improving system resilience",
+      "technologies": [
+        "CloudFormation",
+        "MLflow",
+        "MLOps",
+        "Thanos",
+        "Kale",
+        "Linkerd"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-09",
+      "end_date": "2019-07",
+      "duration": "2018-09 – 2019-07",
+      "duration_months": 10,
+      "description": "Created self-service provisioning portal using Infrastructure as Code, serving 500+ engineers\nImplemented security scanning using GCP, identifying 100+ vulnerabilities\nCreated monitoring and alerting system using Skopeo, reducing MTTR by 22%\nBuilt CI/CD pipelines using Infrastructure as Code, reducing deployment time from 9s to 437ms",
+      "technologies": [
+        "Infrastructure as Code",
+        "GCP",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": "3.19",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Designed Observability Dashboard leveraging Bash microservices architecture with HCL for caching",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Bash"
+      ],
+      "url": "https://github.com/wendymartinez/api-gateway",
+      "date": "2023"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Created Auto-scaling Solution leveraging HCL for core functionality and Bash for optimization",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Auto-scaling Solution using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Brown PLC Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Rust",
+    "Helm",
+    "Crossplane",
+    "CloudFormation",
+    "Linkerd",
+    "K3s",
+    "Envoy",
+    "Istio",
+    "Skopeo",
+    "Jenkins",
+    "CircleCI",
+    "GitLab CI",
+    "PagerDuty",
+    "Grafana",
+    "Thanos",
+    "ELK Stack",
+    "Hetzner",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "Kubeflow",
+    "Seldon",
+    "MLOps",
+    "GitOps",
+    "Infrastructure as Code",
+    "Incident Management",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Supabase",
+    "CodeCraft Studios",
+    "Nvidia",
+    "Amazon"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8219,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:09:36.321893",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

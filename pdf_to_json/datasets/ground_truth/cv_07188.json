@@ -1,0 +1,337 @@
+{
+  "full_name": "Dale Black",
+  "email": "dale.black@yahoo.com",
+  "location": "East Lynnmouth, Singapore",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dale Black",
+    "email": "dale.black@yahoo.com",
+    "phone": "456-772-3561",
+    "location": "East Lynnmouth, Singapore",
+    "linkedin_url": "https://linkedin.com/in/dale-black",
+    "github_url": "https://github.com/daleblack",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in HCL, Go, and Python. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Implemented container orchestration using Python, managing 100000+ containers\nCreated monitoring and alerting system using Terraform, reducing MTTR by 29%\nImplemented security scanning using Terraform, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Python",
+        "Envoy",
+        "Platform Engineering",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-06",
+      "end_date": "2021-07",
+      "duration": "2019-06 – 2021-07",
+      "duration_months": 25,
+      "description": "Implemented log aggregation using Grafana, processing 50000+ logs/day\nBuilt CI/CD pipelines using K3s, reducing deployment time from 24s to 483ms\nOptimized cloud infrastructure using CircleCI, reducing costs by 19%",
+      "technologies": [
+        "Kubernetes",
+        " Triton Inference Server",
+        "SRE Practices",
+        "Grafana",
+        "K3s",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-02",
+      "end_date": "2019-01",
+      "duration": "2015-02 – 2019-01",
+      "duration_months": 47,
+      "description": "Established chaos engineering practices using PagerDuty, improving system resilience\nOptimized cloud infrastructure using Datadog, reducing costs by 44%\nBuilt CI/CD pipelines using CDK, reducing deployment time from 5s to 116ms",
+      "technologies": [
+        "PagerDuty",
+        "Istio",
+        "CDK",
+        "GitLab CI",
+        "Datadog"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": "2.96",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed Log Aggregation Platform leveraging PowerShell microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Secrets Management with Python and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Go",
+        "Python"
+      ],
+      "url": "https://github.com/daleblack/pdf-parser-toolkit",
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Created Observability Dashboard leveraging Go for core functionality and HCL for optimization",
+      "technologies": [
+        "Python",
+        "Go",
+        "HCL"
+      ],
+      "url": "https://github.com/daleblack/resume-parser",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2019",
+      "credential_id": "SH06DX72"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Level push do drop set\" — ArXiv 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sullivan-Henderson Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "Python",
+    "PowerShell",
+    "Rust",
+    "Pulumi",
+    "ArgoCD",
+    "Kubernetes",
+    "Docker",
+    "Linkerd",
+    "Jenkins",
+    "Tekton",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Grafana",
+    "Thanos",
+    "AWS",
+    "DigitalOcean",
+    "Hetzner",
+    "Azure",
+    "Kubeflow",
+    "TorchServe",
+    "Zero Trust",
+    "SRE Practices",
+    "GitOps",
+    "MLOps"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Salesforce",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Platform Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7188,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:46:13.979634",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

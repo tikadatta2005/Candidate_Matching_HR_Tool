@@ -1,0 +1,386 @@
+{
+  "full_name": "John Wood",
+  "email": "john.wood@outlook.com",
+  "location": "South Ellen, Germany",
+  "years_of_experience": 11.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Wood",
+    "email": "john.wood@outlook.com",
+    "phone": "5644318090",
+    "location": "South Ellen, Germany",
+    "linkedin_url": "https://linkedin.com/in/john-wood",
+    "github_url": "https://github.com/johnwood",
+    "portfolio_url": "https://johnwood.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Bash, and Go. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-10",
+      "end_date": "Present",
+      "duration": "2024-10 – Present",
+      "duration_months": 17,
+      "description": "Built disaster recovery solution using  Triton Inference Server, achieving RTO of 287ms\nEstablished chaos engineering practices using Rust, improving system resilience",
+      "technologies": [
+        "MLOps",
+        "K3s",
+        "Rust",
+        " Triton Inference Server",
+        "Infrastructure as Code"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-06",
+      "end_date": "2024-09",
+      "duration": "2022-06 – 2024-09",
+      "duration_months": 27,
+      "description": "Established GitOps workflows using Jenkins, improving deployment frequency by 30%\nBuilt automated backup solution using Seldon, ensuring 5000% data protection",
+      "technologies": [
+        "Jenkins",
+        "Alibaba Cloud",
+        "Seldon",
+        "ArgoCD",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-02",
+      "end_date": "2022-06",
+      "duration": "2019-02 – 2022-06",
+      "duration_months": 40,
+      "description": "Created monitoring and alerting system using Kale, reducing MTTR by 47%\nDesigned and implemented infrastructure as code using Azure DevOps, managing 10000+ servers\nBuilt disaster recovery solution using Azure DevOps, achieving RTO of 300ms\nDesigned and implemented infrastructure as code using Azure DevOps, managing 10000+ servers",
+      "technologies": [
+        "Opsgenie",
+        "Rust",
+        "Kale",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2015-01",
+      "end_date": "2018-11",
+      "duration": "2015-01 – 2018-11",
+      "duration_months": 46,
+      "description": "Optimized cloud infrastructure using Hetzner, reducing costs by 67%\nBuilt disaster recovery solution using CDK, achieving RTO of 243ms\nEstablished chaos engineering practices using Python, improving system resilience",
+      "technologies": [
+        "Tekton",
+        "Azure DevOps",
+        "Python",
+        "CDK",
+        "Hetzner",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2014-01",
+      "end_date": "2014-12",
+      "duration": "2014-01 – 2014-12",
+      "duration_months": 11,
+      "description": "Established chaos engineering practices using  Triton Inference Server, improving system resilience\nEstablished chaos engineering practices using Docker, improving system resilience",
+      "technologies": [
+        "CloudFormation",
+        "Docker",
+        " Triton Inference Server",
+        "CircleCI",
+        "Hetzner",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Developed GitOps Workflow using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Go"
+      ],
+      "url": "https://github.com/johnwood/log-aggregator",
+      "date": "2025"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed Chaos Engineering Framework leveraging Bash microservices architecture with Rust for caching",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2019",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Go",
+    "Pulumi",
+    "ArgoCD",
+    "Docker",
+    "Envoy",
+    "Buildah",
+    "Tekton",
+    "Argo Workflows",
+    "CircleCI",
+    "Thanos",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Datadog",
+    "PagerDuty",
+    "GCP",
+    "Alibaba Cloud",
+    "Azure",
+    "Oracle Cloud",
+    "DigitalOcean",
+    " Triton Inference Server",
+    "MLflow",
+    "Kubeflow",
+    "Seldon",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "MLOps"
+  ],
+  "companies": [
+    "Apple",
+    "Apple",
+    "AgentForge",
+    "Notion",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Cloud Engineer",
+    "Platform Engineer",
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5714,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:31:52.658587",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

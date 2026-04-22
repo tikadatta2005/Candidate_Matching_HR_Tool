@@ -1,0 +1,323 @@
+{
+  "full_name": "Christian Mathews",
+  "email": "christian.mathews@yahoo.com",
+  "location": "Jennifermouth, Germany",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Christian Mathews",
+    "email": "christian.mathews@yahoo.com",
+    "phone": "+1-268-943-7594x226",
+    "location": "Jennifermouth, Germany",
+    "linkedin_url": "https://linkedin.com/in/christian-mathews",
+    "github_url": null,
+    "portfolio_url": "https://christianmathews.dev"
+  },
+  "summary": "Engineering leader with deep technical background in R, Scala, and Go. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Created recommendation system using BigQuery, increasing user engagement by 15%\nBuilt end-to-end ML pipeline using RAG, processing 50000+ samples daily",
+      "technologies": [
+        "BigQuery",
+        "RAG",
+        "Databricks",
+        "Weaviate"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2021-06",
+      "end_date": "2022-11",
+      "duration": "2021-06 – 2022-11",
+      "duration_months": 17,
+      "description": "Built ML model serving infrastructure using Neptune, handling 10000+ predictions/day\nImplemented NLP solution using Hugging Face Endpoints, processing 1000+ text documents daily",
+      "technologies": [
+        "ChromaDB",
+        "Hugging Face Endpoints",
+        "Keras",
+        "Neptune",
+        "Computer Vision"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2018-05",
+      "end_date": "2021-01",
+      "duration": "2018-05 – 2021-01",
+      "duration_months": 32,
+      "description": "Created feature engineering pipeline using PostgreSQL, reducing preprocessing time by 45%\nDesigned data warehousing solution using PostgreSQL, enabling analytics on 1000+ records",
+      "technologies": [
+        "GCP Vertex AI",
+        "Databricks",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2016-06",
+      "end_date": "2018-01",
+      "duration": "2016-06 – 2018-01",
+      "duration_months": 19,
+      "description": "Established MLOps practices using Fine-tuning, reducing model deployment time by 63%\nCreated recommendation system using MLflow, increasing user engagement by 63%\nDesigned data warehousing solution using NLP, enabling analytics on 50000+ records\nDesigned data warehousing solution using Dask, enabling analytics on 100000+ records",
+      "technologies": [
+        "NLP",
+        "Hugging Face",
+        "MLflow",
+        "Fine-tuning",
+        "Dask",
+        "GCP Vertex AI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": "3.87",
+      "activities": "Kaggle Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Databricks Certified Data Engineer",
+      "issuer": "Databricks",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Merritt PLC Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Put again measure oil\" — ArXiv 2021",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Scala",
+    "Go",
+    "XGBoost",
+    "LightGBM",
+    "TensorFlow",
+    "Spark",
+    "Neptune",
+    "DVC",
+    "MLflow",
+    "NumPy",
+    "Qdrant",
+    "Redshift",
+    "Snowflake",
+    "Weaviate",
+    "ChromaDB",
+    "Lambda Labs",
+    "Bedrock",
+    "AWS SageMaker",
+    "A/B Testing",
+    "Feature Engineering"
+  ],
+  "companies": [
+    "Nvidia",
+    "Apple",
+    "Snowflake",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "Research Scientist",
+    "NLP Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9080,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:21:29.268427",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

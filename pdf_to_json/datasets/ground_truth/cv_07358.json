@@ -1,0 +1,324 @@
+{
+  "full_name": "Isabella Sanchez",
+  "email": "isabella.sanchez@outlook.com",
+  "location": "Lake Karenmouth, UK",
+  "years_of_experience": 9.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Isabella Sanchez",
+    "email": "isabella.sanchez@outlook.com",
+    "phone": "(279)818-6836x282",
+    "location": "Lake Karenmouth, UK",
+    "linkedin_url": "https://linkedin.com/in/isabella-sanchez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Go, Rust, and YAML. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Established GitOps workflows using Azure DevOps, improving deployment frequency by 61%\nCreated self-service provisioning portal using GCP, serving 10000+ engineers\nCreated self-service provisioning portal using ELK Stack, serving 100000+ engineers\nEstablished GitOps workflows using GCP, improving deployment frequency by 24%",
+      "technologies": [
+        "ELK Stack",
+        "GitLab CI",
+        "ArgoCD",
+        "GCP",
+        "Seldon",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-03",
+      "end_date": "2023-07",
+      "duration": "2020-03 – 2023-07",
+      "duration_months": 40,
+      "description": "Built CI/CD pipelines using Azure, reducing deployment time from 26s to 472ms\nBuilt CI/CD pipelines using Azure, reducing deployment time from 27s to 74ms\nOptimized cloud infrastructure using Crossplane, reducing costs by 43%\nCreated self-service provisioning portal using Hetzner, serving 1000+ engineers",
+      "technologies": [
+        "PowerShell",
+        "Crossplane",
+        "Azure",
+        "Azure DevOps",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-09",
+      "end_date": "2019-10",
+      "duration": "2016-09 – 2019-10",
+      "duration_months": 37,
+      "description": "Built automated backup solution using Opsgenie, ensuring 100000% data protection\nImplemented log aggregation using Opsgenie, processing 100000+ logs/day",
+      "technologies": [
+        "Opsgenie",
+        "HCL",
+        "Buildah",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Developed Kubernetes Cluster using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Go",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Developed GitOps Workflow using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Log Aggregation Platform using Python and YAML, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "YAML",
+        "Rust",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Suffer appear knowledge worry difference give\" — NeurIPS 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "YAML",
+    "Bash",
+    "Python",
+    "Pulumi",
+    "Ansible",
+    "Crossplane",
+    "Helm",
+    "Kubernetes",
+    "Envoy",
+    "CircleCI",
+    "GitLab CI",
+    "Thanos",
+    "PagerDuty",
+    "Opsgenie",
+    "Hetzner",
+    "Azure",
+    "DigitalOcean",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Seldon",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "DeployFast",
+    "Stripe",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7358,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:50:02.759819",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

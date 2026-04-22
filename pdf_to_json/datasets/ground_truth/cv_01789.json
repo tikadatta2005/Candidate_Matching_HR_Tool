@@ -1,0 +1,393 @@
+{
+  "full_name": "John Hayes",
+  "email": "john.hayes@yahoo.com",
+  "location": "New Cynthiaport, France",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "John Hayes",
+    "email": "john.hayes@yahoo.com",
+    "phone": "826.727.7674",
+    "location": "New Cynthiaport, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/johnhayes",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in YAML, Rust, HCL.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using Chaos Engineering, serving 10000+ engineers\nBuilt CI/CD pipelines using Kale, reducing deployment time from 5s to 301ms",
+      "technologies": [
+        "Envoy",
+        "Kale",
+        "MLflow",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-02",
+      "end_date": "2022-10",
+      "duration": "2022-02 – 2022-10",
+      "duration_months": 8,
+      "description": "Established GitOps workflows using Alibaba Cloud, improving deployment frequency by 18%\nImplemented log aggregation using Docker, processing 50000+ logs/day",
+      "technologies": [
+        "Docker",
+        "MLOps",
+        "Thanos",
+        "Alibaba Cloud",
+        "Datadog"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-06",
+      "end_date": "2022-02",
+      "duration": "2020-06 – 2022-02",
+      "duration_months": 20,
+      "description": "Established chaos engineering practices using YAML, improving system resilience\nBuilt CI/CD pipelines using  Triton Inference Server, reducing deployment time from 12s to 239ms",
+      "technologies": [
+        " Triton Inference Server",
+        "VictoriaMetrics",
+        "GitOps",
+        "YAML",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-09",
+      "end_date": "2020-04",
+      "duration": "2019-09 – 2020-04",
+      "duration_months": 7,
+      "description": "Created self-service provisioning portal using Alibaba Cloud, serving 500+ engineers\nDesigned and implemented infrastructure as code using Terraform, managing 100000+ servers\nCreated self-service provisioning portal using Tekton, serving 500+ engineers\nCreated self-service provisioning portal using Zero Trust, serving 500+ engineers",
+      "technologies": [
+        "GitHub Actions",
+        "Tekton",
+        "Alibaba Cloud",
+        "Zero Trust",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.90",
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.98",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed and implemented Infrastructure as Code with Rust, integrating with YAML for seamless data flow",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "YAML"
+      ],
+      "url": "https://github.com/johnhayes/datapipe-cli",
+      "date": "2019"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Built Log Aggregation Platform with HCL and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": "WS68LR77"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cantrell LLC Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "HCL",
+    "Crossplane",
+    "ArgoCD",
+    "Helm",
+    "K3s",
+    "Buildah",
+    "Docker",
+    "Linkerd",
+    "Kubernetes",
+    "GitHub Actions",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "ELK Stack",
+    "Thanos",
+    "PagerDuty",
+    "Grafana",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Hetzner",
+    "AWS",
+    "DigitalOcean",
+    "TensorFlow Serving",
+    "Seldon",
+    "Kale",
+    "MLflow",
+    " Triton Inference Server",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Nvidia",
+    "Figma",
+    "Tesla",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Columbia University",
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1789,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:52:17.018788",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

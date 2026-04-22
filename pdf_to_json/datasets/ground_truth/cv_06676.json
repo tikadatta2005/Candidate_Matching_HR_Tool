@@ -1,0 +1,281 @@
+{
+  "full_name": "Ronald Warren",
+  "email": "ronald.warren@warren.dev",
+  "location": "New Melissa, Australia",
+  "years_of_experience": 9.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ronald Warren",
+    "email": "ronald.warren@warren.dev",
+    "phone": "531.237.7226",
+    "location": "New Melissa, Australia",
+    "linkedin_url": "https://linkedin.com/in/ronald-warren",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Rust, YAML, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Built automated backup solution using Kale, ensuring 50000% data protection\nBuilt disaster recovery solution using Azure, achieving RTO of 396ms\nEstablished chaos engineering practices using Jenkins, improving system resilience",
+      "technologies": [
+        "Jenkins",
+        "Kale",
+        "Azure",
+        "GitHub Actions",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-11",
+      "end_date": "2022-08",
+      "duration": "2019-11 – 2022-08",
+      "duration_months": 33,
+      "description": "Established GitOps workflows using MLflow, improving deployment frequency by 53%\nEstablished chaos engineering practices using PowerShell, improving system resilience\nImplemented log aggregation using Helm, processing 500+ logs/day\nCreated self-service provisioning portal using MLflow, serving 1000+ engineers",
+      "technologies": [
+        "Pulumi",
+        "Python",
+        "PowerShell",
+        "MLflow",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-05",
+      "end_date": "2019-08",
+      "duration": "2016-05 – 2019-08",
+      "duration_months": 39,
+      "description": "Created self-service provisioning portal using Crossplane, serving 50000+ engineers\nEstablished chaos engineering practices using HCL, improving system resilience\nImplemented log aggregation using HCL, processing 100+ logs/day\nCreated monitoring and alerting system using HCL, reducing MTTR by 19%",
+      "technologies": [
+        "HCL",
+        "Kubernetes",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": "3.97",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "3.93",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Stay action democratic describe garden usually yet\" — NeurIPS 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "Go",
+    "Helm",
+    "Ansible",
+    "Crossplane",
+    "Skopeo",
+    "Buildah",
+    "Azure DevOps",
+    "GitLab CI",
+    "PagerDuty",
+    "Datadog",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "AWS",
+    "Linode",
+    "Hetzner",
+    "GCP",
+    "Kale",
+    "Seldon",
+    "MLOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Figma",
+    "InfraCore",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6676,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:39:25.522529",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

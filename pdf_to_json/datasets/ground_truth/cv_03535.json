@@ -1,0 +1,333 @@
+{
+  "full_name": "Kimberly Ellis",
+  "email": "kimberly.ellis@protonmail.com",
+  "location": "Natalieville, Japan",
+  "years_of_experience": 15.9,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Ellis",
+    "email": "kimberly.ellis@protonmail.com",
+    "phone": "385.872.9032",
+    "location": "Natalieville, Japan",
+    "linkedin_url": "https://linkedin.com/in/kimberly-ellis",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Bash, Python, Go with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Created monitoring and alerting system using  Triton Inference Server, reducing MTTR by 29%\nEstablished chaos engineering practices using PowerShell, improving system resilience\nDesigned and implemented infrastructure as code using PowerShell, managing 1000+ servers",
+      "technologies": [
+        "Python",
+        "Skopeo",
+        " Triton Inference Server",
+        "SRE Practices",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-09",
+      "end_date": "2021-11",
+      "duration": "2018-09 – 2021-11",
+      "duration_months": 38,
+      "description": "Implemented log aggregation using Tekton, processing 50000+ logs/day\nEstablished GitOps workflows using Platform Engineering, improving deployment frequency by 41%\nBuilt automated backup solution using Platform Engineering, ensuring 10000% data protection\nBuilt CI/CD pipelines using Tekton, reducing deployment time from 15s to 449ms",
+      "technologies": [
+        "Helm",
+        "Platform Engineering",
+        "Grafana",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2014-10",
+      "end_date": "2018-09",
+      "duration": "2014-10 – 2018-09",
+      "duration_months": 47,
+      "description": "Built CI/CD pipelines using CDK, reducing deployment time from 29s to 440ms\nBuilt CI/CD pipelines using CDK, reducing deployment time from 23s to 449ms\nBuilt disaster recovery solution using TorchServe, achieving RTO of 257ms\nBuilt CI/CD pipelines using TorchServe, reducing deployment time from 24s to 437ms",
+      "technologies": [
+        "CDK",
+        "Opsgenie",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2010-03",
+      "end_date": "2014-09",
+      "duration": "2010-03 – 2014-09",
+      "duration_months": 54,
+      "description": "Designed and implemented infrastructure as code using Terraform, managing 5000+ servers\nImplemented log aggregation using GitLab CI, processing 100000+ logs/day",
+      "technologies": [
+        "AWS",
+        "GitLab CI",
+        "Platform Engineering",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2009",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2008",
+      "gpa": "3.13",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Beard-Simmons Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "Go",
+    "HCL",
+    "YAML",
+    "Crossplane",
+    "Terraform",
+    "ArgoCD",
+    "Ansible",
+    "Podman",
+    "Kubernetes",
+    "Istio",
+    "Jenkins",
+    "CircleCI",
+    "GitHub Actions",
+    "Prometheus",
+    "Thanos",
+    "Datadog",
+    "Hetzner",
+    "Azure",
+    "Linode",
+    "TensorFlow Serving",
+    "Kale",
+    " Triton Inference Server",
+    "Incident Management",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Apple",
+    "Stripe",
+    "OpenAI",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer",
+    "Cloud Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3535,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:09:48.665781",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

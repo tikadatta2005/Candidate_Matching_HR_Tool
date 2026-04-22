@@ -1,0 +1,331 @@
+{
+  "full_name": "Joseph Harris",
+  "email": "joseph.harris@harris.dev",
+  "location": "West Brianamouth, UAE",
+  "years_of_experience": 9.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joseph Harris",
+    "email": "joseph.harris@harris.dev",
+    "phone": "6124353952",
+    "location": "West Brianamouth, UAE",
+    "linkedin_url": "https://linkedin.com/in/joseph-harris",
+    "github_url": "https://github.com/josephharris",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in HCL, Rust, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Implemented log aggregation using Datadog, processing 50000+ logs/day\nCreated self-service provisioning portal using Rust, serving 50000+ engineers",
+      "technologies": [
+        "Docker",
+        "PowerShell",
+        "Rust",
+        "Datadog"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-05",
+      "end_date": "2025-01",
+      "duration": "2021-05 – 2025-01",
+      "duration_months": 44,
+      "description": "Implemented security scanning using Kubeflow, identifying 100000+ vulnerabilities\nEstablished chaos engineering practices using Buildah, improving system resilience",
+      "technologies": [
+        "Platform Engineering",
+        "Helm",
+        "Kubeflow",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-04",
+      "end_date": "2021-01",
+      "duration": "2018-04 – 2021-01",
+      "duration_months": 33,
+      "description": "Created monitoring and alerting system using Linode, reducing MTTR by 26%\nDesigned and implemented infrastructure as code using Crossplane, managing 500+ servers",
+      "technologies": [
+        "K3s",
+        "Linode",
+        "Crossplane",
+        "Podman",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-11",
+      "end_date": "2018-03",
+      "duration": "2015-11 – 2018-03",
+      "duration_months": 28,
+      "description": "Created monitoring and alerting system using Docker, reducing MTTR by 22%\nBuilt CI/CD pipelines using K3s, reducing deployment time from 10s to 99ms\nOptimized cloud infrastructure using PowerShell, reducing costs by 17%\nImplemented security scanning using AWS, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "K3s",
+        "AWS",
+        "Docker",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": "2.86",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "Go",
+    "Bash",
+    "CDK",
+    "CloudFormation",
+    "Skopeo",
+    "Envoy",
+    "Podman",
+    "Istio",
+    "Jenkins",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Datadog",
+    "PagerDuty",
+    "AWS",
+    "Linode",
+    "GCP",
+    "Kale",
+    "TorchServe",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Platform Engineering",
+    "Zero Trust",
+    "Incident Management"
+  ],
+  "companies": [
+    "Netflix",
+    "Notion",
+    "Tesla",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "Technion"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6916,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:41:18.789040",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

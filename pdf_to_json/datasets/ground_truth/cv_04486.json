@@ -1,0 +1,348 @@
+{
+  "full_name": "Joshua Jones",
+  "email": "joshua.jones@jones.dev",
+  "location": "Hannahside, Australia",
+  "years_of_experience": 6.9,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joshua Jones",
+    "email": "joshua.jones@jones.dev",
+    "phone": "843.958.1491x88243",
+    "location": "Hannahside, Australia",
+    "linkedin_url": "https://linkedin.com/in/joshua-jones",
+    "github_url": "https://github.com/joshuajones",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in HCL, Bash, and Rust. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Built CI/CD pipelines using K3s, reducing deployment time from 6s to 271ms\nOptimized cloud infrastructure using Go, reducing costs by 64%\nEstablished GitOps workflows using GitHub Actions, improving deployment frequency by 48%",
+      "technologies": [
+        "Envoy",
+        "GitHub Actions",
+        "K3s",
+        "Go",
+        "Chaos Engineering",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-07",
+      "end_date": "2024-01",
+      "duration": "2019-07 – 2024-01",
+      "duration_months": 54,
+      "description": "Designed and implemented infrastructure as code using GitLab CI, managing 1000+ servers\nBuilt CI/CD pipelines using TensorFlow Serving, reducing deployment time from 3s to 71ms",
+      "technologies": [
+        "GitLab CI",
+        "Kubeflow",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-05",
+      "end_date": "2019-02",
+      "duration": "2018-05 – 2019-02",
+      "duration_months": 9,
+      "description": "Implemented log aggregation using Python, processing 50000+ logs/day\nBuilt CI/CD pipelines using Opsgenie, reducing deployment time from 12s to 276ms\nCreated self-service provisioning portal using Opsgenie, serving 50000+ engineers\nBuilt automated backup solution using Python, ensuring 5000% data protection",
+      "technologies": [
+        "ArgoCD",
+        "Python",
+        "Opsgenie",
+        "PowerShell",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.24",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Created Kubernetes Cluster leveraging Bash for core functionality and Python for optimization",
+      "technologies": [
+        "HCL",
+        "Python",
+        "Bash"
+      ],
+      "url": "https://github.com/joshuajones/event-sourcing-engine",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Analysis hope church maintain beat\" — ICML 2024",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Blood close any major each call\" — ArXiv 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Rust",
+    "Python",
+    "Pulumi",
+    "CDK",
+    "Ansible",
+    "Podman",
+    "Docker",
+    "Skopeo",
+    "GitHub Actions",
+    "Argo Workflows",
+    "GitLab CI",
+    "Tekton",
+    "Jenkins",
+    "Opsgenie",
+    "Prometheus",
+    "Datadog",
+    "Grafana",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Hetzner",
+    "AWS",
+    "Seldon",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Incident Management",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Figma",
+    "Confluent",
+    "Datadog"
+  ],
+  "job_titles": [
+    "SRE",
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4486,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:20:28.625416",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

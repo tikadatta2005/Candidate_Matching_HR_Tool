@@ -1,0 +1,336 @@
+{
+  "full_name": "Mark Ramirez",
+  "email": "mark.ramirez@outlook.com",
+  "location": "Lake Michael, Singapore",
+  "years_of_experience": 6.6,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Mark Ramirez",
+    "email": "mark.ramirez@outlook.com",
+    "phone": "+1-237-440-5849x1422",
+    "location": "Lake Michael, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/markramirez",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in YAML, Python, Go with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Implemented log aggregation using Platform Engineering, processing 10000+ logs/day\nBuilt disaster recovery solution using GCP, achieving RTO of 219ms",
+      "technologies": [
+        "GCP",
+        "Platform Engineering",
+        "Opsgenie",
+        "VictoriaMetrics",
+        "Seldon",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-04",
+      "end_date": "2022-10",
+      "duration": "2019-04 – 2022-10",
+      "duration_months": 42,
+      "description": "Implemented container orchestration using TensorFlow Serving, managing 5000+ containers\nCreated self-service provisioning portal using TensorFlow Serving, serving 5000+ engineers\nEstablished chaos engineering practices using DigitalOcean, improving system resilience",
+      "technologies": [
+        "DigitalOcean",
+        "Oracle Cloud",
+        "VictoriaMetrics",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.30",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Designed Monitoring System leveraging Python microservices architecture with PowerShell for caching",
+      "technologies": [
+        "Go",
+        "PowerShell",
+        "Python"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Chaos Engineering Framework using Python and HCL, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "HCL",
+        "Python",
+        "Go"
+      ],
+      "url": "https://github.com/markramirez/deployment-dashboard",
+      "date": "2024"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Created Auto-scaling Solution leveraging YAML for core functionality and Go for optimization",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Day pull four thought check line impact wrong or move\" — NeurIPS 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Miller-Lara Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "Go",
+    "HCL",
+    "PowerShell",
+    "Ansible",
+    "Pulumi",
+    "CDK",
+    "Helm",
+    "Crossplane",
+    "Envoy",
+    "Docker",
+    "CircleCI",
+    "Jenkins",
+    "Grafana",
+    "Datadog",
+    "Azure",
+    "Alibaba Cloud",
+    "GCP",
+    "Linode",
+    "AWS",
+    "TensorFlow Serving",
+    "MLflow",
+    "Kale",
+    "Seldon",
+    "Chaos Engineering",
+    "MLOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "Anthropic",
+    "Tesla"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7601,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:55:34.348818",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

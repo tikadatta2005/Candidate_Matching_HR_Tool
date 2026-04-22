@@ -1,0 +1,354 @@
+{
+  "full_name": "Dorothy Brown",
+  "email": "dorothy.brown@brown.dev",
+  "location": "Lake Thomas, France",
+  "years_of_experience": 12.8,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dorothy Brown",
+    "email": "dorothy.brown@brown.dev",
+    "phone": "411-642-2861",
+    "location": "Lake Thomas, France",
+    "linkedin_url": "https://linkedin.com/in/dorothy-brown",
+    "github_url": null,
+    "portfolio_url": "https://dorothybrown.dev"
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Bash, HCL, YAML with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Implemented log aggregation using Opsgenie, processing 100+ logs/day\nEstablished chaos engineering practices using Pulumi, improving system resilience\nBuilt CI/CD pipelines using Opsgenie, reducing deployment time from 13s to 238ms\nBuilt disaster recovery solution using Pulumi, achieving RTO of 350ms",
+      "technologies": [
+        "Opsgenie",
+        "Pulumi",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-04",
+      "end_date": "2022-06",
+      "duration": "2021-04 – 2022-06",
+      "duration_months": 14,
+      "description": "Implemented log aggregation using Infrastructure as Code, processing 100+ logs/day\nEstablished chaos engineering practices using Tekton, improving system resilience\nCreated self-service provisioning portal using Tekton, serving 50000+ engineers",
+      "technologies": [
+        "Skopeo",
+        "Azure",
+        "Infrastructure as Code",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-04",
+      "end_date": "2020-10",
+      "duration": "2016-04 – 2020-10",
+      "duration_months": 54,
+      "description": "Optimized cloud infrastructure using Zero Trust, reducing costs by 33%\nEstablished chaos engineering practices using SRE Practices, improving system resilience\nCreated self-service provisioning portal using Zero Trust, serving 50000+ engineers\nImplemented container orchestration using HCL, managing 1000+ containers",
+      "technologies": [
+        "Docker",
+        "SRE Practices",
+        "CloudFormation",
+        "HCL",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2012-01",
+      "end_date": "2015-11",
+      "duration": "2012-01 – 2015-11",
+      "duration_months": 46,
+      "description": "Established GitOps workflows using Terraform, improving deployment frequency by 65%\nEstablished GitOps workflows using Oracle Cloud, improving deployment frequency by 15%\nImplemented security scanning using Oracle Cloud, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "CDK",
+        "Oracle Cloud",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": "2.98",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": "PE90RK66"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "YAML",
+    "Python",
+    "Go",
+    "ArgoCD",
+    "Ansible",
+    "Helm",
+    "CDK",
+    "Linkerd",
+    "Istio",
+    "Skopeo",
+    "Kubernetes",
+    "Buildah",
+    "Jenkins",
+    "CircleCI",
+    "GitHub Actions",
+    "Grafana",
+    "PagerDuty",
+    "Datadog",
+    "ELK Stack",
+    "Azure",
+    "Alibaba Cloud",
+    "Kubeflow",
+    "MLflow",
+    "TorchServe",
+    "GitOps",
+    "MLOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Meta",
+    "InfraCore",
+    "CodeReview.io",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "TU Delft",
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7580,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:55:07.291414",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

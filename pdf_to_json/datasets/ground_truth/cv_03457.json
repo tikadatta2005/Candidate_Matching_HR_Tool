@@ -1,0 +1,392 @@
+{
+  "full_name": "David Johnson",
+  "email": "david.johnson@protonmail.com",
+  "location": "West Brittanyborough, USA",
+  "years_of_experience": 12.8,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Johnson",
+    "email": "david.johnson@protonmail.com",
+    "phone": "+1-552-308-2350x96888",
+    "location": "West Brittanyborough, USA",
+    "linkedin_url": "https://linkedin.com/in/david-johnson",
+    "github_url": "https://github.com/davidjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Distinguished technologist with 13 years shaping devops / sre / mlops practice. Deep expertise in Python, Bash, YAML and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Created monitoring and alerting system using Envoy, reducing MTTR by 33%\nImplemented container orchestration using AWS, managing 100000+ containers\nEstablished GitOps workflows using Envoy, improving deployment frequency by 18%",
+      "technologies": [
+        "AWS",
+        "DigitalOcean",
+        "Envoy",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2017-08",
+      "end_date": "2022-02",
+      "duration": "2017-08 – 2022-02",
+      "duration_months": 54,
+      "description": "Built disaster recovery solution using Docker, achieving RTO of 94ms\nImplemented log aggregation using Thanos, processing 100000+ logs/day",
+      "technologies": [
+        "Buildah",
+        "Docker",
+        "Thanos",
+        "HCL",
+        "AWS",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-05",
+      "end_date": "2017-04",
+      "duration": "2015-05 – 2017-04",
+      "duration_months": 23,
+      "description": "Established chaos engineering practices using Kubeflow, improving system resilience\nImplemented container orchestration using Kubeflow, managing 100000+ containers\nDesigned and implemented infrastructure as code using Crossplane, managing 1000+ servers\nImplemented log aggregation using Kubeflow, processing 10000+ logs/day",
+      "technologies": [
+        "Kubeflow",
+        "Kale",
+        "Crossplane",
+        "Buildah",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2012-09",
+      "end_date": "2015-01",
+      "duration": "2012-09 – 2015-01",
+      "duration_months": 28,
+      "description": "Implemented container orchestration using Ansible, managing 10000+ containers\nImplemented security scanning using PowerShell, identifying 5000+ vulnerabilities\nImplemented container orchestration using Ansible, managing 100000+ containers",
+      "technologies": [
+        "Oracle Cloud",
+        "Azure",
+        "AWS",
+        "Ansible",
+        "ArgoCD",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2011",
+      "gpa": "3.97",
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Built Kubernetes Cluster with Go and YAML, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Go"
+      ],
+      "url": "https://github.com/davidjohnson/smartcache",
+      "date": "2025"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Observability Dashboard with Bash and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "YAML",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hicks, Simpson and Weaver Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hill-Barrett Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "YAML",
+    "Go",
+    "ArgoCD",
+    "Crossplane",
+    "Pulumi",
+    "Envoy",
+    "Docker",
+    "Buildah",
+    "Kubernetes",
+    "GitLab CI",
+    "GitHub Actions",
+    "Tekton",
+    "CircleCI",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "Grafana",
+    "Prometheus",
+    "GCP",
+    "Azure",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "AWS",
+    "Kubeflow",
+    "MLflow",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Block",
+    "Twilio",
+    "Cloudflare",
+    "Google"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Release Engineer",
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "TU Delft",
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3457,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:08:55.998724",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "full_name": "Patrick Price",
+  "email": "patrick.price@price.dev",
+  "location": "Morganchester, France",
+  "years_of_experience": 5.6,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patrick Price",
+    "email": "patrick.price@price.dev",
+    "phone": "001-906-296-3749x1218",
+    "location": "Morganchester, France",
+    "linkedin_url": "https://linkedin.com/in/patrick-price",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in SQL, Go, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Implemented A/B testing framework using Statistical Modeling, running 10000+ experiments\nDeveloped computer vision models using Statistical Modeling, achieving 56% accuracy\nDesigned data warehousing solution using Hugging Face, enabling analytics on 5000+ records",
+      "technologies": [
+        "Statistical Modeling",
+        "LlamaIndex",
+        "Neo4j",
+        "Hugging Face"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-10",
+      "end_date": "2023-07",
+      "duration": "2021-10 – 2023-07",
+      "duration_months": 21,
+      "description": "Implemented NLP solution using RAG, processing 1000+ text documents daily\nDesigned data warehousing solution using Dagster, enabling analytics on 10000+ records\nDeveloped ML models using Prompt Engineering, improving prediction accuracy by 44%",
+      "technologies": [
+        "Dagster",
+        "OpenAI API",
+        "RAG",
+        "Prompt Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2020-09",
+      "end_date": "2021-07",
+      "duration": "2020-09 – 2021-07",
+      "duration_months": 10,
+      "description": "Created recommendation system using Databricks, increasing user engagement by 34%\nBuilt end-to-end ML pipeline using Databricks, processing 100+ samples daily",
+      "technologies": [
+        "Go",
+        "RAG",
+        "XGBoost",
+        "TensorFlow",
+        "Databricks"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2020-02",
+      "end_date": "2020-08",
+      "duration": "2020-02 – 2020-08",
+      "duration_months": 6,
+      "description": "Implemented NLP solution using Neo4j, processing 5000+ text documents daily\nEstablished MLOps practices using OpenCV, reducing model deployment time by 52%",
+      "technologies": [
+        "Dagster",
+        "Snowflake",
+        "OpenCV",
+        "Polars",
+        "Neo4j"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Kaggle Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Data Warehouse with Go, integrating with Python for seamless data flow",
+      "technologies": [
+        "Go",
+        "Python",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Go",
+    "Python",
+    "LightGBM",
+    "Claude API",
+    "PyTorch",
+    "Spark",
+    "Airflow",
+    "NumPy",
+    "Weights & Biases",
+    "Pinecone",
+    "Weaviate",
+    "BigQuery",
+    "GCP Vertex AI",
+    "AWS SageMaker",
+    "Vector Databases",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "Netflix",
+    "Notion",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Data Scientist",
+    "AI Product Engineer",
+    "NLP Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1638,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:51:02.376707",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

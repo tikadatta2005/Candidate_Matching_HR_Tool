@@ -1,0 +1,342 @@
+{
+  "full_name": "Danielle Mcdonald",
+  "email": "danielle.mcdonald@protonmail.com",
+  "location": "Stevenmouth, Canada",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Danielle Mcdonald",
+    "email": "danielle.mcdonald@protonmail.com",
+    "phone": "338.948.3435x873",
+    "location": "Stevenmouth, Canada",
+    "linkedin_url": "https://linkedin.com/in/danielle-mcdonald",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in Go, YAML, HCL with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Optimized cloud infrastructure using GitHub Actions, reducing costs by 64%\nImplemented security scanning using GitHub Actions, identifying 100000+ vulnerabilities\nImplemented log aggregation using GitHub Actions, processing 100+ logs/day\nEstablished chaos engineering practices using GitHub Actions, improving system resilience",
+      "technologies": [
+        "TorchServe",
+        "Linkerd",
+        "GitHub Actions",
+        "Jenkins",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-04",
+      "end_date": "2021-09",
+      "duration": "2018-04 – 2021-09",
+      "duration_months": 41,
+      "description": "Implemented security scanning using MLflow, identifying 10000+ vulnerabilities\nCreated monitoring and alerting system using MLflow, reducing MTTR by 40%\nEstablished chaos engineering practices using Infrastructure as Code, improving system resilience",
+      "technologies": [
+        "Tekton",
+        "Infrastructure as Code",
+        "MLflow",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Developed Kubernetes Cluster using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Built Kubernetes Cluster with HCL and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "Go"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Secrets Management leveraging HCL microservices architecture with Python for caching",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "YAML",
+    "HCL",
+    "Rust",
+    "Python",
+    "Pulumi",
+    "CloudFormation",
+    "Ansible",
+    "Helm",
+    "Terraform",
+    "Skopeo",
+    "Buildah",
+    "Azure DevOps",
+    "Tekton",
+    "GitLab CI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Grafana",
+    "Opsgenie",
+    "Oracle Cloud",
+    "Hetzner",
+    "Alibaba Cloud",
+    "Azure",
+    "DigitalOcean",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Chaos Engineering",
+    "Incident Management",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8148,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:07:59.945625",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

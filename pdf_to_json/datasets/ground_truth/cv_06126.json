@@ -1,0 +1,363 @@
+{
+  "full_name": "Michael Walls",
+  "email": "michael.walls@yahoo.com",
+  "location": "Boothberg, Brazil",
+  "years_of_experience": 5.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Walls",
+    "email": "michael.walls@yahoo.com",
+    "phone": "575.218.7932",
+    "location": "Boothberg, Brazil",
+    "linkedin_url": "https://linkedin.com/in/michael-walls",
+    "github_url": "https://github.com/michaelwalls",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Go, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Built CI/CD pipelines using Alibaba Cloud, reducing deployment time from 23s to 420ms\nDesigned and implemented infrastructure as code using VictoriaMetrics, managing 5000+ servers\nEstablished GitOps workflows using Alibaba Cloud, improving deployment frequency by 36%",
+      "technologies": [
+        "Zero Trust",
+        "VictoriaMetrics",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-05",
+      "end_date": "2022-03",
+      "duration": "2020-05 – 2022-03",
+      "duration_months": 22,
+      "description": "Designed and implemented infrastructure as code using Azure DevOps, managing 10000+ servers\nOptimized cloud infrastructure using Azure DevOps, reducing costs by 56%\nCreated self-service provisioning portal using Platform Engineering, serving 500+ engineers\nImplemented container orchestration using Azure DevOps, managing 5000+ containers",
+      "technologies": [
+        "Jenkins",
+        "Azure DevOps",
+        "Opsgenie",
+        "Platform Engineering",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Implemented GitOps Workflow using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "PowerShell",
+        "Go"
+      ],
+      "url": "https://github.com/michaelwalls/config-manager",
+      "date": "2025"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Secrets Management with Bash and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": "https://github.com/michaelwalls/health-check-service",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Moore PLC Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Bash",
+    "Helm",
+    "Pulumi",
+    "CloudFormation",
+    "Docker",
+    "Linkerd",
+    "Skopeo",
+    "Kubernetes",
+    "Argo Workflows",
+    "CircleCI",
+    "Jenkins",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Thanos",
+    "PagerDuty",
+    "Opsgenie",
+    "Linode",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "AWS",
+    "GCP",
+    "Kubeflow",
+    "Seldon",
+    " Triton Inference Server",
+    "MLflow",
+    "TensorFlow Serving",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Twilio",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6126,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:06.280481",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

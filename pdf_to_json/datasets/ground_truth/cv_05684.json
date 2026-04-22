@@ -1,0 +1,314 @@
+{
+  "full_name": "Nicole Ellis",
+  "email": "nicole.ellis@yahoo.com",
+  "location": "Mooneybury, India",
+  "years_of_experience": 9.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Nicole Ellis",
+    "email": "nicole.ellis@yahoo.com",
+    "phone": "(967)392-7043",
+    "location": "Mooneybury, India",
+    "linkedin_url": null,
+    "github_url": "https://github.com/nicoleellis",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Go, Python, and Helm. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Created monitoring and alerting system using CircleCI, reducing MTTR by 33%\nImplemented security scanning using Rust, identifying 500+ vulnerabilities",
+      "technologies": [
+        "CircleCI",
+        "Rust",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-01",
+      "end_date": "2024-07",
+      "duration": "2021-01 – 2024-07",
+      "duration_months": 42,
+      "description": "Designed and implemented infrastructure as code using Opsgenie, managing 50000+ servers\nBuilt automated backup solution using Crossplane, ensuring 100% data protection\nImplemented security scanning using Crossplane, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Crossplane",
+        "ArgoCD",
+        "Tekton",
+        "ELK Stack",
+        "Opsgenie",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2016-06",
+      "end_date": "2020-11",
+      "duration": "2016-06 – 2020-11",
+      "duration_months": 53,
+      "description": "Implemented log aggregation using Oracle Cloud, processing 100000+ logs/day\nImplemented log aggregation using Oracle Cloud, processing 50000+ logs/day\nBuilt automated backup solution using Thanos, ensuring 5000% data protection",
+      "technologies": [
+        "ELK Stack",
+        "Oracle Cloud",
+        "MLOps",
+        "Thanos",
+        "PowerShell",
+        "VictoriaMetrics"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": "3.94",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cole-Young Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Helm",
+    "ArgoCD",
+    "Buildah",
+    "Linkerd",
+    "Skopeo",
+    "GitLab CI",
+    "Jenkins",
+    "Opsgenie",
+    "Grafana",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Thanos",
+    "GCP",
+    "Hetzner",
+    "Linode",
+    " Triton Inference Server",
+    "TorchServe",
+    "Kubeflow",
+    "Kale",
+    "Seldon",
+    "Chaos Engineering",
+    "MLOps",
+    "GitOps",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "InfraCore",
+    "DeployFast",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5684,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:31:38.539647",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

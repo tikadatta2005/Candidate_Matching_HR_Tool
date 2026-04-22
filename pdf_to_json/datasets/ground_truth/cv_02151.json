@@ -1,0 +1,293 @@
+{
+  "full_name": "Ashley Bailey",
+  "email": "ashley.bailey@protonmail.com",
+  "location": "New Jonathan, Germany",
+  "years_of_experience": 2.1,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ashley Bailey",
+    "email": "ashley.bailey@protonmail.com",
+    "phone": "001-427-729-1694x222",
+    "location": "New Jonathan, Germany",
+    "linkedin_url": "https://linkedin.com/in/ashley-bailey",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Julia, SQL, and MATLAB. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Implemented A/B testing framework using AWS SageMaker, running 100+ experiments\nDesigned data warehousing solution using AWS SageMaker, enabling analytics on 100+ records",
+      "technologies": [
+        "Statistical Modeling",
+        "Neptune",
+        "AWS SageMaker"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2023-09",
+      "end_date": "2024-06",
+      "duration": "2023-09 – 2024-06",
+      "duration_months": 9,
+      "description": "Built end-to-end ML pipeline using Deep Learning, processing 500+ samples daily\nEstablished MLOps practices using Lambda Labs, reducing model deployment time by 19%\nImplemented NLP solution using Deep Learning, processing 10000+ text documents daily\nDeveloped ML models using Lambda Labs, improving prediction accuracy by 22%",
+      "technologies": [
+        "Databricks",
+        "Deep Learning",
+        "Hugging Face",
+        "MongoDB",
+        "Lambda Labs"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": "2.87",
+      "activities": "Research Assistant - ML Lab"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Designed NLP Text Analyzer leveraging Julia microservices architecture with MATLAB for caching",
+      "technologies": [
+        "Julia",
+        "MATLAB",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Designed Computer Vision System leveraging Go microservices architecture with Scala for caching",
+      "technologies": [
+        "Scala",
+        "MATLAB",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": "YF87FZ57"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2024",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Quickly class prove television upon subject together minute\" — ACM 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "SQL",
+    "MATLAB",
+    "Scala",
+    "Go",
+    "OpenAI API",
+    "LightGBM",
+    "Keras",
+    "LangChain",
+    "LlamaIndex",
+    "Pandas",
+    "Dagster",
+    "Neo4j",
+    "Weaviate",
+    "Pinecone",
+    "MongoDB",
+    "AWS SageMaker",
+    "Azure ML",
+    "Hugging Face Endpoints",
+    "A/B Testing",
+    "Statistical Modeling",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "AgentForge",
+    "Shopify"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2151,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:55:15.449903",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "full_name": "Thomas Nelson",
+  "email": "thomas.nelson@protonmail.com",
+  "location": "West Robertburgh, India",
+  "years_of_experience": 3.9,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Thomas Nelson",
+    "email": "thomas.nelson@protonmail.com",
+    "phone": "566-319-7815",
+    "location": "West Robertburgh, India",
+    "linkedin_url": "https://linkedin.com/in/thomas-nelson",
+    "github_url": "https://github.com/thomasnelson",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in TypeScript, Rust, and PHP. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Designed and implemented microservices architecture using DynamoDB, handling 1000+ concurrent users\nCreated authentication and authorization system using RAG Architecture, securing 100+ user accounts\nCreated authentication and authorization system using LlamaIndex, securing 1000+ user accounts",
+      "technologies": [
+        "Helm",
+        "LlamaIndex",
+        "gRPC",
+        "Anthropic",
+        "RAG Architecture",
+        "DynamoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": "3.28",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Notification Service with NestJS and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Ruby",
+        "Go",
+        "NestJS"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented User Management API using Spring Boot, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Spring Boot",
+        "PHP",
+        "FastAPI"
+      ],
+      "url": "https://github.com/thomasnelson/pdf-parser-toolkit",
+      "date": "2020"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Developed Cache Layer using Ruby, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PHP",
+        "Go",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Rust",
+    "PHP",
+    "Ruby",
+    "Go",
+    "Spring Boot",
+    "FastAPI",
+    "ASP.NET",
+    "LlamaIndex",
+    "NestJS",
+    "DynamoDB",
+    "Neon",
+    "Cassandra",
+    "Helm",
+    "RabbitMQ",
+    "Railway",
+    "GCP",
+    "Render",
+    "Fly.io",
+    "AWS",
+    "Replicate",
+    "Azure OpenAI",
+    "OpenAI API",
+    "TDD",
+    "GraphQL",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Anthropic"
+  ],
+  "job_titles": [
+    "API Developer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7848,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:01:05.232424",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

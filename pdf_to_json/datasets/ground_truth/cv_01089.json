@@ -1,0 +1,423 @@
+{
+  "full_name": "Timothy Lewis",
+  "email": "timothy.lewis@gmail.com",
+  "location": "Christinaville, USA",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Timothy Lewis",
+    "email": "timothy.lewis@gmail.com",
+    "phone": "(278)957-6463x91381",
+    "location": "Christinaville, USA",
+    "linkedin_url": "https://linkedin.com/in/timothy-lewis",
+    "github_url": "https://github.com/timothylewis",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, Bash, and Python. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Built disaster recovery solution using Kubeflow, achieving RTO of 183ms\nEstablished GitOps workflows using Tekton, improving deployment frequency by 49%\nBuilt disaster recovery solution using Istio, achieving RTO of 149ms\nCreated monitoring and alerting system using Istio, reducing MTTR by 54%",
+      "technologies": [
+        "Istio",
+        "Kubernetes",
+        "Kubeflow",
+        "SRE Practices",
+        "Hetzner",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-01",
+      "end_date": "2024-05",
+      "duration": "2021-01 – 2024-05",
+      "duration_months": 40,
+      "description": "Implemented security scanning using Jenkins, identifying 50000+ vulnerabilities\nOptimized cloud infrastructure using Jenkins, reducing costs by 46%\nBuilt automated backup solution using Seldon, ensuring 100% data protection",
+      "technologies": [
+        "Azure DevOps",
+        "Seldon",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-12",
+      "end_date": "2020-09",
+      "duration": "2017-12 – 2020-09",
+      "duration_months": 33,
+      "description": "Built disaster recovery solution using Infrastructure as Code, achieving RTO of 360ms\nDesigned and implemented infrastructure as code using PagerDuty, managing 10000+ servers",
+      "technologies": [
+        " Triton Inference Server",
+        "Kale",
+        "PagerDuty",
+        "Infrastructure as Code"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Developed Log Aggregation Platform using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Python",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented Infrastructure as Code with Go, integrating with Bash for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed Monitoring System leveraging Bash microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "Bash",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Python",
+    "YAML",
+    "PowerShell",
+    "Crossplane",
+    "CDK",
+    "Terraform",
+    "CloudFormation",
+    "K3s",
+    "Kubernetes",
+    "Istio",
+    "Buildah",
+    "Docker",
+    "Argo Workflows",
+    "Tekton",
+    "Jenkins",
+    "CircleCI",
+    "GitLab CI",
+    "Prometheus",
+    "Thanos",
+    "Grafana",
+    "ELK Stack",
+    "Opsgenie",
+    "Azure",
+    "AWS",
+    "Linode",
+    "DigitalOcean",
+    "Hetzner",
+    "TorchServe",
+    "Kubeflow",
+    "MLflow",
+    "Kale",
+    " Triton Inference Server",
+    "Infrastructure as Code",
+    "SRE Practices",
+    "Zero Trust",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Cloudflare",
+    "OpenAI",
+    "Block"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1089,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:46:22.782405",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

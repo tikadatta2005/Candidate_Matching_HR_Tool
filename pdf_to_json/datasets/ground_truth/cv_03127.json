@@ -1,0 +1,324 @@
+{
+  "full_name": "Jacob Smith",
+  "email": "jacob.smith@protonmail.com",
+  "location": "Port Nicholasshire, USA",
+  "years_of_experience": 9.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jacob Smith",
+    "email": "jacob.smith@protonmail.com",
+    "phone": "+1-717-892-6119x809",
+    "location": "Port Nicholasshire, USA",
+    "linkedin_url": "https://linkedin.com/in/jacob-smith",
+    "github_url": "https://github.com/jacobsmith",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Bash, PowerShell, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Created self-service provisioning portal using Zero Trust, serving 100+ engineers\nCreated self-service provisioning portal using Seldon, serving 500+ engineers\nCreated self-service provisioning portal using Zero Trust, serving 100+ engineers\nCreated self-service provisioning portal using ArgoCD, serving 50000+ engineers",
+      "technologies": [
+        "Zero Trust",
+        "Crossplane",
+        "SRE Practices",
+        "ArgoCD",
+        "Seldon",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-02",
+      "end_date": "2025-06",
+      "duration": "2023-02 – 2025-06",
+      "duration_months": 28,
+      "description": "Designed and implemented infrastructure as code using Go, managing 10000+ servers\nEstablished chaos engineering practices using GitLab CI, improving system resilience",
+      "technologies": [
+        "Go",
+        "GitLab CI",
+        "Skopeo",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-08",
+      "end_date": "2022-11",
+      "duration": "2019-08 – 2022-11",
+      "duration_months": 39,
+      "description": "Built disaster recovery solution using GCP, achieving RTO of 327ms\nBuilt CI/CD pipelines using TensorFlow Serving, reducing deployment time from 8s to 216ms",
+      "technologies": [
+        "GCP",
+        "Azure DevOps",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-01",
+      "end_date": "2019-03",
+      "duration": "2016-01 – 2019-03",
+      "duration_months": 38,
+      "description": "Optimized cloud infrastructure using Bash, reducing costs by 57%\nImplemented log aggregation using Bash, processing 500+ logs/day",
+      "technologies": [
+        "Thanos",
+        "Bash",
+        "Incident Management"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": "3.10",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Developed Chaos Engineering Framework using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Go",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Go",
+    "Rust",
+    "ArgoCD",
+    "Crossplane",
+    "Istio",
+    "Podman",
+    "Argo Workflows",
+    "Azure DevOps",
+    "Tekton",
+    "GitLab CI",
+    "Thanos",
+    "Opsgenie",
+    "Grafana",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "Linode",
+    "Azure",
+    "TensorFlow Serving",
+    "MLflow",
+    "MLOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Cloudflare",
+    "VectorDB Inc",
+    "Figma",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Purdue University",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3127,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:05:16.015064",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

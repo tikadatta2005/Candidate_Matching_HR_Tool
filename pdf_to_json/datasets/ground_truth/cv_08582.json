@@ -1,0 +1,294 @@
+{
+  "full_name": "Sarah Glass",
+  "email": "sarah.glass@yahoo.com",
+  "location": "Lake John, Germany",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sarah Glass",
+    "email": "sarah.glass@yahoo.com",
+    "phone": "431.735.1336x0792",
+    "location": "Lake John, Germany",
+    "linkedin_url": "https://linkedin.com/in/sarah-glass",
+    "github_url": "https://github.com/sarahglass",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using PowerShell, HCL, Go. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using Opsgenie, serving 1000+ engineers\nImplemented security scanning using Opsgenie, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Opsgenie",
+        "TensorFlow Serving",
+        "Podman",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-08",
+      "end_date": "2022-12",
+      "duration": "2021-08 – 2022-12",
+      "duration_months": 16,
+      "description": "Built disaster recovery solution using Bash, achieving RTO of 404ms\nImplemented security scanning using Crossplane, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Podman",
+        "Crossplane",
+        "Bash",
+        "PowerShell",
+        "Oracle Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Observability Dashboard leveraging Python microservices architecture with PowerShell for caching",
+      "technologies": [
+        "HCL",
+        "Python",
+        "PowerShell"
+      ],
+      "url": "https://github.com/sarahglass/autoscale-monitor",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sullivan-Thomas Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "HCL",
+    "Go",
+    "Rust",
+    "Python",
+    "ArgoCD",
+    "Terraform",
+    "Podman",
+    "Buildah",
+    "Istio",
+    "GitLab CI",
+    "Argo Workflows",
+    "Tekton",
+    "ELK Stack",
+    "Thanos",
+    "VictoriaMetrics",
+    "Grafana",
+    "Azure",
+    "Hetzner",
+    "Seldon",
+    " Triton Inference Server",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Confluent",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8582,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:16:41.819519",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

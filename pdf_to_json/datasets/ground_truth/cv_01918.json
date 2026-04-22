@@ -1,0 +1,301 @@
+{
+  "full_name": "Justin Johnson",
+  "email": "justin.johnson@gmail.com",
+  "location": "Yolandaton, Australia",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Justin Johnson",
+    "email": "justin.johnson@gmail.com",
+    "phone": "001-985-482-4049x7795",
+    "location": "Yolandaton, Australia",
+    "linkedin_url": "https://linkedin.com/in/justin-johnson",
+    "github_url": "https://github.com/justinjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Go, Kotlin, FastAPI. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Designed and implemented microservices architecture using AWS Bedrock, handling 50000+ concurrent users\nMentored team of 4 junior developers on AWS Bedrock best practices",
+      "technologies": [
+        "TypeScript",
+        "AWS Bedrock",
+        "Spring Boot",
+        "Rust",
+        "TDD"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2018-07",
+      "end_date": "2021-08",
+      "duration": "2018-07 – 2021-08",
+      "duration_months": 37,
+      "description": "Created authentication and authorization system using DynamoDB, securing 1000+ user accounts\nMentored team of 3 junior developers on DynamoDB best practices\nDesigned and implemented message queue system using Scrum, processing 100000+ messages/hour\nDeveloped real-time data processing pipeline using DynamoDB, handling 10000+ queries/second",
+      "technologies": [
+        "Scrum",
+        "NestJS",
+        "Event-Driven Architecture",
+        "RAG Architecture",
+        "DynamoDB",
+        "Hugging Face"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2016-01",
+      "end_date": "2018-07",
+      "duration": "2016-01 – 2018-07",
+      "duration_months": 30,
+      "description": "Developed real-time data processing pipeline using Docker, handling 100000+ records/second\nOptimized database queries using Render, improving query performance by 61%\nBuilt automated CI/CD pipelines with Docker, reducing deployment time by 43%\nOptimized database queries using C#, improving query performance by 24%",
+      "technologies": [
+        "Docker",
+        "Render",
+        "C#"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": "3.34",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Developed Notification Service using Django, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Django",
+        "Kotlin",
+        "FastAPI"
+      ],
+      "url": "https://github.com/justinjohnson/config-manager",
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": "XE30VY31"
+    },
+    {
+      "name": "Oracle Certified Professional Java SE",
+      "issuer": "Oracle",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Kotlin",
+    "FastAPI",
+    "Django",
+    "Cassandra",
+    "Neon",
+    "Redis",
+    "Nginx",
+    "Jenkins",
+    "DigitalOcean",
+    "Render",
+    "AWS",
+    "OpenAI API",
+    "Replicate",
+    "AWS Bedrock",
+    "Hugging Face",
+    "Claude API",
+    "REST API Design",
+    "Event-Driven Architecture",
+    "Scrum",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Spotify",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Software Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1918,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:53:20.929476",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

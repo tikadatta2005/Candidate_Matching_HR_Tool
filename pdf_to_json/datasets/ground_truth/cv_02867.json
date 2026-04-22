@@ -1,0 +1,332 @@
+{
+  "full_name": "Cory Wood",
+  "email": "cory.wood@gmail.com",
+  "location": "Gordonhaven, UAE",
+  "years_of_experience": 6.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Cory Wood",
+    "email": "cory.wood@gmail.com",
+    "phone": "812.205.7492x138",
+    "location": "Gordonhaven, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/corywood",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in HCL, Go, Helm.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Established chaos engineering practices using ArgoCD, improving system resilience\nCreated monitoring and alerting system using SRE Practices, reducing MTTR by 69%\nEstablished chaos engineering practices using ArgoCD, improving system resilience\nEstablished GitOps workflows using ArgoCD, improving deployment frequency by 44%",
+      "technologies": [
+        "Docker",
+        "ArgoCD",
+        "SRE Practices",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-07",
+      "end_date": "2024-03",
+      "duration": "2022-07 – 2024-03",
+      "duration_months": 20,
+      "description": "Established chaos engineering practices using Rust, improving system resilience\nEstablished GitOps workflows using Rust, improving deployment frequency by 44%",
+      "technologies": [
+        "Buildah",
+        "Rust",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-07",
+      "end_date": "2022-06",
+      "duration": "2021-07 – 2022-06",
+      "duration_months": 11,
+      "description": "Created monitoring and alerting system using ArgoCD, reducing MTTR by 23%\nEstablished GitOps workflows using Datadog, improving deployment frequency by 59%\nImplemented security scanning using HCL, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "Kale",
+        "Crossplane",
+        "ArgoCD",
+        "HCL",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-04",
+      "end_date": "2021-07",
+      "duration": "2019-04 – 2021-07",
+      "duration_months": 27,
+      "description": "Established chaos engineering practices using Docker, improving system resilience\nDesigned and implemented infrastructure as code using Docker, managing 10000+ servers\nBuilt disaster recovery solution using Tekton, achieving RTO of 300ms",
+      "technologies": [
+        "Tekton",
+        "Docker",
+        "CircleCI",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Disaster Recovery System using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Created Kubernetes Cluster leveraging Go for core functionality and Helm for optimization",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Helm"
+      ],
+      "url": "https://github.com/corywood/real-time-analytics-engine",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Hayes, Anderson and Estrada Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "Helm",
+    "Ansible",
+    "Pulumi",
+    "Buildah",
+    "Linkerd",
+    "Kubernetes",
+    "Docker",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Tekton",
+    "Jenkins",
+    "Argo Workflows",
+    "Datadog",
+    "ELK Stack",
+    "Prometheus",
+    "GCP",
+    "Hetzner",
+    "Oracle Cloud",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Kale",
+    "Seldon",
+    "Chaos Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "HashiCorp",
+    "Twilio",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2867,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:02:19.757671",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "full_name": "Eric Francis",
+  "email": "eric.francis@gmail.com",
+  "location": "West Danielmouth, Australia",
+  "years_of_experience": 4.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Francis",
+    "email": "eric.francis@gmail.com",
+    "phone": "5932745599",
+    "location": "West Danielmouth, Australia",
+    "linkedin_url": "https://linkedin.com/in/eric-francis",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 5 years building production systems. Skilled in PowerShell, Python, Go with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Established chaos engineering practices using Bash, improving system resilience\nBuilt disaster recovery solution using MLflow, achieving RTO of 161ms\nBuilt CI/CD pipelines using Platform Engineering, reducing deployment time from 24s to 370ms\nBuilt CI/CD pipelines using Platform Engineering, reducing deployment time from 21s to 345ms",
+      "technologies": [
+        "Chaos Engineering",
+        "Platform Engineering",
+        "MLflow",
+        "CloudFormation",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-08",
+      "end_date": "2024-11",
+      "duration": "2023-08 – 2024-11",
+      "duration_months": 15,
+      "description": "Established chaos engineering practices using Helm, improving system resilience\nEstablished chaos engineering practices using ArgoCD, improving system resilience\nEstablished GitOps workflows using ArgoCD, improving deployment frequency by 46%",
+      "technologies": [
+        "ArgoCD",
+        "Datadog",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-05",
+      "duration": "2022-06 – 2023-05",
+      "duration_months": 11,
+      "description": "Established GitOps workflows using Thanos, improving deployment frequency by 51%\nBuilt automated backup solution using Bash, ensuring 100000% data protection\nBuilt CI/CD pipelines using Datadog, reducing deployment time from 13s to 411ms\nImplemented log aggregation using Thanos, processing 100+ logs/day",
+      "technologies": [
+        "CloudFormation",
+        "Crossplane",
+        "Thanos",
+        "Datadog",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-04",
+      "end_date": "2021-12",
+      "duration": "2020-04 – 2021-12",
+      "duration_months": 20,
+      "description": "Built CI/CD pipelines using Python, reducing deployment time from 18s to 89ms\nEstablished GitOps workflows using GitHub Actions, improving deployment frequency by 47%\nImplemented security scanning using Chaos Engineering, identifying 100+ vulnerabilities",
+      "technologies": [
+        "Python",
+        "Helm",
+        "GitHub Actions",
+        "Chaos Engineering",
+        "Zero Trust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Built Kubernetes Cluster using PowerShell and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Kubernetes Cluster using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Developed Log Aggregation Platform using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Python",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2020",
+      "credential_id": "GO73NH58"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lewis-Thompson Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Able site life entire\" — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Go",
+    "Rust",
+    "Helm",
+    "Crossplane",
+    "Kubernetes",
+    "Linkerd",
+    "Istio",
+    "Docker",
+    "Jenkins",
+    "Tekton",
+    "GitLab CI",
+    "PagerDuty",
+    "ELK Stack",
+    "Datadog",
+    "Opsgenie",
+    "Thanos",
+    "GCP",
+    "Linode",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Chaos Engineering",
+    "GitOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Stripe",
+    "PromptStack",
+    "ParseLab",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9461,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:25:06.517406",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "full_name": "Michael Lozano",
+  "email": "michael.lozano@gmail.com",
+  "location": "Anthonyfurt, India",
+  "years_of_experience": 11.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Michael Lozano",
+    "email": "michael.lozano@gmail.com",
+    "phone": "445.677.4774",
+    "location": "Anthonyfurt, India",
+    "linkedin_url": null,
+    "github_url": "https://github.com/michaellozano",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Go, and YAML. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Implemented container orchestration using Envoy, managing 500+ containers\nBuilt disaster recovery solution using  Triton Inference Server, achieving RTO of 114ms",
+      "technologies": [
+        "TorchServe",
+        "Opsgenie",
+        " Triton Inference Server",
+        "YAML",
+        "Envoy",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-12",
+      "end_date": "2023-03",
+      "duration": "2019-12 – 2023-03",
+      "duration_months": 39,
+      "description": "Designed and implemented infrastructure as code using Buildah, managing 100+ servers\nImplemented container orchestration using CloudFormation, managing 1000+ containers",
+      "technologies": [
+        "Linode",
+        "CloudFormation",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-09",
+      "end_date": "2019-07",
+      "duration": "2018-09 – 2019-07",
+      "duration_months": 10,
+      "description": "Built disaster recovery solution using TensorFlow Serving, achieving RTO of 180ms\nEstablished GitOps workflows using Rust, improving deployment frequency by 50%\nImplemented security scanning using Rust, identifying 10000+ vulnerabilities\nCreated self-service provisioning portal using TensorFlow Serving, serving 50000+ engineers",
+      "technologies": [
+        "Rust",
+        "TensorFlow Serving",
+        "DigitalOcean",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-01",
+      "end_date": "2018-09",
+      "duration": "2017-01 – 2018-09",
+      "duration_months": 20,
+      "description": "Established GitOps workflows using Azure DevOps, improving deployment frequency by 23%\nEstablished chaos engineering practices using AWS, improving system resilience\nOptimized cloud infrastructure using GCP, reducing costs by 19%\nImplemented log aggregation using Go, processing 100+ logs/day",
+      "technologies": [
+        "HCL",
+        "AWS",
+        "GCP",
+        "Go",
+        "Azure DevOps",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2013-11",
+      "end_date": "2016-12",
+      "duration": "2013-11 – 2016-12",
+      "duration_months": 37,
+      "description": "Created self-service provisioning portal using Kubeflow, serving 1000+ engineers\nEstablished GitOps workflows using Kubeflow, improving deployment frequency by 29%",
+      "technologies": [
+        "Prometheus",
+        "Buildah",
+        "Azure",
+        "Kubeflow",
+        "Istio",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented Kubernetes Cluster with Rust, integrating with HCL for seamless data flow",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "Rust"
+      ],
+      "url": "https://github.com/michaellozano/task-scheduler",
+      "date": "2023"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Developed Kubernetes Cluster using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "HCL",
+        "YAML",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed Monitoring System leveraging Rust microservices architecture with YAML for caching",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2019",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "YAML",
+    "HCL",
+    "Crossplane",
+    "Ansible",
+    "Terraform",
+    "Helm",
+    "Pulumi",
+    "Istio",
+    "Podman",
+    "Linkerd",
+    "Buildah",
+    "GitHub Actions",
+    "Jenkins",
+    "Prometheus",
+    "Thanos",
+    "ELK Stack",
+    "PagerDuty",
+    "Azure",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "TensorFlow Serving",
+    "Kale",
+    "Kubeflow",
+    "MLflow",
+    "TorchServe",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Apple",
+    "Airbnb",
+    "Amazon",
+    "CloudNova",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Release Engineer",
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6246,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:36:04.347493",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

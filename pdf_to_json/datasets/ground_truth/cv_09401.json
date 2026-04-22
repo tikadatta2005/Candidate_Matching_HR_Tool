@@ -1,0 +1,301 @@
+{
+  "full_name": "Tiffany Adams",
+  "email": "tiffany.adams@gmail.com",
+  "location": "South Jennifer, France",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Tiffany Adams",
+    "email": "tiffany.adams@gmail.com",
+    "phone": "(922)860-4065",
+    "location": "South Jennifer, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/tiffanyadams",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Julia, SQL, and MATLAB. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Built real-time analytics dashboard using RAG, used by 100+ stakeholders\nBuilt ML model serving infrastructure using LightGBM, handling 100000+ predictions/day",
+      "technologies": [
+        "BigQuery",
+        "RAG",
+        "Airflow",
+        "LightGBM",
+        "Spark"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2018-10",
+      "end_date": "2021-10",
+      "duration": "2018-10 – 2021-10",
+      "duration_months": 36,
+      "description": "Designed data warehousing solution using Prompt Engineering, enabling analytics on 50000+ records\nDeveloped data visualization tools using Prompt Engineering, used by 500+ analysts",
+      "technologies": [
+        "Prompt Engineering",
+        "Keras",
+        "MLflow",
+        "GCP Vertex AI",
+        "Hugging Face",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "AI Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Built Recommendation Engine with SQL and Scala, serving 10,000+ daily active users",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "SQL",
+    "MATLAB",
+    "Scala",
+    "XGBoost",
+    "Keras",
+    "TensorFlow",
+    "MLflow",
+    "DVC",
+    "Spark",
+    "Pandas",
+    "MongoDB",
+    "Redshift",
+    "Qdrant",
+    "PostgreSQL",
+    "Bedrock",
+    "Databricks",
+    "Lambda Labs",
+    "AWS SageMaker",
+    "GCP Vertex AI",
+    "Prompt Engineering",
+    "A/B Testing",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "Snowflake",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9401,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:24:32.141316",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

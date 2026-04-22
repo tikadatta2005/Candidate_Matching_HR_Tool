@@ -1,0 +1,352 @@
+{
+  "full_name": "Donna Johnson",
+  "email": "donna.johnson@protonmail.com",
+  "location": "Port Katherinechester, USA",
+  "years_of_experience": 3.1,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Donna Johnson",
+    "email": "donna.johnson@protonmail.com",
+    "phone": "+1-464-919-8398",
+    "location": "Port Katherinechester, USA",
+    "linkedin_url": "https://linkedin.com/in/donna-johnson",
+    "github_url": "https://github.com/donnajohnson",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 3 years building production systems. Skilled in Rust, HCL, Pulumi with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Created self-service provisioning portal using Oracle Cloud, serving 100+ engineers\nCreated monitoring and alerting system using Ansible, reducing MTTR by 63%\nImplemented container orchestration using ArgoCD, managing 100000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "Oracle Cloud",
+        "DigitalOcean",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-07",
+      "end_date": "2025-01",
+      "duration": "2024-07 – 2025-01",
+      "duration_months": 6,
+      "description": "Created self-service provisioning portal using HCL, serving 50000+ engineers\nImplemented security scanning using Linkerd, identifying 100000+ vulnerabilities\nDesigned and implemented infrastructure as code using Linkerd, managing 1000+ servers\nEstablished chaos engineering practices using CircleCI, improving system resilience",
+      "technologies": [
+        "CircleCI",
+        "HCL",
+        "Rust",
+        "Linkerd",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-11",
+      "end_date": "2024-07",
+      "duration": "2023-11 – 2024-07",
+      "duration_months": 8,
+      "description": "Built CI/CD pipelines using TorchServe, reducing deployment time from 7s to 261ms\nBuilt automated backup solution using TorchServe, ensuring 5000% data protection\nEstablished GitOps workflows using Pulumi, improving deployment frequency by 44%\nImplemented container orchestration using Istio, managing 100000+ containers",
+      "technologies": [
+        "TorchServe",
+        "Chaos Engineering",
+        "GitHub Actions",
+        "Pulumi",
+        "Istio",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-08",
+      "duration": "2022-06 – 2023-08",
+      "duration_months": 14,
+      "description": "Built CI/CD pipelines using Seldon, reducing deployment time from 14s to 457ms\nImplemented log aggregation using K3s, processing 100000+ logs/day\nImplemented security scanning using GCP, identifying 100+ vulnerabilities",
+      "technologies": [
+        "GCP",
+        "Seldon",
+        "TorchServe",
+        "ArgoCD",
+        "Platform Engineering",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": "3.25",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Reyes, Davis and Jones Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "HCL",
+    "Pulumi",
+    "Crossplane",
+    "Ansible",
+    "CDK",
+    "Docker",
+    "Linkerd",
+    "Buildah",
+    "Envoy",
+    "GitHub Actions",
+    "GitLab CI",
+    "PagerDuty",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Datadog",
+    "Thanos",
+    "GCP",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "Azure",
+    "AWS",
+    "TorchServe",
+    "Kale",
+    "SRE Practices",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "AgentForge",
+    "ParseLab",
+    "Vercel",
+    "Vercel"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8530,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:16:12.026004",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

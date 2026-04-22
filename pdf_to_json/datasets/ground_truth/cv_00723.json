@@ -1,0 +1,299 @@
+{
+  "full_name": "Emily Mcdonald",
+  "email": "emily.mcdonald@yahoo.com",
+  "location": "Brittanyburgh, Singapore",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Emily Mcdonald",
+    "email": "emily.mcdonald@yahoo.com",
+    "phone": "+1-695-661-3371",
+    "location": "Brittanyburgh, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/emilymcdonald",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Java, C#, and Ruby. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Developed BDD framework using AWS, writing 1000+ scenarios\nBuilt security testing automation using AWS, finding 500+ vulnerabilities",
+      "technologies": [
+        "AWS",
+        "CI/CD Testing",
+        "Agile Testing",
+        "BrowserStack",
+        "Git",
+        "Performance Testing"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2020-07",
+      "end_date": "2021-06",
+      "duration": "2020-07 – 2021-06",
+      "duration_months": 11,
+      "description": "Developed BDD framework using Docker, writing 10000+ scenarios\nDeveloped BDD framework using JMeter, writing 1000+ scenarios",
+      "technologies": [
+        "Docker",
+        "Test Planning",
+        "JMeter",
+        "Ruby",
+        "TestNG"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2017-02",
+      "end_date": "2020-01",
+      "duration": "2017-02 – 2020-01",
+      "duration_months": 35,
+      "description": "Developed API testing framework using BDD, testing 1000+ endpoints\nDeveloped BDD framework using Jira, writing 100000+ scenarios",
+      "technologies": [
+        "Playwright",
+        "JavaScript",
+        "Jira",
+        "BDD",
+        "C#"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": "3.17",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SoapUI",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BrowserStack",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Designed and implemented BDD Framework with PyTest, integrating with Selenium for seamless data flow",
+      "technologies": [
+        "Selenium",
+        "Ruby",
+        "PyTest"
+      ],
+      "url": "https://github.com/emilymcdonald/smartcache",
+      "date": "2019"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Test Reporting leveraging Python microservices architecture with Java for caching",
+      "technologies": [
+        "Java",
+        "C#",
+        "Python"
+      ],
+      "url": "https://github.com/emilymcdonald/pdf-parser-toolkit",
+      "date": "2023"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Implemented CI/CD Testing using Appium, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Appium",
+        "PyTest",
+        "Java"
+      ],
+      "url": "https://github.com/emilymcdonald/graph-query-builder",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Morris, Thomas and Foster Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Williams, Roth and Reynolds Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cooley-Young Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "C#",
+    "Ruby",
+    "Python",
+    "Appium",
+    "PyTest",
+    "Selenium",
+    "SoapUI",
+    "BrowserStack",
+    "MongoDB",
+    "Redis",
+    "MySQL",
+    "GCP",
+    "Azure",
+    "AWS",
+    "BDD",
+    "Agile Testing",
+    "Test Planning",
+    "Test Automation"
+  ],
+  "companies": [
+    "Uber",
+    "OpenAI",
+    "Confluent"
+  ],
+  "job_titles": [
+    "QA Lead",
+    "Software QA Engineer",
+    "Test Automation Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 723,
+    "tier": "T1",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T12:43:20.870002",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

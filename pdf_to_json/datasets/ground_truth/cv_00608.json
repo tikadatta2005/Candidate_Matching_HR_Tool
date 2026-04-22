@@ -1,0 +1,291 @@
+{
+  "full_name": "Laura Lopez",
+  "email": "laura.lopez@protonmail.com",
+  "location": "Jefferyview, USA",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Laura Lopez",
+    "email": "laura.lopez@protonmail.com",
+    "phone": "613-825-3269",
+    "location": "Jefferyview, USA",
+    "linkedin_url": "https://linkedin.com/in/laura-lopez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 5 years building production systems. Skilled in Go, Python, Node.js with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Created authentication and authorization system using LlamaIndex, securing 5000+ user accounts\nOptimized database queries using LlamaIndex, improving query performance by 23%\nCreated authentication and authorization system using Terraform, securing 10000+ user accounts",
+      "technologies": [
+        "Terraform",
+        "LlamaIndex",
+        "Railway"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-08",
+      "end_date": "2025-07",
+      "duration": "2023-08 – 2025-07",
+      "duration_months": 23,
+      "description": "Created authentication and authorization system using MongoDB, securing 100+ user accounts\nArchitected and built RESTful APIs serving 500+ requests/day using Django, reducing response time by 27%\nBuilt event-driven architecture using MongoDB, processing 5000+ events daily\nReduced infrastructure costs by 62% through optimization using Railway",
+      "technologies": [
+        "Terraform",
+        "Railway",
+        "Django",
+        "MongoDB",
+        "Flask",
+        "Node.js"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-04",
+      "end_date": "2023-06",
+      "duration": "2021-04 – 2023-06",
+      "duration_months": 26,
+      "description": "Built event-driven architecture using GitHub Actions, processing 100000+ events daily\nOptimized database queries using Django, improving query performance by 63%\nImplemented caching layer with GitHub Actions, reducing database load by 25%",
+      "technologies": [
+        "GitHub Actions",
+        "Django",
+        "Ruby"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": "3.52",
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Created Microservices Platform leveraging Gin for core functionality and Express.js for optimization",
+      "technologies": [
+        "Gin",
+        "Express.js",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built Payment Processing System using Gin and Spring Boot, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Express.js",
+        "Gin",
+        "Spring Boot"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2019",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Moss-Schmidt Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Node.js",
+    "Spring Boot",
+    "Gin",
+    "Express.js",
+    "Neon",
+    "DynamoDB",
+    "Supabase",
+    "Elasticsearch",
+    "gRPC",
+    "Terraform",
+    "GitHub Actions",
+    "DigitalOcean",
+    "AWS",
+    "Azure OpenAI",
+    "Google Gemini",
+    "AWS Bedrock",
+    "Event-Driven Architecture",
+    "CI/CD"
+  ],
+  "companies": [
+    "Cloudflare",
+    "HashiCorp",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "Technion"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 608,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:42:22.950144",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "full_name": "Nathan Hart",
+  "email": "nathan.hart@gmail.com",
+  "location": "Port Brenda, UAE",
+  "years_of_experience": 10.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nathan Hart",
+    "email": "nathan.hart@gmail.com",
+    "phone": "479-395-5202x57545",
+    "location": "Port Brenda, UAE",
+    "linkedin_url": "https://linkedin.com/in/nathan-hart",
+    "github_url": "https://github.com/nathanhart",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Rust, TypeScript, LangChain. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Designed and implemented microservices architecture using Supabase, handling 1000+ concurrent users\nBuilt event-driven architecture using Node.js, processing 10000+ events daily\nImplemented caching layer with Node.js, reducing database load by 40%",
+      "technologies": [
+        "Supabase",
+        "SQLite",
+        "Node.js",
+        "Express.js"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-07",
+      "end_date": "2022-01",
+      "duration": "2019-07 – 2022-01",
+      "duration_months": 30,
+      "description": "Designed and implemented message queue system using Node.js, processing 500+ messages/hour\nArchitected and built RESTful APIs serving 50000+ requests/day using Google Gemini, reducing response time by 45%\nBuilt event-driven architecture using Google Gemini, processing 100000+ events daily",
+      "technologies": [
+        "Scrum",
+        "Google Gemini",
+        "Kubernetes",
+        "Node.js",
+        "TypeScript"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-02",
+      "end_date": "2019-06",
+      "duration": "2015-02 – 2019-06",
+      "duration_months": 52,
+      "description": "Optimized database queries using FastAPI, improving query performance by 59%\nBuilt automated CI/CD pipelines with FastAPI, reducing deployment time by 22%",
+      "technologies": [
+        "Cloudflare",
+        "FastAPI",
+        "FastAPI",
+        "PHP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed and implemented Microservices Platform with Rails, integrating with Rust for seamless data flow",
+      "technologies": [
+        "TypeScript",
+        "Rust",
+        "Rails"
+      ],
+      "url": "https://github.com/nathanhart/autoscale-monitor",
+      "date": "2023"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Created Auth Service leveraging Rails for core functionality and Rust for optimization",
+      "technologies": [
+        "Rust",
+        "Rails",
+        "LangChain"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Company Internal 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "TypeScript",
+    "LangChain",
+    "Rails",
+    "CockroachDB",
+    "SQLite",
+    "Cassandra",
+    "Supabase",
+    "ArgoCD",
+    "Nginx",
+    "Heroku",
+    "DigitalOcean",
+    "Fly.io",
+    "Railway",
+    "OpenAI API",
+    "Replicate",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Hugging Face",
+    "GraphQL",
+    "Scrum"
+  ],
+  "companies": [
+    "Airbnb",
+    "Vercel",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "API Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9867,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:28:56.823422",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

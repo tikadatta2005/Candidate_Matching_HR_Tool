@@ -1,0 +1,423 @@
+{
+  "full_name": "Heather Mccall",
+  "email": "heather.mccall@yahoo.com",
+  "location": "Port Sara, Brazil",
+  "years_of_experience": 17.8,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Heather Mccall",
+    "email": "heather.mccall@yahoo.com",
+    "phone": "001-417-832-5829",
+    "location": "Port Sara, Brazil",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Go, Bash, HCL with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Implemented security scanning using Kubeflow, identifying 100000+ vulnerabilities\nCreated self-service provisioning portal using Docker, serving 1000+ engineers\nDesigned and implemented infrastructure as code using CloudFormation, managing 100000+ servers",
+      "technologies": [
+        "CloudFormation",
+        "Docker",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2024-04",
+      "duration": "2020-07 – 2024-04",
+      "duration_months": 45,
+      "description": "Designed and implemented infrastructure as code using CloudFormation, managing 500+ servers\nBuilt automated backup solution using TensorFlow Serving, ensuring 1000% data protection\nImplemented log aggregation using MLflow, processing 100000+ logs/day\nImplemented container orchestration using TensorFlow Serving, managing 100000+ containers",
+      "technologies": [
+        "MLflow",
+        "CloudFormation",
+        "TensorFlow Serving",
+        "Prometheus"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2016-01",
+      "end_date": "2020-03",
+      "duration": "2016-01 – 2020-03",
+      "duration_months": 50,
+      "description": "Built automated backup solution using GCP, ensuring 100000% data protection\nEstablished chaos engineering practices using PowerShell, improving system resilience",
+      "technologies": [
+        "PowerShell",
+        "MLflow",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2011-08",
+      "end_date": "2015-09",
+      "duration": "2011-08 – 2015-09",
+      "duration_months": 49,
+      "description": "Built CI/CD pipelines using Crossplane, reducing deployment time from 29s to 277ms\nDesigned and implemented infrastructure as code using Jenkins, managing 10000+ servers\nBuilt disaster recovery solution using Prometheus, achieving RTO of 94ms",
+      "technologies": [
+        "Jenkins",
+        "Prometheus",
+        "Skopeo",
+        "Crossplane",
+        "Kale"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2007-02",
+      "end_date": "2011-05",
+      "duration": "2007-02 – 2011-05",
+      "duration_months": 51,
+      "description": "Implemented log aggregation using CloudFormation, processing 10000+ logs/day\nBuilt automated backup solution using Istio, ensuring 50000% data protection",
+      "technologies": [
+        "Istio",
+        "Crossplane",
+        "Grafana",
+        "Kubeflow",
+        "PagerDuty",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2007",
+      "gpa": "3.17",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Built Secrets Management with Go and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed Auto-scaling Solution leveraging Bash microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cook Group Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "HCL",
+    "YAML",
+    "Ansible",
+    "Helm",
+    "Terraform",
+    "K3s",
+    "Docker",
+    "Envoy",
+    "Podman",
+    "Linkerd",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Tekton",
+    "Thanos",
+    "PagerDuty",
+    "Datadog",
+    "Grafana",
+    "ELK Stack",
+    "Linode",
+    "AWS",
+    "DigitalOcean",
+    "Kale",
+    "Seldon",
+    "TensorFlow Serving",
+    "MLflow",
+    "TorchServe",
+    "MLOps",
+    "GitOps",
+    "Chaos Engineering",
+    "SRE Practices",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Vercel",
+    "Block",
+    "Airbnb",
+    "Microsoft",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "MLOps Engineer",
+    "Platform Engineer",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8682,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:17:39.442671",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

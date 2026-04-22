@@ -1,0 +1,291 @@
+{
+  "full_name": "Erica Snow",
+  "email": "erica.snow@yahoo.com",
+  "location": "West Douglaschester, Singapore",
+  "years_of_experience": 5.4,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Erica Snow",
+    "email": "erica.snow@yahoo.com",
+    "phone": "984-564-0510x38802",
+    "location": "West Douglaschester, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/ericasnow",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Kotlin, PHP, and C#. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Designed and implemented microservices architecture using PlanetScale, handling 500+ concurrent users\nDeveloped real-time data processing pipeline using Supabase, handling 500+ messages/second\nCreated authentication and authorization system using Supabase, securing 100000+ user accounts\nDesigned and implemented microservices architecture using Railway, handling 10000+ concurrent users",
+      "technologies": [
+        "gRPC",
+        "Railway",
+        "PlanetScale",
+        "Fly.io",
+        "Helm",
+        "Supabase"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2021-06",
+      "end_date": "2023-11",
+      "duration": "2021-06 – 2023-11",
+      "duration_months": 29,
+      "description": "Built automated CI/CD pipelines with Java, reducing deployment time by 54%\nMentored team of 5 junior developers on Java best practices",
+      "technologies": [
+        "SQLite",
+        "Cassandra",
+        "Helm",
+        "Java"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-09",
+      "end_date": "2021-05",
+      "duration": "2020-09 – 2021-05",
+      "duration_months": 8,
+      "description": "Created authentication and authorization system using Actix, securing 100+ user accounts\nLed migration from monolithic to microservices using DynamoDB, improving system scalability by 51%\nCreated authentication and authorization system using DynamoDB, securing 50000+ user accounts\nBuilt automated CI/CD pipelines with DynamoDB, reducing deployment time by 16%",
+      "technologies": [
+        "DynamoDB",
+        "Actix",
+        "LLM Integration"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Created Data Sync Platform leveraging PHP for core functionality and Rails for optimization",
+      "technologies": [
+        "PHP",
+        "Ruby",
+        "Rails"
+      ],
+      "url": "https://github.com/ericasnow/code-review-bot",
+      "date": "2019"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented User Management API using C#, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rails",
+        "C#",
+        "Kotlin"
+      ],
+      "url": "https://github.com/ericasnow/code-review-bot",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "PHP",
+    "C#",
+    "Ruby",
+    "Rails",
+    "LangChain",
+    "Express.js",
+    "Cassandra",
+    "Supabase",
+    "CockroachDB",
+    "RabbitMQ",
+    "Jenkins",
+    "Railway",
+    "Vercel",
+    "AWS",
+    "Azure OpenAI",
+    "Anthropic",
+    "OpenAI API",
+    "Event-Driven Architecture",
+    "TDD"
+  ],
+  "companies": [
+    "Spotify",
+    "Amazon",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Backend Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 909,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:44:53.186694",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "full_name": "Ryan Simpson",
+  "email": "ryan.simpson@simpson.dev",
+  "location": "West Teresa, Singapore",
+  "years_of_experience": 9.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ryan Simpson",
+    "email": "ryan.simpson@simpson.dev",
+    "phone": "+1-870-831-6672x6346",
+    "location": "West Teresa, Singapore",
+    "linkedin_url": "https://linkedin.com/in/ryan-simpson",
+    "github_url": "https://github.com/ryansimpson",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in HCL, Bash, and Go. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Established GitOps workflows using PowerShell, improving deployment frequency by 30%\nCreated monitoring and alerting system using Argo Workflows, reducing MTTR by 49%",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "Argo Workflows",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-09",
+      "end_date": "2021-11",
+      "duration": "2018-09 – 2021-11",
+      "duration_months": 38,
+      "description": "Built automated backup solution using Linkerd, ensuring 100000% data protection\nCreated monitoring and alerting system using Chaos Engineering, reducing MTTR by 64%",
+      "technologies": [
+        "Linkerd",
+        "Chaos Engineering",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-10",
+      "end_date": "2018-05",
+      "duration": "2015-10 – 2018-05",
+      "duration_months": 31,
+      "description": "Built CI/CD pipelines using Incident Management, reducing deployment time from 21s to 143ms\nImplemented security scanning using YAML, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Incident Management",
+        "YAML",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": "3.89",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Girl hair white into soldier meeting\" — ArXiv 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Go",
+    "Rust",
+    "CloudFormation",
+    "Crossplane",
+    "Terraform",
+    "Buildah",
+    "Kubernetes",
+    "Linkerd",
+    "Envoy",
+    "Istio",
+    "GitLab CI",
+    "Tekton",
+    "Argo Workflows",
+    "Jenkins",
+    "Thanos",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Prometheus",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Azure",
+    "MLflow",
+    "Kale",
+    "Seldon",
+    "Kubeflow",
+    "Chaos Engineering",
+    "SRE Practices",
+    "Zero Trust",
+    "Incident Management",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Shopify",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8860,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:19:21.530156",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

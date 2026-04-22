@@ -1,0 +1,300 @@
+{
+  "full_name": "Thomas Norman",
+  "email": "thomas.norman@gmail.com",
+  "location": "South David, France",
+  "years_of_experience": 4.5,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Thomas Norman",
+    "email": "thomas.norman@gmail.com",
+    "phone": "(783)211-2074",
+    "location": "South David, France",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Kotlin, PHP, and Go. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Mentored team of 8 junior developers on Elasticsearch best practices\nMentored team of 5 junior developers on Elasticsearch best practices",
+      "technologies": [
+        "C#",
+        "Elasticsearch",
+        "Railway",
+        "Kafka"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-03",
+      "end_date": "2023-11",
+      "duration": "2021-03 – 2023-11",
+      "duration_months": 32,
+      "description": "Mentored team of 8 junior developers on Jenkins best practices\nImplemented caching layer with Vercel, reducing database load by 35%\nLed migration from monolithic to microservices using Vercel, improving system scalability by 70%",
+      "technologies": [
+        "Jenkins",
+        "Vercel",
+        "LangChain",
+        "Terraform",
+        "Helm",
+        "Google Gemini"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.54",
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Built API Gateway with Ruby and Kotlin, serving 10,000+ daily active users",
+      "technologies": [
+        "FastAPI",
+        "Ruby",
+        "Kotlin"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed Notification Service leveraging FastAPI microservices architecture with FastAPI for caching",
+      "technologies": [
+        "FastAPI",
+        "LlamaIndex",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Created Database Proxy leveraging Kotlin for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "Kotlin",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"And trip choose dark light foreign film hair\" — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "PHP",
+    "Go",
+    "Rust",
+    "Ruby",
+    "LlamaIndex",
+    "FastAPI",
+    "FastAPI",
+    "MySQL",
+    "Cassandra",
+    "Supabase",
+    "Redis",
+    "PlanetScale",
+    "gRPC",
+    "GitHub Actions",
+    "Railway",
+    "Heroku",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Hugging Face",
+    "Event-Driven Architecture",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Shopify",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Tsinghua University",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8005,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:04:48.155803",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

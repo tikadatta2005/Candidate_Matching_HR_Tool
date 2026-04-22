@@ -1,0 +1,358 @@
+{
+  "full_name": "Kelly Dawson",
+  "email": "kelly.dawson@gmail.com",
+  "location": "Lake Kenneth, Canada",
+  "years_of_experience": 8.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Kelly Dawson",
+    "email": "kelly.dawson@gmail.com",
+    "phone": "562.931.7553",
+    "location": "Lake Kenneth, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/kellydawson",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, Bash, and Rust. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Implemented log aggregation using YAML, processing 100000+ logs/day\nImplemented container orchestration using Rust, managing 10000+ containers\nImplemented security scanning using Hetzner, identifying 100000+ vulnerabilities\nBuilt disaster recovery solution using Hetzner, achieving RTO of 223ms",
+      "technologies": [
+        "YAML",
+        "GitLab CI",
+        "Rust",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-11",
+      "end_date": "2025-04",
+      "duration": "2022-11 – 2025-04",
+      "duration_months": 29,
+      "description": "Designed and implemented infrastructure as code using MLOps, managing 1000+ servers\nImplemented security scanning using MLOps, identifying 10000+ vulnerabilities\nImplemented container orchestration using Docker, managing 100000+ containers\nDesigned and implemented infrastructure as code using Docker, managing 500+ servers",
+      "technologies": [
+        "VictoriaMetrics",
+        "ELK Stack",
+        "CircleCI",
+        "Docker",
+        "Infrastructure as Code",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-11",
+      "end_date": "2022-09",
+      "duration": "2019-11 – 2022-09",
+      "duration_months": 34,
+      "description": "Implemented log aggregation using ArgoCD, processing 50000+ logs/day\nCreated monitoring and alerting system using ArgoCD, reducing MTTR by 52%\nBuilt CI/CD pipelines using ArgoCD, reducing deployment time from 29s to 111ms\nImplemented container orchestration using CircleCI, managing 10000+ containers",
+      "technologies": [
+        "ArgoCD",
+        "Incident Management",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-10",
+      "end_date": "2019-09",
+      "duration": "2017-10 – 2019-09",
+      "duration_months": 23,
+      "description": "Implemented security scanning using HCL, identifying 500+ vulnerabilities\nOptimized cloud infrastructure using Pulumi, reducing costs by 50%",
+      "technologies": [
+        "HCL",
+        "Pulumi",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2016-11",
+      "end_date": "2017-06",
+      "duration": "2016-11 – 2017-06",
+      "duration_months": 7,
+      "description": "Built CI/CD pipelines using Kubeflow, reducing deployment time from 2s to 434ms\nDesigned and implemented infrastructure as code using YAML, managing 100+ servers\nBuilt automated backup solution using Kubeflow, ensuring 50000% data protection\nEstablished GitOps workflows using YAML, improving deployment frequency by 66%",
+      "technologies": [
+        "Helm",
+        "YAML",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "3.31",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Mcgrath-Santos Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Bash",
+    "Rust",
+    "YAML",
+    "ArgoCD",
+    "CloudFormation",
+    "Ansible",
+    "Pulumi",
+    "CDK",
+    "Skopeo",
+    "Linkerd",
+    "Istio",
+    "GitLab CI",
+    "Argo Workflows",
+    "Azure DevOps",
+    "Tekton",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Grafana",
+    "PagerDuty",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Azure",
+    "AWS",
+    "Kale",
+    "TorchServe",
+    "Seldon",
+    "MLOps",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "InfraCore",
+    "PromptStack",
+    "Snowflake",
+    "Notion",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2547,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:58:43.078721",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

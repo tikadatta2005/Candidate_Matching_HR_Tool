@@ -1,0 +1,296 @@
+{
+  "full_name": "Mary Owens",
+  "email": "mary.owens@protonmail.com",
+  "location": "West Melissafort, Canada",
+  "years_of_experience": 7.0,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Mary Owens",
+    "email": "mary.owens@protonmail.com",
+    "phone": "+1-930-675-0475x709",
+    "location": "West Melissafort, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/maryowens",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, PowerShell, and Bash. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built incident response automation using Bash, reducing recovery time by 39%\nDesigned zero-trust architecture using SAST/DAST, securing 100000+ endpoints\nImplemented SIEM solution using Nmap, processing 10000+ logs/day\nDesigned zero-trust architecture using SAST/DAST, securing 100000+ endpoints",
+      "technologies": [
+        "Nmap",
+        "Bash",
+        "SAST/DAST"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2020-08",
+      "end_date": "2023-05",
+      "duration": "2020-08 – 2023-05",
+      "duration_months": 33,
+      "description": "Built security automation using Python, reducing incident response time by 69%\nBuilt security automation using Python, reducing incident response time by 59%\nBuilt security automation using PostgreSQL, reducing incident response time by 66%",
+      "technologies": [
+        "C",
+        "PostgreSQL",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2018-10",
+      "end_date": "2020-06",
+      "duration": "2018-10 – 2020-06",
+      "duration_months": 20,
+      "description": "Conducted penetration testing using Trivy, identifying 1000+ vulnerabilities\nImplemented identity management using Trivy, securing 1000+ user identities",
+      "technologies": [
+        "Burp Suite",
+        "PostgreSQL",
+        "Go",
+        "SOC2 Compliance",
+        "Trivy"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "CTF Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented Encryption Utility with Bash, integrating with Snort for seamless data flow",
+      "technologies": [
+        "Snort",
+        "OWASP ZAP",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Developed Threat Intelligence Feed using Metasploit, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Metasploit",
+        "OWASP ZAP",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built Vulnerability Scanner using Python and PowerShell, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at English-Johnson Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Bash",
+    "Burp Suite",
+    "Metasploit",
+    "OWASP ZAP",
+    "Sigma",
+    "Snort",
+    "Wireshark",
+    "CrowdStrike",
+    "Nmap",
+    "Splunk",
+    "Elasticsearch",
+    "Redis",
+    "PostgreSQL",
+    "MongoDB",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "OWASP Top 10",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Stripe",
+    "DataPulse",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "SOC Analyst",
+    "Security Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3861,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:13:30.175785",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "full_name": "Angela Parks",
+  "email": "angela.parks@yahoo.com",
+  "location": "West Wendy, Brazil",
+  "years_of_experience": 10.1,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Angela Parks",
+    "email": "angela.parks@yahoo.com",
+    "phone": "321-871-6650x462",
+    "location": "West Wendy, Brazil",
+    "linkedin_url": "https://linkedin.com/in/angela-parks",
+    "github_url": "https://github.com/angelaparks",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Kotlin, PHP, and LlamaIndex. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Designed and implemented message queue system using Flask, processing 5000+ messages/hour\nCreated authentication and authorization system using Flask, securing 100000+ user accounts\nDeveloped real-time data processing pipeline using DigitalOcean, handling 1000+ queries/second",
+      "technologies": [
+        "Flask",
+        "GitHub Actions",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-04",
+      "end_date": "2022-11",
+      "duration": "2022-04 – 2022-11",
+      "duration_months": 7,
+      "description": "Optimized database queries using Go, improving query performance by 49%\nReduced infrastructure costs by 46% through optimization using OpenAI API",
+      "technologies": [
+        "REST API Design",
+        "OpenAI API",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2017-10",
+      "end_date": "2021-12",
+      "duration": "2017-10 – 2021-12",
+      "duration_months": 50,
+      "description": "Built event-driven architecture using Java, processing 100+ events daily\nMentored team of 8 junior developers on Azure best practices\nArchitected and built RESTful APIs serving 500+ requests/day using MongoDB, reducing response time by 16%\nReduced infrastructure costs by 16% through optimization using Hugging Face",
+      "technologies": [
+        "Azure",
+        "MongoDB",
+        "Neon",
+        "Hugging Face",
+        "Java"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2014-12",
+      "end_date": "2017-05",
+      "duration": "2014-12 – 2017-05",
+      "duration_months": 29,
+      "description": "Developed real-time data processing pipeline using LangChain, handling 5000+ requests/second\nOptimized database queries using Anthropic, improving query performance by 15%\nReduced infrastructure costs by 38% through optimization using C#\nDesigned and implemented microservices architecture using Anthropic, handling 100+ concurrent users",
+      "technologies": [
+        "C#",
+        "Kubernetes",
+        "LangChain",
+        "TDD",
+        "Kafka",
+        "Anthropic"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": "2.81",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Roman-Lowery Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "PHP",
+    "LlamaIndex",
+    "Actix",
+    "Express.js",
+    "Rails",
+    "Redis",
+    "Supabase",
+    "MongoDB",
+    "PostgreSQL",
+    "MySQL",
+    "Kafka",
+    "RabbitMQ",
+    "Railway",
+    "AWS",
+    "Cloudflare",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Anthropic",
+    "OpenAI API",
+    "Claude API",
+    "CI/CD",
+    "Event-Driven Architecture",
+    "REST API Design",
+    "GraphQL",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Quantum Edge",
+    "Quantum Edge",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Software Engineer",
+    "API Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8819,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:18:57.485127",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

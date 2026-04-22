@@ -1,0 +1,286 @@
+{
+  "full_name": "Derek Richmond",
+  "email": "derek.richmond@yahoo.com",
+  "location": "South Christopher, Netherlands",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Derek Richmond",
+    "email": "derek.richmond@yahoo.com",
+    "phone": "001-318-540-6392x9465",
+    "location": "South Christopher, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/derek-richmond",
+    "github_url": "https://github.com/derekrichmond",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PHP, Python, FastAPI.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Created authentication and authorization system using Express.js, securing 50000+ user accounts\nDesigned and implemented message queue system using Node.js, processing 10000+ messages/hour\nImplemented caching layer with Helm, reducing database load by 35%\nLed migration from monolithic to microservices using Node.js, improving system scalability by 32%",
+      "technologies": [
+        "TypeScript",
+        "Express.js",
+        "DigitalOcean",
+        "Helm",
+        "Node.js"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-01",
+      "end_date": "2023-02",
+      "duration": "2022-01 – 2023-02",
+      "duration_months": 13,
+      "description": "Created authentication and authorization system using CockroachDB, securing 100000+ user accounts\nBuilt event-driven architecture using MySQL, processing 50000+ events daily",
+      "technologies": [
+        "MySQL",
+        "GraphQL",
+        "CockroachDB",
+        "GitHub Actions",
+        "Replicate"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-09",
+      "end_date": "2021-08",
+      "duration": "2018-09 – 2021-08",
+      "duration_months": 35,
+      "description": "Mentored team of 6 junior developers on AWS best practices\nDesigned and implemented message queue system using REST API Design, processing 5000+ messages/hour\nOptimized database queries using Node.js, improving query performance by 65%\nLed migration from monolithic to microservices using Node.js, improving system scalability by 67%",
+      "technologies": [
+        "Node.js",
+        "REST API Design",
+        "Heroku",
+        "AWS"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Data Sync Platform leveraging FastAPI microservices architecture with PHP for caching",
+      "technologies": [
+        "Actix",
+        "PHP",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Implemented Event Streaming Service using FastAPI, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PHP",
+        "FastAPI",
+        "Actix"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built Message Queue System using Python and PHP, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "PHP"
+      ],
+      "url": "https://github.com/derekrichmond/code-review-bot",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Python",
+    "FastAPI",
+    "Actix",
+    "MySQL",
+    "Supabase",
+    "Ansible",
+    "GitHub Actions",
+    "Heroku",
+    "AWS",
+    "Azure OpenAI",
+    "OpenAI API",
+    "Hugging Face",
+    "AWS Bedrock",
+    "GraphQL",
+    "Scrum",
+    "LLM Integration",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "InfraCore",
+    "Shopify",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Server-Side Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2427,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:57:34.453987",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

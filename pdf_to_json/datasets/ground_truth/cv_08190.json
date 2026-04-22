@@ -1,0 +1,406 @@
+{
+  "full_name": "Tim Sandoval",
+  "email": "tim.sandoval@outlook.com",
+  "location": "Fernandezchester, Netherlands",
+  "years_of_experience": 10.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tim Sandoval",
+    "email": "tim.sandoval@outlook.com",
+    "phone": "3606472396",
+    "location": "Fernandezchester, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/tim-sandoval",
+    "github_url": "https://github.com/timsandoval",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in PowerShell, YAML, and Bash. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Designed and implemented infrastructure as code using GitLab CI, managing 5000+ servers\nImplemented container orchestration using GitLab CI, managing 1000+ containers\nCreated self-service provisioning portal using Azure, serving 50000+ engineers\nEstablished chaos engineering practices using GitLab CI, improving system resilience",
+      "technologies": [
+        "GitLab CI",
+        "Azure",
+        "Kubernetes",
+        "Skopeo",
+        "SRE Practices",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-07",
+      "end_date": "2024-12",
+      "duration": "2022-07 – 2024-12",
+      "duration_months": 29,
+      "description": "Implemented container orchestration using HCL, managing 5000+ containers\nEstablished GitOps workflows using Podman, improving deployment frequency by 52%\nEstablished chaos engineering practices using HCL, improving system resilience",
+      "technologies": [
+        "Podman",
+        "HCL",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-06",
+      "end_date": "2022-01",
+      "duration": "2019-06 – 2022-01",
+      "duration_months": 31,
+      "description": "Built automated backup solution using Argo Workflows, ensuring 100000% data protection\nBuilt CI/CD pipelines using Envoy, reducing deployment time from 22s to 76ms\nDesigned and implemented infrastructure as code using HCL, managing 100000+ servers\nEstablished chaos engineering practices using HCL, improving system resilience",
+      "technologies": [
+        "Kale",
+        "Argo Workflows",
+        "Istio",
+        "Buildah",
+        "HCL",
+        "Envoy"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-12",
+      "end_date": "2019-03",
+      "duration": "2014-12 – 2019-03",
+      "duration_months": 51,
+      "description": "Established GitOps workflows using Incident Management, improving deployment frequency by 19%\nImplemented security scanning using Go, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "MLflow",
+        "Incident Management",
+        "Kubeflow",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "3.49",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": "LW11RN15"
+    },
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "YAML",
+    "Bash",
+    "HCL",
+    "Rust",
+    "Helm",
+    "Terraform",
+    "CloudFormation",
+    "CDK",
+    "Pulumi",
+    "Istio",
+    "Podman",
+    "Buildah",
+    "GitHub Actions",
+    "Azure DevOps",
+    "CircleCI",
+    "Grafana",
+    "Datadog",
+    "ELK Stack",
+    "Opsgenie",
+    "Thanos",
+    "GCP",
+    "DigitalOcean",
+    "Linode",
+    "Oracle Cloud",
+    "AWS",
+    " Triton Inference Server",
+    "TorchServe",
+    "Kubeflow",
+    "MLflow",
+    "Seldon",
+    "MLOps",
+    "Incident Management",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Salesforce",
+    "Cloudflare",
+    "ModelShip",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8190,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:08:56.486010",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

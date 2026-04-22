@@ -1,0 +1,322 @@
+{
+  "full_name": "Philip Cook",
+  "email": "philip.cook@outlook.com",
+  "location": "South Sarahview, USA",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Philip Cook",
+    "email": "philip.cook@outlook.com",
+    "phone": "(773)213-0876",
+    "location": "South Sarahview, USA",
+    "linkedin_url": "https://linkedin.com/in/philip-cook",
+    "github_url": "https://github.com/philipcook",
+    "portfolio_url": "https://philipcook.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, YAML, Pulumi. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Implemented container orchestration using YAML, managing 1000+ containers\nImplemented log aggregation using K3s, processing 100+ logs/day",
+      "technologies": [
+        "K3s",
+        "YAML",
+        "Azure DevOps",
+        "CDK",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-01",
+      "end_date": "2024-07",
+      "duration": "2022-01 – 2024-07",
+      "duration_months": 30,
+      "description": "Implemented log aggregation using Rust, processing 1000+ logs/day\nEstablished GitOps workflows using MLflow, improving deployment frequency by 17%",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "MLflow",
+        "TorchServe"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-05",
+      "end_date": "2021-08",
+      "duration": "2019-05 – 2021-08",
+      "duration_months": 27,
+      "description": "Created self-service provisioning portal using HCL, serving 100000+ engineers\nBuilt CI/CD pipelines using HCL, reducing deployment time from 4s to 79ms\nBuilt disaster recovery solution using Rust, achieving RTO of 218ms",
+      "technologies": [
+        "Hetzner",
+        "Rust",
+        "HCL",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2015-02",
+      "end_date": "2019-02",
+      "duration": "2015-02 – 2019-02",
+      "duration_months": 48,
+      "description": "Optimized cloud infrastructure using Infrastructure as Code, reducing costs by 66%\nImplemented log aggregation using VictoriaMetrics, processing 10000+ logs/day",
+      "technologies": [
+        "PowerShell",
+        "GCP",
+        "Podman",
+        "VictoriaMetrics",
+        "Infrastructure as Code",
+        "Seldon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2022",
+      "credential_id": "AY47SD77"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Pulumi",
+    "Ansible",
+    "Terraform",
+    "Skopeo",
+    "Buildah",
+    "Istio",
+    "Tekton",
+    "GitHub Actions",
+    "Argo Workflows",
+    "GitLab CI",
+    "PagerDuty",
+    "Prometheus",
+    "Datadog",
+    "Oracle Cloud",
+    "Hetzner",
+    "AWS",
+    "GCP",
+    "DigitalOcean",
+    "Seldon",
+    "Kubeflow",
+    "GitOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Apple",
+    "ParseLab",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "MLOps Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8295,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:11:19.368665",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

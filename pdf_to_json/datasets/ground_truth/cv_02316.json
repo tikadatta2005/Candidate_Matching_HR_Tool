@@ -1,0 +1,385 @@
+{
+  "full_name": "Stephen Morrow",
+  "email": "stephen.morrow@morrow.dev",
+  "location": "West Michaelville, Japan",
+  "years_of_experience": 9.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stephen Morrow",
+    "email": "stephen.morrow@morrow.dev",
+    "phone": "+1-207-804-6445x030",
+    "location": "West Michaelville, Japan",
+    "linkedin_url": "https://linkedin.com/in/stephen-morrow",
+    "github_url": "https://github.com/stephenmorrow",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in YAML, Python, and Go. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Established GitOps workflows using Kale, improving deployment frequency by 64%\nBuilt automated backup solution using Linkerd, ensuring 500% data protection",
+      "technologies": [
+        "Platform Engineering",
+        "Tekton",
+        "CDK",
+        "Linkerd",
+        "Kale"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-02",
+      "end_date": "2023-01",
+      "duration": "2019-02 – 2023-01",
+      "duration_months": 47,
+      "description": "Established chaos engineering practices using Jenkins, improving system resilience\nBuilt disaster recovery solution using Kubernetes, achieving RTO of 149ms",
+      "technologies": [
+        "Jenkins",
+        "Kubernetes",
+        "Alibaba Cloud",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2015-10",
+      "end_date": "2018-11",
+      "duration": "2015-10 – 2018-11",
+      "duration_months": 37,
+      "description": "Built disaster recovery solution using Envoy, achieving RTO of 267ms\nImplemented security scanning using YAML, identifying 1000+ vulnerabilities\nImplemented security scanning using YAML, identifying 100+ vulnerabilities\nEstablished GitOps workflows using Python, improving deployment frequency by 38%",
+      "technologies": [
+        "Go",
+        "PagerDuty",
+        "Kale",
+        "YAML",
+        "Python",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2013",
+      "gpa": "3.03",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed Observability Dashboard leveraging Python microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "YAML",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Observability Dashboard leveraging Python microservices architecture with Bash for caching",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented Kubernetes Cluster using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": "FG99EO08"
+    },
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": "FO30YP02"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "Go",
+    "Bash",
+    "HCL",
+    "CDK",
+    "Ansible",
+    "Docker",
+    "Kubernetes",
+    "Istio",
+    "Podman",
+    "Argo Workflows",
+    "Jenkins",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Tekton",
+    "Opsgenie",
+    "Datadog",
+    "Prometheus",
+    "Grafana",
+    "Azure",
+    "GCP",
+    "Hetzner",
+    "Oracle Cloud",
+    "Kubeflow",
+    " Triton Inference Server",
+    "MLflow",
+    "Kale",
+    "GitOps",
+    "Infrastructure as Code",
+    "Incident Management",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Supabase",
+    "Apple"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "SRE",
+    "SRE"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "NUS"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2316,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:56:38.223591",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

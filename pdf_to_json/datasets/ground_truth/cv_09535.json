@@ -1,0 +1,380 @@
+{
+  "full_name": "Kristin Adams",
+  "email": "kristin.adams@adams.dev",
+  "location": "Grahammouth, Netherlands",
+  "years_of_experience": 11.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kristin Adams",
+    "email": "kristin.adams@adams.dev",
+    "phone": "+1-676-665-7086",
+    "location": "Grahammouth, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/kristin-adams",
+    "github_url": "https://github.com/kristinadams",
+    "portfolio_url": "https://kristinadams.dev"
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in PHP, Python, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Architected and built RESTful APIs serving 10000+ requests/day using Python, reducing response time by 61%\nDeveloped real-time data processing pipeline using DynamoDB, handling 5000+ logs/second",
+      "technologies": [
+        "Python",
+        "Elasticsearch",
+        "Flask",
+        "Azure",
+        "DynamoDB",
+        "AWS Bedrock"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-10",
+      "end_date": "2023-05",
+      "duration": "2020-10 – 2023-05",
+      "duration_months": 31,
+      "description": "Developed real-time data processing pipeline using TDD, handling 100+ documents/second\nMentored team of 2 junior developers on Kubernetes best practices\nReduced infrastructure costs by 58% through optimization using Microservices\nOptimized database queries using TDD, improving query performance by 36%",
+      "technologies": [
+        "TDD",
+        "Microservices",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-05",
+      "end_date": "2020-07",
+      "duration": "2017-05 – 2020-07",
+      "duration_months": 38,
+      "description": "Optimized database queries using Azure OpenAI, improving query performance by 22%\nBuilt automated CI/CD pipelines with RAG Architecture, reducing deployment time by 58%\nImplemented caching layer with Spring Boot, reducing database load by 15%",
+      "technologies": [
+        "Azure OpenAI",
+        "Spring Boot",
+        "AWS",
+        "Supabase",
+        "RAG Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2013-12",
+      "end_date": "2017-04",
+      "duration": "2013-12 – 2017-04",
+      "duration_months": 40,
+      "description": "Mentored team of 6 junior developers on FastAPI best practices\nDesigned and implemented message queue system using Actix, processing 10000+ messages/hour\nImplemented caching layer with GraphQL, reducing database load by 34%",
+      "technologies": [
+        "CockroachDB",
+        "FastAPI",
+        "Node.js",
+        "Claude API",
+        "Actix",
+        "GraphQL"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": "3.21",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented Microservices Platform with Flask, integrating with TypeScript for seamless data flow",
+      "technologies": [
+        "PHP",
+        "Flask",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Built Data Sync Platform with Go and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Python",
+        "ASP.NET"
+      ],
+      "url": "https://github.com/kristinadams/config-manager",
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": "XC45KE79"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Building various leader stage gas interview within late organization\" — ArXiv 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jimenez, Contreras and Bowen Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Python",
+    "Go",
+    "TypeScript",
+    "Flask",
+    "Gin",
+    "ASP.NET",
+    "CockroachDB",
+    "Redis",
+    "Supabase",
+    "DynamoDB",
+    "MongoDB",
+    "ArgoCD",
+    "Nginx",
+    "Git",
+    "Jenkins",
+    "GitHub Actions",
+    "Heroku",
+    "Cloudflare",
+    "DigitalOcean",
+    "Vercel",
+    "Anthropic",
+    "Replicate",
+    "Claude API",
+    "Azure OpenAI",
+    "Agile",
+    "RAG Architecture",
+    "Scrum"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Amazon",
+    "PromptStack",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "API Developer",
+    "Platform Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9535,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:25:48.786284",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "full_name": "Natalie Nichols",
+  "email": "natalie.nichols@protonmail.com",
+  "location": "Lake Amy, Netherlands",
+  "years_of_experience": 3.9,
+  "seniority_level": "mid",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Natalie Nichols",
+    "email": "natalie.nichols@protonmail.com",
+    "phone": "(415)761-8825x065",
+    "location": "Lake Amy, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/natalie-nichols",
+    "github_url": "https://github.com/natalienichols",
+    "portfolio_url": "https://natalienichols.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Java, C#, and Playwright. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Implemented shift-left testing using PyTest, reducing bug escape rate by 21%\nImplemented exploratory testing using PyTest, discovering 1000+ edge cases",
+      "technologies": [
+        "BrowserStack",
+        "Java",
+        "PyTest",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2024-02",
+      "end_date": "2024-12",
+      "duration": "2024-02 – 2024-12",
+      "duration_months": 10,
+      "description": "Built accessibility testing using Playwright, ensuring compliance for 10000+ pages\nBuilt security testing automation using Ruby, finding 100+ vulnerabilities\nDeveloped BDD framework using Redis, writing 1000+ scenarios\nImplemented CI/CD testing using Playwright, catching 100000+ defects pre-production",
+      "technologies": [
+        "Ruby",
+        "SoapUI",
+        "Redis",
+        "Playwright",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2021-10",
+      "end_date": "2023-12",
+      "duration": "2021-10 – 2023-12",
+      "duration_months": 26,
+      "description": "Built accessibility testing using MongoDB, ensuring compliance for 100000+ pages\nImplemented shift-left testing using MongoDB, reducing bug escape rate by 70%\nImplemented CI/CD testing using Postman, catching 1000+ defects pre-production\nImplemented exploratory testing using MongoDB, discovering 50000+ edge cases",
+      "technologies": [
+        "C#",
+        "Postman",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Software Testing"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JMeter",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "BrowserStack",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Performance Testing Suite leveraging JUnit microservices architecture with Playwright for caching",
+      "technologies": [
+        "Java",
+        "Playwright",
+        "JUnit"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Performance Testing Suite using C# and PyTest, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "C#",
+        "Playwright",
+        "PyTest"
+      ],
+      "url": "https://github.com/natalienichols/log-aggregator",
+      "date": "2021"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Regression Suite using Appium and Playwright, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Appium",
+        "Playwright",
+        "PyTest"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Moore, Miller and Olsen Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2020",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "C#",
+    "Playwright",
+    "Appium",
+    "JUnit",
+    "PyTest",
+    "Jira",
+    "JMeter",
+    "Redis",
+    "PostgreSQL",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Test Automation",
+    "CI/CD Testing",
+    "Agile Testing",
+    "TDD",
+    "BDD"
+  ],
+  "companies": [
+    "Amazon",
+    "Spotify",
+    "Datadog"
+  ],
+  "job_titles": [
+    "QA Lead",
+    "QA Engineer",
+    "SDET"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6377,
+    "tier": "T3",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:37:05.353701",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

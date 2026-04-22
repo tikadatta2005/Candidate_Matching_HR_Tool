@@ -1,0 +1,249 @@
+{
+  "full_name": "Scott Cooper",
+  "email": "scott.cooper@cooper.dev",
+  "location": "Medinaton, UK",
+  "years_of_experience": 6.0,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Scott Cooper",
+    "email": "scott.cooper@cooper.dev",
+    "phone": "483-350-0013x54258",
+    "location": "Medinaton, UK",
+    "linkedin_url": "https://linkedin.com/in/scott-cooper",
+    "github_url": "https://github.com/scottcooper",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in cybersecurity with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Rust, Sigma.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Built incident response automation using Python, reducing recovery time by 16%\nConducted penetration testing using MongoDB, identifying 100000+ vulnerabilities\nDeveloped threat intelligence platform using Nessus, tracking 5000+ threats\nCreated vulnerability management program using Python, reducing CVEs by 27%",
+      "technologies": [
+        "Azure Sentinel",
+        "Python",
+        "Nessus",
+        "MongoDB",
+        "Splunk",
+        "Elasticsearch"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2019-10",
+      "end_date": "2024-01",
+      "duration": "2019-10 – 2024-01",
+      "duration_months": 51,
+      "description": "Implemented security monitoring using Wireshark, detecting 100+ threats\nCreated security awareness training using Nmap, reducing phishing clicks by 67%\nCreated security awareness training using Nmap, reducing phishing clicks by 37%",
+      "technologies": [
+        "Nmap",
+        "Azure Sentinel",
+        "Wireshark"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "2.87",
+      "activities": "Security Research"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Built Access Control System with Sigma and Suricata, serving 10,000+ daily active users",
+      "technologies": [
+        "Suricata",
+        "Go",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "Sigma",
+    "Suricata",
+    "Metasploit",
+    "Splunk",
+    "Hashicorp Vault",
+    "Nessus",
+    "SonarQube",
+    "Redis",
+    "MongoDB",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "Zero Trust Architecture",
+    "Threat Modeling",
+    "OWASP Top 10",
+    "SOC2 Compliance",
+    "Incident Response"
+  ],
+  "companies": [
+    "ModelShip",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7743,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:58:40.485102",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

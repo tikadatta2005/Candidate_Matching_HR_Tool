@@ -1,0 +1,287 @@
+{
+  "full_name": "Michael Smith",
+  "email": "michael.smith@smith.dev",
+  "location": "Valerieshire, UK",
+  "years_of_experience": 4.1,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Smith",
+    "email": "michael.smith@smith.dev",
+    "phone": "(323)606-3604",
+    "location": "Valerieshire, UK",
+    "linkedin_url": "https://linkedin.com/in/michael-smith",
+    "github_url": "https://github.com/michaelsmith",
+    "portfolio_url": "https://michaelsmith.dev"
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using Ruby, PHP, Java. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Created authentication and authorization system using Django, securing 100+ user accounts\nArchitected and built RESTful APIs serving 500+ requests/day using TDD, reducing response time by 51%\nOptimized database queries using Django, improving query performance by 69%",
+      "technologies": [
+        "Kotlin",
+        "Gin",
+        "TDD",
+        "Django",
+        "SQLite"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.16",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Built Event Streaming Service with LlamaIndex and Java, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Java",
+        "LlamaIndex"
+      ],
+      "url": "https://github.com/michaelsmith/resume-parser",
+      "date": "2024"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Payment Processing System with PHP and Django, serving 10,000+ daily active users",
+      "technologies": [
+        "Django",
+        "Java",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": "OV20WE04"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "PHP",
+    "Java",
+    "Rust",
+    "C#",
+    "Django",
+    "Flask",
+    "LlamaIndex",
+    "Gin",
+    "LangChain",
+    "Supabase",
+    "Neon",
+    "Ansible",
+    "RabbitMQ",
+    "Terraform",
+    "Nginx",
+    "Railway",
+    "Cloudflare",
+    "Replicate",
+    "Claude API",
+    "OpenAI API",
+    "Agile",
+    "TDD",
+    "Scrum",
+    "GraphQL"
+  ],
+  "companies": [
+    "Uber"
+  ],
+  "job_titles": [
+    "LLM Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5220,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:27:58.305232",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

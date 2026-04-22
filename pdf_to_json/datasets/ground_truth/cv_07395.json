@@ -1,0 +1,286 @@
+{
+  "full_name": "Jose Vasquez",
+  "email": "jose.vasquez@vasquez.dev",
+  "location": "New Lisa, Netherlands",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jose Vasquez",
+    "email": "jose.vasquez@vasquez.dev",
+    "phone": "932.534.1133x237",
+    "location": "New Lisa, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/jose-vasquez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Go, Scala, R with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Built end-to-end ML pipeline using Dagster, processing 10000+ samples daily\nDeveloped data visualization tools using PostgreSQL, used by 50000+ analysts\nBuilt ML model serving infrastructure using Dagster, handling 100000+ predictions/day\nBuilt real-time analytics dashboard using PostgreSQL, used by 100000+ stakeholders",
+      "technologies": [
+        "Pinecone",
+        "Dagster",
+        "PostgreSQL",
+        "SQL"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2020-11",
+      "end_date": "2023-05",
+      "duration": "2020-11 – 2023-05",
+      "duration_months": 30,
+      "description": "Designed data warehousing solution using Redshift, enabling analytics on 5000+ records\nImplemented NLP solution using Redshift, processing 50000+ text documents daily",
+      "technologies": [
+        "DVC",
+        "Redshift",
+        "Spark"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Data Quality Monitor leveraging R microservices architecture with Scala for caching",
+      "technologies": [
+        "R",
+        "Go",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created Data Quality Monitor leveraging Go for core functionality and R for optimization",
+      "technologies": [
+        "R",
+        "Go",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Competitive programming",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Stewart LLC Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Scala",
+    "R",
+    "MATLAB",
+    "Scikit-learn",
+    "OpenCV",
+    "PyTorch",
+    "JAX",
+    "Keras",
+    "Pandas",
+    "DVC",
+    "Pinecone",
+    "Qdrant",
+    "Databricks",
+    "Snowflake",
+    "Lambda Labs",
+    "Databricks",
+    "GCP Vertex AI",
+    "Vector Databases",
+    "Computer Vision",
+    "MLOps",
+    "Feature Engineering",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "Apple",
+    "Spotify"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "Data Scientist"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7395,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:50:53.402302",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "full_name": "Kerry Underwood",
+  "email": "kerry.underwood@underwood.dev",
+  "location": "Millerport, Netherlands",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Kerry Underwood",
+    "email": "kerry.underwood@underwood.dev",
+    "phone": "+1-382-405-4137x282",
+    "location": "Millerport, Netherlands",
+    "linkedin_url": null,
+    "github_url": "https://github.com/kerryunderwood",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Scala, Python, Go.",
+  "work_experience": [
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Implemented A/B testing framework using Databricks, running 10000+ experiments\nDeveloped ML models using SQL, improving prediction accuracy by 22%\nCreated recommendation system using Snowflake, increasing user engagement by 53%\nBuilt ML model serving infrastructure using Snowflake, handling 50000+ predictions/day",
+      "technologies": [
+        "Feature Engineering",
+        "Snowflake",
+        "SQL",
+        "Databricks",
+        "OpenCV"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-05",
+      "end_date": "2022-10",
+      "duration": "2021-05 – 2022-10",
+      "duration_months": 17,
+      "description": "Developed data visualization tools using MATLAB, used by 50000+ analysts\nEstablished MLOps practices using MATLAB, reducing model deployment time by 59%\nBuilt ML model serving infrastructure using MATLAB, handling 50000+ predictions/day\nDeveloped ML models using Vector Databases, improving prediction accuracy by 48%",
+      "technologies": [
+        "LangChain",
+        "MATLAB",
+        "MLflow",
+        "Vector Databases",
+        "OpenAI API"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2019-03",
+      "end_date": "2020-11",
+      "duration": "2019-03 – 2020-11",
+      "duration_months": 20,
+      "description": "Created feature engineering pipeline using Fine-tuning, reducing preprocessing time by 59%\nCreated recommendation system using PyTorch, increasing user engagement by 57%\nImplemented A/B testing framework using Polars, running 500+ experiments\nCreated feature engineering pipeline using Lambda Labs, reducing preprocessing time by 37%",
+      "technologies": [
+        "Fine-tuning",
+        "Polars",
+        "RAG",
+        "Weaviate",
+        "Lambda Labs",
+        "PyTorch"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": "2.94",
+      "activities": "AI Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented A/B Testing Framework using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Scala",
+        "Python",
+        "Go"
+      ],
+      "url": "https://github.com/kerryunderwood/pdf-parser-toolkit",
+      "date": "2019"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built MLOps Platform using Scala and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "Scala",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Developed Recommendation Engine using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Scala",
+        "Python",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Book I free southern nature around situation\" — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Enter set baby test alone clearly approach task truth collection\" — CVPR 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "Python",
+    "Go",
+    "Keras",
+    "PyTorch",
+    "XGBoost",
+    "JAX",
+    "Pandas",
+    "Airflow",
+    "Weaviate",
+    "PostgreSQL",
+    "Redshift",
+    "Snowflake",
+    "Lambda Labs",
+    "Azure ML",
+    "Bedrock",
+    "RAG",
+    "Fine-tuning"
+  ],
+  "companies": [
+    "ScaleGrid",
+    "Anthropic",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Data Scientist",
+    "AI Engineer",
+    "Data Scientist"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3495,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:09:21.674728",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

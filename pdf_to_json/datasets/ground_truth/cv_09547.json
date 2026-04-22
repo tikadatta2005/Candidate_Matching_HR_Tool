@@ -1,0 +1,300 @@
+{
+  "full_name": "Eric Martinez",
+  "email": "eric.martinez@martinez.dev",
+  "location": "Morsefort, France",
+  "years_of_experience": 5.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Martinez",
+    "email": "eric.martinez@martinez.dev",
+    "phone": "508-803-8064x9247",
+    "location": "Morsefort, France",
+    "linkedin_url": "https://linkedin.com/in/eric-martinez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in HCL, YAML, and Pulumi. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Optimized cloud infrastructure using Crossplane, reducing costs by 15%\nImplemented container orchestration using  Triton Inference Server, managing 100000+ containers\nImplemented security scanning using Kubeflow, identifying 500+ vulnerabilities\nDesigned and implemented infrastructure as code using  Triton Inference Server, managing 1000+ servers",
+      "technologies": [
+        "Linkerd",
+        "Crossplane",
+        "Go",
+        "Kubeflow",
+        "Pulumi",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-02",
+      "end_date": "2022-10",
+      "duration": "2022-02 – 2022-10",
+      "duration_months": 8,
+      "description": "Implemented log aggregation using Helm, processing 10000+ logs/day\nOptimized cloud infrastructure using Platform Engineering, reducing costs by 46%\nBuilt disaster recovery solution using Helm, achieving RTO of 219ms\nOptimized cloud infrastructure using Platform Engineering, reducing costs by 56%",
+      "technologies": [
+        "CloudFormation",
+        "Platform Engineering",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-04",
+      "end_date": "2021-11",
+      "duration": "2021-04 – 2021-11",
+      "duration_months": 7,
+      "description": "Implemented container orchestration using Oracle Cloud, managing 5000+ containers\nCreated self-service provisioning portal using Oracle Cloud, serving 100+ engineers",
+      "technologies": [
+        " Triton Inference Server",
+        "Thanos",
+        "MLflow",
+        "Helm",
+        "Oracle Cloud",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-10",
+      "end_date": "2020-12",
+      "duration": "2019-10 – 2020-12",
+      "duration_months": 14,
+      "description": "Optimized cloud infrastructure using Thanos, reducing costs by 58%\nCreated monitoring and alerting system using Rust, reducing MTTR by 43%",
+      "technologies": [
+        "Pulumi",
+        "Rust",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": "2.84",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Peterson-Larsen Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Pulumi",
+    "Crossplane",
+    "Istio",
+    "Podman",
+    "Envoy",
+    "K3s",
+    "CircleCI",
+    "Tekton",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Azure",
+    "Oracle Cloud",
+    "MLflow",
+    "Kubeflow",
+    "Kale",
+    "Chaos Engineering",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Google",
+    "Figma",
+    "Salesforce",
+    "Block"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9547,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:25:55.524796",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

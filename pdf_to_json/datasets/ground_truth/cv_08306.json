@@ -1,0 +1,288 @@
+{
+  "full_name": "William Johnson",
+  "email": "william.johnson@yahoo.com",
+  "location": "Nicholasstad, Japan",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "William Johnson",
+    "email": "william.johnson@yahoo.com",
+    "phone": "910-954-9256",
+    "location": "Nicholasstad, Japan",
+    "linkedin_url": "https://linkedin.com/in/william-johnson",
+    "github_url": "https://github.com/williamjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in PHP, Rust, and Node.js. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Designed and implemented microservices architecture using ASP.NET, handling 10000+ concurrent users\nLed migration from monolithic to microservices using Redis, improving system scalability by 68%",
+      "technologies": [
+        "ASP.NET",
+        "Redis",
+        "Fly.io"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-11",
+      "end_date": "2024-07",
+      "duration": "2021-11 – 2024-07",
+      "duration_months": 32,
+      "description": "Led migration from monolithic to microservices using Scrum, improving system scalability by 35%\nCreated authentication and authorization system using CI/CD, securing 1000+ user accounts\nLed migration from monolithic to microservices using Scrum, improving system scalability by 42%\nOptimized database queries using Scrum, improving query performance by 63%",
+      "technologies": [
+        "CI/CD",
+        "Scrum",
+        "RAG Architecture",
+        "CockroachDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Rust",
+    "Node.js",
+    "Go",
+    "TypeScript",
+    "Flask",
+    "FastAPI",
+    "LlamaIndex",
+    "Redis",
+    "Cassandra",
+    "SQLite",
+    "Elasticsearch",
+    "PostgreSQL",
+    "Nginx",
+    "gRPC",
+    "Fly.io",
+    "Vercel",
+    "Replicate",
+    "Hugging Face",
+    "Claude API",
+    "OpenAI API",
+    "GraphQL",
+    "TDD",
+    "Agile",
+    "Scrum"
+  ],
+  "companies": [
+    "AgentForge",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "KAIST"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8306,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:11:33.131026",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

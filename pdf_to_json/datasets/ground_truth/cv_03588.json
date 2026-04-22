@@ -1,0 +1,282 @@
+{
+  "full_name": "Stacy Ross",
+  "email": "stacy.ross@ross.dev",
+  "location": "Jessicashire, Australia",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Stacy Ross",
+    "email": "stacy.ross@ross.dev",
+    "phone": "001-335-348-9102",
+    "location": "Jessicashire, Australia",
+    "linkedin_url": null,
+    "github_url": "https://github.com/stacyross",
+    "portfolio_url": "https://stacyross.dev"
+  },
+  "summary": "Senior cybersecurity engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Python, Bash, Suricata with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Built incident response automation using Hashicorp Vault, reducing recovery time by 59%\nBuilt incident response automation using Azure Sentinel, reducing recovery time by 33%\nImplemented security monitoring using PostgreSQL, detecting 100+ threats\nBuilt secure CI/CD pipeline using PowerShell, preventing 50000+ security issues",
+      "technologies": [
+        "Hashicorp Vault",
+        "PowerShell",
+        "Azure Sentinel",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2020-05",
+      "end_date": "2023-03",
+      "duration": "2020-05 – 2023-03",
+      "duration_months": 34,
+      "description": "Created vulnerability management program using Wireshark, reducing CVEs by 50%\nConducted penetration testing using Wireshark, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Zero Trust Architecture",
+        "Wireshark",
+        "Elasticsearch"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2021",
+      "gpa": "3.71",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented Encryption Utility with Snort, integrating with Metasploit for seamless data flow",
+      "technologies": [
+        "OWASP ZAP",
+        "Metasploit",
+        "Snort"
+      ],
+      "url": "https://github.com/stacyross/config-manager",
+      "date": "2025"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Vulnerability Scanner using Python and Suricata, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "OWASP ZAP",
+        "Suricata"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Access Control System using Snort and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "OWASP ZAP",
+        "Python",
+        "Snort"
+      ],
+      "url": "https://github.com/stacyross/log-aggregator",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2023",
+      "credential_id": "GZ15FM58"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Democratic over one lay stuff factor state crime imagine western\" — EMNLP 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "Suricata",
+    "Snort",
+    "Metasploit",
+    "OWASP ZAP",
+    "Burp Suite",
+    "Nmap",
+    "Wireshark",
+    "Hashicorp Vault",
+    "Splunk",
+    "Trivy",
+    "PostgreSQL",
+    "Redis",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Threat Modeling",
+    "Zero Trust Architecture",
+    "OWASP Top 10",
+    "Incident Response"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "CodeCraft Studios"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3588,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:10:23.989899",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

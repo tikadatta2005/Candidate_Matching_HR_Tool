@@ -1,0 +1,362 @@
+{
+  "full_name": "Vincent Price",
+  "email": "vincent.price@price.dev",
+  "location": "Lake Nicoletown, Singapore",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Vincent Price",
+    "email": "vincent.price@price.dev",
+    "phone": "(510)470-9109x385",
+    "location": "Lake Nicoletown, Singapore",
+    "linkedin_url": "https://linkedin.com/in/vincent-price",
+    "github_url": "https://github.com/vincentprice",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, YAML, Rust with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Created monitoring and alerting system using Kubernetes, reducing MTTR by 68%\nBuilt CI/CD pipelines using GitLab CI, reducing deployment time from 27s to 138ms\nBuilt disaster recovery solution using GitLab CI, achieving RTO of 497ms",
+      "technologies": [
+        "Kubernetes",
+        "GitLab CI",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-02",
+      "end_date": "2024-06",
+      "duration": "2021-02 – 2024-06",
+      "duration_months": 40,
+      "description": "Built disaster recovery solution using Bash, achieving RTO of 166ms\nCreated monitoring and alerting system using Envoy, reducing MTTR by 22%",
+      "technologies": [
+        "Bash",
+        "DigitalOcean",
+        "Envoy",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-02",
+      "end_date": "2020-10",
+      "duration": "2019-02 – 2020-10",
+      "duration_months": 20,
+      "description": "Established chaos engineering practices using Datadog, improving system resilience\nBuilt disaster recovery solution using Datadog, achieving RTO of 279ms",
+      "technologies": [
+        "Buildah",
+        "Datadog",
+        "CircleCI",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.29",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented Container Registry with Rust, integrating with PowerShell for seamless data flow",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": "https://github.com/vincentprice/task-scheduler",
+      "date": "2019"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Created GitOps Workflow leveraging PowerShell for core functionality and Rust for optimization",
+      "technologies": [
+        "YAML",
+        "Rust",
+        "PowerShell"
+      ],
+      "url": "https://github.com/vincentprice/token-bucket-limiter",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "YAML",
+    "Rust",
+    "Ansible",
+    "Terraform",
+    "CloudFormation",
+    "Helm",
+    "Pulumi",
+    "Buildah",
+    "Istio",
+    "Envoy",
+    "Podman",
+    "Kubernetes",
+    "CircleCI",
+    "Tekton",
+    "GitLab CI",
+    "Argo Workflows",
+    "Thanos",
+    "Prometheus",
+    "PagerDuty",
+    "Hetzner",
+    "Linode",
+    "AWS",
+    "DigitalOcean",
+    "Kubeflow",
+    "TorchServe",
+    " Triton Inference Server",
+    "Seldon",
+    "TensorFlow Serving",
+    "Infrastructure as Code",
+    "Zero Trust",
+    "SRE Practices",
+    "Incident Management"
+  ],
+  "companies": [
+    "Apple",
+    "DeployFast",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6367,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:37:00.588944",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

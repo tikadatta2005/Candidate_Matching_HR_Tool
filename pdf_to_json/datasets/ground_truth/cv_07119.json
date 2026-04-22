@@ -1,0 +1,367 @@
+{
+  "full_name": "Joe Fitzgerald",
+  "email": "joe.fitzgerald@protonmail.com",
+  "location": "Hughesview, France",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joe Fitzgerald",
+    "email": "joe.fitzgerald@protonmail.com",
+    "phone": "284.645.3234x87335",
+    "location": "Hughesview, France",
+    "linkedin_url": "https://linkedin.com/in/joe-fitzgerald",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 8 years driving technical strategy and team excellence. Expert in Python, Bash, HCL with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Built disaster recovery solution using PowerShell, achieving RTO of 211ms\nOptimized cloud infrastructure using Zero Trust, reducing costs by 30%\nDesigned and implemented infrastructure as code using Zero Trust, managing 5000+ servers\nCreated monitoring and alerting system using Zero Trust, reducing MTTR by 69%",
+      "technologies": [
+        "PowerShell",
+        "ArgoCD",
+        "GitHub Actions",
+        "Zero Trust",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-02",
+      "end_date": "2023-11",
+      "duration": "2023-02 – 2023-11",
+      "duration_months": 9,
+      "description": "Created self-service provisioning portal using AWS, serving 5000+ engineers\nBuilt CI/CD pipelines using Kubeflow, reducing deployment time from 9s to 154ms\nDesigned and implemented infrastructure as code using Platform Engineering, managing 10000+ servers\nBuilt CI/CD pipelines using Kubeflow, reducing deployment time from 13s to 291ms",
+      "technologies": [
+        "Kubeflow",
+        "Platform Engineering",
+        "AWS",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-10",
+      "end_date": "2023-01",
+      "duration": "2021-10 – 2023-01",
+      "duration_months": 15,
+      "description": "Created self-service provisioning portal using Azure, serving 500+ engineers\nImplemented container orchestration using  Triton Inference Server, managing 5000+ containers",
+      "technologies": [
+        " Triton Inference Server",
+        "GitLab CI",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-09",
+      "end_date": "2021-09",
+      "duration": "2017-09 – 2021-09",
+      "duration_months": 48,
+      "description": "Implemented log aggregation using GCP, processing 1000+ logs/day\nBuilt automated backup solution using Crossplane, ensuring 100% data protection",
+      "technologies": [
+        "GCP",
+        "Istio",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Developed Monitoring System using HCL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "HCL",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Developed Disaster Recovery System using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "Python",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Brown, Mclean and Kelley Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "HCL",
+    "Ansible",
+    "CloudFormation",
+    "Crossplane",
+    "Terraform",
+    "Istio",
+    "Docker",
+    "Skopeo",
+    "Buildah",
+    "K3s",
+    "GitHub Actions",
+    "Jenkins",
+    "GitLab CI",
+    "Opsgenie",
+    "Thanos",
+    "VictoriaMetrics",
+    "GCP",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "AWS",
+    "TorchServe",
+    "TensorFlow Serving",
+    "MLflow",
+    "Seldon",
+    "Incident Management",
+    "GitOps"
+  ],
+  "companies": [
+    "Notion",
+    "CodeReview.io",
+    "Shopify",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7119,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:44:39.082122",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

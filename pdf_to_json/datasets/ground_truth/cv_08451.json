@@ -1,0 +1,277 @@
+{
+  "full_name": "Samantha Hansen",
+  "email": "samantha.hansen@outlook.com",
+  "location": "East Molly, UK",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Samantha Hansen",
+    "email": "samantha.hansen@outlook.com",
+    "phone": "951-218-3020",
+    "location": "East Molly, UK",
+    "linkedin_url": "https://linkedin.com/in/samantha-hansen",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Node.js, TypeScript, Gin with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Developed real-time data processing pipeline using Azure, handling 100000+ logs/second\nArchitected and built RESTful APIs serving 100+ requests/day using Terraform, reducing response time by 60%",
+      "technologies": [
+        "SQLite",
+        "Azure",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-01",
+      "end_date": "2024-03",
+      "duration": "2021-01 – 2024-03",
+      "duration_months": 38,
+      "description": "Mentored team of 2 junior developers on Python best practices\nDesigned and implemented microservices architecture using Vercel, handling 100+ concurrent users\nBuilt automated CI/CD pipelines with Cloudflare, reducing deployment time by 51%\nDeveloped real-time data processing pipeline using Vercel, handling 100+ transactions/second",
+      "technologies": [
+        "Replicate",
+        "Cloudflare",
+        "Python",
+        "Vercel"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.80",
+      "activities": "Hackathon Winner"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": "2.94",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed API Gateway leveraging Node.js microservices architecture with Express.js for caching",
+      "technologies": [
+        "Node.js",
+        "Gin",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "TypeScript",
+    "Gin",
+    "Rails",
+    "Express.js",
+    "FastAPI",
+    "SQLite",
+    "Neon",
+    "RabbitMQ",
+    "Terraform",
+    "Kafka",
+    "Render",
+    "AWS",
+    "Cloudflare",
+    "Railway",
+    "Azure",
+    "Hugging Face",
+    "Google Gemini",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "OpenAI API",
+    "Event-Driven Architecture",
+    "LLM Integration",
+    "Microservices"
+  ],
+  "companies": [
+    "InfraCore",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "API Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8451,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:14:44.142644",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

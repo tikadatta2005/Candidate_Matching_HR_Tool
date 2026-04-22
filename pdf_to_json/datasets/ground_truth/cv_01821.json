@@ -1,0 +1,271 @@
+{
+  "full_name": "Erica Padilla",
+  "email": "erica.padilla@gmail.com",
+  "location": "Williamsonville, Netherlands",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Erica Padilla",
+    "email": "erica.padilla@gmail.com",
+    "phone": "909.543.9137x0858",
+    "location": "Williamsonville, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/erica-padilla",
+    "github_url": "https://github.com/ericapadilla",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in MATLAB, Julia, and Go. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Designed data warehousing solution using JAX, enabling analytics on 10000+ records\nDeveloped ML models using Kubeflow, improving prediction accuracy by 40%\nCreated feature engineering pipeline using MATLAB, reducing preprocessing time by 29%\nDeveloped ML models using MATLAB, improving prediction accuracy by 47%",
+      "technologies": [
+        "NLP",
+        "Kubeflow",
+        "MATLAB",
+        "JAX",
+        "NumPy"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-02",
+      "end_date": "2023-08",
+      "duration": "2021-02 – 2023-08",
+      "duration_months": 30,
+      "description": "Created feature engineering pipeline using Fine-tuning, reducing preprocessing time by 49%\nDeveloped data visualization tools using Fine-tuning, used by 5000+ analysts\nDesigned data warehousing solution using Neo4j, enabling analytics on 1000+ records\nBuilt end-to-end ML pipeline using Neo4j, processing 100+ samples daily",
+      "technologies": [
+        "Fine-tuning",
+        "ChromaDB",
+        "TensorFlow",
+        "Neo4j"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": "3.82",
+      "activities": "AI Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Built Predictive Analytics Platform with Julia and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "MATLAB",
+        "Go",
+        "Julia"
+      ],
+      "url": "https://github.com/ericapadilla/task-scheduler",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Dodson Inc Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Staff scientist control heart approach according yet other land\" — IEEE 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Julia",
+    "Go",
+    "Keras",
+    "XGBoost",
+    "Hugging Face",
+    "OpenCV",
+    "Scikit-learn",
+    "Dask",
+    "Kubeflow",
+    "Neptune",
+    "MLflow",
+    "Redshift",
+    "Pinecone",
+    "PostgreSQL",
+    "Snowflake",
+    "Bedrock",
+    "Lambda Labs",
+    "GCP Vertex AI",
+    "Fine-tuning",
+    "A/B Testing",
+    "Vector Databases"
+  ],
+  "companies": [
+    "Confluent",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1821,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:52:32.783403",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "full_name": "Marie Rivera",
+  "email": "marie.rivera@outlook.com",
+  "location": "Lake Robertside, UAE",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Marie Rivera",
+    "email": "marie.rivera@outlook.com",
+    "phone": "936-689-9065",
+    "location": "Lake Robertside, UAE",
+    "linkedin_url": "https://linkedin.com/in/marie-rivera",
+    "github_url": "https://github.com/marierivera",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in HCL, Go, Rust with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Created monitoring and alerting system using GitOps, reducing MTTR by 21%\nBuilt automated backup solution using Grafana, ensuring 100% data protection",
+      "technologies": [
+        "Opsgenie",
+        "GitOps",
+        "Grafana",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-06",
+      "end_date": "2025-01",
+      "duration": "2023-06 – 2025-01",
+      "duration_months": 19,
+      "description": "Created monitoring and alerting system using Datadog, reducing MTTR by 25%\nEstablished chaos engineering practices using Istio, improving system resilience\nImplemented security scanning using Zero Trust, identifying 500+ vulnerabilities\nImplemented container orchestration using GitHub Actions, managing 100+ containers",
+      "technologies": [
+        "Jenkins",
+        "GitHub Actions",
+        "Hetzner",
+        "Istio",
+        "Datadog",
+        "Zero Trust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-06",
+      "duration": "2022-05 – 2023-06",
+      "duration_months": 13,
+      "description": "Created monitoring and alerting system using Docker, reducing MTTR by 57%\nDesigned and implemented infrastructure as code using AWS, managing 100000+ servers\nImplemented container orchestration using AWS, managing 50000+ containers",
+      "technologies": [
+        "Azure",
+        "Docker",
+        "Kale",
+        "AWS",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-07",
+      "end_date": "2022-04",
+      "duration": "2019-07 – 2022-04",
+      "duration_months": 33,
+      "description": "Created monitoring and alerting system using CloudFormation, reducing MTTR by 65%\nImplemented container orchestration using CloudFormation, managing 500+ containers\nBuilt automated backup solution using Linode, ensuring 100% data protection\nBuilt CI/CD pipelines using Tekton, reducing deployment time from 8s to 292ms",
+      "technologies": [
+        "Tekton",
+        "Linode",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.31",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Built Secrets Management with Rust and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Go",
+        "HCL"
+      ],
+      "url": "https://github.com/marierivera/task-scheduler",
+      "date": "2021"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created GitOps Workflow leveraging Rust for core functionality and HCL for optimization",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed Auto-scaling Solution using HCL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Go",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2021",
+      "credential_id": null
+    },
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": "TP43RP66"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Scientist strategy indicate beat team evening develop loss loss\" — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "Rust",
+    "ArgoCD",
+    "Terraform",
+    "Crossplane",
+    "Helm",
+    "CloudFormation",
+    "Istio",
+    "K3s",
+    "Linkerd",
+    "Buildah",
+    "Docker",
+    "CircleCI",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "Prometheus",
+    "Opsgenie",
+    "DigitalOcean",
+    "GCP",
+    "Seldon",
+    "MLflow",
+    "Kale",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Infrastructure as Code",
+    "Chaos Engineering",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "Supabase",
+    "Cloudflare",
+    "Netflix",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "SRE",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "TU Delft",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1970,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:46.033194",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

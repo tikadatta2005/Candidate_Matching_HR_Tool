@@ -1,0 +1,286 @@
+{
+  "full_name": "Jeremy Williams",
+  "email": "jeremy.williams@gmail.com",
+  "location": "Shelbystad, Australia",
+  "years_of_experience": 9.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jeremy Williams",
+    "email": "jeremy.williams@gmail.com",
+    "phone": "781.611.0726x322",
+    "location": "Shelbystad, Australia",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://jeremywilliams.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Bash, Rust, CloudFormation. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Implemented log aggregation using Buildah, processing 1000+ logs/day\nBuilt CI/CD pipelines using Buildah, reducing deployment time from 10s to 361ms\nBuilt disaster recovery solution using Alibaba Cloud, achieving RTO of 80ms\nImplemented container orchestration using Zero Trust, managing 1000+ containers",
+      "technologies": [
+        "Alibaba Cloud",
+        "Zero Trust",
+        "TensorFlow Serving",
+        "Buildah"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-11",
+      "end_date": "2021-07",
+      "duration": "2017-11 – 2021-07",
+      "duration_months": 44,
+      "description": "Designed and implemented infrastructure as code using Rust, managing 1000+ servers\nEstablished GitOps workflows using Ansible, improving deployment frequency by 65%\nImplemented security scanning using ArgoCD, identifying 100+ vulnerabilities\nBuilt CI/CD pipelines using Ansible, reducing deployment time from 3s to 369ms",
+      "technologies": [
+        "Ansible",
+        "Helm",
+        "Buildah",
+        "Rust",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-12",
+      "end_date": "2017-11",
+      "duration": "2016-12 – 2017-11",
+      "duration_months": 11,
+      "description": "Implemented log aggregation using Buildah, processing 100+ logs/day\nCreated self-service provisioning portal using VictoriaMetrics, serving 100000+ engineers\nImplemented log aggregation using Buildah, processing 10000+ logs/day\nImplemented log aggregation using Helm, processing 100000+ logs/day",
+      "technologies": [
+        "VictoriaMetrics",
+        "Buildah",
+        "Helm",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.88",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented GitOps Workflow using Prometheus, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Prometheus"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented GitOps Workflow using CloudFormation, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "CloudFormation"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Andersen LLC Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "CloudFormation",
+    "Terraform",
+    "Kubernetes",
+    "Skopeo",
+    "Istio",
+    "GitLab CI",
+    "Argo Workflows",
+    "CircleCI",
+    "Opsgenie",
+    "Prometheus",
+    "AWS",
+    "Hetzner",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "Seldon",
+    "Zero Trust",
+    "GitOps"
+  ],
+  "companies": [
+    "Block",
+    "Airbnb",
+    "Twilio"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6146,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:15.905373",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

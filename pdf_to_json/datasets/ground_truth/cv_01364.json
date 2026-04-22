@@ -1,0 +1,281 @@
+{
+  "full_name": "Susan Baldwin",
+  "email": "susan.baldwin@gmail.com",
+  "location": "New Holly, UK",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Susan Baldwin",
+    "email": "susan.baldwin@gmail.com",
+    "phone": "418.362.4475x6311",
+    "location": "New Holly, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/susanbaldwin",
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Python, Julia, OpenAI API with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2024-10",
+      "end_date": "Present",
+      "duration": "2024-10 – Present",
+      "duration_months": 17,
+      "description": "Built ML model serving infrastructure using DVC, handling 500+ predictions/day\nImplemented NLP solution using NumPy, processing 500+ text documents daily",
+      "technologies": [
+        "Qdrant",
+        "DVC",
+        "GCP Vertex AI",
+        "NumPy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2020-04",
+      "end_date": "2024-07",
+      "duration": "2020-04 – 2024-07",
+      "duration_months": 51,
+      "description": "Built end-to-end ML pipeline using Fine-tuning, processing 500+ samples daily\nCreated recommendation system using Hugging Face, increasing user engagement by 49%",
+      "technologies": [
+        "Hugging Face",
+        "Neo4j",
+        "Airflow",
+        "MATLAB",
+        "Fine-tuning"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Data Science Club"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.68",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Developed Feature Store using Julia, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Julia",
+        "Fine-tuning"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built Anomaly Detection System using Python and Julia, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "Julia",
+        "Qdrant"
+      ],
+      "url": "https://github.com/susanbaldwin/resume-parser",
+      "date": "2019"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created A/B Testing Framework leveraging Fine-tuning for core functionality and Python for optimization",
+      "technologies": [
+        "Python",
+        "Julia",
+        "Fine-tuning"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Cooking",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Stephens-Lopez Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Julia",
+    "OpenAI API",
+    "LightGBM",
+    "LlamaIndex",
+    "TensorFlow",
+    "MLflow",
+    "Neptune",
+    "Airflow",
+    "Weights & Biases",
+    "ChromaDB",
+    "BigQuery",
+    "Qdrant",
+    "Databricks",
+    "Azure ML",
+    "AWS SageMaker",
+    "Statistical Modeling",
+    "Fine-tuning",
+    "Deep Learning"
+  ],
+  "companies": [
+    "Vercel",
+    "Tesla"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "MIT"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1364,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:48:42.450147",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "full_name": "Lee Rojas",
+  "email": "lee.rojas@yahoo.com",
+  "location": "New Nicole, Brazil",
+  "years_of_experience": 12.8,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lee Rojas",
+    "email": "lee.rojas@yahoo.com",
+    "phone": "9307938030",
+    "location": "New Nicole, Brazil",
+    "linkedin_url": "https://linkedin.com/in/lee-rojas",
+    "github_url": "https://github.com/leerojas",
+    "portfolio_url": "https://leerojas.dev"
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Bash, Rust, Go with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Built disaster recovery solution using SRE Practices, achieving RTO of 73ms\nImplemented container orchestration using Pulumi, managing 50000+ containers\nImplemented container orchestration using SRE Practices, managing 100+ containers",
+      "technologies": [
+        "Zero Trust",
+        "SRE Practices",
+        "Pulumi",
+        "Azure DevOps",
+        "Ansible",
+        "Seldon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-05",
+      "end_date": "2023-11",
+      "duration": "2019-05 – 2023-11",
+      "duration_months": 54,
+      "description": "Optimized cloud infrastructure using Zero Trust, reducing costs by 52%\nCreated self-service provisioning portal using Envoy, serving 100+ engineers\nCreated self-service provisioning portal using Argo Workflows, serving 5000+ engineers\nEstablished chaos engineering practices using Envoy, improving system resilience",
+      "technologies": [
+        "Zero Trust",
+        "Envoy",
+        "Argo Workflows"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2015-12",
+      "end_date": "2019-03",
+      "duration": "2015-12 – 2019-03",
+      "duration_months": 39,
+      "description": "Implemented security scanning using ELK Stack, identifying 10000+ vulnerabilities\nEstablished GitOps workflows using MLOps, improving deployment frequency by 24%\nImplemented security scanning using MLOps, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "MLOps",
+        "Go",
+        "Azure DevOps",
+        "Platform Engineering",
+        "HCL",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2012-11",
+      "end_date": "2015-09",
+      "duration": "2012-11 – 2015-09",
+      "duration_months": 34,
+      "description": "Optimized cloud infrastructure using Argo Workflows, reducing costs by 45%\nImplemented security scanning using Kubeflow, identifying 5000+ vulnerabilities\nDesigned and implemented infrastructure as code using Argo Workflows, managing 1000+ servers\nCreated self-service provisioning portal using Argo Workflows, serving 500+ engineers",
+      "technologies": [
+        "Kubeflow",
+        "Go",
+        "Argo Workflows"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2011",
+      "gpa": "3.28",
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2010",
+      "gpa": "3.15",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed CI/CD Pipeline leveraging HCL microservices architecture with Rust for caching",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "Go",
+    "HCL",
+    "Crossplane",
+    "Pulumi",
+    "Buildah",
+    "Skopeo",
+    "Kubernetes",
+    "Jenkins",
+    "GitHub Actions",
+    "GitLab CI",
+    "CircleCI",
+    "Argo Workflows",
+    "Thanos",
+    "VictoriaMetrics",
+    "Datadog",
+    "Prometheus",
+    "Oracle Cloud",
+    "AWS",
+    "Azure",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Datadog",
+    "Meta",
+    "VectorDB Inc",
+    "Block"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh",
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7043,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:42:57.713154",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

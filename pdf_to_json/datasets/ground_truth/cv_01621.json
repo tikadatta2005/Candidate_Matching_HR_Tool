@@ -1,0 +1,329 @@
+{
+  "full_name": "Gary Hunter",
+  "email": "gary.hunter@outlook.com",
+  "location": "Jasontown, Canada",
+  "years_of_experience": 3.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gary Hunter",
+    "email": "gary.hunter@outlook.com",
+    "phone": "326-973-0220x994",
+    "location": "Jasontown, Canada",
+    "linkedin_url": "https://linkedin.com/in/gary-hunter",
+    "github_url": "https://github.com/garyhunter",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using YAML, Python, Go. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Created self-service provisioning portal using Skopeo, serving 100+ engineers\nEstablished GitOps workflows using Envoy, improving deployment frequency by 66%\nEstablished GitOps workflows using HCL, improving deployment frequency by 53%",
+      "technologies": [
+        "HCL",
+        "GitHub Actions",
+        "Buildah",
+        "Skopeo",
+        "Envoy",
+        "VictoriaMetrics"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-02",
+      "end_date": "2022-10",
+      "duration": "2022-02 – 2022-10",
+      "duration_months": 8,
+      "description": "Implemented container orchestration using Istio, managing 50000+ containers\nImplemented log aggregation using CloudFormation, processing 5000+ logs/day",
+      "technologies": [
+        "Podman",
+        "CloudFormation",
+        "Terraform",
+        "Istio",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "Go",
+    "Bash",
+    "Rust",
+    "Ansible",
+    "ArgoCD",
+    "Helm",
+    "Terraform",
+    "CDK",
+    "Linkerd",
+    "Docker",
+    "Buildah",
+    "Istio",
+    "Kubernetes",
+    "GitLab CI",
+    "Argo Workflows",
+    "CircleCI",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Linode",
+    "Hetzner",
+    "AWS",
+    "TensorFlow Serving",
+    "Kale",
+    "Kubeflow",
+    "Seldon",
+    " Triton Inference Server",
+    "MLOps",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Zero Trust",
+    "GitOps"
+  ],
+  "companies": [
+    "Datadog",
+    "Figma"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1621,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:50:53.426768",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

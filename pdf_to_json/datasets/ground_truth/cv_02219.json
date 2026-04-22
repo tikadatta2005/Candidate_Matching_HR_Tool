@@ -1,0 +1,315 @@
+{
+  "full_name": "James Morgan",
+  "email": "james.morgan@gmail.com",
+  "location": "New Joseph, USA",
+  "years_of_experience": 13.0,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Morgan",
+    "email": "james.morgan@gmail.com",
+    "phone": "551.900.0366x8574",
+    "location": "New Joseph, USA",
+    "linkedin_url": "https://linkedin.com/in/james-morgan",
+    "github_url": "https://github.com/jamesmorgan",
+    "portfolio_url": "https://jamesmorgan.dev"
+  },
+  "summary": "Principal devops / sre / mlops architect with 13+ years defining technical strategy for enterprise transformations. Subject matter expert in PowerShell, Rust, ArgoCD.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Built disaster recovery solution using GitLab CI, achieving RTO of 345ms\nEstablished chaos engineering practices using Seldon, improving system resilience\nImplemented container orchestration using Kale, managing 100+ containers\nCreated monitoring and alerting system using GitLab CI, reducing MTTR by 50%",
+      "technologies": [
+        "Kubernetes",
+        "Terraform",
+        "Seldon",
+        "GitLab CI",
+        "Kale"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-10",
+      "duration": "2017-05 – 2021-10",
+      "duration_months": 53,
+      "description": "Established GitOps workflows using TensorFlow Serving, improving deployment frequency by 64%\nImplemented security scanning using Argo Workflows, identifying 500+ vulnerabilities",
+      "technologies": [
+        "K3s",
+        "Argo Workflows",
+        "Seldon",
+        "PagerDuty",
+        "TensorFlow Serving",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2012-06",
+      "end_date": "2016-12",
+      "duration": "2012-06 – 2016-12",
+      "duration_months": 54,
+      "description": "Designed and implemented infrastructure as code using PagerDuty, managing 5000+ servers\nDesigned and implemented infrastructure as code using Crossplane, managing 100000+ servers",
+      "technologies": [
+        "Rust",
+        "Crossplane",
+        "PagerDuty",
+        "Chaos Engineering",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2011",
+      "gpa": "3.37",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": "ZX71GE84"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "ArgoCD",
+    "Pulumi",
+    "CloudFormation",
+    "CDK",
+    "Helm",
+    "Skopeo",
+    "Envoy",
+    "Buildah",
+    "Podman",
+    "GitLab CI",
+    "Argo Workflows",
+    "Tekton",
+    "CircleCI",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Alibaba Cloud",
+    "Linode",
+    "Oracle Cloud",
+    "Azure",
+    "GCP",
+    "TensorFlow Serving",
+    "Kale",
+    "MLflow",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Confluent",
+    "OpenAI",
+    "Tesla"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2219,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:55:49.866490",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

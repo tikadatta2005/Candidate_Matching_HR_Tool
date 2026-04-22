@@ -1,0 +1,297 @@
+{
+  "full_name": "Andrew Miller",
+  "email": "andrew.miller@outlook.com",
+  "location": "South Erin, India",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Andrew Miller",
+    "email": "andrew.miller@outlook.com",
+    "phone": "(442)746-4240",
+    "location": "South Erin, India",
+    "linkedin_url": "https://linkedin.com/in/andrew-miller",
+    "github_url": "https://github.com/andrewmiller",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Ruby, Node.js.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Developed real-time data processing pipeline using GraphQL, handling 500+ users/second\nArchitected and built RESTful APIs serving 500+ requests/day using GraphQL, reducing response time by 35%",
+      "technologies": [
+        "DynamoDB",
+        "Spring Boot",
+        "Render",
+        "GraphQL",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-06",
+      "end_date": "2022-12",
+      "duration": "2020-06 – 2022-12",
+      "duration_months": 30,
+      "description": "Architected and built RESTful APIs serving 100+ requests/day using FastAPI, reducing response time by 26%\nBuilt automated CI/CD pipelines with FastAPI, reducing deployment time by 42%\nBuilt automated CI/CD pipelines with Go, reducing deployment time by 48%\nOptimized database queries using Docker, improving query performance by 47%",
+      "technologies": [
+        "RabbitMQ",
+        "Go",
+        "Docker",
+        "FastAPI",
+        "MySQL",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2019-10",
+      "end_date": "2020-04",
+      "duration": "2019-10 – 2020-04",
+      "duration_months": 6,
+      "description": "Mentored team of 3 junior developers on LangChain best practices\nCreated authentication and authorization system using Render, securing 100+ user accounts\nOptimized database queries using Render, improving query performance by 27%",
+      "technologies": [
+        "LangChain",
+        "Kotlin",
+        "Render"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-11",
+      "end_date": "2019-07",
+      "duration": "2017-11 – 2019-07",
+      "duration_months": 20,
+      "description": "Implemented caching layer with MySQL, reducing database load by 29%\nOptimized database queries using Heroku, improving query performance by 25%\nDeveloped real-time data processing pipeline using Scrum, handling 100000+ queries/second\nDeveloped real-time data processing pipeline using LangChain, handling 1000+ users/second",
+      "technologies": [
+        "MySQL",
+        "Actix",
+        "LangChain",
+        "Scrum",
+        "Heroku"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created File Processing Service leveraging Ruby for core functionality and Spring Boot for optimization",
+      "technologies": [
+        "Spring Boot",
+        "Ruby",
+        "Go"
+      ],
+      "url": "https://github.com/andrewmiller/pdf-parser-toolkit",
+      "date": "2022"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Developed Database Proxy using FastAPI, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Ruby",
+        "FastAPI"
+      ],
+      "url": "https://github.com/andrewmiller/task-scheduler",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Ruby",
+    "Node.js",
+    "Spring Boot",
+    "FastAPI",
+    "MySQL",
+    "DynamoDB",
+    "Redis",
+    "Jenkins",
+    "gRPC",
+    "Helm",
+    "GitHub Actions",
+    "Azure",
+    "Vercel",
+    "Google Gemini",
+    "AWS Bedrock",
+    "RAG Architecture",
+    "Agile"
+  ],
+  "companies": [
+    "Supabase",
+    "DeployFast",
+    "AgentForge",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "AI Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8486,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:15:34.699444",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

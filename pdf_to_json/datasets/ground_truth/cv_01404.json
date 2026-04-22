@@ -1,0 +1,312 @@
+{
+  "full_name": "Kimberly Pearson",
+  "email": "kimberly.pearson@pearson.dev",
+  "location": "Johnmouth, Singapore",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Pearson",
+    "email": "kimberly.pearson@pearson.dev",
+    "phone": "323-477-4877x00788",
+    "location": "Johnmouth, Singapore",
+    "linkedin_url": "https://linkedin.com/in/kimberly-pearson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Rust, PowerShell, and Go. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Implemented log aggregation using Prometheus, processing 500+ logs/day\nBuilt CI/CD pipelines using Jenkins, reducing deployment time from 21s to 214ms\nImplemented container orchestration using HCL, managing 5000+ containers",
+      "technologies": [
+        "Hetzner",
+        "Jenkins",
+        "Rust",
+        "Prometheus",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-04",
+      "end_date": "2023-04",
+      "duration": "2021-04 – 2023-04",
+      "duration_months": 24,
+      "description": "Created monitoring and alerting system using Podman, reducing MTTR by 23%\nImplemented security scanning using Infrastructure as Code, identifying 100000+ vulnerabilities\nCreated monitoring and alerting system using Podman, reducing MTTR by 37%\nEstablished chaos engineering practices using Kubernetes, improving system resilience",
+      "technologies": [
+        "Podman",
+        "Kubernetes",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.52",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Created Kubernetes Cluster leveraging Go for core functionality and PowerShell for optimization",
+      "technologies": [
+        "Go",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented CI/CD Pipeline using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "PowerShell",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "PowerShell",
+    "Go",
+    "ArgoCD",
+    "Crossplane",
+    "Ansible",
+    "CDK",
+    "Linkerd",
+    "Buildah",
+    "Envoy",
+    "Istio",
+    "Kubernetes",
+    "Jenkins",
+    "Azure DevOps",
+    "GitHub Actions",
+    "ELK Stack",
+    "Opsgenie",
+    "AWS",
+    "Linode",
+    "Azure",
+    "Hetzner",
+    "GCP",
+    "Kubeflow",
+    "TorchServe",
+    "Kale",
+    "Seldon",
+    "MLOps",
+    "GitOps"
+  ],
+  "companies": [
+    "AgentForge",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1404,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:49:01.861188",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

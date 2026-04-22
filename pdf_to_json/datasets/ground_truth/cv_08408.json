@@ -1,0 +1,331 @@
+{
+  "full_name": "Patricia Lambert",
+  "email": "patricia.lambert@lambert.dev",
+  "location": "North Michaeltown, USA",
+  "years_of_experience": 10.5,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patricia Lambert",
+    "email": "patricia.lambert@lambert.dev",
+    "phone": "(710)727-9583",
+    "location": "North Michaeltown, USA",
+    "linkedin_url": "https://linkedin.com/in/patricia-lambert",
+    "github_url": "https://github.com/patricialambert",
+    "portfolio_url": "https://patricialambert.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Go, Crossplane. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Created monitoring and alerting system using Platform Engineering, reducing MTTR by 43%\nImplemented container orchestration using Buildah, managing 1000+ containers",
+      "technologies": [
+        "Buildah",
+        "GCP",
+        "Istio",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-04",
+      "end_date": "2023-02",
+      "duration": "2019-04 – 2023-02",
+      "duration_months": 46,
+      "description": "Created self-service provisioning portal using Opsgenie, serving 100000+ engineers\nEstablished chaos engineering practices using AWS, improving system resilience",
+      "technologies": [
+        "Argo Workflows",
+        "Skopeo",
+        "Python",
+        "GitLab CI",
+        "AWS",
+        "Opsgenie"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-02",
+      "end_date": "2018-11",
+      "duration": "2015-02 – 2018-11",
+      "duration_months": 45,
+      "description": "Created monitoring and alerting system using TorchServe, reducing MTTR by 34%\nEstablished GitOps workflows using MLOps, improving deployment frequency by 22%",
+      "technologies": [
+        "MLOps",
+        "TorchServe",
+        "Kale",
+        "Terraform",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — IEEE 2025",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "Crossplane",
+    "Helm",
+    "CDK",
+    "Istio",
+    "Buildah",
+    "Envoy",
+    "K3s",
+    "Tekton",
+    "GitHub Actions",
+    "Jenkins",
+    "Azure DevOps",
+    "CircleCI",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "ELK Stack",
+    "Opsgenie",
+    "Thanos",
+    "DigitalOcean",
+    "AWS",
+    "Kubeflow",
+    "TorchServe",
+    "MLflow",
+    " Triton Inference Server",
+    "Infrastructure as Code",
+    "GitOps",
+    "Incident Management",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Figma",
+    "HashiCorp",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8408,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:13:49.651203",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

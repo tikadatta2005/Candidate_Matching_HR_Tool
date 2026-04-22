@@ -1,0 +1,302 @@
+{
+  "full_name": "Gordon Miller",
+  "email": "gordon.miller@protonmail.com",
+  "location": "South Todd, UK",
+  "years_of_experience": 5.6,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Gordon Miller",
+    "email": "gordon.miller@protonmail.com",
+    "phone": "001-341-631-8480x3282",
+    "location": "South Todd, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/gordonmiller",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Ruby, PHP, Kotlin.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Implemented caching layer with Cloudflare, reducing database load by 33%\nReduced infrastructure costs by 57% through optimization using CI/CD",
+      "technologies": [
+        "CI/CD",
+        "TypeScript",
+        "Cloudflare",
+        "Fly.io",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-04",
+      "end_date": "2022-06",
+      "duration": "2020-04 – 2022-06",
+      "duration_months": 26,
+      "description": "Built event-driven architecture using Render, processing 5000+ events daily\nLed migration from monolithic to microservices using PlanetScale, improving system scalability by 29%\nBuilt event-driven architecture using Ruby, processing 500+ events daily\nMentored team of 4 junior developers on Azure OpenAI best practices",
+      "technologies": [
+        "Azure OpenAI",
+        "Event-Driven Architecture",
+        "PlanetScale",
+        "Ruby",
+        "Jenkins",
+        "Render"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": "3.73",
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Developed Search Engine using Kotlin, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Kotlin",
+        "Spring Boot",
+        "Ruby"
+      ],
+      "url": "https://github.com/gordonmiller/ml-model-registry",
+      "date": "2025"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Built Auth Service with Gin and PHP, serving 10,000+ daily active users",
+      "technologies": [
+        "Ruby",
+        "PHP",
+        "Gin"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2019",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "PHP",
+    "Kotlin",
+    "Django",
+    "Spring Boot",
+    "Gin",
+    "NestJS",
+    "SQLite",
+    "MySQL",
+    "Redis",
+    "Supabase",
+    "Terraform",
+    "RabbitMQ",
+    "Kafka",
+    "Git",
+    "Heroku",
+    "Render",
+    "Cloudflare",
+    "Replicate",
+    "Azure OpenAI",
+    "Hugging Face",
+    "Anthropic",
+    "RAG Architecture",
+    "Microservices",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Spotify",
+    "Tesla"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4722,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:23:05.400194",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

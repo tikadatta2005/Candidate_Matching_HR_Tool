@@ -1,0 +1,314 @@
+{
+  "full_name": "Katie Brown",
+  "email": "katie.brown@protonmail.com",
+  "location": "South Molly, Japan",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Katie Brown",
+    "email": "katie.brown@protonmail.com",
+    "phone": "(574)960-9232",
+    "location": "South Molly, Japan",
+    "linkedin_url": "https://linkedin.com/in/katie-brown",
+    "github_url": "https://github.com/katiebrown",
+    "portfolio_url": "https://katiebrown.dev"
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using Rust, Python, CDK. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Implemented log aggregation using Helm, processing 100000+ logs/day\nEstablished chaos engineering practices using Platform Engineering, improving system resilience\nDesigned and implemented infrastructure as code using Helm, managing 50000+ servers\nBuilt CI/CD pipelines using K3s, reducing deployment time from 26s to 139ms",
+      "technologies": [
+        "K3s",
+        "Platform Engineering",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-07",
+      "end_date": "2023-11",
+      "duration": "2021-07 – 2023-11",
+      "duration_months": 28,
+      "description": "Created monitoring and alerting system using Seldon, reducing MTTR by 21%\nCreated monitoring and alerting system using Seldon, reducing MTTR by 69%",
+      "technologies": [
+        "Ansible",
+        "Terraform",
+        "Seldon",
+        "Opsgenie",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Developed Observability Dashboard using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Skopeo"
+      ],
+      "url": "https://github.com/katiebrown/api-gateway",
+      "date": "2025"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built GitOps Workflow using Python and Rust, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Seldon"
+      ],
+      "url": "https://github.com/katiebrown/pdf-parser-toolkit",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Remain military network why their imagine physical sport base book weight\" — NeurIPS 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "CDK",
+    "CloudFormation",
+    "Ansible",
+    "ArgoCD",
+    "Docker",
+    "Skopeo",
+    "Istio",
+    "GitLab CI",
+    "Jenkins",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Prometheus",
+    "PagerDuty",
+    "Thanos",
+    "Grafana",
+    "ELK Stack",
+    "Hetzner",
+    "Linode",
+    "AWS",
+    "GCP",
+    "DigitalOcean",
+    "Kale",
+    "Seldon",
+    "MLflow",
+    "Incident Management",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Uber",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6863,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:40:54.034448",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

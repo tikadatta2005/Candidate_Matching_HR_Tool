@@ -1,0 +1,314 @@
+{
+  "full_name": "Melissa Santiago",
+  "email": "melissa.santiago@outlook.com",
+  "location": "East Jessica, Japan",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Melissa Santiago",
+    "email": "melissa.santiago@outlook.com",
+    "phone": "943-285-3041x88711",
+    "location": "East Jessica, Japan",
+    "linkedin_url": "https://linkedin.com/in/melissa-santiago",
+    "github_url": "https://github.com/melissasantiago",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, PowerShell, CDK.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Implemented container orchestration using Thanos, managing 100000+ containers\nEstablished chaos engineering practices using Docker, improving system resilience",
+      "technologies": [
+        "Seldon",
+        "Podman",
+        "Docker",
+        "Thanos",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-07",
+      "end_date": "2023-06",
+      "duration": "2021-07 – 2023-06",
+      "duration_months": 23,
+      "description": "Designed and implemented infrastructure as code using ELK Stack, managing 100+ servers\nCreated monitoring and alerting system using Istio, reducing MTTR by 51%\nCreated monitoring and alerting system using Bash, reducing MTTR by 23%",
+      "technologies": [
+        "Crossplane",
+        "ELK Stack",
+        "Bash",
+        "CDK",
+        "Istio"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-01",
+      "end_date": "2021-03",
+      "duration": "2019-01 – 2021-03",
+      "duration_months": 26,
+      "description": "Built CI/CD pipelines using CDK, reducing deployment time from 6s to 118ms\nImplemented log aggregation using Chaos Engineering, processing 50000+ logs/day\nCreated monitoring and alerting system using CDK, reducing MTTR by 35%",
+      "technologies": [
+        "CDK",
+        "Bash",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2017-03",
+      "end_date": "2018-07",
+      "duration": "2017-03 – 2018-07",
+      "duration_months": 16,
+      "description": "Designed and implemented infrastructure as code using Helm, managing 10000+ servers\nEstablished chaos engineering practices using Helm, improving system resilience\nOptimized cloud infrastructure using DigitalOcean, reducing costs by 39%",
+      "technologies": [
+        "PowerShell",
+        "DigitalOcean",
+        "Python",
+        "Azure DevOps",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "CDK",
+    "Terraform",
+    "Skopeo",
+    "Kubernetes",
+    "Envoy",
+    "Istio",
+    "GitLab CI",
+    "GitHub Actions",
+    "Argo Workflows",
+    "ELK Stack",
+    "Opsgenie",
+    "PagerDuty",
+    "Prometheus",
+    "Datadog",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "Seldon",
+    "Kale",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Infrastructure as Code",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Apple",
+    "Meta",
+    "Salesforce",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "Platform Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5367,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:29:07.425070",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

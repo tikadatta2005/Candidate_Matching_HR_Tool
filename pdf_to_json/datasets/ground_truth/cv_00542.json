@@ -1,0 +1,305 @@
+{
+  "full_name": "Brittany Trujillo",
+  "email": "brittany.trujillo@yahoo.com",
+  "location": "West Michaelhaven, India",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brittany Trujillo",
+    "email": "brittany.trujillo@yahoo.com",
+    "phone": "(629)446-4303",
+    "location": "West Michaelhaven, India",
+    "linkedin_url": "https://linkedin.com/in/brittany-trujillo",
+    "github_url": "https://github.com/brittanytrujillo",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 5 years building production systems. Skilled in Rust, PowerShell, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Built CI/CD pipelines using TorchServe, reducing deployment time from 25s to 237ms\nOptimized cloud infrastructure using Skopeo, reducing costs by 21%\nImplemented security scanning using SRE Practices, identifying 100+ vulnerabilities\nEstablished GitOps workflows using Azure DevOps, improving deployment frequency by 37%",
+      "technologies": [
+        "SRE Practices",
+        "TorchServe",
+        "Azure DevOps",
+        "Skopeo"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-11",
+      "end_date": "2025-04",
+      "duration": "2023-11 – 2025-04",
+      "duration_months": 17,
+      "description": "Established GitOps workflows using Thanos, improving deployment frequency by 38%\nImplemented log aggregation using MLflow, processing 100+ logs/day",
+      "technologies": [
+        "Jenkins",
+        "Thanos",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-03",
+      "end_date": "2023-10",
+      "duration": "2021-03 – 2023-10",
+      "duration_months": 31,
+      "description": "Built disaster recovery solution using Kale, achieving RTO of 243ms\nBuilt automated backup solution using VictoriaMetrics, ensuring 10000% data protection",
+      "technologies": [
+        "Thanos",
+        "Linkerd",
+        "Kale",
+        "GitHub Actions",
+        "VictoriaMetrics"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "3.03",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Image peace color general choose system fire hear tend magazine\" — ArXiv 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "PowerShell",
+    "Python",
+    "Go",
+    "ArgoCD",
+    "Ansible",
+    "Istio",
+    "K3s",
+    "Docker",
+    "Buildah",
+    "Tekton",
+    "GitHub Actions",
+    "PagerDuty",
+    "Grafana",
+    "Opsgenie",
+    "Datadog",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "TorchServe",
+    "Kale",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Platform Engineering",
+    "Zero Trust",
+    "MLOps",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Twilio",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 542,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:41:50.089640",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

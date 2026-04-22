@@ -1,0 +1,312 @@
+{
+  "full_name": "Jordan Dennis",
+  "email": "jordan.dennis@gmail.com",
+  "location": "Michellehaven, France",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jordan Dennis",
+    "email": "jordan.dennis@gmail.com",
+    "phone": "001-246-434-3152",
+    "location": "Michellehaven, France",
+    "linkedin_url": "https://linkedin.com/in/jordan-dennis",
+    "github_url": "https://github.com/jordandennis",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, TypeScript, ASP.NET.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Created authentication and authorization system using Redis, securing 100+ user accounts\nDesigned and implemented microservices architecture using Kotlin, handling 50000+ concurrent users\nBuilt automated CI/CD pipelines with Redis, reducing deployment time by 67%\nArchitected and built RESTful APIs serving 1000+ requests/day using Redis, reducing response time by 37%",
+      "technologies": [
+        "Helm",
+        "Kotlin",
+        "Django",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-08",
+      "end_date": "2024-02",
+      "duration": "2021-08 – 2024-02",
+      "duration_months": 30,
+      "description": "Created authentication and authorization system using GitHub Actions, securing 10000+ user accounts\nReduced infrastructure costs by 36% through optimization using Actix\nDesigned and implemented microservices architecture using Node.js, handling 50000+ concurrent users",
+      "technologies": [
+        "Actix",
+        "Node.js",
+        "GitHub Actions",
+        "DynamoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2019-12",
+      "end_date": "2021-08",
+      "duration": "2019-12 – 2021-08",
+      "duration_months": 20,
+      "description": "Implemented caching layer with NestJS, reducing database load by 47%\nDesigned and implemented microservices architecture using Vercel, handling 10000+ concurrent users",
+      "technologies": [
+        "Neon",
+        "Vercel",
+        "Kubernetes",
+        "NestJS",
+        "Railway"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2017-11",
+      "end_date": "2019-11",
+      "duration": "2017-11 – 2019-11",
+      "duration_months": 24,
+      "description": "Reduced infrastructure costs by 57% through optimization using Hugging Face\nArchitected and built RESTful APIs serving 1000+ requests/day using PHP, reducing response time by 25%\nCreated authentication and authorization system using Hugging Face, securing 500+ user accounts",
+      "technologies": [
+        "Fly.io",
+        "Hugging Face",
+        "PHP",
+        "GCP",
+        "Terraform",
+        "Google Gemini"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Designed and implemented Search Engine with TypeScript, integrating with Rust for seamless data flow",
+      "technologies": [
+        "TypeScript",
+        "ASP.NET",
+        "Rust"
+      ],
+      "url": "https://github.com/jordandennis/smartcache",
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": "IV02FX98"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "TypeScript",
+    "ASP.NET",
+    "FastAPI",
+    "Redis",
+    "MongoDB",
+    "Cassandra",
+    "CockroachDB",
+    "ArgoCD",
+    "Ansible",
+    "Kafka",
+    "Helm",
+    "Vercel",
+    "Heroku",
+    "Railway",
+    "GCP",
+    "AWS Bedrock",
+    "Anthropic",
+    "Azure OpenAI",
+    "Hugging Face",
+    "Microservices",
+    "LLM Integration"
+  ],
+  "companies": [
+    "ModelShip",
+    "PipelineIO",
+    "Anthropic",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Server-Side Developer",
+    "Server-Side Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3889,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:13:49.762956",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "full_name": "Jason Johnson",
+  "email": "jason.johnson@gmail.com",
+  "location": "Smithbury, Germany",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jason Johnson",
+    "email": "jason.johnson@gmail.com",
+    "phone": "525.608.7432x1196",
+    "location": "Smithbury, Germany",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in HCL, Bash, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Established GitOps workflows using Incident Management, improving deployment frequency by 16%\nImplemented container orchestration using Hetzner, managing 500+ containers\nEstablished GitOps workflows using Incident Management, improving deployment frequency by 31%\nCreated self-service provisioning portal using Incident Management, serving 1000+ engineers",
+      "technologies": [
+        "Hetzner",
+        "TorchServe",
+        "Incident Management",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-02",
+      "end_date": "2023-11",
+      "duration": "2022-02 – 2023-11",
+      "duration_months": 21,
+      "description": "Built CI/CD pipelines using Thanos, reducing deployment time from 26s to 465ms\nCreated monitoring and alerting system using Hetzner, reducing MTTR by 60%\nDesigned and implemented infrastructure as code using Thanos, managing 5000+ servers",
+      "technologies": [
+        "Thanos",
+        "Hetzner",
+        "Pulumi",
+        "Helm",
+        "Opsgenie"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-05",
+      "end_date": "2021-10",
+      "duration": "2020-05 – 2021-10",
+      "duration_months": 17,
+      "description": "Implemented security scanning using  Triton Inference Server, identifying 100000+ vulnerabilities\nImplemented log aggregation using  Triton Inference Server, processing 100000+ logs/day",
+      "technologies": [
+        " Triton Inference Server",
+        "MLOps",
+        "Crossplane",
+        "Pulumi",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Observability Dashboard using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Monitoring System using HCL and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Built Observability Dashboard with Python and HCL, serving 10,000+ daily active users",
+      "technologies": [
+        "Bash",
+        "Python",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Beard, Wheeler and Sanders Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Clark-Lee Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Python",
+    "CloudFormation",
+    "Helm",
+    "Pulumi",
+    "Terraform",
+    "Ansible",
+    "Docker",
+    "Podman",
+    "Argo Workflows",
+    "GitLab CI",
+    "PagerDuty",
+    "Grafana",
+    "Opsgenie",
+    "ELK Stack",
+    "Datadog",
+    "Oracle Cloud",
+    "AWS",
+    "Hetzner",
+    "Alibaba Cloud",
+    "Kale",
+    "TorchServe",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Airbnb",
+    "ParseLab",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9422,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:24:44.201851",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "full_name": "Sandra Peterson",
+  "email": "sandra.peterson@peterson.dev",
+  "location": "New Darlene, Japan",
+  "years_of_experience": 8.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Sandra Peterson",
+    "email": "sandra.peterson@peterson.dev",
+    "phone": "+1-384-924-4439x16505",
+    "location": "New Darlene, Japan",
+    "linkedin_url": null,
+    "github_url": "https://github.com/sandrapeterson",
+    "portfolio_url": "https://sandrapeterson.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 9 years driving technical strategy and team excellence. Expert in Go, Bash, YAML with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Designed and implemented infrastructure as code using GitLab CI, managing 500+ servers\nEstablished GitOps workflows using HCL, improving deployment frequency by 20%",
+      "technologies": [
+        "HCL",
+        "GCP",
+        "GitLab CI",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-12",
+      "duration": "2022-05 – 2023-12",
+      "duration_months": 19,
+      "description": "Implemented security scanning using Linode, identifying 100+ vulnerabilities\nDesigned and implemented infrastructure as code using Linode, managing 100+ servers\nEstablished GitOps workflows using Chaos Engineering, improving deployment frequency by 68%\nBuilt automated backup solution using Chaos Engineering, ensuring 100% data protection",
+      "technologies": [
+        "HCL",
+        "Linode",
+        "Chaos Engineering",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-12",
+      "end_date": "2021-12",
+      "duration": "2017-12 – 2021-12",
+      "duration_months": 48,
+      "description": "Implemented security scanning using Kubernetes, identifying 500+ vulnerabilities\nImplemented security scanning using DigitalOcean, identifying 5000+ vulnerabilities\nEstablished GitOps workflows using Kale, improving deployment frequency by 16%\nBuilt disaster recovery solution using DigitalOcean, achieving RTO of 380ms",
+      "technologies": [
+        "Kale",
+        "GitHub Actions",
+        "Grafana",
+        "Kubernetes",
+        "DigitalOcean",
+        "Seldon"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-10",
+      "end_date": "2017-11",
+      "duration": "2016-10 – 2017-11",
+      "duration_months": 13,
+      "description": "Built disaster recovery solution using Docker, achieving RTO of 81ms\nImplemented log aggregation using Chaos Engineering, processing 50000+ logs/day\nImplemented container orchestration using Python, managing 100+ containers\nEstablished chaos engineering practices using Python, improving system resilience",
+      "technologies": [
+        "Docker",
+        "Chaos Engineering",
+        "CircleCI",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "2.80",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": null
+    },
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "YAML",
+    "Python",
+    "Pulumi",
+    "CloudFormation",
+    "CDK",
+    "Ansible",
+    "Linkerd",
+    "Istio",
+    "Kubernetes",
+    "GitHub Actions",
+    "Argo Workflows",
+    "PagerDuty",
+    "Grafana",
+    "Prometheus",
+    "Opsgenie",
+    "Oracle Cloud",
+    "Hetzner",
+    "TensorFlow Serving",
+    "Seldon",
+    "MLOps",
+    "Incident Management",
+    "SRE Practices",
+    "GitOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Anthropic",
+    "DataPulse",
+    "Confluent"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Release Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9762,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:27:57.777411",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

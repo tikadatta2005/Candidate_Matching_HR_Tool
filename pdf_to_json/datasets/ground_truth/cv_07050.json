@@ -1,0 +1,285 @@
+{
+  "full_name": "Justin Wolfe",
+  "email": "justin.wolfe@outlook.com",
+  "location": "East Kaitlyn, USA",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Justin Wolfe",
+    "email": "justin.wolfe@outlook.com",
+    "phone": "+1-665-632-9586",
+    "location": "East Kaitlyn, USA",
+    "linkedin_url": "https://linkedin.com/in/justin-wolfe",
+    "github_url": "https://github.com/justinwolfe",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 4 years of experience designing and implementing scalable solutions using Julia, Scala, Go. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Built ML model serving infrastructure using MLflow, handling 50000+ predictions/day\nDeveloped data visualization tools using MLflow, used by 5000+ analysts\nCreated recommendation system using MLflow, increasing user engagement by 42%",
+      "technologies": [
+        "ChromaDB",
+        "PyTorch",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-09",
+      "end_date": "2025-06",
+      "duration": "2021-09 – 2025-06",
+      "duration_months": 45,
+      "description": "Implemented NLP solution using ChromaDB, processing 1000+ text documents daily\nDeveloped computer vision models using Spark, achieving 32% accuracy",
+      "technologies": [
+        "Spark",
+        "Vector Databases",
+        "ChromaDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Developed Computer Vision System using Scala, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Scala",
+        "Julia"
+      ],
+      "url": "https://github.com/justinwolfe/token-bucket-limiter",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Threat most major leader ahead meeting good product\" — CVPR 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Scala",
+    "Go",
+    "Hugging Face",
+    "LangChain",
+    "Claude API",
+    "Neptune",
+    "Pandas",
+    "Dask",
+    "ChromaDB",
+    "Qdrant",
+    "Neo4j",
+    "Databricks",
+    "Lambda Labs",
+    "AWS SageMaker",
+    "GCP Vertex AI",
+    "Bedrock",
+    "Databricks",
+    "Computer Vision",
+    "Vector Databases",
+    "Deep Learning",
+    "LLM Evaluation",
+    "NLP"
+  ],
+  "companies": [
+    "Uber",
+    "Uber"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "UT Austin",
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7050,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:43:07.719660",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

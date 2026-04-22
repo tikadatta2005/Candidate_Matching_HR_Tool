@@ -1,0 +1,286 @@
+{
+  "full_name": "Lisa Ward",
+  "email": "lisa.ward@yahoo.com",
+  "location": "Troyfurt, Canada",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Lisa Ward",
+    "email": "lisa.ward@yahoo.com",
+    "phone": "(753)664-2209x470",
+    "location": "Troyfurt, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/lisaward",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, C#, Django.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Designed and implemented microservices architecture using RAG Architecture, handling 10000+ concurrent users\nCreated authentication and authorization system using FastAPI, securing 1000+ user accounts\nBuilt event-driven architecture using Scrum, processing 500+ events daily\nBuilt event-driven architecture using RAG Architecture, processing 50000+ events daily",
+      "technologies": [
+        "PlanetScale",
+        "Scrum",
+        "FastAPI",
+        "RAG Architecture",
+        "Neon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2018-07",
+      "end_date": "2022-08",
+      "duration": "2018-07 – 2022-08",
+      "duration_months": 49,
+      "description": "Optimized database queries using MySQL, improving query performance by 56%\nCreated authentication and authorization system using gRPC, securing 100000+ user accounts",
+      "technologies": [
+        "Django",
+        "MySQL",
+        "FastAPI",
+        "GCP",
+        "gRPC",
+        "RAG Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": "3.43",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented Payment Processing System using Django, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "Django",
+        "Express.js"
+      ],
+      "url": "https://github.com/lisaward/autoscale-monitor",
+      "date": "2025"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Developed Payment Processing System using Django, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Django",
+        "Express.js",
+        "C#"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Gordon-Erickson Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C#",
+    "Django",
+    "Express.js",
+    "PlanetScale",
+    "Redis",
+    "Supabase",
+    "MySQL",
+    "Ansible",
+    "Helm",
+    "gRPC",
+    "Kubernetes",
+    "Railway",
+    "Cloudflare",
+    "Fly.io",
+    "AWS",
+    "Azure",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "Anthropic",
+    "Hugging Face",
+    "LLM Integration",
+    "Agile"
+  ],
+  "companies": [
+    "Airbnb",
+    "Datadog"
+  ],
+  "job_titles": [
+    "API Developer",
+    "API Developer"
+  ],
+  "universities": [
+    "TU Munich",
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2097,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:54:49.333950",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

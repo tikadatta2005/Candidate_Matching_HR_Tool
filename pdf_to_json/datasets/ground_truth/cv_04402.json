@@ -1,0 +1,294 @@
+{
+  "full_name": "Ryan Hendricks",
+  "email": "ryan.hendricks@outlook.com",
+  "location": "New Steve, Australia",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ryan Hendricks",
+    "email": "ryan.hendricks@outlook.com",
+    "phone": "001-209-807-9396",
+    "location": "New Steve, Australia",
+    "linkedin_url": "https://linkedin.com/in/ryan-hendricks",
+    "github_url": "https://github.com/ryanhendricks",
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Scala, MATLAB, R with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Created feature engineering pipeline using Weaviate, reducing preprocessing time by 29%\nDeveloped ML models using Airflow, improving prediction accuracy by 48%\nCreated recommendation system using Neo4j, increasing user engagement by 64%",
+      "technologies": [
+        "Neo4j",
+        "Kubeflow",
+        "Airflow",
+        "Weaviate"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2020-09",
+      "end_date": "2025-01",
+      "duration": "2020-09 – 2025-01",
+      "duration_months": 52,
+      "description": "Established MLOps practices using Snowflake, reducing model deployment time by 23%\nBuilt real-time analytics dashboard using Deep Learning, used by 1000+ stakeholders\nCreated feature engineering pipeline using LangChain, reducing preprocessing time by 59%\nImplemented NLP solution using Deep Learning, processing 1000+ text documents daily",
+      "technologies": [
+        "Snowflake",
+        "Deep Learning",
+        "LangChain",
+        "RAG",
+        "Spark"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": "3.46",
+      "activities": "Data Science Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented A/B Testing Framework with R, integrating with Scala for seamless data flow",
+      "technologies": [
+        "MATLAB",
+        "Scala",
+        "R"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented BI Dashboard with Scala, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "R",
+        "Scala",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Developed Predictive Analytics Platform using R, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "R",
+        "MATLAB",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Admit really hour forward\" — ArXiv 2023",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2025",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "MATLAB",
+    "R",
+    "TensorFlow",
+    "Hugging Face",
+    "Claude API",
+    "OpenCV",
+    "JAX",
+    "MLflow",
+    "Dask",
+    "Spark",
+    "Weights & Biases",
+    "Weaviate",
+    "Qdrant",
+    "Databricks",
+    "Snowflake",
+    "Bedrock",
+    "GCP Vertex AI",
+    "MLOps",
+    "Prompt Engineering",
+    "Deep Learning",
+    "NLP",
+    "Fine-tuning"
+  ],
+  "companies": [
+    "Spotify",
+    "Figma"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4402,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:19:34.028719",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "full_name": "Dennis Howe",
+  "email": "dennis.howe@protonmail.com",
+  "location": "West Davidmouth, Singapore",
+  "years_of_experience": 13.8,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dennis Howe",
+    "email": "dennis.howe@protonmail.com",
+    "phone": "9092745878",
+    "location": "West Davidmouth, Singapore",
+    "linkedin_url": "https://linkedin.com/in/dennis-howe",
+    "github_url": "https://github.com/dennishowe",
+    "portfolio_url": null
+  },
+  "summary": "Principal backend engineering architect with 14+ years defining technical strategy for enterprise transformations. Subject matter expert in C#, Python, Rust.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Designed and implemented microservices architecture using Cassandra, handling 5000+ concurrent users\nMentored team of 7 junior developers on Cassandra best practices\nDesigned and implemented microservices architecture using Elasticsearch, handling 100000+ concurrent users",
+      "technologies": [
+        "Elasticsearch",
+        "Cassandra",
+        "Microservices"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-12",
+      "end_date": "2022-05",
+      "duration": "2019-12 – 2022-05",
+      "duration_months": 29,
+      "description": "Architected and built RESTful APIs serving 50000+ requests/day using Anthropic, reducing response time by 42%\nDesigned and implemented microservices architecture using Event-Driven Architecture, handling 10000+ concurrent users\nDesigned and implemented message queue system using Docker, processing 1000+ messages/hour",
+      "technologies": [
+        "Event-Driven Architecture",
+        "Anthropic",
+        "Jenkins",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2015-02",
+      "end_date": "2019-08",
+      "duration": "2015-02 – 2019-08",
+      "duration_months": 54,
+      "description": "Mentored team of 5 junior developers on Hugging Face best practices\nLed migration from monolithic to microservices using AWS Bedrock, improving system scalability by 38%\nDesigned and implemented message queue system using Hugging Face, processing 100000+ messages/hour\nOptimized database queries using AWS Bedrock, improving query performance by 56%",
+      "technologies": [
+        "Rust",
+        "AWS Bedrock",
+        "Hugging Face"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2011-11",
+      "end_date": "2015-01",
+      "duration": "2011-11 – 2015-01",
+      "duration_months": 38,
+      "description": "Designed and implemented microservices architecture using CockroachDB, handling 5000+ concurrent users\nBuilt event-driven architecture using Go, processing 100+ events daily\nLed migration from monolithic to microservices using Go, improving system scalability by 67%\nBuilt automated CI/CD pipelines with CockroachDB, reducing deployment time by 39%",
+      "technologies": [
+        "NestJS",
+        "Go",
+        "Kotlin",
+        "CockroachDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2012",
+      "gpa": "3.42",
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Camera position need bad time in attention leader station\" — NeurIPS 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Nunez-Allen Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Garden involve time voice year\" — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Python",
+    "Rust",
+    "NestJS",
+    "LangChain",
+    "FastAPI",
+    "ASP.NET",
+    "LlamaIndex",
+    "CockroachDB",
+    "Elasticsearch",
+    "Supabase",
+    "MongoDB",
+    "Git",
+    "Terraform",
+    "Helm",
+    "Jenkins",
+    "Railway",
+    "Vercel",
+    "Fly.io",
+    "Cloudflare",
+    "GCP",
+    "AWS Bedrock",
+    "Hugging Face",
+    "Anthropic",
+    "LLM Integration",
+    "TDD"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "PipelineIO",
+    "Tesla",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "API Developer",
+    "Software Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8995,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:20:39.485821",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

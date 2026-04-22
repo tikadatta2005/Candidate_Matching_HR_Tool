@@ -1,0 +1,328 @@
+{
+  "full_name": "Justin King",
+  "email": "justin.king@gmail.com",
+  "location": "Mejiafurt, Canada",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Justin King",
+    "email": "justin.king@gmail.com",
+    "phone": "882-782-3712x06425",
+    "location": "Mejiafurt, Canada",
+    "linkedin_url": "https://linkedin.com/in/justin-king",
+    "github_url": "https://github.com/justinking",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in HCL, YAML, Rust with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Implemented container orchestration using Bash, managing 100+ containers\nImplemented container orchestration using Pulumi, managing 5000+ containers\nBuilt automated backup solution using Bash, ensuring 100% data protection\nCreated self-service provisioning portal using Pulumi, serving 1000+ engineers",
+      "technologies": [
+        "Azure",
+        "Hetzner",
+        "Bash",
+        "Ansible",
+        "Pulumi",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-11",
+      "end_date": "2025-01",
+      "duration": "2021-11 – 2025-01",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using K3s, serving 50000+ engineers\nImplemented log aggregation using Hetzner, processing 100000+ logs/day\nEstablished GitOps workflows using K3s, improving deployment frequency by 30%\nBuilt automated backup solution using K3s, ensuring 10000% data protection",
+      "technologies": [
+        "Linkerd",
+        "K3s",
+        "Hetzner"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-12",
+      "end_date": "2021-08",
+      "duration": "2019-12 – 2021-08",
+      "duration_months": 20,
+      "description": "Established GitOps workflows using Opsgenie, improving deployment frequency by 20%\nCreated monitoring and alerting system using Azure DevOps, reducing MTTR by 46%\nImplemented log aggregation using Azure DevOps, processing 10000+ logs/day\nCreated monitoring and alerting system using Azure DevOps, reducing MTTR by 62%",
+      "technologies": [
+        "Envoy",
+        "Azure DevOps",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed GitOps Workflow leveraging HCL microservices architecture with Rust for caching",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "YAML"
+      ],
+      "url": "https://github.com/justinking/graph-query-builder",
+      "date": "2020"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Built Monitoring System with YAML and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "YAML"
+      ],
+      "url": "https://github.com/justinking/config-manager",
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed Kubernetes Cluster using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Rust",
+    "ArgoCD",
+    "Helm",
+    "Envoy",
+    "Buildah",
+    "Linkerd",
+    "K3s",
+    "Argo Workflows",
+    "Azure DevOps",
+    "CircleCI",
+    "Tekton",
+    "Prometheus",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Datadog",
+    "Alibaba Cloud",
+    "Azure",
+    "TorchServe",
+    "MLflow",
+    "Seldon",
+    "Chaos Engineering",
+    "Incident Management",
+    "MLOps",
+    "GitOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "OpenAI",
+    "Snowflake",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7380,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:50:34.717425",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "full_name": "Timothy Smith",
+  "email": "timothy.smith@smith.dev",
+  "location": "Brandonmouth, Australia",
+  "years_of_experience": 13.9,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Timothy Smith",
+    "email": "timothy.smith@smith.dev",
+    "phone": "001-384-650-2712x85296",
+    "location": "Brandonmouth, Australia",
+    "linkedin_url": "https://linkedin.com/in/timothy-smith",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 14+ years defining technical strategy for enterprise transformations. Subject matter expert in Go, Python, Rust.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Implemented log aggregation using GCP, processing 500+ logs/day\nImplemented security scanning using CDK, identifying 500+ vulnerabilities\nBuilt automated backup solution using CDK, ensuring 100000% data protection",
+      "technologies": [
+        "Azure",
+        "CDK",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-11",
+      "end_date": "2021-05",
+      "duration": "2016-11 – 2021-05",
+      "duration_months": 54,
+      "description": "Created self-service provisioning portal using Envoy, serving 500+ engineers\nDesigned and implemented infrastructure as code using CDK, managing 500+ servers",
+      "technologies": [
+        "Envoy",
+        " Triton Inference Server",
+        "CDK",
+        "Platform Engineering",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2014-08",
+      "end_date": "2016-05",
+      "duration": "2014-08 – 2016-05",
+      "duration_months": 21,
+      "description": "Designed and implemented infrastructure as code using Linkerd, managing 10000+ servers\nImplemented container orchestration using K3s, managing 500+ containers\nOptimized cloud infrastructure using  Triton Inference Server, reducing costs by 28%",
+      "technologies": [
+        "Linkerd",
+        " Triton Inference Server",
+        "K3s"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2013-07",
+      "end_date": "2014-06",
+      "duration": "2013-07 – 2014-06",
+      "duration_months": 11,
+      "description": "Built automated backup solution using CDK, ensuring 1000% data protection\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 100000+ servers\nImplemented container orchestration using CDK, managing 100+ containers",
+      "technologies": [
+        "Thanos",
+        "TensorFlow Serving",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2010-12",
+      "end_date": "2013-04",
+      "duration": "2010-12 – 2013-04",
+      "duration_months": 28,
+      "description": "Designed and implemented infrastructure as code using TensorFlow Serving, managing 5000+ servers\nBuilt CI/CD pipelines using PagerDuty, reducing deployment time from 21s to 383ms\nCreated monitoring and alerting system using PowerShell, reducing MTTR by 48%",
+      "technologies": [
+        "PowerShell",
+        "TensorFlow Serving",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2011",
+      "gpa": "3.53",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Developed Infrastructure as Code using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Designed and implemented Monitoring System with Rust, integrating with Go for seamless data flow",
+      "technologies": [
+        "Python",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2019",
+      "credential_id": null
+    },
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Rust",
+    "Helm",
+    "Terraform",
+    "Linkerd",
+    "Istio",
+    "Envoy",
+    "K3s",
+    "CircleCI",
+    "Tekton",
+    "Argo Workflows",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Grafana",
+    "Thanos",
+    "Linode",
+    "Azure",
+    "GCP",
+    "Oracle Cloud",
+    "AWS",
+    "MLflow",
+    "Kale",
+    "GitOps",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "DeployFast",
+    "Vercel",
+    "Uber",
+    "Quantum Edge",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "DevOps Engineer",
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "Stanford University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6371,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:37:02.498808",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

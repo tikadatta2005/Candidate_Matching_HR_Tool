@@ -1,0 +1,292 @@
+{
+  "full_name": "Kimberly Miranda",
+  "email": "kimberly.miranda@yahoo.com",
+  "location": "Nancyland, Australia",
+  "years_of_experience": 3.5,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Miranda",
+    "email": "kimberly.miranda@yahoo.com",
+    "phone": "001-625-413-5007x87335",
+    "location": "Nancyland, Australia",
+    "linkedin_url": "https://linkedin.com/in/kimberly-miranda",
+    "github_url": "https://github.com/kimberlymiranda",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 4 years of experience designing and implementing scalable solutions using Scala, Julia, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Developed ML models using LlamaIndex, improving prediction accuracy by 61%\nBuilt end-to-end ML pipeline using DVC, processing 1000+ samples daily\nImplemented A/B testing framework using LlamaIndex, running 500+ experiments",
+      "technologies": [
+        "MongoDB",
+        "DVC",
+        "LlamaIndex",
+        "Bedrock"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2022-04",
+      "end_date": "2023-09",
+      "duration": "2022-04 – 2023-09",
+      "duration_months": 17,
+      "description": "Developed computer vision models using Weights & Biases, achieving 51% accuracy\nEstablished MLOps practices using MATLAB, reducing model deployment time by 47%\nEstablished MLOps practices using Lambda Labs, reducing model deployment time by 20%",
+      "technologies": [
+        "Pandas",
+        "Weights & Biases",
+        "MATLAB",
+        "Lambda Labs",
+        "Keras"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Kaggle Competition"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Built Data Quality Monitor using Scala and SQL, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Designed Data Quality Monitor leveraging Python microservices architecture with Go for caching",
+      "technologies": [
+        "Python",
+        "Go",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Created Feature Store leveraging Python for core functionality and SQL for optimization",
+      "technologies": [
+        "SQL",
+        "Python",
+        "Julia"
+      ],
+      "url": "https://github.com/kimberlymiranda/api-gateway",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "Julia",
+    "Python",
+    "Go",
+    "SQL",
+    "XGBoost",
+    "Keras",
+    "Pandas",
+    "MLflow",
+    "Pinecone",
+    "Snowflake",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "GCP Vertex AI",
+    "AWS SageMaker",
+    "Computer Vision",
+    "NLP",
+    "MLOps",
+    "Deep Learning",
+    "RAG"
+  ],
+  "companies": [
+    "Block",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7069,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:43:30.784365",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "full_name": "Gordon Johnson",
+  "email": "gordon.johnson@gmail.com",
+  "location": "Priceland, Japan",
+  "years_of_experience": 2.1,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gordon Johnson",
+    "email": "gordon.johnson@gmail.com",
+    "phone": "+1-598-939-9175",
+    "location": "Priceland, Japan",
+    "linkedin_url": "https://linkedin.com/in/gordon-johnson",
+    "github_url": "https://github.com/gordonjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 2 years of experience designing and implementing scalable solutions using R, SQL, LlamaIndex. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Designed data warehousing solution using Dagster, enabling analytics on 500+ records\nBuilt ML model serving infrastructure using Dagster, handling 1000+ predictions/day\nDeveloped ML models using Dagster, improving prediction accuracy by 23%\nDeveloped data visualization tools using Dagster, used by 100000+ analysts",
+      "technologies": [
+        "Statistical Modeling",
+        "Dagster",
+        "Weights & Biases"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2023-08",
+      "end_date": "2025-03",
+      "duration": "2023-08 – 2025-03",
+      "duration_months": 19,
+      "description": "Created feature engineering pipeline using OpenCV, reducing preprocessing time by 50%\nEstablished MLOps practices using NumPy, reducing model deployment time by 32%\nImplemented NLP solution using NumPy, processing 100000+ text documents daily\nDeveloped data visualization tools using Polars, used by 100+ analysts",
+      "technologies": [
+        "OpenCV",
+        "Polars",
+        "NumPy"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": "3.54",
+      "activities": "Research Assistant - ML Lab"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented ML Model Training Pipeline with SQL, integrating with R for seamless data flow",
+      "technologies": [
+        "R",
+        "SQL",
+        "LightGBM"
+      ],
+      "url": "https://github.com/gordonjohnson/code-review-bot",
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built Anomaly Detection System using SQL and Pandas, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "R",
+        "SQL",
+        "Pandas"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Data Warehouse using SQL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "R",
+        "SQL",
+        "Azure ML"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Databricks Certified Data Engineer",
+      "issuer": "Databricks",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "SQL",
+    "LlamaIndex",
+    "TensorFlow",
+    "LightGBM",
+    "Airflow",
+    "Spark",
+    "Dagster",
+    "MLflow",
+    "Pandas",
+    "BigQuery",
+    "ChromaDB",
+    "Lambda Labs",
+    "Azure ML",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "Bedrock",
+    "NLP",
+    "A/B Testing",
+    "Deep Learning"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Notion"
+  ],
+  "job_titles": [
+    "Data Scientist",
+    "Data Analyst"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6117,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:35:01.989914",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

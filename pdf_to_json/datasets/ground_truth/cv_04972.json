@@ -1,0 +1,361 @@
+{
+  "full_name": "Erik Fowler",
+  "email": "erik.fowler@fowler.dev",
+  "location": "Hernandezmouth, Germany",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Erik Fowler",
+    "email": "erik.fowler@fowler.dev",
+    "phone": "730-727-4664",
+    "location": "Hernandezmouth, Germany",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://erikfowler.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in HCL, YAML, and Python. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Implemented security scanning using Linkerd, identifying 1000+ vulnerabilities\nImplemented security scanning using Linkerd, identifying 100000+ vulnerabilities\nCreated self-service provisioning portal using VictoriaMetrics, serving 5000+ engineers",
+      "technologies": [
+        "VictoriaMetrics",
+        "Linkerd",
+        "Bash",
+        "Thanos",
+        "Infrastructure as Code"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-06",
+      "end_date": "2023-02",
+      "duration": "2021-06 – 2023-02",
+      "duration_months": 20,
+      "description": "Implemented security scanning using Chaos Engineering, identifying 100+ vulnerabilities\nDesigned and implemented infrastructure as code using Seldon, managing 500+ servers\nBuilt disaster recovery solution using HCL, achieving RTO of 470ms",
+      "technologies": [
+        "Seldon",
+        "Chaos Engineering",
+        "Azure DevOps",
+        "Bash",
+        "HCL",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-11",
+      "end_date": "2021-05",
+      "duration": "2019-11 – 2021-05",
+      "duration_months": 18,
+      "description": "Built disaster recovery solution using ArgoCD, achieving RTO of 431ms\nImplemented container orchestration using ArgoCD, managing 10000+ containers\nDesigned and implemented infrastructure as code using Podman, managing 10000+ servers",
+      "technologies": [
+        "Terraform",
+        "AWS",
+        "Podman",
+        "ArgoCD",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Implemented Log Aggregation Platform using YAML, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "Python",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Secrets Management with YAML and HCL, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "HCL",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Developed GitOps Workflow using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Python",
+    "Helm",
+    "CloudFormation",
+    "ArgoCD",
+    "Envoy",
+    "Istio",
+    "Skopeo",
+    "Jenkins",
+    "CircleCI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitHub Actions",
+    "PagerDuty",
+    "Prometheus",
+    "ELK Stack",
+    "Opsgenie",
+    "Linode",
+    "GCP",
+    "Oracle Cloud",
+    "Kale",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TorchServe",
+    "Incident Management",
+    "GitOps",
+    "Platform Engineering",
+    "SRE Practices",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Apple",
+    "PromptStack",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "TU Delft",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4972,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:25:55.222737",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

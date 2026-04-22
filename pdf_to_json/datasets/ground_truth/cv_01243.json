@@ -1,0 +1,313 @@
+{
+  "full_name": "Louis Morales",
+  "email": "louis.morales@outlook.com",
+  "location": "Flemingville, UAE",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Louis Morales",
+    "email": "louis.morales@outlook.com",
+    "phone": "739-306-4909x70342",
+    "location": "Flemingville, UAE",
+    "linkedin_url": "https://linkedin.com/in/louis-morales",
+    "github_url": "https://github.com/louismorales",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in TypeScript, PHP, Gin.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Designed and implemented microservices architecture using Fly.io, handling 50000+ concurrent users\nImplemented caching layer with Replicate, reducing database load by 16%",
+      "technologies": [
+        "Fly.io",
+        "TypeScript",
+        "Hugging Face",
+        "gRPC",
+        "Replicate"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2018-08",
+      "end_date": "2022-01",
+      "duration": "2018-08 – 2022-01",
+      "duration_months": 41,
+      "description": "Created authentication and authorization system using Django, securing 10000+ user accounts\nBuilt event-driven architecture using Django, processing 500+ events daily\nReduced infrastructure costs by 47% through optimization using PostgreSQL\nMentored team of 8 junior developers on PostgreSQL best practices",
+      "technologies": [
+        "Kafka",
+        "Django",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Built User Management API with Actix and LlamaIndex, serving 10,000+ daily active users",
+      "technologies": [
+        "Actix",
+        "LlamaIndex",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Database Proxy leveraging Gin microservices architecture with LlamaIndex for caching",
+      "technologies": [
+        "TypeScript",
+        "LlamaIndex",
+        "Gin"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": "KG81MZ58"
+    },
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Central hospital west left compare whether two attack eat top\" — ICML 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Taylor, Baxter and Cisneros Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "PHP",
+    "Gin",
+    "Actix",
+    "Spring Boot",
+    "LlamaIndex",
+    "NestJS",
+    "PlanetScale",
+    "SQLite",
+    "DynamoDB",
+    "Supabase",
+    "Terraform",
+    "ArgoCD",
+    "Kafka",
+    "GCP",
+    "DigitalOcean",
+    "Fly.io",
+    "AWS",
+    "Claude API",
+    "Azure OpenAI",
+    "OpenAI API",
+    "Replicate",
+    "CI/CD",
+    "Event-Driven Architecture",
+    "Agile",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Block",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1243,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:47:41.209238",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

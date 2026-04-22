@@ -1,0 +1,290 @@
+{
+  "full_name": "Taylor Woodard",
+  "email": "taylor.woodard@woodard.dev",
+  "location": "Danielburgh, Australia",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Taylor Woodard",
+    "email": "taylor.woodard@woodard.dev",
+    "phone": "+1-831-877-0772x309",
+    "location": "Danielburgh, Australia",
+    "linkedin_url": "https://linkedin.com/in/taylor-woodard",
+    "github_url": "https://github.com/taylorwoodard",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Julia, R, and OpenAI API. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Built end-to-end ML pipeline using Feature Engineering, processing 100+ samples daily\nDeveloped ML models using Feature Engineering, improving prediction accuracy by 50%",
+      "technologies": [
+        "Keras",
+        "AWS SageMaker",
+        "NLP",
+        "OpenAI API",
+        "Feature Engineering",
+        "PyTorch"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2021-01",
+      "end_date": "2023-09",
+      "duration": "2021-01 – 2023-09",
+      "duration_months": 32,
+      "description": "Developed data visualization tools using JAX, used by 100000+ analysts\nBuilt end-to-end ML pipeline using OpenAI API, processing 1000+ samples daily\nDeveloped data visualization tools using OpenAI API, used by 100000+ analysts",
+      "technologies": [
+        "BigQuery",
+        "OpenAI API",
+        "Claude API",
+        "LLM Evaluation",
+        "Spark",
+        "JAX"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "AI Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Created NLP Text Analyzer leveraging Julia for core functionality and NLP for optimization",
+      "technologies": [
+        "Julia",
+        "R",
+        "NLP"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Built NLP Text Analyzer using Julia and R, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Julia",
+        "R",
+        "AWS SageMaker"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Implemented Computer Vision System using GCP Vertex AI, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "R",
+        "GCP Vertex AI"
+      ],
+      "url": "https://github.com/taylorwoodard/health-check-service",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "R",
+    "OpenAI API",
+    "OpenCV",
+    "XGBoost",
+    "LightGBM",
+    "TensorFlow",
+    "NumPy",
+    "Pandas",
+    "Dagster",
+    "Redshift",
+    "Weaviate",
+    "ChromaDB",
+    "Databricks",
+    "GCP Vertex AI",
+    "Azure ML",
+    "AWS SageMaker",
+    "Deep Learning",
+    "Feature Engineering",
+    "Fine-tuning",
+    "MLOps"
+  ],
+  "companies": [
+    "PromptStack",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4103,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:16:14.511786",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

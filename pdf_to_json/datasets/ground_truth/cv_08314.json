@@ -1,0 +1,279 @@
+{
+  "full_name": "Paul Archer",
+  "email": "paul.archer@yahoo.com",
+  "location": "Rubenfurt, Netherlands",
+  "years_of_experience": 3.6,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Paul Archer",
+    "email": "paul.archer@yahoo.com",
+    "phone": "618.268.8589",
+    "location": "Rubenfurt, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/paul-archer",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 4 years building production systems. Skilled in R, Python, Julia with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Created feature engineering pipeline using Lambda Labs, reducing preprocessing time by 62%\nDeveloped ML models using OpenAI API, improving prediction accuracy by 26%\nDesigned data warehousing solution using Dask, enabling analytics on 500+ records",
+      "technologies": [
+        "Azure ML",
+        "Lambda Labs",
+        "OpenAI API",
+        "Dask"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-09",
+      "end_date": "2025-02",
+      "duration": "2023-09 – 2025-02",
+      "duration_months": 17,
+      "description": "Created feature engineering pipeline using Neptune, reducing preprocessing time by 36%\nDeveloped ML models using Neptune, improving prediction accuracy by 38%\nDeveloped ML models using Airflow, improving prediction accuracy by 36%\nDeveloped data visualization tools using Neptune, used by 10000+ analysts",
+      "technologies": [
+        "Neptune",
+        "Airflow",
+        "DVC",
+        "Snowflake"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2021-08",
+      "end_date": "2023-03",
+      "duration": "2021-08 – 2023-03",
+      "duration_months": 19,
+      "description": "Built end-to-end ML pipeline using Deep Learning, processing 1000+ samples daily\nDeveloped computer vision models using Hugging Face Endpoints, achieving 58% accuracy",
+      "technologies": [
+        "DVC",
+        "Deep Learning",
+        "Spark",
+        "Hugging Face Endpoints"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Cobb and Sons Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Python",
+    "Julia",
+    "MATLAB",
+    "LightGBM",
+    "OpenCV",
+    "PyTorch",
+    "NumPy",
+    "Neptune",
+    "Kubeflow",
+    "Weaviate",
+    "PostgreSQL",
+    "BigQuery",
+    "Neo4j",
+    "MongoDB",
+    "Databricks",
+    "Azure ML",
+    "AWS SageMaker",
+    "Bedrock",
+    "Deep Learning",
+    "Statistical Modeling",
+    "MLOps"
+  ],
+  "companies": [
+    "Block",
+    "PromptStack",
+    "Palantir"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "AI Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8314,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:11:44.336562",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

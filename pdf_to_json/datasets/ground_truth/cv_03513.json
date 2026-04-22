@@ -1,0 +1,310 @@
+{
+  "full_name": "Rebecca Jones",
+  "email": "rebecca.jones@gmail.com",
+  "location": "South Elizabethfurt, Germany",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Rebecca Jones",
+    "email": "rebecca.jones@gmail.com",
+    "phone": "655.325.6767x87905",
+    "location": "South Elizabethfurt, Germany",
+    "linkedin_url": null,
+    "github_url": "https://github.com/rebeccajones",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using Go, C#, Node.js. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Reduced infrastructure costs by 38% through optimization using Nginx\nMentored team of 5 junior developers on C# best practices\nMentored team of 7 junior developers on OpenAI API best practices\nDesigned and implemented message queue system using Nginx, processing 100000+ messages/hour",
+      "technologies": [
+        "ArgoCD",
+        "OpenAI API",
+        "C#",
+        "Nginx"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-11",
+      "end_date": "2025-08",
+      "duration": "2021-11 – 2025-08",
+      "duration_months": 45,
+      "description": "Optimized database queries using Google Gemini, improving query performance by 51%\nLed migration from monolithic to microservices using Vercel, improving system scalability by 62%\nReduced infrastructure costs by 22% through optimization using Vercel\nDesigned and implemented message queue system using Gin, processing 5000+ messages/hour",
+      "technologies": [
+        "Gin",
+        "Google Gemini",
+        "Vercel",
+        "PostgreSQL",
+        "Git"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": "3.79",
+      "activities": null
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": "3.62",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Designed Cache Layer leveraging LlamaIndex microservices architecture with C# for caching",
+      "technologies": [
+        "Actix",
+        "C#",
+        "LlamaIndex"
+      ],
+      "url": "https://github.com/rebeccajones/resume-parser",
+      "date": "2022"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Designed Payment Processing System leveraging Node.js microservices architecture with LlamaIndex for caching",
+      "technologies": [
+        "Node.js",
+        "LlamaIndex",
+        "Go"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Implemented Notification Service using Java, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Java",
+        "Go",
+        "C#"
+      ],
+      "url": "https://github.com/rebeccajones/resume-parser",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Kemp, Miller and Howard Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "C#",
+    "Node.js",
+    "Java",
+    "Rust",
+    "LlamaIndex",
+    "Actix",
+    "Neon",
+    "DynamoDB",
+    "gRPC",
+    "Nginx",
+    "Kubernetes",
+    "RabbitMQ",
+    "Fly.io",
+    "DigitalOcean",
+    "Render",
+    "Google Gemini",
+    "Replicate",
+    "OpenAI API",
+    "CI/CD",
+    "Agile",
+    "Event-Driven Architecture",
+    "GraphQL"
+  ],
+  "companies": [
+    "Notion",
+    "Supabase"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3513,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:09:33.883951",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

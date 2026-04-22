@@ -1,0 +1,335 @@
+{
+  "full_name": "Susan Solomon",
+  "email": "susan.solomon@outlook.com",
+  "location": "Lake Davidbury, Brazil",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Susan Solomon",
+    "email": "susan.solomon@outlook.com",
+    "phone": "577-906-9053",
+    "location": "Lake Davidbury, Brazil",
+    "linkedin_url": "https://linkedin.com/in/susan-solomon",
+    "github_url": "https://github.com/susansolomon",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 5 years building production systems. Skilled in Java, TypeScript, C# with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2025-07",
+      "end_date": "Present",
+      "duration": "2025-07 – Present",
+      "duration_months": 8,
+      "description": "Built event-driven architecture using GitHub Actions, processing 100000+ events daily\nArchitected and built RESTful APIs serving 500+ requests/day using GitHub Actions, reducing response time by 25%\nMentored team of 2 junior developers on CI/CD best practices",
+      "technologies": [
+        "CI/CD",
+        "GCP",
+        "GitHub Actions",
+        "Python",
+        "RabbitMQ"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-11",
+      "end_date": "2025-05",
+      "duration": "2024-11 – 2025-05",
+      "duration_months": 6,
+      "description": "Designed and implemented microservices architecture using Gin, handling 500+ concurrent users\nDesigned and implemented microservices architecture using AWS, handling 5000+ concurrent users",
+      "technologies": [
+        "Scrum",
+        "GCP",
+        "Gin",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-12",
+      "end_date": "2024-10",
+      "duration": "2021-12 – 2024-10",
+      "duration_months": 34,
+      "description": "Built automated CI/CD pipelines with Kubernetes, reducing deployment time by 52%\nReduced infrastructure costs by 33% through optimization using NestJS\nDeveloped real-time data processing pipeline using Railway, handling 5000+ events/second",
+      "technologies": [
+        "Kubernetes",
+        "DigitalOcean",
+        "Railway",
+        "Vercel",
+        "NestJS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2020-09",
+      "end_date": "2021-07",
+      "duration": "2020-09 – 2021-07",
+      "duration_months": 10,
+      "description": "Built automated CI/CD pipelines with Gin, reducing deployment time by 22%\nBuilt automated CI/CD pipelines with Django, reducing deployment time by 38%\nLed migration from monolithic to microservices using AWS Bedrock, improving system scalability by 55%",
+      "technologies": [
+        "Gin",
+        "AWS Bedrock",
+        "Git",
+        "Neon",
+        "Django",
+        "RabbitMQ"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Dinner short particular south reality same try throughout\" — EMNLP 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Valenzuela, Huynh and Russell Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "TypeScript",
+    "C#",
+    "Go",
+    "Gin",
+    "Spring Boot",
+    "Rails",
+    "Actix",
+    "PostgreSQL",
+    "Cassandra",
+    "Kubernetes",
+    "Jenkins",
+    "gRPC",
+    "Kafka",
+    "Docker",
+    "Render",
+    "AWS",
+    "Heroku",
+    "Cloudflare",
+    "GCP",
+    "Azure OpenAI",
+    "Replicate",
+    "OpenAI API",
+    "Anthropic",
+    "AWS Bedrock",
+    "Event-Driven Architecture",
+    "Microservices",
+    "Scrum"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Microsoft",
+    "PipelineIO",
+    "Notion"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Platform Engineer",
+    "AI Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3271,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:06:51.985243",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

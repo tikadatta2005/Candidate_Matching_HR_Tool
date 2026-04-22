@@ -1,0 +1,295 @@
+{
+  "full_name": "Joshua Franklin",
+  "email": "joshua.franklin@yahoo.com",
+  "location": "Sanderschester, France",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joshua Franklin",
+    "email": "joshua.franklin@yahoo.com",
+    "phone": "522.842.8497",
+    "location": "Sanderschester, France",
+    "linkedin_url": "https://linkedin.com/in/joshua-franklin",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in SQL, Scala, R with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Created recommendation system using Airflow, increasing user engagement by 42%\nDesigned data warehousing solution using Scala, enabling analytics on 100000+ records",
+      "technologies": [
+        "OpenCV",
+        "Airflow",
+        "OpenAI API",
+        "Julia",
+        "Scala"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2020-10",
+      "end_date": "2022-04",
+      "duration": "2020-10 – 2022-04",
+      "duration_months": 18,
+      "description": "Built end-to-end ML pipeline using NumPy, processing 50000+ samples daily\nBuilt real-time analytics dashboard using SQL, used by 5000+ stakeholders",
+      "technologies": [
+        "SQL",
+        "LlamaIndex",
+        "MongoDB",
+        "NumPy",
+        "A/B Testing",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Analytics Club"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Built BI Dashboard with Go and Scala, serving 10,000+ daily active users",
+      "technologies": [
+        "Scala",
+        "Go",
+        "R"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Designed and implemented Feature Store with R, integrating with Scala for seamless data flow",
+      "technologies": [
+        "Go",
+        "R",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Built NLP Text Analyzer with SQL and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Scala",
+        "Go",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Scala",
+    "R",
+    "Go",
+    "XGBoost",
+    "Keras",
+    "OpenAI API",
+    "Dagster",
+    "Kubeflow",
+    "Weights & Biases",
+    "Polars",
+    "Spark",
+    "PostgreSQL",
+    "Qdrant",
+    "Snowflake",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "Lambda Labs",
+    "Statistical Modeling",
+    "Computer Vision",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "ParseLab",
+    "Palantir"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4408,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:19:37.982218",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

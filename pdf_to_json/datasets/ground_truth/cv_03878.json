@@ -1,0 +1,309 @@
+{
+  "full_name": "Brianna Sullivan",
+  "email": "brianna.sullivan@yahoo.com",
+  "location": "West Randymouth, Netherlands",
+  "years_of_experience": 3.6,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brianna Sullivan",
+    "email": "brianna.sullivan@yahoo.com",
+    "phone": "+1-881-492-8108x717",
+    "location": "West Randymouth, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/brianna-sullivan",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level cybersecurity specialist with 4 years building production systems. Skilled in Go, C, Sigma with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Built incident response automation using Nessus, reducing recovery time by 61%\nCreated security awareness training using Snort, reducing phishing clicks by 67%\nImplemented SIEM solution using Snort, processing 100000+ logs/day\nBuilt secure CI/CD pipeline using Trivy, preventing 100+ security issues",
+      "technologies": [
+        "Nessus",
+        "Snort",
+        "Trivy"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2022-05",
+      "end_date": "2022-11",
+      "duration": "2022-05 – 2022-11",
+      "duration_months": 6,
+      "description": "Implemented encryption solution using Figma, protecting 10000+ records\nImplemented encryption solution using Angular, protecting 10000+ records\nDesigned zero-trust architecture using Python, securing 10000+ endpoints\nCreated vulnerability management program using AWS Security Hub, reducing CVEs by 61%",
+      "technologies": [
+        "Python",
+        "Suricata",
+        "AWS Security Hub",
+        "Incident Response"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Ethical Hacking Club"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2022",
+      "gpa": "3.48",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Security Audit System using Burp Suite and Suricata, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Snort",
+        "Suricata",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created Security Audit System leveraging C for core functionality and Sigma for optimization",
+      "technologies": [
+        "C",
+        "Sigma",
+        "Suricata"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed Malware Detection leveraging C microservices architecture with Suricata for caching",
+      "technologies": [
+        "Suricata",
+        "Burp Suite",
+        "C"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2025",
+      "credential_id": "BK88KB68"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ramirez Inc Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "C",
+    "Sigma",
+    "Snort",
+    "OWASP ZAP",
+    "Suricata",
+    "Burp Suite",
+    "Nmap",
+    "Hashicorp Vault",
+    "Wireshark",
+    "CrowdStrike",
+    "Trivy",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "Elasticsearch",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Incident Response",
+    "OWASP Top 10",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "HashiCorp",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "University of Washington",
+    "NUS"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3878,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:13:42.089781",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

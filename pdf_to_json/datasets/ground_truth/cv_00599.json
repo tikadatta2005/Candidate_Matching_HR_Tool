@@ -1,0 +1,374 @@
+{
+  "full_name": "Lisa Moss",
+  "email": "lisa.moss@protonmail.com",
+  "location": "Lake Edward, Australia",
+  "years_of_experience": 11.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Moss",
+    "email": "lisa.moss@protonmail.com",
+    "phone": "7117100051",
+    "location": "Lake Edward, Australia",
+    "linkedin_url": "https://linkedin.com/in/lisa-moss",
+    "github_url": "https://github.com/lisamoss",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Go, Python, and YAML. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Built disaster recovery solution using Alibaba Cloud, achieving RTO of 419ms\nOptimized cloud infrastructure using MLOps, reducing costs by 58%",
+      "technologies": [
+        "MLOps",
+        "Datadog",
+        "Platform Engineering",
+        "CloudFormation",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-06",
+      "end_date": "2022-05",
+      "duration": "2021-06 – 2022-05",
+      "duration_months": 11,
+      "description": "Implemented container orchestration using Crossplane, managing 5000+ containers\nBuilt disaster recovery solution using GitOps, achieving RTO of 329ms",
+      "technologies": [
+        "GitOps",
+        "Linode",
+        "Docker",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2017-10",
+      "end_date": "2021-04",
+      "duration": "2017-10 – 2021-04",
+      "duration_months": 42,
+      "description": "Implemented container orchestration using Azure DevOps, managing 10000+ containers\nOptimized cloud infrastructure using Chaos Engineering, reducing costs by 59%\nCreated monitoring and alerting system using Skopeo, reducing MTTR by 32%",
+      "technologies": [
+        "Chaos Engineering",
+        "Prometheus",
+        "Azure DevOps",
+        "GitLab CI",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2014-03",
+      "end_date": "2017-06",
+      "duration": "2014-03 – 2017-06",
+      "duration_months": 39,
+      "description": "Established GitOps workflows using Istio, improving deployment frequency by 24%\nBuilt automated backup solution using Pulumi, ensuring 10000% data protection\nBuilt disaster recovery solution using GitOps, achieving RTO of 414ms\nBuilt CI/CD pipelines using GitOps, reducing deployment time from 11s to 409ms",
+      "technologies": [
+        "GitOps",
+        "Platform Engineering",
+        "Pulumi",
+        "TorchServe",
+        "Istio",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": "2.89",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Developed Auto-scaling Solution using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented GitOps Workflow with PowerShell, integrating with Go for seamless data flow",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "Go"
+      ],
+      "url": "https://github.com/lisamoss/real-time-analytics-engine",
+      "date": "2021"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Auto-scaling Solution leveraging Go microservices architecture with YAML for caching",
+      "technologies": [
+        "YAML",
+        "Python",
+        "Go"
+      ],
+      "url": "https://github.com/lisamoss/autoscale-monitor",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Parker Inc Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "YAML",
+    "PowerShell",
+    "CDK",
+    "Pulumi",
+    "Kubernetes",
+    "K3s",
+    "Podman",
+    "Docker",
+    "Linkerd",
+    "Jenkins",
+    "GitLab CI",
+    "Argo Workflows",
+    "Tekton",
+    "Datadog",
+    "Grafana",
+    "ELK Stack",
+    "Oracle Cloud",
+    "Linode",
+    "Alibaba Cloud",
+    "Azure",
+    "Kale",
+    "MLflow",
+    "Platform Engineering",
+    "GitOps",
+    "Incident Management",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Block",
+    "ScaleGrid",
+    "DeployFast",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 599,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:42:18.464998",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

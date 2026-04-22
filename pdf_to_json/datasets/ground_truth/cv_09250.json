@@ -1,0 +1,360 @@
+{
+  "full_name": "David Jimenez",
+  "email": "david.jimenez@jimenez.dev",
+  "location": "South Paul, Singapore",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Jimenez",
+    "email": "david.jimenez@jimenez.dev",
+    "phone": "(282)920-2741",
+    "location": "South Paul, Singapore",
+    "linkedin_url": "https://linkedin.com/in/david-jimenez",
+    "github_url": "https://github.com/davidjimenez",
+    "portfolio_url": "https://davidjimenez.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in YAML, Go, Crossplane. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Built automated backup solution using Go, ensuring 5000% data protection\nBuilt automated backup solution using K3s, ensuring 100000% data protection",
+      "technologies": [
+        "K3s",
+        "Pulumi",
+        "Go",
+        "MLflow",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-12",
+      "end_date": "2025-01",
+      "duration": "2022-12 – 2025-01",
+      "duration_months": 25,
+      "description": "Implemented log aggregation using Incident Management, processing 100+ logs/day\nEstablished chaos engineering practices using Terraform, improving system resilience",
+      "technologies": [
+        "CDK",
+        "GCP",
+        "Tekton",
+        "Terraform",
+        "MLflow",
+        "Incident Management"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-01",
+      "end_date": "2022-08",
+      "duration": "2019-01 – 2022-08",
+      "duration_months": 43,
+      "description": "Created monitoring and alerting system using Infrastructure as Code, reducing MTTR by 26%\nCreated self-service provisioning portal using Buildah, serving 5000+ engineers",
+      "technologies": [
+        "Infrastructure as Code",
+        "Buildah",
+        "Jenkins",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-11",
+      "end_date": "2018-11",
+      "duration": "2015-11 – 2018-11",
+      "duration_months": 36,
+      "description": "Designed and implemented infrastructure as code using Ansible, managing 100+ servers\nBuilt disaster recovery solution using Ansible, achieving RTO of 162ms\nCreated self-service provisioning portal using Ansible, serving 500+ engineers",
+      "technologies": [
+        "CDK",
+        "Ansible",
+        "Chaos Engineering",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2014-12",
+      "end_date": "2015-08",
+      "duration": "2014-12 – 2015-08",
+      "duration_months": 8,
+      "description": "Built disaster recovery solution using SRE Practices, achieving RTO of 54ms\nCreated monitoring and alerting system using Helm, reducing MTTR by 36%\nOptimized cloud infrastructure using Helm, reducing costs by 70%\nImplemented security scanning using SRE Practices, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "Helm",
+        "Linode",
+        "SRE Practices",
+        "Kubeflow",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": "2.92",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Kubernetes Cluster with Go and YAML, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "Go",
+        "GCP"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Implemented Observability Dashboard using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "Go",
+        "GitHub Actions"
+      ],
+      "url": "https://github.com/davidjimenez/config-manager",
+      "date": "2025"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Auto-scaling Solution leveraging Datadog microservices architecture with YAML for caching",
+      "technologies": [
+        "YAML",
+        "Go",
+        "Datadog"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jones, Ray and Cox Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Go",
+    "Crossplane",
+    "CloudFormation",
+    "Docker",
+    "Istio",
+    "Linkerd",
+    "GitLab CI",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Tekton",
+    "Opsgenie",
+    "Grafana",
+    "Datadog",
+    "Alibaba Cloud",
+    "GCP",
+    "Linode",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Kubeflow",
+    "TorchServe",
+    "Zero Trust",
+    "Incident Management"
+  ],
+  "companies": [
+    "ModelShip",
+    "HashiCorp",
+    "Quantum Edge",
+    "Datadog",
+    "Tesla"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Platform Engineer",
+    "Platform Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9250,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:23:06.675755",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

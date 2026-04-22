@@ -1,0 +1,290 @@
+{
+  "full_name": "Gary Silva",
+  "email": "gary.silva@protonmail.com",
+  "location": "North Andrewfurt, UAE",
+  "years_of_experience": 5.6,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gary Silva",
+    "email": "gary.silva@protonmail.com",
+    "phone": "(779)518-4237",
+    "location": "North Andrewfurt, UAE",
+    "linkedin_url": "https://linkedin.com/in/gary-silva",
+    "github_url": "https://github.com/garysilva",
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in PHP, Rust, FastAPI with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Led migration from monolithic to microservices using Anthropic, improving system scalability by 50%\nLed migration from monolithic to microservices using Flask, improving system scalability by 41%",
+      "technologies": [
+        "Go",
+        "Cloudflare",
+        "Flask",
+        "Rails",
+        "Anthropic"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-03",
+      "end_date": "2023-11",
+      "duration": "2020-03 – 2023-11",
+      "duration_months": 44,
+      "description": "Built event-driven architecture using Actix, processing 100+ events daily\nDesigned and implemented message queue system using Replicate, processing 10000+ messages/hour\nOptimized database queries using Replicate, improving query performance by 66%\nLed migration from monolithic to microservices using Actix, improving system scalability by 47%",
+      "technologies": [
+        "CI/CD",
+        "Actix",
+        "AWS",
+        "Replicate"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Implemented Payment Processing System using PHP, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "PHP",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Rust",
+    "FastAPI",
+    "FastAPI",
+    "Spring Boot",
+    "Django",
+    "Gin",
+    "PlanetScale",
+    "Cassandra",
+    "Supabase",
+    "CockroachDB",
+    "Elasticsearch",
+    "Jenkins",
+    "Ansible",
+    "Render",
+    "DigitalOcean",
+    "AWS",
+    "Azure",
+    "Heroku",
+    "Anthropic",
+    "Claude API",
+    "AWS Bedrock",
+    "LLM Integration",
+    "GraphQL",
+    "Scrum",
+    "Microservices"
+  ],
+  "companies": [
+    "Datadog",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9837,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:28:39.967823",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

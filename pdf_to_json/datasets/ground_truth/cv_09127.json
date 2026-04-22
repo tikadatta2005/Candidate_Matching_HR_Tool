@@ -1,0 +1,337 @@
+{
+  "full_name": "Theresa Parker",
+  "email": "theresa.parker@outlook.com",
+  "location": "Lopezchester, Netherlands",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Theresa Parker",
+    "email": "theresa.parker@outlook.com",
+    "phone": "+1-833-503-2774",
+    "location": "Lopezchester, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/theresa-parker",
+    "github_url": "https://github.com/theresaparker",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Go, YAML, and PowerShell. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Implemented container orchestration using GCP, managing 5000+ containers\nBuilt CI/CD pipelines using Skopeo, reducing deployment time from 10s to 95ms\nEstablished chaos engineering practices using GCP, improving system resilience\nCreated monitoring and alerting system using GCP, reducing MTTR by 45%",
+      "technologies": [
+        "Helm",
+        "GCP",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-11",
+      "end_date": "2022-10",
+      "duration": "2019-11 – 2022-10",
+      "duration_months": 35,
+      "description": "Built CI/CD pipelines using Buildah, reducing deployment time from 30s to 232ms\nBuilt disaster recovery solution using Linkerd, achieving RTO of 453ms\nOptimized cloud infrastructure using Buildah, reducing costs by 68%\nImplemented log aggregation using Buildah, processing 5000+ logs/day",
+      "technologies": [
+        "Buildah",
+        "Tekton",
+        "Ansible",
+        "Linkerd",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-05",
+      "end_date": "2019-07",
+      "duration": "2017-05 – 2019-07",
+      "duration_months": 26,
+      "description": "Built automated backup solution using CircleCI, ensuring 5000% data protection\nDesigned and implemented infrastructure as code using PagerDuty, managing 1000+ servers\nDesigned and implemented infrastructure as code using CircleCI, managing 5000+ servers",
+      "technologies": [
+        "PowerShell",
+        "HCL",
+        "CircleCI",
+        "TensorFlow Serving",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed CI/CD Pipeline leveraging YAML microservices architecture with Go for caching",
+      "technologies": [
+        "PowerShell",
+        "YAML",
+        "Go"
+      ],
+      "url": "https://github.com/theresaparker/autoscale-monitor",
+      "date": "2021"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Disaster Recovery System with YAML and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "YAML"
+      ],
+      "url": "https://github.com/theresaparker/datapipe-cli",
+      "date": "2020"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Developed Log Aggregation Platform using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "YAML"
+      ],
+      "url": "https://github.com/theresaparker/smartcache",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "3D printing",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "YAML",
+    "PowerShell",
+    "ArgoCD",
+    "Pulumi",
+    "CloudFormation",
+    "Ansible",
+    "Podman",
+    "Linkerd",
+    "CircleCI",
+    "GitLab CI",
+    "Jenkins",
+    "Argo Workflows",
+    "Thanos",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "MLflow",
+    "Kubeflow",
+    "Kale",
+    "TensorFlow Serving",
+    "Incident Management",
+    "GitOps",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Block",
+    "Palantir",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9127,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:21:56.191709",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

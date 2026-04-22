@@ -1,0 +1,283 @@
+{
+  "full_name": "James Wright",
+  "email": "james.wright@outlook.com",
+  "location": "New Nicole, Germany",
+  "years_of_experience": 3.5,
+  "seniority_level": "mid",
+  "primary_domain": "Mobile Development",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Wright",
+    "email": "james.wright@outlook.com",
+    "phone": "(728)958-4981x1457",
+    "location": "New Nicole, Germany",
+    "linkedin_url": "https://linkedin.com/in/james-wright",
+    "github_url": "https://github.com/jameswright",
+    "portfolio_url": "https://jameswright.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Java, Kotlin, and UIKit. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Mobile Developer",
+      "title": "Mobile Developer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Built AR/VR features using AWS Amplify, increasing user retention by 23%\nBuilt offline-first architecture using Firebase Firestore, improving app responsiveness by 37%",
+      "technologies": [
+        "React Native",
+        "Firebase Firestore",
+        "Gradle",
+        "Supabase",
+        "AWS Amplify",
+        "SwiftUI"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "React Native Developer",
+      "title": "React Native Developer",
+      "start_date": "2022-04",
+      "end_date": "2024-12",
+      "duration": "2022-04 – 2024-12",
+      "duration_months": 32,
+      "description": "Optimized app performance using TypeScript, reducing battery consumption by 32%\nImplemented app streaming using Dart, reducing download size by 53%",
+      "technologies": [
+        "TypeScript",
+        "Dart",
+        "Clean Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "iOS Developer"
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "UIKit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Expo",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jetpack Compose",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "KMP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Android Studio",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Xcode",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CocoaPods",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestFlight",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase Firestore",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RevenueCat",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MVVM",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Clean Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD for Mobile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Offline-First",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed Mobile CI/CD leveraging Jetpack Compose microservices architecture with KMP for caching",
+      "technologies": [
+        "Jetpack Compose",
+        "KMP",
+        "Expo"
+      ],
+      "url": "https://github.com/jameswright/graph-query-builder",
+      "date": "2024"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Created App Analytics leveraging KMP for core functionality and Jetpack Compose for optimization",
+      "technologies": [
+        "KMP",
+        "Expo",
+        "Jetpack Compose"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Kotlin",
+    "UIKit",
+    "Expo",
+    "Jetpack Compose",
+    "KMP",
+    "Android Studio",
+    "Xcode",
+    "Firebase",
+    "CocoaPods",
+    "TestFlight",
+    "Firebase Firestore",
+    "SQLite",
+    "Firebase",
+    "AWS Amplify",
+    "RevenueCat",
+    "Supabase",
+    "MVVM",
+    "Clean Architecture",
+    "CI/CD for Mobile",
+    "Offline-First",
+    "App Store Optimization"
+  ],
+  "companies": [
+    "ModelShip",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Mobile Developer",
+    "React Native Developer"
+  ],
+  "universities": [
+    "McGill University",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3389,
+    "tier": "T2",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T13:08:09.842289",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

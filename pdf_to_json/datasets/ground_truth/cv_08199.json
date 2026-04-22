@@ -1,0 +1,339 @@
+{
+  "full_name": "Marie Hartman",
+  "email": "marie.hartman@protonmail.com",
+  "location": "Millerchester, Canada",
+  "years_of_experience": 6.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Marie Hartman",
+    "email": "marie.hartman@protonmail.com",
+    "phone": "(837)982-5793x90900",
+    "location": "Millerchester, Canada",
+    "linkedin_url": "https://linkedin.com/in/marie-hartman",
+    "github_url": "https://github.com/mariehartman",
+    "portfolio_url": "https://mariehartman.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Rust, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Built disaster recovery solution using Argo Workflows, achieving RTO of 339ms\nCreated monitoring and alerting system using AWS, reducing MTTR by 53%\nImplemented log aggregation using Argo Workflows, processing 100+ logs/day\nEstablished chaos engineering practices using AWS, improving system resilience",
+      "technologies": [
+        "Argo Workflows",
+        "Ansible",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-01",
+      "end_date": "2024-10",
+      "duration": "2022-01 – 2024-10",
+      "duration_months": 33,
+      "description": "Created monitoring and alerting system using Terraform, reducing MTTR by 70%\nBuilt CI/CD pipelines using Terraform, reducing deployment time from 7s to 225ms\nDesigned and implemented infrastructure as code using GitHub Actions, managing 1000+ servers\nOptimized cloud infrastructure using GitHub Actions, reducing costs by 25%",
+      "technologies": [
+        "Terraform",
+        "Azure",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-04",
+      "end_date": "2021-10",
+      "duration": "2020-04 – 2021-10",
+      "duration_months": 18,
+      "description": "Optimized cloud infrastructure using Thanos, reducing costs by 47%\nOptimized cloud infrastructure using Alibaba Cloud, reducing costs by 60%\nEstablished chaos engineering practices using Thanos, improving system resilience\nImplemented container orchestration using Alibaba Cloud, managing 1000+ containers",
+      "technologies": [
+        "Pulumi",
+        "Thanos",
+        "Buildah",
+        "SRE Practices",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-07",
+      "end_date": "2019-11",
+      "duration": "2018-07 – 2019-11",
+      "duration_months": 16,
+      "description": "Optimized cloud infrastructure using HCL, reducing costs by 69%\nCreated self-service provisioning portal using AWS, serving 5000+ engineers\nCreated monitoring and alerting system using AWS, reducing MTTR by 62%",
+      "technologies": [
+        "AWS",
+        "HCL",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": "3.11",
+      "activities": null
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented Chaos Engineering Framework with Rust, integrating with Go for seamless data flow",
+      "technologies": [
+        "Go",
+        "Rust",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2023",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Brennan Ltd Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Python",
+    "HCL",
+    "Go",
+    "Helm",
+    "Ansible",
+    "Docker",
+    "Envoy",
+    "Podman",
+    "Skopeo",
+    "CircleCI",
+    "Jenkins",
+    "Tekton",
+    "Argo Workflows",
+    "Opsgenie",
+    "Thanos",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Zero Trust",
+    "MLOps"
+  ],
+  "companies": [
+    "Datadog",
+    "Cloudflare",
+    "Quantum Edge",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "Release Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "University of Washington",
+    "Columbia University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8199,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:09:09.002103",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

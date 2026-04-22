@@ -1,0 +1,307 @@
+{
+  "full_name": "Mercedes Davis",
+  "email": "mercedes.davis@gmail.com",
+  "location": "Lake Tiffanyburgh, Australia",
+  "years_of_experience": 4.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mercedes Davis",
+    "email": "mercedes.davis@gmail.com",
+    "phone": "+1-831-664-1199x1365",
+    "location": "Lake Tiffanyburgh, Australia",
+    "linkedin_url": "https://linkedin.com/in/mercedes-davis",
+    "github_url": "https://github.com/mercedesdavis",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Rust, Bash, Crossplane with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Established chaos engineering practices using CDK, improving system resilience\nEstablished GitOps workflows using Grafana, improving deployment frequency by 67%\nCreated monitoring and alerting system using Grafana, reducing MTTR by 41%\nDesigned and implemented infrastructure as code using CDK, managing 50000+ servers",
+      "technologies": [
+        "CDK",
+        "Istio",
+        "CloudFormation",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-11",
+      "end_date": "2023-12",
+      "duration": "2021-11 – 2023-12",
+      "duration_months": 25,
+      "description": "Built CI/CD pipelines using DigitalOcean, reducing deployment time from 14s to 104ms\nCreated monitoring and alerting system using Incident Management, reducing MTTR by 34%\nBuilt disaster recovery solution using DigitalOcean, achieving RTO of 451ms",
+      "technologies": [
+        "Incident Management",
+        "DigitalOcean",
+        "ArgoCD",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2022",
+      "gpa": "2.82",
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": "3.75",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2022",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Crossplane",
+    "Terraform",
+    "Ansible",
+    "ArgoCD",
+    "CloudFormation",
+    "Kubernetes",
+    "Buildah",
+    "Istio",
+    "Linkerd",
+    "Skopeo",
+    "GitLab CI",
+    "CircleCI",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "PagerDuty",
+    "Thanos",
+    "GCP",
+    "AWS",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Kubeflow",
+    "Seldon",
+    "MLflow",
+    "Kale",
+    " Triton Inference Server",
+    "MLOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "HashiCorp",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2320,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:56:40.330560",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "full_name": "Hannah Mercado",
+  "email": "hannah.mercado@mercado.dev",
+  "location": "South Kaylaberg, Brazil",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Hannah Mercado",
+    "email": "hannah.mercado@mercado.dev",
+    "phone": "001-411-792-5058x368",
+    "location": "South Kaylaberg, Brazil",
+    "linkedin_url": "https://linkedin.com/in/hannah-mercado",
+    "github_url": null,
+    "portfolio_url": "https://hannahmercado.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in YAML, Python, Go with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Implemented container orchestration using MLOps, managing 1000+ containers\nImplemented log aggregation using Zero Trust, processing 100000+ logs/day\nEstablished chaos engineering practices using MLOps, improving system resilience\nEstablished GitOps workflows using PowerShell, improving deployment frequency by 21%",
+      "technologies": [
+        "PowerShell",
+        "Argo Workflows",
+        "MLOps",
+        "Zero Trust",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-02",
+      "end_date": "2021-09",
+      "duration": "2021-02 – 2021-09",
+      "duration_months": 7,
+      "description": "Optimized cloud infrastructure using ArgoCD, reducing costs by 26%\nImplemented security scanning using Thanos, identifying 5000+ vulnerabilities\nImplemented container orchestration using Platform Engineering, managing 100000+ containers",
+      "technologies": [
+        "K3s",
+        "Oracle Cloud",
+        "Thanos",
+        "Platform Engineering",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-09",
+      "end_date": "2020-11",
+      "duration": "2018-09 – 2020-11",
+      "duration_months": 26,
+      "description": "Established chaos engineering practices using YAML, improving system resilience\nEstablished GitOps workflows using YAML, improving deployment frequency by 36%\nCreated self-service provisioning portal using Istio, serving 10000+ engineers",
+      "technologies": [
+        "GitOps",
+        "Hetzner",
+        "HCL",
+        "Istio",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.40",
+      "activities": null
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Secrets Management with Go, integrating with Python for seamless data flow",
+      "technologies": [
+        "Go",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Kubernetes Cluster with Go and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sellers-Buckley Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "Go",
+    "Bash",
+    "CDK",
+    "CloudFormation",
+    "Helm",
+    "Pulumi",
+    "Terraform",
+    "Buildah",
+    "Podman",
+    "GitLab CI",
+    "Argo Workflows",
+    "CircleCI",
+    "Jenkins",
+    "Tekton",
+    "Grafana",
+    "PagerDuty",
+    "Opsgenie",
+    "Thanos",
+    "VictoriaMetrics",
+    "Hetzner",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Kale",
+    "TorchServe",
+    "Kubeflow",
+    " Triton Inference Server",
+    "Seldon",
+    "MLOps",
+    "SRE Practices",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Anthropic",
+    "CloudNova",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3537,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:09:49.879627",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

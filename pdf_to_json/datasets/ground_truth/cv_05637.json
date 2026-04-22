@@ -1,0 +1,283 @@
+{
+  "full_name": "Cheyenne Gonzalez",
+  "email": "cheyenne.gonzalez@outlook.com",
+  "location": "Michaelburgh, France",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "Frontend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Cheyenne Gonzalez",
+    "email": "cheyenne.gonzalez@outlook.com",
+    "phone": "001-395-603-7547x68590",
+    "location": "Michaelburgh, France",
+    "linkedin_url": "https://linkedin.com/in/cheyenne-gonzalez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Dart, JavaScript, and Tailwind CSS. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Created accessible UI components using Bootstrap, achieving WCAG AA compliance\nBuilt reusable component library using Jest, used by 500+ developers\nBuilt reusable component library using Jest, used by 100000+ developers",
+      "technologies": [
+        "Cypress",
+        "IndexedDB",
+        "Bootstrap",
+        "Jest",
+        "Svelte",
+        "Prettier"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "React Developer",
+      "title": "React Developer",
+      "start_date": "2019-05",
+      "end_date": "2022-08",
+      "duration": "2019-05 – 2022-08",
+      "duration_months": 39,
+      "description": "Implemented automated testing framework using Angular, achieving 28% code coverage\nDeveloped design system using Angular, standardizing UI across 100000+ applications\nImproved website accessibility score to 25% using CSS",
+      "technologies": [
+        "TypeScript",
+        "Supabase",
+        "CSS",
+        "Progressive Web Apps",
+        "Angular"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2016-11",
+      "end_date": "2019-05",
+      "duration": "2016-11 – 2019-05",
+      "duration_months": 30,
+      "description": "Optimized frontend bundle size using Component-Driven Development, reducing load time by 43%\nIntegrated third-party APIs using Firebase, reducing integration time by 21%\nBuilt real-time collaboration features using Next.js, serving 10000+ concurrent users\nImplemented state management solution using Firebase, reducing API calls by 23%",
+      "technologies": [
+        "Firebase",
+        "Component-Driven Development",
+        "Next.js"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Web Development Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Next.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Astro",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vue.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bootstrap",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vite",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Angular",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Designed SPA Framework leveraging Dart microservices architecture with Astro for caching",
+      "technologies": [
+        "Dart",
+        "Astro",
+        "Bootstrap"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Progressive Web App with Tailwind CSS and Vue.js, serving 10,000+ daily active users",
+      "technologies": [
+        "JavaScript",
+        "Vue.js",
+        "Tailwind CSS"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "JavaScript",
+    "Tailwind CSS",
+    "Next.js",
+    "Astro",
+    "Vue.js",
+    "Bootstrap",
+    "Playwright",
+    "Vite",
+    "Firebase",
+    "Supabase",
+    "AWS Amplify",
+    "Netlify",
+    "Cloudflare Pages",
+    "Render",
+    "Vercel",
+    "Responsive Design",
+    "Component-Driven Development",
+    "Agile"
+  ],
+  "companies": [
+    "Salesforce",
+    "Confluent",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Frontend Developer",
+    "React Developer",
+    "Full-Stack Developer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5637,
+    "tier": "T3",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:31:15.879191",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

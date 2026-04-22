@@ -1,0 +1,341 @@
+{
+  "full_name": "Adrian Lozano",
+  "email": "adrian.lozano@outlook.com",
+  "location": "Cooperberg, Australia",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Adrian Lozano",
+    "email": "adrian.lozano@outlook.com",
+    "phone": "946.740.1577x46621",
+    "location": "Cooperberg, Australia",
+    "linkedin_url": "https://linkedin.com/in/adrian-lozano",
+    "github_url": "https://github.com/adrianlozano",
+    "portfolio_url": null
+  },
+  "summary": "Lead backend engineering professional with 9 years driving technical strategy and team excellence. Expert in Go, Python, Java with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Developed real-time data processing pipeline using Azure, handling 100000+ queries/second\nBuilt event-driven architecture using Microservices, processing 100+ events daily\nDeveloped real-time data processing pipeline using DigitalOcean, handling 100+ messages/second\nDesigned and implemented microservices architecture using Redis, handling 100000+ concurrent users",
+      "technologies": [
+        "PHP",
+        "DigitalOcean",
+        "Microservices",
+        "Redis",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2019-11",
+      "end_date": "2022-03",
+      "duration": "2019-11 – 2022-03",
+      "duration_months": 28,
+      "description": "Designed and implemented microservices architecture using Fly.io, handling 1000+ concurrent users\nArchitected and built RESTful APIs serving 50000+ requests/day using Fly.io, reducing response time by 50%",
+      "technologies": [
+        "Flask",
+        "C#",
+        "GraphQL",
+        "Fly.io"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-02",
+      "end_date": "2019-08",
+      "duration": "2017-02 – 2019-08",
+      "duration_months": 30,
+      "description": "Developed real-time data processing pipeline using PHP, handling 100000+ queries/second\nArchitected and built RESTful APIs serving 100000+ requests/day using PHP, reducing response time by 16%\nBuilt automated CI/CD pipelines with PHP, reducing deployment time by 61%\nArchitected and built RESTful APIs serving 1000+ requests/day using Git, reducing response time by 31%",
+      "technologies": [
+        "PHP",
+        "Claude API",
+        "REST API Design",
+        "GitHub Actions",
+        "Git",
+        "Kafka"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Hackathon Winner"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Leach-Beck Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Java",
+    "PHP",
+    "FastAPI",
+    "Rails",
+    "Actix",
+    "Django",
+    "PlanetScale",
+    "DynamoDB",
+    "Neon",
+    "Terraform",
+    "Ansible",
+    "GitHub Actions",
+    "gRPC",
+    "Jenkins",
+    "DigitalOcean",
+    "Fly.io",
+    "Cloudflare",
+    "Vercel",
+    "Render",
+    "Anthropic",
+    "Replicate",
+    "AWS Bedrock",
+    "Claude API",
+    "Hugging Face",
+    "Microservices",
+    "REST API Design"
+  ],
+  "companies": [
+    "Confluent",
+    "Supabase",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1884,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:53:04.002243",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

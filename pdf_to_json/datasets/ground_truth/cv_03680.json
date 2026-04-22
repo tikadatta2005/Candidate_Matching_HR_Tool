@@ -1,0 +1,346 @@
+{
+  "full_name": "Natalie Thomas",
+  "email": "natalie.thomas@thomas.dev",
+  "location": "West Cherylburgh, France",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Natalie Thomas",
+    "email": "natalie.thomas@thomas.dev",
+    "phone": "220.955.6419x90397",
+    "location": "West Cherylburgh, France",
+    "linkedin_url": "https://linkedin.com/in/natalie-thomas",
+    "github_url": null,
+    "portfolio_url": "https://nataliethomas.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, Bash, YAML. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Established GitOps workflows using YAML, improving deployment frequency by 54%\nBuilt CI/CD pipelines using Incident Management, reducing deployment time from 24s to 498ms\nBuilt CI/CD pipelines using  Triton Inference Server, reducing deployment time from 18s to 223ms",
+      "technologies": [
+        "YAML",
+        "Argo Workflows",
+        "Incident Management",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-05",
+      "end_date": "2022-02",
+      "duration": "2021-05 – 2022-02",
+      "duration_months": 9,
+      "description": "Established GitOps workflows using CDK, improving deployment frequency by 51%\nBuilt disaster recovery solution using Hetzner, achieving RTO of 244ms\nCreated self-service provisioning portal using Chaos Engineering, serving 100000+ engineers\nImplemented log aggregation using Hetzner, processing 50000+ logs/day",
+      "technologies": [
+        "Hetzner",
+        "Zero Trust",
+        "CDK",
+        "Podman",
+        "Chaos Engineering",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-05",
+      "end_date": "2021-03",
+      "duration": "2019-05 – 2021-03",
+      "duration_months": 22,
+      "description": "Designed and implemented infrastructure as code using Seldon, managing 5000+ servers\nBuilt CI/CD pipelines using Docker, reducing deployment time from 20s to 370ms\nDesigned and implemented infrastructure as code using Tekton, managing 50000+ servers\nEstablished chaos engineering practices using Seldon, improving system resilience",
+      "technologies": [
+        "Docker",
+        "Seldon",
+        "Tekton",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2015-05",
+      "end_date": "2019-05",
+      "duration": "2015-05 – 2019-05",
+      "duration_months": 48,
+      "description": "Implemented security scanning using Chaos Engineering, identifying 500+ vulnerabilities\nCreated self-service provisioning portal using Rust, serving 10000+ engineers\nBuilt CI/CD pipelines using Rust, reducing deployment time from 11s to 375ms\nBuilt CI/CD pipelines using Rust, reducing deployment time from 10s to 366ms",
+      "technologies": [
+        "Tekton",
+        "Chaos Engineering",
+        "Rust",
+        "Zero Trust",
+        "Jenkins"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": "3.72",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Add the skill include prevent\" — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "YAML",
+    "Rust",
+    "Ansible",
+    "CDK",
+    "ArgoCD",
+    "Terraform",
+    "Helm",
+    "Linkerd",
+    "K3s",
+    "Skopeo",
+    "Envoy",
+    "Tekton",
+    "GitHub Actions",
+    "CircleCI",
+    "Thanos",
+    "Prometheus",
+    "Linode",
+    "Oracle Cloud",
+    "Hetzner",
+    "Seldon",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Kale",
+    "Chaos Engineering",
+    "Platform Engineering",
+    "SRE Practices",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Uber",
+    "Figma",
+    "Apple",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "MLOps Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3680,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:11:25.046209",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

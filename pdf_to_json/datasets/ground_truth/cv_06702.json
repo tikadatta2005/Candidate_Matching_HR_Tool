@@ -1,0 +1,337 @@
+{
+  "full_name": "Barbara Skinner",
+  "email": "barbara.skinner@gmail.com",
+  "location": "New Jonathanmouth, Australia",
+  "years_of_experience": 2.3,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Barbara Skinner",
+    "email": "barbara.skinner@gmail.com",
+    "phone": "360-650-6199",
+    "location": "New Jonathanmouth, Australia",
+    "linkedin_url": "https://linkedin.com/in/barbara-skinner",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 2 years of experience designing and implementing scalable solutions using PowerShell, Go, Rust. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Established GitOps workflows using Chaos Engineering, improving deployment frequency by 38%\nBuilt disaster recovery solution using Chaos Engineering, achieving RTO of 495ms\nImplemented container orchestration using YAML, managing 100+ containers",
+      "technologies": [
+        "Chaos Engineering",
+        "GCP",
+        "Envoy",
+        "DigitalOcean",
+        "Kubeflow",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-07",
+      "end_date": "2024-04",
+      "duration": "2023-07 – 2024-04",
+      "duration_months": 9,
+      "description": "Established GitOps workflows using Envoy, improving deployment frequency by 65%\nDesigned and implemented infrastructure as code using Infrastructure as Code, managing 10000+ servers",
+      "technologies": [
+        "YAML",
+        "Envoy",
+        "HCL",
+        " Triton Inference Server",
+        "Infrastructure as Code",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Created GitOps Workflow leveraging Go for core functionality and PowerShell for optimization",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2023",
+      "credential_id": "JZ96PF19"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Rust",
+    "Python",
+    "Terraform",
+    "ArgoCD",
+    "Ansible",
+    "Helm",
+    "Crossplane",
+    "Linkerd",
+    "Docker",
+    "Kubernetes",
+    "Skopeo",
+    "Istio",
+    "Jenkins",
+    "GitHub Actions",
+    "CircleCI",
+    "GitLab CI",
+    "Prometheus",
+    "ELK Stack",
+    "Opsgenie",
+    "Thanos",
+    "AWS",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "TorchServe",
+    " Triton Inference Server",
+    "Seldon",
+    "MLflow",
+    "Kale",
+    "Chaos Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Salesforce",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6702,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:39:37.650238",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

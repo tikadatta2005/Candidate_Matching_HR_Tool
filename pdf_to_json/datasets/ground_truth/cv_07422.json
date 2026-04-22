@@ -1,0 +1,337 @@
+{
+  "full_name": "Kimberly Greene",
+  "email": "kimberly.greene@greene.dev",
+  "location": "North Kristieville, Germany",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Greene",
+    "email": "kimberly.greene@greene.dev",
+    "phone": "423-970-9218",
+    "location": "North Kristieville, Germany",
+    "linkedin_url": "https://linkedin.com/in/kimberly-greene",
+    "github_url": "https://github.com/kimberlygreene",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Go, YAML. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Built CI/CD pipelines using GCP, reducing deployment time from 28s to 302ms\nCreated self-service provisioning portal using YAML, serving 500+ engineers\nImplemented log aggregation using Istio, processing 100000+ logs/day",
+      "technologies": [
+        "YAML",
+        "GCP",
+        "Argo Workflows",
+        "DigitalOcean",
+        "Istio",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-10",
+      "end_date": "2022-04",
+      "duration": "2021-10 – 2022-04",
+      "duration_months": 6,
+      "description": "Implemented container orchestration using Rust, managing 50000+ containers\nCreated monitoring and alerting system using Incident Management, reducing MTTR by 25%\nBuilt CI/CD pipelines using Rust, reducing deployment time from 13s to 239ms",
+      "technologies": [
+        "Incident Management",
+        "Terraform",
+        "Rust",
+        "GitLab CI",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-08",
+      "duration": "2017-05 – 2021-08",
+      "duration_months": 51,
+      "description": "Created self-service provisioning portal using Kubeflow, serving 5000+ engineers\nImplemented security scanning using Oracle Cloud, identifying 100000+ vulnerabilities\nBuilt CI/CD pipelines using Oracle Cloud, reducing deployment time from 20s to 359ms\nBuilt disaster recovery solution using Linkerd, achieving RTO of 345ms",
+      "technologies": [
+        "Linkerd",
+        "Oracle Cloud",
+        "Podman",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.65",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Developed Log Aggregation Platform using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "PowerShell",
+        "HCL"
+      ],
+      "url": "https://github.com/kimberlygreene/real-time-analytics-engine",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "YAML",
+    "Bash",
+    "PowerShell",
+    "Terraform",
+    "Ansible",
+    "CDK",
+    "Buildah",
+    "Linkerd",
+    "GitHub Actions",
+    "Jenkins",
+    "GitLab CI",
+    "CircleCI",
+    "Thanos",
+    "ELK Stack",
+    "DigitalOcean",
+    "GCP",
+    "Alibaba Cloud",
+    "Kale",
+    "Seldon",
+    "MLflow",
+    "Kubeflow",
+    "TorchServe",
+    "MLOps",
+    "Incident Management",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "AgentForge",
+    "Palantir",
+    "Meta"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7422,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:51:33.793924",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

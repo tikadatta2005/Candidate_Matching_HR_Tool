@@ -1,0 +1,293 @@
+{
+  "full_name": "Edward Smith",
+  "email": "edward.smith@smith.dev",
+  "location": "Nunezbury, Netherlands",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Edward Smith",
+    "email": "edward.smith@smith.dev",
+    "phone": "(542)222-4198",
+    "location": "Nunezbury, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/edward-smith",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in Julia, Python, MATLAB with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Developed data visualization tools using Feature Engineering, used by 10000+ analysts\nImplemented NLP solution using OpenAI API, processing 500+ text documents daily\nCreated recommendation system using Feature Engineering, increasing user engagement by 57%",
+      "technologies": [
+        "PyTorch",
+        "JAX",
+        "Feature Engineering",
+        "OpenAI API"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2020-05",
+      "end_date": "2024-11",
+      "duration": "2020-05 – 2024-11",
+      "duration_months": 54,
+      "description": "Established MLOps practices using LlamaIndex, reducing model deployment time by 15%\nDeveloped data visualization tools using Weaviate, used by 500+ analysts\nEstablished MLOps practices using Weaviate, reducing model deployment time by 48%\nCreated feature engineering pipeline using Weaviate, reducing preprocessing time by 23%",
+      "technologies": [
+        "Scikit-learn",
+        "LlamaIndex",
+        "Weaviate"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2017-12",
+      "end_date": "2020-03",
+      "duration": "2017-12 – 2020-03",
+      "duration_months": 27,
+      "description": "Designed data warehousing solution using Lambda Labs, enabling analytics on 1000+ records\nBuilt ML model serving infrastructure using Databricks, handling 1000+ predictions/day\nCreated recommendation system using Lambda Labs, increasing user engagement by 67%",
+      "technologies": [
+        "Dagster",
+        "Lambda Labs",
+        "Databricks"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": "3.75",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Created Computer Vision System leveraging Python for core functionality and Scala for optimization",
+      "technologies": [
+        "R",
+        "Python",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed Anomaly Detection System leveraging R microservices architecture with MATLAB for caching",
+      "technologies": [
+        "R",
+        "MATLAB",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Built Predictive Analytics Platform with Python and Scala, serving 10,000+ daily active users",
+      "technologies": [
+        "Julia",
+        "Python",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Python",
+    "MATLAB",
+    "Scala",
+    "R",
+    "Scikit-learn",
+    "Claude API",
+    "Dask",
+    "Kubeflow",
+    "DVC",
+    "PostgreSQL",
+    "Qdrant",
+    "Hugging Face Endpoints",
+    "AWS SageMaker",
+    "Azure ML",
+    "Bedrock",
+    "MLOps",
+    "Deep Learning"
+  ],
+  "companies": [
+    "HashiCorp",
+    "AgentForge",
+    "CodeCraft Studios"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "ML Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "Technion",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1180,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:47:09.040037",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

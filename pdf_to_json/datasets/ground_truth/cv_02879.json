@@ -1,0 +1,402 @@
+{
+  "full_name": "Michael Jackson",
+  "email": "michael.jackson@yahoo.com",
+  "location": "Huntburgh, Brazil",
+  "years_of_experience": 14.1,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Jackson",
+    "email": "michael.jackson@yahoo.com",
+    "phone": "786-315-4799x84418",
+    "location": "Huntburgh, Brazil",
+    "linkedin_url": "https://linkedin.com/in/michael-jackson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Go, PowerShell, Python with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Created monitoring and alerting system using Kubeflow, reducing MTTR by 40%\nBuilt CI/CD pipelines using Argo Workflows, reducing deployment time from 9s to 327ms",
+      "technologies": [
+        "Kubeflow",
+        "Argo Workflows",
+        "Pulumi",
+        "Hetzner",
+        "ELK Stack",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-02",
+      "end_date": "2023-04",
+      "duration": "2020-02 – 2023-04",
+      "duration_months": 38,
+      "description": "Designed and implemented infrastructure as code using Helm, managing 1000+ servers\nImplemented security scanning using Helm, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "PowerShell",
+        "ArgoCD",
+        "CloudFormation",
+        "HCL",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-03",
+      "end_date": "2020-01",
+      "duration": "2017-03 – 2020-01",
+      "duration_months": 34,
+      "description": "Created monitoring and alerting system using AWS, reducing MTTR by 69%\nOptimized cloud infrastructure using MLflow, reducing costs by 18%\nImplemented container orchestration using AWS, managing 1000+ containers\nBuilt CI/CD pipelines using CloudFormation, reducing deployment time from 21s to 366ms",
+      "technologies": [
+        "MLflow",
+        "AWS",
+        "GitOps",
+        "CloudFormation",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2013-01",
+      "end_date": "2017-03",
+      "duration": "2013-01 – 2017-03",
+      "duration_months": 50,
+      "description": "Designed and implemented infrastructure as code using CDK, managing 50000+ servers\nEstablished GitOps workflows using CDK, improving deployment frequency by 68%\nOptimized cloud infrastructure using Zero Trust, reducing costs by 25%\nEstablished GitOps workflows using Zero Trust, improving deployment frequency by 50%",
+      "technologies": [
+        "Istio",
+        "Zero Trust",
+        "Datadog",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2011-11",
+      "end_date": "2012-11",
+      "duration": "2011-11 – 2012-11",
+      "duration_months": 12,
+      "description": "Established chaos engineering practices using Platform Engineering, improving system resilience\nCreated self-service provisioning portal using Crossplane, serving 100000+ engineers\nImplemented security scanning using Crossplane, identifying 100+ vulnerabilities\nImplemented security scanning using Platform Engineering, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Crossplane",
+        "Platform Engineering",
+        "Opsgenie",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2008",
+      "gpa": "3.84",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented Secrets Management with Go, integrating with PowerShell for seamless data flow",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Python",
+    "HCL",
+    "Terraform",
+    "Helm",
+    "ArgoCD",
+    "CloudFormation",
+    "Buildah",
+    "Kubernetes",
+    "Jenkins",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Datadog",
+    "Opsgenie",
+    "Prometheus",
+    "Linode",
+    "AWS",
+    "Oracle Cloud",
+    "Azure",
+    "Hetzner",
+    " Triton Inference Server",
+    "Kale",
+    "TensorFlow Serving",
+    "Seldon",
+    "GitOps",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "DataPulse",
+    "TechFlow AI",
+    "NeuroLink Labs",
+    "Salesforce",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE",
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2879,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:02:27.769927",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

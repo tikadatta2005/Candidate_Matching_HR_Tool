@@ -1,0 +1,323 @@
+{
+  "full_name": "William Patrick",
+  "email": "william.patrick@protonmail.com",
+  "location": "Debraview, India",
+  "years_of_experience": 10.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "William Patrick",
+    "email": "william.patrick@protonmail.com",
+    "phone": "(439)882-3841x9818",
+    "location": "Debraview, India",
+    "linkedin_url": "https://linkedin.com/in/william-patrick",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in Python, Go, Terraform with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Built automated backup solution using Linkerd, ensuring 1000% data protection\nBuilt CI/CD pipelines using K3s, reducing deployment time from 6s to 228ms",
+      "technologies": [
+        "Argo Workflows",
+        "Istio",
+        "Linkerd",
+        "K3s"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2021-08",
+      "duration": "2019-03 – 2021-08",
+      "duration_months": 29,
+      "description": "Implemented security scanning using Chaos Engineering, identifying 50000+ vulnerabilities\nImplemented log aggregation using HCL, processing 100+ logs/day\nCreated monitoring and alerting system using HCL, reducing MTTR by 70%\nOptimized cloud infrastructure using Chaos Engineering, reducing costs by 16%",
+      "technologies": [
+        "Kubernetes",
+        "Chaos Engineering",
+        "Python",
+        "HCL",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-10",
+      "end_date": "2019-03",
+      "duration": "2015-10 – 2019-03",
+      "duration_months": 41,
+      "description": "Established chaos engineering practices using Zero Trust, improving system resilience\nCreated monitoring and alerting system using MLflow, reducing MTTR by 22%\nDesigned and implemented infrastructure as code using Python, managing 100000+ servers\nImplemented container orchestration using PowerShell, managing 1000+ containers",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "PagerDuty",
+        "Zero Trust",
+        "Platform Engineering",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": "2.99",
+      "activities": null
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2012",
+      "gpa": "3.91",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Created Observability Dashboard leveraging Python for core functionality and Linode for optimization",
+      "technologies": [
+        "Python",
+        "Go",
+        "Linode"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2019",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sanchez PLC Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Osborne-Ford Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Terraform",
+    "Pulumi",
+    "Helm",
+    "Podman",
+    "Docker",
+    "Tekton",
+    "Argo Workflows",
+    "Azure DevOps",
+    "PagerDuty",
+    "Datadog",
+    "ELK Stack",
+    "Linode",
+    "AWS",
+    "DigitalOcean",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Kale",
+    "MLflow",
+    "GitOps",
+    "Infrastructure as Code",
+    "MLOps"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Shopify",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "SRE",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9505,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:25:32.174766",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

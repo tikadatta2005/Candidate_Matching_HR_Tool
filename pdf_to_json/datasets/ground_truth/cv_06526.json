@@ -1,0 +1,374 @@
+{
+  "full_name": "Allen Smith",
+  "email": "allen.smith@yahoo.com",
+  "location": "West Samantha, Germany",
+  "years_of_experience": 7.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Allen Smith",
+    "email": "allen.smith@yahoo.com",
+    "phone": "944.854.2039x19089",
+    "location": "West Samantha, Germany",
+    "linkedin_url": null,
+    "github_url": "https://github.com/allensmith",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, Python, and Bash. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Established GitOps workflows using Crossplane, improving deployment frequency by 30%\nDesigned and implemented infrastructure as code using K3s, managing 500+ servers\nBuilt automated backup solution using Crossplane, ensuring 10000% data protection",
+      "technologies": [
+        "Crossplane",
+        "K3s",
+        "Oracle Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-02",
+      "end_date": "2025-01",
+      "duration": "2021-02 – 2025-01",
+      "duration_months": 47,
+      "description": "Established GitOps workflows using K3s, improving deployment frequency by 40%\nOptimized cloud infrastructure using Docker, reducing costs by 48%\nOptimized cloud infrastructure using Kubernetes, reducing costs by 27%",
+      "technologies": [
+        "Azure DevOps",
+        "Kubernetes",
+        "Buildah",
+        "Docker",
+        "K3s",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-02",
+      "end_date": "2020-08",
+      "duration": "2020-02 – 2020-08",
+      "duration_months": 6,
+      "description": "Created monitoring and alerting system using GitHub Actions, reducing MTTR by 37%\nEstablished chaos engineering practices using Seldon, improving system resilience\nBuilt automated backup solution using Seldon, ensuring 5000% data protection\nBuilt CI/CD pipelines using GitHub Actions, reducing deployment time from 11s to 354ms",
+      "technologies": [
+        "TensorFlow Serving",
+        "GitHub Actions",
+        "Seldon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-11",
+      "end_date": "2019-12",
+      "duration": "2018-11 – 2019-12",
+      "duration_months": 13,
+      "description": "Implemented security scanning using Platform Engineering, identifying 10000+ vulnerabilities\nCreated monitoring and alerting system using HCL, reducing MTTR by 54%\nImplemented container orchestration using Platform Engineering, managing 1000+ containers\nOptimized cloud infrastructure using Platform Engineering, reducing costs by 66%",
+      "technologies": [
+        " Triton Inference Server",
+        "HCL",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2017-11",
+      "end_date": "2018-05",
+      "duration": "2017-11 – 2018-05",
+      "duration_months": 6,
+      "description": "Implemented container orchestration using Infrastructure as Code, managing 100+ containers\nEstablished chaos engineering practices using Infrastructure as Code, improving system resilience\nEstablished GitOps workflows using GCP, improving deployment frequency by 56%\nBuilt CI/CD pipelines using Rust, reducing deployment time from 25s to 154ms",
+      "technologies": [
+        "GCP",
+        "Rust",
+        "Infrastructure as Code",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2015",
+      "gpa": "3.09",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2023",
+      "credential_id": "VR73OK63"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Obrien-Chandler Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Bash",
+    "Terraform",
+    "CloudFormation",
+    "Ansible",
+    "Istio",
+    "Docker",
+    "Buildah",
+    "Kubernetes",
+    "Envoy",
+    "GitHub Actions",
+    "CircleCI",
+    "Jenkins",
+    "ELK Stack",
+    "Prometheus",
+    "GCP",
+    "DigitalOcean",
+    "Hetzner",
+    "Linode",
+    "Alibaba Cloud",
+    "Kale",
+    "TorchServe",
+    "Seldon",
+    "GitOps",
+    "Incident Management",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Vercel",
+    "Snowflake",
+    "Cloudflare",
+    "HashiCorp",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6526,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:38:14.566647",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "full_name": "Steve Yates",
+  "email": "steve.yates@gmail.com",
+  "location": "Jamesfort, UK",
+  "years_of_experience": 2.9,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Steve Yates",
+    "email": "steve.yates@gmail.com",
+    "phone": "342-453-0768x631",
+    "location": "Jamesfort, UK",
+    "linkedin_url": "https://linkedin.com/in/steve-yates",
+    "github_url": "https://github.com/steveyates",
+    "portfolio_url": "https://steveyates.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Ruby, Rust, and Go. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Designed and implemented message queue system using ASP.NET, processing 50000+ messages/hour\nOptimized database queries using PHP, improving query performance by 45%",
+      "technologies": [
+        "PHP",
+        "LLM Integration",
+        "Anthropic",
+        "Terraform",
+        "ASP.NET"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-10",
+      "end_date": "2025-03",
+      "duration": "2022-10 – 2025-03",
+      "duration_months": 29,
+      "description": "Mentored team of 3 junior developers on Replicate best practices\nBuilt automated CI/CD pipelines with CI/CD, reducing deployment time by 26%\nCreated authentication and authorization system using Azure OpenAI, securing 10000+ user accounts",
+      "technologies": [
+        "Java",
+        "Replicate",
+        "CI/CD",
+        "Azure OpenAI"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Created Microservices Platform leveraging Rust for core functionality and Rails for optimization",
+      "technologies": [
+        "Rust",
+        "LangChain",
+        "Rails"
+      ],
+      "url": "https://github.com/steveyates/real-time-analytics-engine",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Spencer Group Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Rust",
+    "Go",
+    "Kotlin",
+    "LangChain",
+    "Rails",
+    "SQLite",
+    "PlanetScale",
+    "Redis",
+    "MySQL",
+    "Supabase",
+    "Helm",
+    "RabbitMQ",
+    "Terraform",
+    "Docker",
+    "Railway",
+    "Cloudflare",
+    "Vercel",
+    "Azure OpenAI",
+    "Replicate",
+    "Google Gemini",
+    "Claude API",
+    "CI/CD",
+    "TDD",
+    "Event-Driven Architecture",
+    "Agile"
+  ],
+  "companies": [
+    "ModelShip",
+    "Palantir"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7445,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:52:05.162151",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

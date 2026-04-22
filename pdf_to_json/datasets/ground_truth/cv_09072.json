@@ -1,0 +1,373 @@
+{
+  "full_name": "Dustin Zimmerman",
+  "email": "dustin.zimmerman@protonmail.com",
+  "location": "Edwardsland, France",
+  "years_of_experience": 14.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Dustin Zimmerman",
+    "email": "dustin.zimmerman@protonmail.com",
+    "phone": "001-282-748-6167x786",
+    "location": "Edwardsland, France",
+    "linkedin_url": "https://linkedin.com/in/dustin-zimmerman",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 14+ years defining technical strategy for enterprise transformations. Subject matter expert in Bash, Go, YAML.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Implemented security scanning using Skopeo, identifying 100+ vulnerabilities\nImplemented container orchestration using Buildah, managing 500+ containers\nEstablished GitOps workflows using  Triton Inference Server, improving deployment frequency by 52%",
+      "technologies": [
+        "Buildah",
+        "Pulumi",
+        "Skopeo",
+        " Triton Inference Server",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-08",
+      "end_date": "2024-01",
+      "duration": "2019-08 – 2024-01",
+      "duration_months": 53,
+      "description": "Optimized cloud infrastructure using Crossplane, reducing costs by 40%\nCreated monitoring and alerting system using K3s, reducing MTTR by 57%",
+      "technologies": [
+        "Crossplane",
+        "K3s",
+        "Datadog",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2015-12",
+      "end_date": "2019-04",
+      "duration": "2015-12 – 2019-04",
+      "duration_months": 40,
+      "description": "Created self-service provisioning portal using Go, serving 5000+ engineers\nBuilt automated backup solution using Docker, ensuring 10000% data protection",
+      "technologies": [
+        "Ansible",
+        "Go",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2010-12",
+      "end_date": "2015-06",
+      "duration": "2010-12 – 2015-06",
+      "duration_months": 54,
+      "description": "Optimized cloud infrastructure using Kale, reducing costs by 43%\nBuilt CI/CD pipelines using Infrastructure as Code, reducing deployment time from 20s to 201ms",
+      "technologies": [
+        "CircleCI",
+        "CDK",
+        "Infrastructure as Code",
+        "Linode",
+        "Kale",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2011",
+      "gpa": "3.10",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Built Monitoring System with Python and HCL, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Python",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": "MB15UY13"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Interesting relate understand rich fill job teach few\" — CVPR 2021",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Gates, Martinez and Gonzalez Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "YAML",
+    "Python",
+    "HCL",
+    "Pulumi",
+    "Crossplane",
+    "CDK",
+    "Ansible",
+    "Linkerd",
+    "Skopeo",
+    "Envoy",
+    "Kubernetes",
+    "K3s",
+    "GitHub Actions",
+    "Tekton",
+    "Grafana",
+    "Thanos",
+    "PagerDuty",
+    "Datadog",
+    "Prometheus",
+    "Linode",
+    "Oracle Cloud",
+    "MLflow",
+    "Kale",
+    " Triton Inference Server",
+    "GitOps",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "ParseLab",
+    "Uber",
+    "Nvidia",
+    "Spotify"
+  ],
+  "job_titles": [
+    "SRE",
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9072,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:21:24.443452",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

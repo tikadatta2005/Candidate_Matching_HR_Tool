@@ -1,0 +1,289 @@
+{
+  "full_name": "Gregory Jimenez",
+  "email": "gregory.jimenez@yahoo.com",
+  "location": "Port Sheilaberg, Japan",
+  "years_of_experience": 1.2,
+  "seniority_level": "junior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gregory Jimenez",
+    "email": "gregory.jimenez@yahoo.com",
+    "phone": "001-668-561-7670",
+    "location": "Port Sheilaberg, Japan",
+    "linkedin_url": "https://linkedin.com/in/gregory-jimenez",
+    "github_url": "https://github.com/gregoryjimenez",
+    "portfolio_url": "https://gregoryjimenez.dev"
+  },
+  "summary": "Software developer specializing in PHP with hands-on experience in TypeScript. Looking to grow in Backend Engineering.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Developed real-time data processing pipeline using PostgreSQL, handling 100000+ transactions/second\nArchitected and built RESTful APIs serving 50000+ requests/day using GraphQL, reducing response time by 35%\nBuilt event-driven architecture using GraphQL, processing 10000+ events daily",
+      "technologies": [
+        "Docker",
+        "GraphQL",
+        "PostgreSQL",
+        "Google Gemini"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2025",
+      "gpa": "2.87",
+      "activities": "Hackathon Winner"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented Payment Processing System with Node.js, integrating with TypeScript for seamless data flow",
+      "technologies": [
+        "Node.js",
+        "FastAPI",
+        "TypeScript"
+      ],
+      "url": "https://github.com/gregoryjimenez/vector-search-api",
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Designed and implemented API Gateway with FastAPI, integrating with TypeScript for seamless data flow",
+      "technologies": [
+        "Node.js",
+        "FastAPI",
+        "TypeScript"
+      ],
+      "url": "https://github.com/gregoryjimenez/resume-parser",
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented Database Proxy using PHP, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "ASP.NET",
+        "PHP",
+        "TypeScript"
+      ],
+      "url": "https://github.com/gregoryjimenez/deployment-dashboard",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Clarke-Moran Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "TypeScript",
+    "Node.js",
+    "ASP.NET",
+    "FastAPI",
+    "Elasticsearch",
+    "MongoDB",
+    "Supabase",
+    "PlanetScale",
+    "GitHub Actions",
+    "Terraform",
+    "Kubernetes",
+    "GCP",
+    "AWS",
+    "Vercel",
+    "Anthropic",
+    "Azure OpenAI",
+    "Replicate",
+    "AWS Bedrock",
+    "OpenAI API",
+    "TDD",
+    "Scrum",
+    "CI/CD",
+    "RAG Architecture",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Notion"
+  ],
+  "job_titles": [
+    "AI Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4677,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:22:35.893437",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

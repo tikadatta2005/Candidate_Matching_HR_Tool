@@ -1,0 +1,289 @@
+{
+  "full_name": "Colton Thompson",
+  "email": "colton.thompson@gmail.com",
+  "location": "Ryanfurt, UAE",
+  "years_of_experience": 5.5,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Colton Thompson",
+    "email": "colton.thompson@gmail.com",
+    "phone": "001-518-877-3595x084",
+    "location": "Ryanfurt, UAE",
+    "linkedin_url": "https://linkedin.com/in/colton-thompson",
+    "github_url": "https://github.com/coltonthompson",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in qa / testing with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Ruby, JavaScript, Cypress.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Implemented exploratory testing using Redis, discovering 5000+ edge cases\nImplemented CI/CD testing using Python, catching 500+ defects pre-production",
+      "technologies": [
+        "Playwright",
+        "Python",
+        "Redis"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2023-08",
+      "end_date": "2025-07",
+      "duration": "2023-08 – 2025-07",
+      "duration_months": 23,
+      "description": "Implemented shift-left testing using Performance Testing, reducing bug escape rate by 28%\nImplemented CI/CD testing using Java, catching 1000+ defects pre-production\nCreated performance testing suite using JavaScript, identifying 5000+ bottlenecks",
+      "technologies": [
+        "Cypress",
+        "TDD",
+        "Java",
+        "JavaScript",
+        "Test Automation",
+        "Performance Testing"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2020-07",
+      "end_date": "2023-08",
+      "duration": "2020-07 – 2023-08",
+      "duration_months": 37,
+      "description": "Developed BDD framework using Appium, writing 1000+ scenarios\nImplemented CI/CD testing using Postman, catching 50000+ defects pre-production",
+      "technologies": [
+        "Cypress",
+        "Postman",
+        "BDD",
+        "Agile Testing",
+        "Appium"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.43",
+      "activities": "Test Automation"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sauce Labs",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SoapUI",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JMeter",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Automation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Designed and implemented Performance Testing Suite with Selenium, integrating with Cypress for seamless data flow",
+      "technologies": [
+        "Cypress",
+        "Selenium",
+        "Appium"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "ISTQB Certified Tester",
+      "issuer": "ISTQB",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "JavaScript",
+    "Cypress",
+    "Selenium",
+    "TestNG",
+    "Appium",
+    "Jira",
+    "Sauce Labs",
+    "SoapUI",
+    "Git",
+    "JMeter",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "GCP",
+    "AWS",
+    "Azure",
+    "Agile Testing",
+    "Test Automation",
+    "BDD"
+  ],
+  "companies": [
+    "Notion",
+    "Palantir",
+    "Stripe"
+  ],
+  "job_titles": [
+    "SDET",
+    "QA Engineer",
+    "QA Engineer"
+  ],
+  "universities": [
+    "TU Delft",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4726,
+    "tier": "T2",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:23:08.101026",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

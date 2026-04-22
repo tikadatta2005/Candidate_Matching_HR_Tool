@@ -1,0 +1,309 @@
+{
+  "full_name": "Nicole Phelps",
+  "email": "nicole.phelps@yahoo.com",
+  "location": "Kennedyberg, Singapore",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicole Phelps",
+    "email": "nicole.phelps@yahoo.com",
+    "phone": "(435)347-4884x708",
+    "location": "Kennedyberg, Singapore",
+    "linkedin_url": "https://linkedin.com/in/nicole-phelps",
+    "github_url": "https://github.com/nicolephelps",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Node.js, Kotlin, and FastAPI. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Optimized database queries using Terraform, improving query performance by 55%\nArchitected and built RESTful APIs serving 50000+ requests/day using Express.js, reducing response time by 47%",
+      "technologies": [
+        "Express.js",
+        "Terraform",
+        "Django",
+        "Nginx",
+        "Neon"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": "2.93",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Django",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Message Queue System leveraging LangChain microservices architecture with Node.js for caching",
+      "technologies": [
+        "FastAPI",
+        "Node.js",
+        "LangChain"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Developed Microservices Platform using Kotlin, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "LangChain",
+        "Kotlin",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"You low star threat guess attention\" — ICML 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "Kotlin",
+    "FastAPI",
+    "Gin",
+    "FastAPI",
+    "LangChain",
+    "Flask",
+    "Cassandra",
+    "MySQL",
+    "SQLite",
+    "Neon",
+    "MongoDB",
+    "Kubernetes",
+    "Terraform",
+    "Git",
+    "DigitalOcean",
+    "GCP",
+    "Fly.io",
+    "Railway",
+    "AWS",
+    "AWS Bedrock",
+    "Google Gemini",
+    "Replicate",
+    "Claude API",
+    "Azure OpenAI",
+    "LLM Integration",
+    "Microservices",
+    "CI/CD",
+    "Scrum",
+    "TDD"
+  ],
+  "companies": [
+    "Figma"
+  ],
+  "job_titles": [
+    "AI Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5151,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:27:25.407029",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

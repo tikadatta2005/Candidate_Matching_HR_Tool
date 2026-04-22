@@ -1,0 +1,329 @@
+{
+  "full_name": "Ryan Day",
+  "email": "ryan.day@day.dev",
+  "location": "Bryanbury, Netherlands",
+  "years_of_experience": 10.6,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ryan Day",
+    "email": "ryan.day@day.dev",
+    "phone": "+1-274-906-3959x070",
+    "location": "Bryanbury, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/ryan-day",
+    "github_url": "https://github.com/ryanday",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in PHP, Java, Django. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Architected and built RESTful APIs serving 1000+ requests/day using DynamoDB, reducing response time by 18%\nLed migration from monolithic to microservices using DynamoDB, improving system scalability by 27%\nMentored team of 2 junior developers on Azure best practices\nOptimized database queries using Azure, improving query performance by 24%",
+      "technologies": [
+        "Docker",
+        "Django",
+        "Azure",
+        "DynamoDB",
+        "AWS",
+        "Microservices"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2017-07",
+      "end_date": "2021-10",
+      "duration": "2017-07 – 2021-10",
+      "duration_months": 51,
+      "description": "Built event-driven architecture using Elasticsearch, processing 500+ events daily\nReduced infrastructure costs by 66% through optimization using Go\nArchitected and built RESTful APIs serving 100+ requests/day using Go, reducing response time by 43%",
+      "technologies": [
+        "Elasticsearch",
+        "Neon",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2016-06",
+      "end_date": "2017-05",
+      "duration": "2016-06 – 2017-05",
+      "duration_months": 11,
+      "description": "Created authentication and authorization system using Cassandra, securing 1000+ user accounts\nDesigned and implemented message queue system using Ansible, processing 1000+ messages/hour",
+      "technologies": [
+        "RAG Architecture",
+        "Node.js",
+        "Ansible",
+        "Cassandra"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2014-11",
+      "end_date": "2016-04",
+      "duration": "2014-11 – 2016-04",
+      "duration_months": 17,
+      "description": "Reduced infrastructure costs by 28% through optimization using Cloudflare\nBuilt automated CI/CD pipelines with Cloudflare, reducing deployment time by 39%\nOptimized database queries using RabbitMQ, improving query performance by 30%\nDesigned and implemented message queue system using MongoDB, processing 5000+ messages/hour",
+      "technologies": [
+        "NestJS",
+        "RabbitMQ",
+        "Rust",
+        "LLM Integration",
+        "MongoDB",
+        "Cloudflare"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Created User Management API leveraging Rails for core functionality and PHP for optimization",
+      "technologies": [
+        "LlamaIndex",
+        "Rails",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Java",
+    "Django",
+    "Gin",
+    "LlamaIndex",
+    "Rails",
+    "Supabase",
+    "CockroachDB",
+    "ArgoCD",
+    "RabbitMQ",
+    "Kubernetes",
+    "Jenkins",
+    "DigitalOcean",
+    "GCP",
+    "Render",
+    "Azure",
+    "Vercel",
+    "Azure OpenAI",
+    "Replicate",
+    "AWS Bedrock",
+    "Claude API",
+    "Google Gemini",
+    "Microservices",
+    "TDD",
+    "REST API Design",
+    "Agile"
+  ],
+  "companies": [
+    "Cloudflare",
+    "OpenAI",
+    "Cloudflare",
+    "Notion"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "LLM Engineer",
+    "Backend Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3469,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:09:04.513185",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

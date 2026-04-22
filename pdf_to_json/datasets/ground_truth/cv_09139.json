@@ -1,0 +1,355 @@
+{
+  "full_name": "Karen Kaufman",
+  "email": "karen.kaufman@kaufman.dev",
+  "location": "Griffithmouth, UAE",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Karen Kaufman",
+    "email": "karen.kaufman@kaufman.dev",
+    "phone": "(709)229-9775",
+    "location": "Griffithmouth, UAE",
+    "linkedin_url": "https://linkedin.com/in/karen-kaufman",
+    "github_url": "https://github.com/karenkaufman",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, Go, HCL.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Implemented log aggregation using HCL, processing 50000+ logs/day\nImplemented security scanning using Prometheus, identifying 1000+ vulnerabilities\nBuilt automated backup solution using Rust, ensuring 50000% data protection\nImplemented container orchestration using HCL, managing 100+ containers",
+      "technologies": [
+        "HCL",
+        "Prometheus",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-07",
+      "end_date": "2023-02",
+      "duration": "2022-07 – 2023-02",
+      "duration_months": 7,
+      "description": "Implemented container orchestration using Docker, managing 100+ containers\nDesigned and implemented infrastructure as code using PowerShell, managing 100+ servers\nCreated self-service provisioning portal using CircleCI, serving 10000+ engineers",
+      "technologies": [
+        "Helm",
+        "Docker",
+        "PowerShell",
+        "Podman",
+        "CircleCI",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-09",
+      "end_date": "2022-02",
+      "duration": "2018-09 – 2022-02",
+      "duration_months": 41,
+      "description": "Established chaos engineering practices using Podman, improving system resilience\nEstablished GitOps workflows using Podman, improving deployment frequency by 43%\nCreated self-service provisioning portal using Skopeo, serving 100+ engineers",
+      "technologies": [
+        "SRE Practices",
+        "Podman",
+        "Bash",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Designed Chaos Engineering Framework leveraging HCL microservices architecture with Go for caching",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/karenkaufman/config-manager",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Butler PLC Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2021",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "HCL",
+    "CloudFormation",
+    "Ansible",
+    "Buildah",
+    "Podman",
+    "Envoy",
+    "Skopeo",
+    "Azure DevOps",
+    "GitHub Actions",
+    "GitLab CI",
+    "Jenkins",
+    "VictoriaMetrics",
+    "Grafana",
+    "Opsgenie",
+    "Prometheus",
+    "ELK Stack",
+    "Linode",
+    "Azure",
+    "DigitalOcean",
+    "AWS",
+    "MLflow",
+    "Kale",
+    "TensorFlow Serving",
+    "Seldon",
+    " Triton Inference Server",
+    "Zero Trust",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Vercel",
+    "Spotify",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Infrastructure Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9139,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:22:02.824475",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

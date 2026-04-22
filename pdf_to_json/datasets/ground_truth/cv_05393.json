@@ -1,0 +1,315 @@
+{
+  "full_name": "Paula Parks",
+  "email": "paula.parks@gmail.com",
+  "location": "Carrton, Japan",
+  "years_of_experience": 9.7,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Paula Parks",
+    "email": "paula.parks@gmail.com",
+    "phone": "(932)932-1678",
+    "location": "Carrton, Japan",
+    "linkedin_url": "https://linkedin.com/in/paula-parks",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Ruby, Python, Java. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Mentored team of 8 junior developers on Elasticsearch best practices\nOptimized database queries using GraphQL, improving query performance by 28%",
+      "technologies": [
+        "GraphQL",
+        "Elasticsearch",
+        "Scrum",
+        "Render"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2018-11",
+      "end_date": "2022-02",
+      "duration": "2018-11 – 2022-02",
+      "duration_months": 39,
+      "description": "Built automated CI/CD pipelines with Heroku, reducing deployment time by 52%\nImplemented caching layer with FastAPI, reducing database load by 54%",
+      "technologies": [
+        "Heroku",
+        "FastAPI",
+        "Fly.io",
+        "Claude API",
+        "Helm",
+        "Kotlin"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2015-09",
+      "end_date": "2018-07",
+      "duration": "2015-09 – 2018-07",
+      "duration_months": 34,
+      "description": "Implemented caching layer with DynamoDB, reducing database load by 25%\nCreated authentication and authorization system using DynamoDB, securing 5000+ user accounts",
+      "technologies": [
+        "DynamoDB",
+        "Rails",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.59",
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Built Payment Processing System using C# and Actix, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Actix",
+        "Python",
+        "C#"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Implemented Notification Service using Java, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Flask",
+        "Java"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Search Engine using Node.js and Flask, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Actix",
+        "Flask",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Burnett Ltd Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Python",
+    "Java",
+    "C#",
+    "Node.js",
+    "Actix",
+    "Flask",
+    "MySQL",
+    "MongoDB",
+    "CockroachDB",
+    "Nginx",
+    "gRPC",
+    "Railway",
+    "Vercel",
+    "Azure",
+    "Cloudflare",
+    "Anthropic",
+    "OpenAI API",
+    "Replicate",
+    "AWS Bedrock",
+    "Hugging Face",
+    "REST API Design",
+    "GraphQL"
+  ],
+  "companies": [
+    "Tesla",
+    "Cloudflare",
+    "Twilio"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Software Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5393,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:29:20.006065",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "full_name": "Kyle Martin",
+  "email": "kyle.martin@protonmail.com",
+  "location": "Lake Brianfurt, Canada",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kyle Martin",
+    "email": "kyle.martin@protonmail.com",
+    "phone": "(965)722-7192x680",
+    "location": "Lake Brianfurt, Canada",
+    "linkedin_url": "https://linkedin.com/in/kyle-martin",
+    "github_url": "https://github.com/kylemartin",
+    "portfolio_url": "https://kylemartin.dev"
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in R, Python, SQL. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2025-02",
+      "end_date": "Present",
+      "duration": "2025-02 – Present",
+      "duration_months": 13,
+      "description": "Implemented NLP solution using Julia, processing 100000+ text documents daily\nImplemented NLP solution using ChromaDB, processing 500+ text documents daily\nDeveloped computer vision models using LightGBM, achieving 50% accuracy\nCreated recommendation system using R, increasing user engagement by 41%",
+      "technologies": [
+        "LightGBM",
+        "OpenAI API",
+        "R",
+        "ChromaDB",
+        "Julia"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-05",
+      "end_date": "2025-02",
+      "duration": "2021-05 – 2025-02",
+      "duration_months": 45,
+      "description": "Established MLOps practices using OpenCV, reducing model deployment time by 37%\nBuilt ML model serving infrastructure using RAG, handling 500+ predictions/day\nEstablished MLOps practices using ChromaDB, reducing model deployment time by 60%",
+      "technologies": [
+        "ChromaDB",
+        "RAG",
+        "NLP",
+        "LightGBM",
+        "OpenCV",
+        "XGBoost"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-04",
+      "duration": "2017-05 – 2021-04",
+      "duration_months": 47,
+      "description": "Developed data visualization tools using LlamaIndex, used by 50000+ analysts\nCreated recommendation system using Neo4j, increasing user engagement by 17%",
+      "technologies": [
+        "LangChain",
+        "Azure ML",
+        "LlamaIndex",
+        "Neo4j",
+        "GCP Vertex AI",
+        "Keras"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Kaggle Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Developed Data Warehouse using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "R",
+        "Go"
+      ],
+      "url": "https://github.com/kylemartin/prompt-playground",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Smith-Young Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Python",
+    "SQL",
+    "Go",
+    "LangChain",
+    "Keras",
+    "Dagster",
+    "Weights & Biases",
+    "BigQuery",
+    "Qdrant",
+    "PostgreSQL",
+    "Azure ML",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "Feature Engineering",
+    "RAG",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "Cloudflare",
+    "ResumeAI",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "LLM Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "EPFL"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3483,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:09:13.815682",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

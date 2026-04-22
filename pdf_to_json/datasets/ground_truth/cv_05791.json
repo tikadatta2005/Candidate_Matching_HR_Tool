@@ -1,0 +1,293 @@
+{
+  "full_name": "John Cannon",
+  "email": "john.cannon@gmail.com",
+  "location": "Port Natasha, Germany",
+  "years_of_experience": 5.6,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Cannon",
+    "email": "john.cannon@gmail.com",
+    "phone": "+1-724-443-5585x71694",
+    "location": "Port Natasha, Germany",
+    "linkedin_url": "https://linkedin.com/in/john-cannon",
+    "github_url": "https://github.com/johncannon",
+    "portfolio_url": "https://johncannon.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Bash, PowerShell, and Go. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Implemented identity management using PostgreSQL, securing 1000+ user identities\nImplemented encryption solution using Angular, protecting 1000+ records",
+      "technologies": [
+        "PostgreSQL",
+        "Sigma",
+        "C"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2020-07",
+      "end_date": "2024-08",
+      "duration": "2020-07 – 2024-08",
+      "duration_months": 49,
+      "description": "Designed zero-trust architecture using Suricata, securing 100+ endpoints\nConducted penetration testing using Zero Trust Architecture, identifying 100+ vulnerabilities\nConducted penetration testing using Zero Trust Architecture, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Zero Trust Architecture",
+        "Elasticsearch",
+        "Snort",
+        "Suricata",
+        "SAST/DAST",
+        "Metasploit"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Cyber Defense Club"
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": "3.64",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Implemented Threat Intelligence Feed using C, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "PowerShell",
+        "C"
+      ],
+      "url": "https://github.com/johncannon/log-aggregator",
+      "date": "2024"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Created Vulnerability Scanner leveraging Rust for core functionality and PowerShell for optimization",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "Snort"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Threat Intelligence Feed leveraging Metasploit microservices architecture with Burp Suite for caching",
+      "technologies": [
+        "Metasploit",
+        "Burp Suite",
+        "Snort"
+      ],
+      "url": "https://github.com/johncannon/pdf-parser-toolkit",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Appear various foreign could easy\" — ICML 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Go",
+    "Rust",
+    "C",
+    "Metasploit",
+    "Snort",
+    "Burp Suite",
+    "Splunk",
+    "CrowdStrike",
+    "SonarQube",
+    "Trivy",
+    "PostgreSQL",
+    "MongoDB",
+    "Elasticsearch",
+    "Redis",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "Incident Response",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Nvidia",
+    "Uber"
+  ],
+  "job_titles": [
+    "Security Architect",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "Imperial College London",
+    "Columbia University"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5791,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:32:29.126611",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

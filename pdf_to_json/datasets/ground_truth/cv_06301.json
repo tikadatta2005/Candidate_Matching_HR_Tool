@@ -1,0 +1,293 @@
+{
+  "full_name": "John Myers",
+  "email": "john.myers@gmail.com",
+  "location": "Frederickbury, Canada",
+  "years_of_experience": 3.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Myers",
+    "email": "john.myers@gmail.com",
+    "phone": "(374)742-4722",
+    "location": "Frederickbury, Canada",
+    "linkedin_url": "https://linkedin.com/in/john-myers",
+    "github_url": "https://github.com/johnmyers",
+    "portfolio_url": "https://johnmyers.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Python, PowerShell, and Rust. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Built CI/CD pipelines using Hetzner, reducing deployment time from 28s to 421ms\nDesigned and implemented infrastructure as code using Hetzner, managing 10000+ servers",
+      "technologies": [
+        "GitLab CI",
+        "Skopeo",
+        "Hetzner",
+        "YAML",
+        "K3s",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-01",
+      "end_date": "2023-03",
+      "duration": "2022-01 – 2023-03",
+      "duration_months": 14,
+      "description": "Implemented log aggregation using SRE Practices, processing 1000+ logs/day\nCreated self-service provisioning portal using SRE Practices, serving 50000+ engineers",
+      "technologies": [
+        "Kubeflow",
+        "YAML",
+        "SRE Practices",
+        "Kale"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Created Disaster Recovery System leveraging YAML for core functionality and Go for optimization",
+      "technologies": [
+        "Python",
+        "Go",
+        "YAML"
+      ],
+      "url": "https://github.com/johnmyers/resume-parser",
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2019",
+      "credential_id": "SQ59HQ16"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Rust",
+    "YAML",
+    "Go",
+    "CDK",
+    "Ansible",
+    "Buildah",
+    "Skopeo",
+    "Tekton",
+    "Azure DevOps",
+    "GitLab CI",
+    "Thanos",
+    "Opsgenie",
+    "Prometheus",
+    "Grafana",
+    "AWS",
+    "Azure",
+    "Oracle Cloud",
+    "Hetzner",
+    "Alibaba Cloud",
+    " Triton Inference Server",
+    "Kale",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "GitOps"
+  ],
+  "companies": [
+    "Uber",
+    "CloudNova"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6301,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:36:30.211098",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "full_name": "William Pena",
+  "email": "william.pena@protonmail.com",
+  "location": "North Joshua, UAE",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "William Pena",
+    "email": "william.pena@protonmail.com",
+    "phone": "001-428-211-6599x3020",
+    "location": "North Joshua, UAE",
+    "linkedin_url": "https://linkedin.com/in/william-pena",
+    "github_url": "https://github.com/williampena",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in YAML, Rust, and Bash. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Established GitOps workflows using Thanos, improving deployment frequency by 42%\nDesigned and implemented infrastructure as code using CloudFormation, managing 50000+ servers\nBuilt CI/CD pipelines using Thanos, reducing deployment time from 27s to 486ms",
+      "technologies": [
+        "Thanos",
+        "CloudFormation",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-08",
+      "end_date": "2022-05",
+      "duration": "2020-08 – 2022-05",
+      "duration_months": 21,
+      "description": "Designed and implemented infrastructure as code using  Triton Inference Server, managing 5000+ servers\nImplemented security scanning using Helm, identifying 50000+ vulnerabilities",
+      "technologies": [
+        " Triton Inference Server",
+        "Kubeflow",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-04",
+      "end_date": "2020-07",
+      "duration": "2017-04 – 2020-07",
+      "duration_months": 39,
+      "description": "Created self-service provisioning portal using AWS, serving 500+ engineers\nDesigned and implemented infrastructure as code using GCP, managing 5000+ servers\nImplemented security scanning using Ansible, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "Infrastructure as Code",
+        "GCP",
+        "Ansible",
+        "AWS",
+        "Crossplane",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "Bash",
+    "HCL",
+    "Ansible",
+    "CloudFormation",
+    "K3s",
+    "Kubernetes",
+    "Podman",
+    "Tekton",
+    "GitHub Actions",
+    "Thanos",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Prometheus",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Oracle Cloud",
+    "AWS",
+    "Kubeflow",
+    "TorchServe",
+    "Kale",
+    "Incident Management",
+    "Infrastructure as Code",
+    "GitOps",
+    "Zero Trust",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Figma",
+    "Stripe",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "SRE",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 823,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:44:11.511907",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

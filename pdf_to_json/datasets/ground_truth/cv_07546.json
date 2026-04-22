@@ -1,0 +1,347 @@
+{
+  "full_name": "Paul Fuller",
+  "email": "paul.fuller@yahoo.com",
+  "location": "Aaronville, UAE",
+  "years_of_experience": 9.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Paul Fuller",
+    "email": "paul.fuller@yahoo.com",
+    "phone": "691.649.6127",
+    "location": "Aaronville, UAE",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in Bash, HCL, Go with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Built CI/CD pipelines using Zero Trust, reducing deployment time from 13s to 65ms\nImplemented container orchestration using DigitalOcean, managing 500+ containers",
+      "technologies": [
+        "Crossplane",
+        "DigitalOcean",
+        "Zero Trust",
+        "Thanos"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-09",
+      "end_date": "2023-11",
+      "duration": "2019-09 – 2023-11",
+      "duration_months": 50,
+      "description": "Designed and implemented infrastructure as code using Azure DevOps, managing 100+ servers\nCreated self-service provisioning portal using YAML, serving 5000+ engineers\nEstablished GitOps workflows using Infrastructure as Code, improving deployment frequency by 54%\nEstablished chaos engineering practices using Infrastructure as Code, improving system resilience",
+      "technologies": [
+        "Infrastructure as Code",
+        "YAML",
+        "HCL",
+        "GitLab CI",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-09",
+      "end_date": "2019-09",
+      "duration": "2018-09 – 2019-09",
+      "duration_months": 12,
+      "description": "Built disaster recovery solution using AWS, achieving RTO of 455ms\nImplemented container orchestration using Linkerd, managing 1000+ containers",
+      "technologies": [
+        "AWS",
+        "Skopeo",
+        "Linkerd",
+        "PowerShell",
+        "Seldon",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-10",
+      "end_date": "2018-03",
+      "duration": "2015-10 – 2018-03",
+      "duration_months": 29,
+      "description": "Established GitOps workflows using CloudFormation, improving deployment frequency by 22%\nImplemented security scanning using Grafana, identifying 100+ vulnerabilities\nCreated monitoring and alerting system using GCP, reducing MTTR by 49%\nBuilt disaster recovery solution using GCP, achieving RTO of 495ms",
+      "technologies": [
+        "CloudFormation",
+        "Azure DevOps",
+        "GCP",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Built CI/CD Pipeline with Bash and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "Go"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed GitOps Workflow leveraging Bash microservices architecture with HCL for caching",
+      "technologies": [
+        "PowerShell",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2024",
+      "credential_id": null
+    },
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": "PO39PW83"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Go",
+    "PowerShell",
+    "Terraform",
+    "Ansible",
+    "Helm",
+    "ArgoCD",
+    "Skopeo",
+    "Podman",
+    "GitLab CI",
+    "Jenkins",
+    "CircleCI",
+    "Thanos",
+    "Opsgenie",
+    "Datadog",
+    "DigitalOcean",
+    "Linode",
+    "Kale",
+    "Seldon",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Infrastructure as Code",
+    "Incident Management"
+  ],
+  "companies": [
+    "CloudNova",
+    "AgentForge",
+    "Spotify",
+    "Palantir"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "MLOps Engineer",
+    "Platform Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7546,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:54:20.711560",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

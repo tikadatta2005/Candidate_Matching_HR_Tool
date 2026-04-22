@@ -1,0 +1,284 @@
+{
+  "full_name": "Jason Travis",
+  "email": "jason.travis@yahoo.com",
+  "location": "Ibarraview, UK",
+  "years_of_experience": 10.2,
+  "seniority_level": "lead",
+  "primary_domain": "Mobile Development",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jason Travis",
+    "email": "jason.travis@yahoo.com",
+    "phone": "264.464.3898x12382",
+    "location": "Ibarraview, UK",
+    "linkedin_url": "https://linkedin.com/in/jason-travis",
+    "github_url": "https://github.com/jasontravis",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Dart, Swift, and React Native. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "React Native Developer",
+      "title": "React Native Developer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Built AR/VR features using Clean Architecture, increasing user retention by 40%\nImplemented push notification system using Offline-First, increasing user engagement by 37%",
+      "technologies": [
+        "CI/CD for Mobile",
+        "Swift",
+        "Realm",
+        "Offline-First",
+        "Gradle",
+        "Clean Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "iOS Developer",
+      "title": "iOS Developer",
+      "start_date": "2020-04",
+      "end_date": "2022-12",
+      "duration": "2020-04 – 2022-12",
+      "duration_months": 32,
+      "description": "Implemented biometric authentication using RevenueCat, securing 1000+ user accounts\nCreated in-app purchase integration using App Store Optimization, generating 5000+ in revenue\nCreated in-app purchase integration using App Store Optimization, generating 500+ in revenue",
+      "technologies": [
+        "Fastlane",
+        "RevenueCat",
+        "Flutter",
+        "Offline-First",
+        "App Store Optimization"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "React Native Developer",
+      "title": "React Native Developer",
+      "start_date": "2015-11",
+      "end_date": "2020-02",
+      "duration": "2015-11 – 2020-02",
+      "duration_months": 51,
+      "description": "Developed mobile application using AWS Amplify, achieving 1000+ downloads\nCreated app analytics tracking using Expo, providing insights on 500+ users\nDeveloped cross-platform solution using MVVM, reducing development time by 42%",
+      "technologies": [
+        "RevenueCat",
+        "Firebase",
+        "MVVM",
+        "Clean Architecture",
+        "Expo",
+        "AWS Amplify"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": "3.15",
+      "activities": "App Development Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Swift",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React Native",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "UIKit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flutter",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fastlane",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Center",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestFlight",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Xcode",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Core Data",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase Firestore",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Offline-First",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Expo",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented Android Application using Swift, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Swift",
+        "React Native",
+        "Flutter"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed Push Notification Service leveraging Dart microservices architecture with React Native for caching",
+      "technologies": [
+        "React Native",
+        "Dart",
+        "Flutter"
+      ],
+      "url": "https://github.com/jasontravis/event-sourcing-engine",
+      "date": "2019"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Flutter App with Dart and Flutter, serving 10,000+ daily active users",
+      "technologies": [
+        "React Native",
+        "Flutter",
+        "Dart"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Apple Certified iOS App Developer",
+      "issuer": "Apple",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "Swift",
+    "React Native",
+    "UIKit",
+    "Flutter",
+    "Fastlane",
+    "App Center",
+    "TestFlight",
+    "Xcode",
+    "SQLite",
+    "Core Data",
+    "Firebase Firestore",
+    "Firebase",
+    "AWS Amplify",
+    "Offline-First",
+    "App Store Optimization"
+  ],
+  "companies": [
+    "Stripe",
+    "Spotify",
+    "Stripe"
+  ],
+  "job_titles": [
+    "React Native Developer",
+    "iOS Developer",
+    "React Native Developer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7272,
+    "tier": "T4",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T13:48:02.370621",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

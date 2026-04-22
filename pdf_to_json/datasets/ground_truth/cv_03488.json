@@ -1,0 +1,313 @@
+{
+  "full_name": "Shawn Stevens",
+  "email": "shawn.stevens@gmail.com",
+  "location": "North Seanchester, UAE",
+  "years_of_experience": 10.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Shawn Stevens",
+    "email": "shawn.stevens@gmail.com",
+    "phone": "853-509-6277x18698",
+    "location": "North Seanchester, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/shawnstevens",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Go, Bash, and Crossplane. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using Chaos Engineering, serving 1000+ engineers\nBuilt CI/CD pipelines using DigitalOcean, reducing deployment time from 27s to 204ms\nCreated monitoring and alerting system using Azure DevOps, reducing MTTR by 69%",
+      "technologies": [
+        "Azure DevOps",
+        "Chaos Engineering",
+        "Kale",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-12",
+      "end_date": "2022-11",
+      "duration": "2018-12 – 2022-11",
+      "duration_months": 47,
+      "description": "Built disaster recovery solution using Thanos, achieving RTO of 59ms\nImplemented log aggregation using CircleCI, processing 50000+ logs/day\nBuilt automated backup solution using CircleCI, ensuring 50000% data protection\nImplemented container orchestration using Bash, managing 1000+ containers",
+      "technologies": [
+        "Thanos",
+        "CircleCI",
+        "ELK Stack",
+        "CDK",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-10",
+      "end_date": "2018-10",
+      "duration": "2015-10 – 2018-10",
+      "duration_months": 36,
+      "description": "Built CI/CD pipelines using Python, reducing deployment time from 23s to 96ms\nBuilt disaster recovery solution using ELK Stack, achieving RTO of 402ms\nBuilt disaster recovery solution using CloudFormation, achieving RTO of 81ms\nEstablished GitOps workflows using DigitalOcean, improving deployment frequency by 70%",
+      "technologies": [
+        "DigitalOcean",
+        "CloudFormation",
+        "ELK Stack",
+        "Opsgenie",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Secrets Management using Podman and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "Bash",
+        "Podman"
+      ],
+      "url": "https://github.com/shawnstevens/datapipe-cli",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"If particularly effect performance three treat\" — ArXiv 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "Crossplane",
+    "CDK",
+    "Podman",
+    "Istio",
+    "Buildah",
+    "GitHub Actions",
+    "Tekton",
+    "GitLab CI",
+    "Jenkins",
+    "Azure DevOps",
+    "Prometheus",
+    "ELK Stack",
+    "Grafana",
+    "VictoriaMetrics",
+    "Azure",
+    "Alibaba Cloud",
+    "GCP",
+    "MLflow",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Seldon",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Meta",
+    "Quantum Edge",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "SRE",
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3488,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:09:16.828044",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "full_name": "Diana Hawkins",
+  "email": "diana.hawkins@hawkins.dev",
+  "location": "Reedbury, UAE",
+  "years_of_experience": 2.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Diana Hawkins",
+    "email": "diana.hawkins@hawkins.dev",
+    "phone": "744.861.1278",
+    "location": "Reedbury, UAE",
+    "linkedin_url": "https://linkedin.com/in/diana-hawkins",
+    "github_url": "https://github.com/dianahawkins",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 3 years building production systems. Skilled in Rust, YAML, Ansible with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Created monitoring and alerting system using DigitalOcean, reducing MTTR by 38%\nCreated self-service provisioning portal using Platform Engineering, serving 50000+ engineers\nImplemented security scanning using CDK, identifying 10000+ vulnerabilities\nEstablished chaos engineering practices using CDK, improving system resilience",
+      "technologies": [
+        "CircleCI",
+        "DigitalOcean",
+        "CDK",
+        "Pulumi",
+        "Platform Engineering",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-04",
+      "end_date": "2023-11",
+      "duration": "2023-04 – 2023-11",
+      "duration_months": 7,
+      "description": "Optimized cloud infrastructure using Python, reducing costs by 58%\nEstablished chaos engineering practices using Jenkins, improving system resilience",
+      "technologies": [
+        "Skopeo",
+        "HCL",
+        "Python",
+        "Rust",
+        "Jenkins",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": "3.26",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Developed Disaster Recovery System using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "ELK Stack"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Auto-scaling Solution using Terraform, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Terraform"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Implemented Observability Dashboard using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Datadog"
+      ],
+      "url": "https://github.com/dianahawkins/config-manager",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Board games",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "Ansible",
+    "Terraform",
+    "ArgoCD",
+    "CDK",
+    "Helm",
+    "Buildah",
+    "Skopeo",
+    "Tekton",
+    "Azure DevOps",
+    "Thanos",
+    "Datadog",
+    "PagerDuty",
+    "Prometheus",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "GCP",
+    "Kubeflow",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "TorchServe",
+    "MLflow",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5625,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:31:10.233393",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

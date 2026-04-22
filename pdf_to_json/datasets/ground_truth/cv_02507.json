@@ -1,0 +1,323 @@
+{
+  "full_name": "Susan Webster",
+  "email": "susan.webster@webster.dev",
+  "location": "Brendaville, Germany",
+  "years_of_experience": 4.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Susan Webster",
+    "email": "susan.webster@webster.dev",
+    "phone": "+1-667-607-6986",
+    "location": "Brendaville, Germany",
+    "linkedin_url": "https://linkedin.com/in/susan-webster",
+    "github_url": "https://github.com/susanwebster",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in HCL, YAML, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Designed and implemented infrastructure as code using Istio, managing 10000+ servers\nBuilt automated backup solution using GitHub Actions, ensuring 500% data protection\nBuilt automated backup solution using K3s, ensuring 500% data protection",
+      "technologies": [
+        "GitHub Actions",
+        "Istio",
+        "GitOps",
+        "Rust",
+        "TensorFlow Serving",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": "3.80",
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": "3.01",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Designed and implemented Secrets Management with Python, integrating with HCL for seamless data flow",
+      "technologies": [
+        "YAML",
+        "Python",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Chaos Engineering Framework leveraging Python microservices architecture with HCL for caching",
+      "technologies": [
+        "HCL",
+        "Python",
+        "YAML"
+      ],
+      "url": "https://github.com/susanwebster/pdf-parser-toolkit",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Google DevFest 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Python",
+    "CDK",
+    "Ansible",
+    "Crossplane",
+    "ArgoCD",
+    "CloudFormation",
+    "Istio",
+    "Skopeo",
+    "K3s",
+    "Podman",
+    "Linkerd",
+    "Azure DevOps",
+    "GitLab CI",
+    "Tekton",
+    "Thanos",
+    "VictoriaMetrics",
+    "Datadog",
+    "AWS",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Kale",
+    "TorchServe",
+    "MLflow",
+    "Incident Management",
+    "Chaos Engineering",
+    "MLOps",
+    "GitOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "DeployFast"
+  ],
+  "job_titles": [
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2507,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:58:15.158958",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

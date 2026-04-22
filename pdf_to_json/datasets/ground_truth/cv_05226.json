@@ -1,0 +1,317 @@
+{
+  "full_name": "Luke Johnson",
+  "email": "luke.johnson@yahoo.com",
+  "location": "Garzaberg, UAE",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Luke Johnson",
+    "email": "luke.johnson@yahoo.com",
+    "phone": "+1-915-942-5189x714",
+    "location": "Garzaberg, UAE",
+    "linkedin_url": "https://linkedin.com/in/luke-johnson",
+    "github_url": "https://github.com/lukejohnson",
+    "portfolio_url": null
+  },
+  "summary": "Lead data science / ml / ai professional with 9 years driving technical strategy and team excellence. Expert in Python, SQL, MATLAB with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Created recommendation system using Pandas, increasing user engagement by 28%\nImplemented NLP solution using Pinecone, processing 100000+ text documents daily\nDeveloped computer vision models using Qdrant, achieving 50% accuracy\nCreated feature engineering pipeline using Feature Engineering, reducing preprocessing time by 16%",
+      "technologies": [
+        "A/B Testing",
+        "Pandas",
+        "Pinecone",
+        "Qdrant",
+        "Feature Engineering",
+        "GCP Vertex AI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2019-09",
+      "end_date": "2022-07",
+      "duration": "2019-09 – 2022-07",
+      "duration_months": 34,
+      "description": "Implemented A/B testing framework using Scikit-learn, running 50000+ experiments\nImplemented NLP solution using Keras, processing 500+ text documents daily\nCreated recommendation system using XGBoost, increasing user engagement by 55%\nCreated feature engineering pipeline using Keras, reducing preprocessing time by 43%",
+      "technologies": [
+        "Hugging Face",
+        "PostgreSQL",
+        "XGBoost",
+        "Scikit-learn",
+        "Pinecone",
+        "Keras"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-12",
+      "end_date": "2019-06",
+      "duration": "2017-12 – 2019-06",
+      "duration_months": 18,
+      "description": "Developed ML models using ChromaDB, improving prediction accuracy by 69%\nDesigned data warehousing solution using ChromaDB, enabling analytics on 100000+ records\nEstablished MLOps practices using ChromaDB, reducing model deployment time by 30%",
+      "technologies": [
+        "Airflow",
+        "ChromaDB",
+        "Kubeflow",
+        "Hugging Face Endpoints"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2016-09",
+      "end_date": "2017-06",
+      "duration": "2016-09 – 2017-06",
+      "duration_months": 9,
+      "description": "Created recommendation system using Statistical Modeling, increasing user engagement by 52%\nCreated feature engineering pipeline using Pinecone, reducing preprocessing time by 26%\nEstablished MLOps practices using Statistical Modeling, reducing model deployment time by 56%\nImplemented A/B testing framework using Statistical Modeling, running 10000+ experiments",
+      "technologies": [
+        "Statistical Modeling",
+        "Pinecone",
+        "Keras",
+        "Hugging Face Endpoints",
+        "OpenCV"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.28",
+      "activities": null
+    },
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": "3.98",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Built MLOps Platform with SQL and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "SQL",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Particular back very draw bar side staff value TV food\" — ArXiv 2023",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2021",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Environment level already fact order trial\" — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "SQL",
+    "MATLAB",
+    "Go",
+    "R",
+    "XGBoost",
+    "Scikit-learn",
+    "Kubeflow",
+    "Airflow",
+    "Neptune",
+    "Weights & Biases",
+    "Snowflake",
+    "Pinecone",
+    "Databricks",
+    "AWS SageMaker",
+    "GCP Vertex AI",
+    "Bedrock",
+    "Hugging Face Endpoints",
+    "Vector Databases",
+    "LLM Evaluation",
+    "Prompt Engineering"
+  ],
+  "companies": [
+    "Shopify",
+    "Block",
+    "Twilio",
+    "Google"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "LLM Engineer",
+    "AI Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "Columbia University",
+    "EPFL"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5226,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:28:01.320000",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

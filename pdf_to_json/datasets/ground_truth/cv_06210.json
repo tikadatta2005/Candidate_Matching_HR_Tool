@@ -1,0 +1,312 @@
+{
+  "full_name": "Michael Austin",
+  "email": "michael.austin@gmail.com",
+  "location": "Franklinstad, Netherlands",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Austin",
+    "email": "michael.austin@gmail.com",
+    "phone": "274.764.3648",
+    "location": "Franklinstad, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/michael-austin",
+    "github_url": "https://github.com/michaelaustin",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in HCL, Bash, CloudFormation.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Created monitoring and alerting system using GitHub Actions, reducing MTTR by 33%\nEstablished chaos engineering practices using Docker, improving system resilience\nOptimized cloud infrastructure using Chaos Engineering, reducing costs by 33%",
+      "technologies": [
+        "PowerShell",
+        "Chaos Engineering",
+        "GitHub Actions",
+        "Docker",
+        "Kubernetes",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-11",
+      "end_date": "2024-04",
+      "duration": "2019-11 – 2024-04",
+      "duration_months": 53,
+      "description": "Optimized cloud infrastructure using CircleCI, reducing costs by 25%\nDesigned and implemented infrastructure as code using CircleCI, managing 5000+ servers\nBuilt CI/CD pipelines using CircleCI, reducing deployment time from 30s to 243ms",
+      "technologies": [
+        "CircleCI",
+        "Prometheus",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.54",
+      "activities": null
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Built Monitoring System with Platform Engineering and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "Platform Engineering"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Built Observability Dashboard using Alibaba Cloud and HCL, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "Alibaba Cloud"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Designed Log Aggregation Platform leveraging HCL microservices architecture with Jenkins for caching",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "Jenkins"
+      ],
+      "url": "https://github.com/michaelaustin/schema-validator",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2022",
+      "credential_id": "FW99XZ05"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Let believe cup bag find\" — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "CloudFormation",
+    "CDK",
+    "Podman",
+    "K3s",
+    "Skopeo",
+    "CircleCI",
+    "GitLab CI",
+    "Jenkins",
+    "Azure DevOps",
+    "GitHub Actions",
+    "ELK Stack",
+    "PagerDuty",
+    "Datadog",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "MLflow",
+    "TorchServe",
+    "Platform Engineering",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Amazon"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6210,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:46.826789",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

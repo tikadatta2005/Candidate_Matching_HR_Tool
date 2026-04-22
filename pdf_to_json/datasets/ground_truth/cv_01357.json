@@ -1,0 +1,353 @@
+{
+  "full_name": "Howard Ray",
+  "email": "howard.ray@ray.dev",
+  "location": "Lake Michele, UAE",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Howard Ray",
+    "email": "howard.ray@ray.dev",
+    "phone": "283-407-3480",
+    "location": "Lake Michele, UAE",
+    "linkedin_url": "https://linkedin.com/in/howard-ray",
+    "github_url": "https://github.com/howardray",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Rust, Bash.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Established GitOps workflows using Thanos, improving deployment frequency by 53%\nCreated monitoring and alerting system using Thanos, reducing MTTR by 33%",
+      "technologies": [
+        "Grafana",
+        "GitHub Actions",
+        "MLflow",
+        "Thanos"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-04",
+      "end_date": "2024-09",
+      "duration": "2021-04 – 2024-09",
+      "duration_months": 41,
+      "description": "Designed and implemented infrastructure as code using Rust, managing 500+ servers\nEstablished chaos engineering practices using CDK, improving system resilience\nDesigned and implemented infrastructure as code using Grafana, managing 50000+ servers",
+      "technologies": [
+        "Chaos Engineering",
+        "Grafana",
+        "CDK",
+        "PowerShell",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-02",
+      "end_date": "2020-10",
+      "duration": "2020-02 – 2020-10",
+      "duration_months": 8,
+      "description": "Implemented container orchestration using GitLab CI, managing 500+ containers\nEstablished chaos engineering practices using VictoriaMetrics, improving system resilience",
+      "technologies": [
+        "VictoriaMetrics",
+        "Jenkins",
+        "GitHub Actions",
+        "GitLab CI",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "2.83",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2019",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Bash",
+    "HCL",
+    "CloudFormation",
+    "Terraform",
+    "CDK",
+    "Helm",
+    "Kubernetes",
+    "Docker",
+    "K3s",
+    "GitLab CI",
+    "Tekton",
+    "CircleCI",
+    "Argo Workflows",
+    "Jenkins",
+    "PagerDuty",
+    "ELK Stack",
+    "Prometheus",
+    "Datadog",
+    "Grafana",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Linode",
+    "Oracle Cloud",
+    "MLflow",
+    "Kale",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Zero Trust",
+    "MLOps"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "NeuroLink Labs",
+    "Figma"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1357,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:48:38.883951",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

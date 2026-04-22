@@ -1,0 +1,369 @@
+{
+  "full_name": "Adam Mccarthy",
+  "email": "adam.mccarthy@yahoo.com",
+  "location": "Adrienneland, Canada",
+  "years_of_experience": 7.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Adam Mccarthy",
+    "email": "adam.mccarthy@yahoo.com",
+    "phone": "001-357-319-0939x41514",
+    "location": "Adrienneland, Canada",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in HCL, Bash, Python.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Built CI/CD pipelines using Buildah, reducing deployment time from 24s to 189ms\nBuilt disaster recovery solution using TorchServe, achieving RTO of 146ms\nImplemented security scanning using TorchServe, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Buildah",
+        "TorchServe",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-02",
+      "end_date": "2024-04",
+      "duration": "2022-02 – 2024-04",
+      "duration_months": 26,
+      "description": "Implemented log aggregation using  Triton Inference Server, processing 10000+ logs/day\nEstablished chaos engineering practices using Hetzner, improving system resilience\nImplemented log aggregation using Hetzner, processing 100+ logs/day\nBuilt disaster recovery solution using Kubeflow, achieving RTO of 195ms",
+      "technologies": [
+        "Kubeflow",
+        " Triton Inference Server",
+        "Hetzner",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-05",
+      "end_date": "2021-12",
+      "duration": "2021-05 – 2021-12",
+      "duration_months": 7,
+      "description": "Built automated backup solution using CircleCI, ensuring 5000% data protection\nCreated self-service provisioning portal using GitHub Actions, serving 500+ engineers",
+      "technologies": [
+        "GitHub Actions",
+        "Bash",
+        "Thanos",
+        "Kale",
+        "Skopeo",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2021-05",
+      "duration": "2020-07 – 2021-05",
+      "duration_months": 10,
+      "description": "Created monitoring and alerting system using Azure, reducing MTTR by 60%\nImplemented security scanning using Azure, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Incident Management",
+        "AWS",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-05",
+      "end_date": "2020-05",
+      "duration": "2018-05 – 2020-05",
+      "duration_months": 24,
+      "description": "Established GitOps workflows using Kubeflow, improving deployment frequency by 25%\nImplemented container orchestration using Kale, managing 5000+ containers\nBuilt automated backup solution using SRE Practices, ensuring 500% data protection",
+      "technologies": [
+        "Kubeflow",
+        "SRE Practices",
+        "Kale",
+        " Triton Inference Server"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "3.61",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed and implemented Kubernetes Cluster with Bash, integrating with Python for seamless data flow",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Developed Container Registry using Rust, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Python",
+    "Rust",
+    "Crossplane",
+    "CDK",
+    "ArgoCD",
+    "Pulumi",
+    "Envoy",
+    "K3s",
+    "Kubernetes",
+    "Linkerd",
+    "Skopeo",
+    "Argo Workflows",
+    "GitHub Actions",
+    "CircleCI",
+    "Tekton",
+    "PagerDuty",
+    "Thanos",
+    "Datadog",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Kale",
+    "TensorFlow Serving",
+    "Platform Engineering",
+    "Incident Management",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Confluent",
+    "Quantum Edge",
+    "Supabase",
+    "Twilio",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "MLOps Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9145,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:22:06.375261",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

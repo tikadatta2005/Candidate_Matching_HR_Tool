@@ -1,0 +1,339 @@
+{
+  "full_name": "Michelle Reyes",
+  "email": "michelle.reyes@reyes.dev",
+  "location": "North Davidstad, Singapore",
+  "years_of_experience": 11.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Michelle Reyes",
+    "email": "michelle.reyes@reyes.dev",
+    "phone": "608.562.8119x958",
+    "location": "North Davidstad, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/michellereyes",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Go, Bash, and HCL. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Implemented container orchestration using CircleCI, managing 50000+ containers\nCreated self-service provisioning portal using Bash, serving 100+ engineers",
+      "technologies": [
+        "GitLab CI",
+        "Bash",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-04",
+      "end_date": "2023-07",
+      "duration": "2022-04 – 2023-07",
+      "duration_months": 15,
+      "description": "Designed and implemented infrastructure as code using Bash, managing 50000+ servers\nDesigned and implemented infrastructure as code using MLflow, managing 1000+ servers",
+      "technologies": [
+        "MLflow",
+        "Bash",
+        "Datadog",
+        "Azure DevOps",
+        "TensorFlow Serving",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-02",
+      "end_date": "2021-11",
+      "duration": "2018-02 – 2021-11",
+      "duration_months": 45,
+      "description": "Built automated backup solution using TorchServe, ensuring 500% data protection\nBuilt automated backup solution using TorchServe, ensuring 100% data protection",
+      "technologies": [
+        "YAML",
+        "Istio",
+        "HCL",
+        "GCP",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2014-02",
+      "end_date": "2017-11",
+      "duration": "2014-02 – 2017-11",
+      "duration_months": 45,
+      "description": "Implemented log aggregation using AWS, processing 100000+ logs/day\nOptimized cloud infrastructure using Go, reducing costs by 49%",
+      "technologies": [
+        "CDK",
+        "GitOps",
+        "Crossplane",
+        "Go",
+        "PagerDuty",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Powell-Smith Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Point upon try nation month though\" — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Bash",
+    "HCL",
+    "Crossplane",
+    "Ansible",
+    "Linkerd",
+    "Kubernetes",
+    "Buildah",
+    "CircleCI",
+    "GitLab CI",
+    "Argo Workflows",
+    "VictoriaMetrics",
+    "Thanos",
+    "PagerDuty",
+    "ELK Stack",
+    "Opsgenie",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Linode",
+    "AWS",
+    "Azure",
+    " Triton Inference Server",
+    "Kale",
+    "TorchServe",
+    "Seldon",
+    "Incident Management",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "HashiCorp",
+    "ParseLab",
+    "Vercel",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "MLOps Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8772,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:18:30.706761",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

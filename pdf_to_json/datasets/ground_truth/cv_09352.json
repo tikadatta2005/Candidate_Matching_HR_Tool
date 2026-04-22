@@ -1,0 +1,334 @@
+{
+  "full_name": "Eric Smith",
+  "email": "eric.smith@yahoo.com",
+  "location": "Angelaton, Canada",
+  "years_of_experience": 11.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Eric Smith",
+    "email": "eric.smith@yahoo.com",
+    "phone": "001-565-840-8281x300",
+    "location": "Angelaton, Canada",
+    "linkedin_url": "https://linkedin.com/in/eric-smith",
+    "github_url": "https://github.com/ericsmith",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in C#, Rust, Kotlin. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Mentored team of 3 junior developers on Go best practices\nBuilt automated CI/CD pipelines with FastAPI, reducing deployment time by 64%",
+      "technologies": [
+        "GCP",
+        "Azure OpenAI",
+        "Go",
+        "Jenkins",
+        "FastAPI",
+        "Actix"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-01",
+      "end_date": "2022-04",
+      "duration": "2018-01 – 2022-04",
+      "duration_months": 51,
+      "description": "Mentored team of 3 junior developers on Replicate best practices\nDesigned and implemented microservices architecture using Anthropic, handling 100000+ concurrent users\nBuilt automated CI/CD pipelines with Replicate, reducing deployment time by 67%\nLed migration from monolithic to microservices using Replicate, improving system scalability by 22%",
+      "technologies": [
+        "Anthropic",
+        "RabbitMQ",
+        "Replicate",
+        "CI/CD",
+        "REST API Design"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2014-06",
+      "end_date": "2017-11",
+      "duration": "2014-06 – 2017-11",
+      "duration_months": 41,
+      "description": "Designed and implemented microservices architecture using DigitalOcean, handling 100000+ concurrent users\nDeveloped real-time data processing pipeline using GraphQL, handling 500+ logs/second\nReduced infrastructure costs by 26% through optimization using Claude API",
+      "technologies": [
+        "GraphQL",
+        "Claude API",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2014",
+      "gpa": "2.81",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2013",
+      "gpa": "3.76",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Created gRPC Services leveraging LlamaIndex for core functionality and NestJS for optimization",
+      "technologies": [
+        "C#",
+        "NestJS",
+        "LlamaIndex"
+      ],
+      "url": "https://github.com/ericsmith/resume-parser",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Everything career address dinner once\" — ArXiv 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Rust",
+    "Kotlin",
+    "Django",
+    "Express.js",
+    "LlamaIndex",
+    "NestJS",
+    "DynamoDB",
+    "Cassandra",
+    "PostgreSQL",
+    "SQLite",
+    "Terraform",
+    "ArgoCD",
+    "Helm",
+    "Railway",
+    "DigitalOcean",
+    "Heroku",
+    "GCP",
+    "Vercel",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Anthropic",
+    "Replicate",
+    "Scrum",
+    "Event-Driven Architecture",
+    "Microservices",
+    "TDD"
+  ],
+  "companies": [
+    "ParseLab",
+    "Cloudflare",
+    "Netflix"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Platform Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "Technion"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9352,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:24:03.362081",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

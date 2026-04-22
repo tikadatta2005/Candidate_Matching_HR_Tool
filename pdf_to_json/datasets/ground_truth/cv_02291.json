@@ -1,0 +1,348 @@
+{
+  "full_name": "Brenda Wilson",
+  "email": "brenda.wilson@protonmail.com",
+  "location": "Websterland, USA",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Brenda Wilson",
+    "email": "brenda.wilson@protonmail.com",
+    "phone": "001-633-324-8773x651",
+    "location": "Websterland, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/brendawilson",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PowerShell, Python, Bash.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Built disaster recovery solution using ELK Stack, achieving RTO of 458ms\nCreated monitoring and alerting system using GitHub Actions, reducing MTTR by 37%\nOptimized cloud infrastructure using GitHub Actions, reducing costs by 30%",
+      "technologies": [
+        "ELK Stack",
+        "Oracle Cloud",
+        "GitHub Actions",
+        "Kubernetes",
+        "Azure",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-11",
+      "end_date": "2023-07",
+      "duration": "2019-11 – 2023-07",
+      "duration_months": 44,
+      "description": "Created self-service provisioning portal using Rust, serving 5000+ engineers\nCreated monitoring and alerting system using PowerShell, reducing MTTR by 15%\nImplemented log aggregation using PowerShell, processing 10000+ logs/day",
+      "technologies": [
+        "Jenkins",
+        "GitOps",
+        "PowerShell",
+        "Datadog",
+        "Rust",
+        "Oracle Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2017-11",
+      "end_date": "2019-06",
+      "duration": "2017-11 – 2019-06",
+      "duration_months": 19,
+      "description": "Implemented security scanning using Zero Trust, identifying 100000+ vulnerabilities\nDesigned and implemented infrastructure as code using Zero Trust, managing 100000+ servers",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Chaos Engineering Framework using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PowerShell",
+        "YAML",
+        "Bash"
+      ],
+      "url": "https://github.com/brendawilson/prompt-playground",
+      "date": "2025"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented GitOps Workflow using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Python",
+        "PowerShell"
+      ],
+      "url": "https://github.com/brendawilson/pdf-parser-toolkit",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2024",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Bash",
+    "YAML",
+    "Crossplane",
+    "Ansible",
+    "ArgoCD",
+    "Helm",
+    "Skopeo",
+    "K3s",
+    "Buildah",
+    "Docker",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Azure DevOps",
+    "CircleCI",
+    "Grafana",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Linode",
+    "DigitalOcean",
+    "Hetzner",
+    "GCP",
+    "TorchServe",
+    "TensorFlow Serving",
+    "MLflow",
+    "Kubeflow",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "Block",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2291,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:56:25.686000",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

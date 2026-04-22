@@ -1,0 +1,364 @@
+{
+  "full_name": "Kenneth Williamson",
+  "email": "kenneth.williamson@outlook.com",
+  "location": "Pricemouth, Singapore",
+  "years_of_experience": 7.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kenneth Williamson",
+    "email": "kenneth.williamson@outlook.com",
+    "phone": "(411)913-9977x387",
+    "location": "Pricemouth, Singapore",
+    "linkedin_url": "https://linkedin.com/in/kenneth-williamson",
+    "github_url": "https://github.com/kennethwilliamson",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in YAML, Rust, and PowerShell. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Implemented container orchestration using CircleCI, managing 5000+ containers\nEstablished chaos engineering practices using CircleCI, improving system resilience\nOptimized cloud infrastructure using CircleCI, reducing costs by 50%\nBuilt disaster recovery solution using Prometheus, achieving RTO of 58ms",
+      "technologies": [
+        "Opsgenie",
+        "Prometheus",
+        "CircleCI",
+        "GitLab CI",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-02",
+      "end_date": "2023-10",
+      "duration": "2021-02 – 2023-10",
+      "duration_months": 32,
+      "description": "Created monitoring and alerting system using AWS, reducing MTTR by 67%\nImplemented container orchestration using AWS, managing 50000+ containers",
+      "technologies": [
+        "AWS",
+        "GCP",
+        "TorchServe",
+        "Tekton"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-01",
+      "end_date": "2020-10",
+      "duration": "2018-01 – 2020-10",
+      "duration_months": 33,
+      "description": "Built automated backup solution using HCL, ensuring 5000% data protection\nCreated monitoring and alerting system using HCL, reducing MTTR by 54%\nEstablished GitOps workflows using Chaos Engineering, improving deployment frequency by 52%",
+      "technologies": [
+        "Docker",
+        "Podman",
+        "HCL",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.24",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": "2.93",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2023",
+      "credential_id": "AO82JT36"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at White-Watkins Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Special serious structure forget fight rather someone heavy\" — ICML 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "PowerShell",
+    "HCL",
+    "CloudFormation",
+    "Pulumi",
+    "Crossplane",
+    "Ansible",
+    "CDK",
+    "Envoy",
+    "K3s",
+    "Linkerd",
+    "Podman",
+    "Argo Workflows",
+    "Jenkins",
+    "Tekton",
+    "CircleCI",
+    "Thanos",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "ELK Stack",
+    "AWS",
+    "Hetzner",
+    "Alibaba Cloud",
+    "GCP",
+    "Kubeflow",
+    "TorchServe",
+    "Kale",
+    "MLflow",
+    "TensorFlow Serving",
+    "Platform Engineering",
+    "GitOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Palantir",
+    "HashiCorp",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2350,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:56:54.969396",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

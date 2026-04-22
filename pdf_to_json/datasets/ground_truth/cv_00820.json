@@ -1,0 +1,288 @@
+{
+  "full_name": "Catherine Reynolds",
+  "email": "catherine.reynolds@gmail.com",
+  "location": "Arianachester, Japan",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Catherine Reynolds",
+    "email": "catherine.reynolds@gmail.com",
+    "phone": "(919)221-5818",
+    "location": "Arianachester, Japan",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 5 years building production systems. Skilled in Python, Julia, LangChain with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2023-06",
+      "end_date": "Present",
+      "duration": "2023-06 – Present",
+      "duration_months": 33,
+      "description": "Developed ML models using Bedrock, improving prediction accuracy by 55%\nBuilt real-time analytics dashboard using NumPy, used by 50000+ stakeholders",
+      "technologies": [
+        "GCP Vertex AI",
+        "NumPy",
+        "Scala",
+        "Hugging Face",
+        "Bedrock"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2020-12",
+      "end_date": "2022-12",
+      "duration": "2020-12 – 2022-12",
+      "duration_months": 24,
+      "description": "Established MLOps practices using Statistical Modeling, reducing model deployment time by 64%\nBuilt end-to-end ML pipeline using Claude API, processing 50000+ samples daily",
+      "technologies": [
+        "Claude API",
+        "OpenAI API",
+        "Statistical Modeling",
+        "ChromaDB"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": "3.02",
+      "activities": "AI Research"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Recommendation Engine using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Julia",
+        "Airflow"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Built Predictive Analytics Platform using Python and Julia, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "Julia",
+        "OpenAI API"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Julia",
+    "LangChain",
+    "OpenAI API",
+    "TensorFlow",
+    "LlamaIndex",
+    "Scikit-learn",
+    "Dask",
+    "Airflow",
+    "Databricks",
+    "Qdrant",
+    "PostgreSQL",
+    "Pinecone",
+    "BigQuery",
+    "Azure ML",
+    "Lambda Labs",
+    "GCP Vertex AI",
+    "Hugging Face Endpoints",
+    "Bedrock",
+    "Feature Engineering",
+    "MLOps",
+    "NLP"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "MIT"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 820,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:44:10.250154",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

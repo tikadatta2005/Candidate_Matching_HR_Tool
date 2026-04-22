@@ -1,0 +1,339 @@
+{
+  "full_name": "Alice Hinton",
+  "email": "alice.hinton@yahoo.com",
+  "location": "North Anthony, UK",
+  "years_of_experience": 9.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alice Hinton",
+    "email": "alice.hinton@yahoo.com",
+    "phone": "960-713-5345x294",
+    "location": "North Anthony, UK",
+    "linkedin_url": "https://linkedin.com/in/alice-hinton",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Python, Bash, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Implemented security scanning using Ansible, identifying 100000+ vulnerabilities\nCreated monitoring and alerting system using Infrastructure as Code, reducing MTTR by 56%\nBuilt CI/CD pipelines using Argo Workflows, reducing deployment time from 6s to 287ms\nCreated self-service provisioning portal using Ansible, serving 100000+ engineers",
+      "technologies": [
+        "Argo Workflows",
+        "PagerDuty",
+        "Ansible",
+        "Infrastructure as Code"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2017-08",
+      "end_date": "2021-11",
+      "duration": "2017-08 – 2021-11",
+      "duration_months": 51,
+      "description": "Established chaos engineering practices using Incident Management, improving system resilience\nCreated self-service provisioning portal using Incident Management, serving 50000+ engineers",
+      "technologies": [
+        "Incident Management",
+        "Istio",
+        "Podman",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-01",
+      "end_date": "2017-07",
+      "duration": "2016-01 – 2017-07",
+      "duration_months": 18,
+      "description": "Created monitoring and alerting system using K3s, reducing MTTR by 43%\nDesigned and implemented infrastructure as code using Buildah, managing 1000+ servers\nDesigned and implemented infrastructure as code using Jenkins, managing 100+ servers\nOptimized cloud infrastructure using Jenkins, reducing costs by 16%",
+      "technologies": [
+        "Buildah",
+        "K3s",
+        "Jenkins",
+        "TensorFlow Serving",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": "3.18",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Infrastructure as Code leveraging Go for core functionality and Rust for optimization",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented Container Registry with Rust, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed and implemented Observability Dashboard with Go, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ross, Hunt and Jackson Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "Rust",
+    "Go",
+    "Ansible",
+    "CDK",
+    "Crossplane",
+    "Terraform",
+    "Istio",
+    "Buildah",
+    "Jenkins",
+    "Azure DevOps",
+    "CircleCI",
+    "GitLab CI",
+    "Tekton",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Thanos",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    " Triton Inference Server",
+    "Kale",
+    "Kubeflow",
+    "Seldon",
+    "MLflow",
+    "Chaos Engineering",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "AgentForge",
+    "CodeReview.io",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "Purdue University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5789,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:32:28.102650",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

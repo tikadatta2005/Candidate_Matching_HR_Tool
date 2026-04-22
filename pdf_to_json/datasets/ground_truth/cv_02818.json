@@ -1,0 +1,297 @@
+{
+  "full_name": "Kevin Johnson",
+  "email": "kevin.johnson@yahoo.com",
+  "location": "Butlerhaven, UAE",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kevin Johnson",
+    "email": "kevin.johnson@yahoo.com",
+    "phone": "876-789-8363x9159",
+    "location": "Butlerhaven, UAE",
+    "linkedin_url": "https://linkedin.com/in/kevin-johnson",
+    "github_url": "https://github.com/kevinjohnson",
+    "portfolio_url": "https://kevinjohnson.dev"
+  },
+  "summary": "Results-driven data science / ml / ai professional with 4 years of experience designing and implementing scalable solutions using Julia, Scala, TensorFlow. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Established MLOps practices using Spark, reducing model deployment time by 33%\nDeveloped ML models using Spark, improving prediction accuracy by 52%\nCreated feature engineering pipeline using Spark, reducing preprocessing time by 16%",
+      "technologies": [
+        "JAX",
+        "Spark",
+        "Airflow"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-09",
+      "duration": "2022-05 – 2023-09",
+      "duration_months": 16,
+      "description": "Implemented A/B testing framework using Redshift, running 50000+ experiments\nDeveloped computer vision models using Airflow, achieving 40% accuracy",
+      "technologies": [
+        "Redshift",
+        "Claude API",
+        "Airflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": "3.31",
+      "activities": "Analytics Club"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented MLOps Platform with PostgreSQL, integrating with Scala for seamless data flow",
+      "technologies": [
+        "Julia",
+        "Scala",
+        "PostgreSQL"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented MLOps Platform using Databricks, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "Scala",
+        "Databricks"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Databricks Certified Data Engineer",
+      "issuer": "Databricks",
+      "date": "2019",
+      "credential_id": "RI14QV03"
+    },
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Nguyen-Fisher Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Montoya, Cameron and Pearson Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "Scala",
+    "TensorFlow",
+    "Claude API",
+    "LlamaIndex",
+    "Airflow",
+    "DVC",
+    "Pinecone",
+    "PostgreSQL",
+    "Neo4j",
+    "MongoDB",
+    "Databricks",
+    "Bedrock",
+    "Azure ML",
+    "AWS SageMaker",
+    "Lambda Labs",
+    "Feature Engineering",
+    "LLM Evaluation",
+    "Prompt Engineering",
+    "Vector Databases",
+    "NLP"
+  ],
+  "companies": [
+    "Netflix",
+    "Confluent"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "KAIST"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2818,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:01:46.943892",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

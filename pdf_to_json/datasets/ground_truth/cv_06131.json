@@ -1,0 +1,335 @@
+{
+  "full_name": "Jessica Franco",
+  "email": "jessica.franco@franco.dev",
+  "location": "Aguirreside, Australia",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jessica Franco",
+    "email": "jessica.franco@franco.dev",
+    "phone": "+1-220-334-2715x68523",
+    "location": "Aguirreside, Australia",
+    "linkedin_url": "https://linkedin.com/in/jessica-franco",
+    "github_url": "https://github.com/jessicafranco",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, Go, CDK.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Built CI/CD pipelines using DigitalOcean, reducing deployment time from 23s to 97ms\nImplemented log aggregation using Podman, processing 10000+ logs/day\nCreated monitoring and alerting system using Bash, reducing MTTR by 44%\nBuilt automated backup solution using Podman, ensuring 1000% data protection",
+      "technologies": [
+        "Bash",
+        "DigitalOcean",
+        "MLflow",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-02",
+      "end_date": "2025-06",
+      "duration": "2023-02 – 2025-06",
+      "duration_months": 28,
+      "description": "Created monitoring and alerting system using CloudFormation, reducing MTTR by 37%\nImplemented container orchestration using HCL, managing 100000+ containers",
+      "technologies": [
+        "CloudFormation",
+        "Linkerd",
+        "Tekton",
+        "Infrastructure as Code",
+        "SRE Practices",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-06",
+      "end_date": "2023-01",
+      "duration": "2020-06 – 2023-01",
+      "duration_months": 31,
+      "description": "Established chaos engineering practices using Kubeflow, improving system resilience\nImplemented container orchestration using Kubeflow, managing 100000+ containers\nCreated self-service provisioning portal using Oracle Cloud, serving 1000+ engineers\nImplemented container orchestration using AWS, managing 100000+ containers",
+      "technologies": [
+        "Oracle Cloud",
+        "Kubeflow",
+        "AWS"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.08",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2019",
+      "credential_id": "VG00BI36"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Company Internal 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Go",
+    "CDK",
+    "Ansible",
+    "Crossplane",
+    "Istio",
+    "Buildah",
+    "Skopeo",
+    "Podman",
+    "Docker",
+    "CircleCI",
+    "Tekton",
+    "GitLab CI",
+    "Jenkins",
+    "Argo Workflows",
+    "Grafana",
+    "Opsgenie",
+    "Datadog",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "Azure",
+    "Linode",
+    "AWS",
+    " Triton Inference Server",
+    "Kale",
+    "TensorFlow Serving",
+    "Seldon",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "CloudNova",
+    "Palantir",
+    "Uber"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "TU Munich"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6131,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:08.704679",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

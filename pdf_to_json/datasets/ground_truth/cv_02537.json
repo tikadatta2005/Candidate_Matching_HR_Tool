@@ -1,0 +1,373 @@
+{
+  "full_name": "Kathy Wade",
+  "email": "kathy.wade@protonmail.com",
+  "location": "North Justinside, India",
+  "years_of_experience": 12.0,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kathy Wade",
+    "email": "kathy.wade@protonmail.com",
+    "phone": "4713360421",
+    "location": "North Justinside, India",
+    "linkedin_url": "https://linkedin.com/in/kathy-wade",
+    "github_url": "https://github.com/kathywade",
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 12+ years defining technical strategy for enterprise transformations. Subject matter expert in Python, PowerShell, Crossplane.",
+  "work_experience": [
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-12",
+      "end_date": "Present",
+      "duration": "2023-12 – Present",
+      "duration_months": 27,
+      "description": "Implemented security scanning using CircleCI, identifying 100+ vulnerabilities\nBuilt CI/CD pipelines using Go, reducing deployment time from 26s to 286ms\nEstablished GitOps workflows using PagerDuty, improving deployment frequency by 45%\nCreated self-service provisioning portal using CircleCI, serving 100+ engineers",
+      "technologies": [
+        "DigitalOcean",
+        "PagerDuty",
+        "Go",
+        "Grafana",
+        "Pulumi",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-09",
+      "end_date": "2023-09",
+      "duration": "2021-09 – 2023-09",
+      "duration_months": 24,
+      "description": "Created self-service provisioning portal using Docker, serving 10000+ engineers\nOptimized cloud infrastructure using Linode, reducing costs by 15%\nBuilt CI/CD pipelines using Seldon, reducing deployment time from 21s to 316ms",
+      "technologies": [
+        "Seldon",
+        "Docker",
+        "Pulumi",
+        "Buildah",
+        "Linode",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-08",
+      "end_date": "2021-03",
+      "duration": "2017-08 – 2021-03",
+      "duration_months": 43,
+      "description": "Implemented log aggregation using Bash, processing 500+ logs/day\nDesigned and implemented infrastructure as code using GitHub Actions, managing 10000+ servers\nOptimized cloud infrastructure using GitHub Actions, reducing costs by 32%",
+      "technologies": [
+        " Triton Inference Server",
+        "Terraform",
+        "Linkerd",
+        "Linode",
+        "Bash",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2013-02",
+      "end_date": "2017-04",
+      "duration": "2013-02 – 2017-04",
+      "duration_months": 50,
+      "description": "Created self-service provisioning portal using GitLab CI, serving 500+ engineers\nCreated self-service provisioning portal using GitLab CI, serving 50000+ engineers\nBuilt CI/CD pipelines using Incident Management, reducing deployment time from 23s to 454ms",
+      "technologies": [
+        "Crossplane",
+        "GitLab CI",
+        "Incident Management",
+        "Python",
+        "GCP",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Crossplane",
+    "ArgoCD",
+    "CDK",
+    "Terraform",
+    "Istio",
+    "Skopeo",
+    "Azure DevOps",
+    "Jenkins",
+    "Argo Workflows",
+    "CircleCI",
+    "GitLab CI",
+    "Grafana",
+    "Thanos",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "AWS",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Linode",
+    "MLflow",
+    "Kale",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "Kubeflow",
+    "Zero Trust",
+    "GitOps",
+    "Platform Engineering",
+    "MLOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Vercel",
+    "Twilio",
+    "Anthropic",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Cloud Engineer",
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2537,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:58:36.032592",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

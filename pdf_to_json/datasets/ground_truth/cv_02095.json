@@ -1,0 +1,293 @@
+{
+  "full_name": "James Johnson",
+  "email": "james.johnson@yahoo.com",
+  "location": "Woodsfurt, Germany",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Johnson",
+    "email": "james.johnson@yahoo.com",
+    "phone": "001-900-592-5683x5962",
+    "location": "Woodsfurt, Germany",
+    "linkedin_url": "https://linkedin.com/in/james-johnson",
+    "github_url": "https://github.com/jamesjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in Python, Java, Ruby with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Built automated CI/CD pipelines with Microservices, reducing deployment time by 45%\nDeveloped real-time data processing pipeline using LlamaIndex, handling 10000+ users/second\nDesigned and implemented microservices architecture using DynamoDB, handling 1000+ concurrent users\nCreated authentication and authorization system using Microservices, securing 5000+ user accounts",
+      "technologies": [
+        "LlamaIndex",
+        "Microservices",
+        "DynamoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-03",
+      "end_date": "2023-10",
+      "duration": "2020-03 – 2023-10",
+      "duration_months": 43,
+      "description": "Architected and built RESTful APIs serving 10000+ requests/day using Django, reducing response time by 51%\nDeveloped real-time data processing pipeline using Kotlin, handling 500+ logs/second\nCreated authentication and authorization system using Django, securing 1000+ user accounts",
+      "technologies": [
+        "Ruby",
+        "SQLite",
+        "Django",
+        "Kotlin",
+        "CockroachDB",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-06",
+      "end_date": "2019-10",
+      "duration": "2017-06 – 2019-10",
+      "duration_months": 28,
+      "description": "Led migration from monolithic to microservices using Flask, improving system scalability by 31%\nReduced infrastructure costs by 65% through optimization using Event-Driven Architecture\nArchitected and built RESTful APIs serving 100000+ requests/day using Flask, reducing response time by 20%\nDeveloped real-time data processing pipeline using Event-Driven Architecture, handling 10000+ events/second",
+      "technologies": [
+        "LLM Integration",
+        "Flask",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": "3.86",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"End care fear young seven executive boy cover\" — NeurIPS 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Java",
+    "Ruby",
+    "Rust",
+    "Go",
+    "FastAPI",
+    "Spring Boot",
+    "MySQL",
+    "DynamoDB",
+    "PostgreSQL",
+    "Supabase",
+    "Neon",
+    "gRPC",
+    "Jenkins",
+    "Ansible",
+    "AWS",
+    "Railway",
+    "DigitalOcean",
+    "Fly.io",
+    "Claude API",
+    "Azure OpenAI",
+    "OpenAI API",
+    "Google Gemini",
+    "AWS Bedrock",
+    "Microservices",
+    "Scrum"
+  ],
+  "companies": [
+    "InfraCore",
+    "Vercel",
+    "Tesla"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Backend Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2095,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:54:48.376362",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

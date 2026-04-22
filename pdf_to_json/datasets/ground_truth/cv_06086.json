@@ -1,0 +1,311 @@
+{
+  "full_name": "Monica Wiggins",
+  "email": "monica.wiggins@outlook.com",
+  "location": "North Samuelberg, UAE",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Monica Wiggins",
+    "email": "monica.wiggins@outlook.com",
+    "phone": "+1-779-546-1921x317",
+    "location": "North Samuelberg, UAE",
+    "linkedin_url": "https://linkedin.com/in/monica-wiggins",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in HCL, Go, Terraform.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Created self-service provisioning portal using Tekton, serving 50000+ engineers\nOptimized cloud infrastructure using ArgoCD, reducing costs by 40%\nCreated monitoring and alerting system using PagerDuty, reducing MTTR by 37%",
+      "technologies": [
+        "PagerDuty",
+        "CDK",
+        "Rust",
+        "ArgoCD",
+        "Tekton",
+        "Grafana"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-08",
+      "end_date": "2025-04",
+      "duration": "2023-08 – 2025-04",
+      "duration_months": 20,
+      "description": "Created self-service provisioning portal using Argo Workflows, serving 50000+ engineers\nImplemented container orchestration using Linkerd, managing 1000+ containers",
+      "technologies": [
+        "Argo Workflows",
+        "Seldon",
+        "Linkerd"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-04",
+      "end_date": "2023-06",
+      "duration": "2022-04 – 2023-06",
+      "duration_months": 14,
+      "description": "Built automated backup solution using Go, ensuring 500% data protection\nImplemented container orchestration using PagerDuty, managing 1000+ containers\nBuilt CI/CD pipelines using Go, reducing deployment time from 12s to 347ms\nEstablished chaos engineering practices using Tekton, improving system resilience",
+      "technologies": [
+        "Go",
+        "Tekton",
+        "Argo Workflows",
+        "PagerDuty",
+        "Infrastructure as Code",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2022-02",
+      "duration": "2020-07 – 2022-02",
+      "duration_months": 19,
+      "description": "Built automated backup solution using Linode, ensuring 100% data protection\nBuilt automated backup solution using TorchServe, ensuring 50000% data protection\nDesigned and implemented infrastructure as code using TorchServe, managing 1000+ servers\nBuilt disaster recovery solution using TorchServe, achieving RTO of 250ms",
+      "technologies": [
+        "Linode",
+        "Incident Management",
+        "TorchServe"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.05",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "Terraform",
+    "Pulumi",
+    "Ansible",
+    "Docker",
+    "Podman",
+    "Envoy",
+    "Istio",
+    "GitLab CI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Grafana",
+    "Thanos",
+    "GCP",
+    "Hetzner",
+    "Linode",
+    "Oracle Cloud",
+    "Azure",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Kubeflow",
+    "MLflow",
+    " Triton Inference Server",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "Twilio",
+    "CodeCraft Studios",
+    "ParseLab",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "MLOps Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6086,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:34:47.168966",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

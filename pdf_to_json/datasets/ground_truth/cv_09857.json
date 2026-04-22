@@ -1,0 +1,332 @@
+{
+  "full_name": "Jeffery Wood",
+  "email": "jeffery.wood@yahoo.com",
+  "location": "South Nancy, Germany",
+  "years_of_experience": 3.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jeffery Wood",
+    "email": "jeffery.wood@yahoo.com",
+    "phone": "(364)203-2711",
+    "location": "South Nancy, Germany",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in HCL, YAML, and Rust. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Created self-service provisioning portal using SRE Practices, serving 500+ engineers\nImplemented security scanning using PagerDuty, identifying 100+ vulnerabilities\nDesigned and implemented infrastructure as code using PagerDuty, managing 100+ servers\nCreated self-service provisioning portal using SRE Practices, serving 1000+ engineers",
+      "technologies": [
+        "Prometheus",
+        "PagerDuty",
+        "ArgoCD",
+        "SRE Practices"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-10",
+      "end_date": "2024-07",
+      "duration": "2023-10 – 2024-07",
+      "duration_months": 9,
+      "description": "Established chaos engineering practices using Rust, improving system resilience\nEstablished chaos engineering practices using Alibaba Cloud, improving system resilience",
+      "technologies": [
+        "Rust",
+        "Jenkins",
+        "Alibaba Cloud",
+        "PowerShell",
+        "GitLab CI",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-04",
+      "end_date": "2023-08",
+      "duration": "2022-04 – 2023-08",
+      "duration_months": 16,
+      "description": "Built automated backup solution using CircleCI, ensuring 50000% data protection\nCreated self-service provisioning portal using Buildah, serving 5000+ engineers\nEstablished chaos engineering practices using Buildah, improving system resilience\nImplemented security scanning using Jenkins, identifying 500+ vulnerabilities",
+      "technologies": [
+        "CircleCI",
+        " Triton Inference Server",
+        "Jenkins",
+        "Buildah"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2023",
+      "gpa": "3.64",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — MLH 2022",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Raise this when chance either smile\" — ICML 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "YAML",
+    "Rust",
+    "PowerShell",
+    "Pulumi",
+    "Ansible",
+    "ArgoCD",
+    "Terraform",
+    "Docker",
+    "Buildah",
+    "Kubernetes",
+    "Istio",
+    "Argo Workflows",
+    "Jenkins",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Thanos",
+    "Oracle Cloud",
+    "Linode",
+    "MLflow",
+    "Kubeflow",
+    " Triton Inference Server",
+    "Kale",
+    "Seldon",
+    "Incident Management",
+    "Platform Engineering",
+    "SRE Practices"
+  ],
+  "companies": [
+    "PromptStack",
+    "Stripe",
+    "Block"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9857,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:28:51.003470",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

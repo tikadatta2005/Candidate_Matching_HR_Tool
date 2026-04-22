@@ -1,0 +1,318 @@
+{
+  "full_name": "Mary Taylor",
+  "email": "mary.taylor@protonmail.com",
+  "location": "Denisefort, Brazil",
+  "years_of_experience": 12.1,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mary Taylor",
+    "email": "mary.taylor@protonmail.com",
+    "phone": "(202)477-2578x756",
+    "location": "Denisefort, Brazil",
+    "linkedin_url": "https://linkedin.com/in/mary-taylor",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in backend engineering. Expertise in Kotlin, Python, Java with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Implemented caching layer with RabbitMQ, reducing database load by 49%\nDesigned and implemented message queue system using Helm, processing 1000+ messages/hour",
+      "technologies": [
+        "Google Gemini",
+        "Helm",
+        "Kafka",
+        "Actix",
+        "RabbitMQ"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2019-07",
+      "end_date": "2021-07",
+      "duration": "2019-07 – 2021-07",
+      "duration_months": 24,
+      "description": "Led migration from monolithic to microservices using Redis, improving system scalability by 25%\nCreated authentication and authorization system using PlanetScale, securing 500+ user accounts",
+      "technologies": [
+        "PlanetScale",
+        "Azure",
+        "C#",
+        "Redis",
+        "Render",
+        "FastAPI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2015-03",
+      "end_date": "2019-03",
+      "duration": "2015-03 – 2019-03",
+      "duration_months": 48,
+      "description": "Developed real-time data processing pipeline using RabbitMQ, handling 10000+ queries/second\nBuilt event-driven architecture using RabbitMQ, processing 5000+ events daily\nBuilt automated CI/CD pipelines with Java, reducing deployment time by 51%\nReduced infrastructure costs by 45% through optimization using Git",
+      "technologies": [
+        "RabbitMQ",
+        "Git",
+        "Java",
+        "Supabase",
+        "Spring Boot"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2012-11",
+      "end_date": "2014-09",
+      "duration": "2012-11 – 2014-09",
+      "duration_months": 22,
+      "description": "Created authentication and authorization system using Kubernetes, securing 50000+ user accounts\nDesigned and implemented microservices architecture using Kubernetes, handling 100+ concurrent users\nLed migration from monolithic to microservices using Terraform, improving system scalability by 69%",
+      "technologies": [
+        "Kubernetes",
+        "Terraform",
+        "AWS"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": "3.02",
+      "activities": "API Design Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": null
+    },
+    {
+      "name": "Oracle Certified Professional Java SE",
+      "issuer": "Oracle",
+      "date": "2022",
+      "credential_id": "WN66XW98"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Python",
+    "Java",
+    "FastAPI",
+    "NestJS",
+    "Gin",
+    "DynamoDB",
+    "Elasticsearch",
+    "PlanetScale",
+    "Cassandra",
+    "Neon",
+    "RabbitMQ",
+    "Ansible",
+    "Docker",
+    "Azure",
+    "Fly.io",
+    "AWS",
+    "Cloudflare",
+    "OpenAI API",
+    "Google Gemini",
+    "Replicate",
+    "GraphQL",
+    "Scrum",
+    "REST API Design"
+  ],
+  "companies": [
+    "Palantir",
+    "CloudNova",
+    "Block",
+    "Figma"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "LLM Engineer",
+    "Software Engineer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8140,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:07:47.934804",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

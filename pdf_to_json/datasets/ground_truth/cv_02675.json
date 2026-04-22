@@ -1,0 +1,313 @@
+{
+  "full_name": "James Neal",
+  "email": "james.neal@outlook.com",
+  "location": "Darleneport, India",
+  "years_of_experience": 3.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "James Neal",
+    "email": "james.neal@outlook.com",
+    "phone": "968.959.2222x00659",
+    "location": "Darleneport, India",
+    "linkedin_url": null,
+    "github_url": "https://github.com/jamesneal",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in YAML, PowerShell, and Rust. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Created monitoring and alerting system using Terraform, reducing MTTR by 48%\nImplemented log aggregation using Argo Workflows, processing 100000+ logs/day\nEstablished chaos engineering practices using Terraform, improving system resilience\nBuilt CI/CD pipelines using Datadog, reducing deployment time from 14s to 446ms",
+      "technologies": [
+        "Datadog",
+        "Terraform",
+        "Argo Workflows",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2023",
+      "gpa": "3.84",
+      "activities": null
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Created Container Registry leveraging Go for core functionality and YAML for optimization",
+      "technologies": [
+        "YAML",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/jamesneal/schema-validator",
+      "date": "2024"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Built Log Aggregation Platform using Go and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Created CI/CD Pipeline leveraging PowerShell for core functionality and YAML for optimization",
+      "technologies": [
+        "Rust",
+        "PowerShell",
+        "YAML"
+      ],
+      "url": "https://github.com/jamesneal/chatbot-framework",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "Rust",
+    "Bash",
+    "Go",
+    "Ansible",
+    "ArgoCD",
+    "Envoy",
+    "Kubernetes",
+    "Docker",
+    "GitLab CI",
+    "Argo Workflows",
+    "Tekton",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "Thanos",
+    "Grafana",
+    "Prometheus",
+    "Datadog",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Kubeflow",
+    " Triton Inference Server",
+    "TorchServe",
+    "MLflow",
+    "Kale",
+    "GitOps",
+    "MLOps"
+  ],
+  "companies": [
+    "Airbnb"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "MIT"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2675,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:00:08.975156",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

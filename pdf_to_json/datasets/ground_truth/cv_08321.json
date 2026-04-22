@@ -1,0 +1,338 @@
+{
+  "full_name": "Amy Serrano",
+  "email": "amy.serrano@serrano.dev",
+  "location": "Castilloland, Singapore",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Amy Serrano",
+    "email": "amy.serrano@serrano.dev",
+    "phone": "001-943-388-1258x73410",
+    "location": "Castilloland, Singapore",
+    "linkedin_url": "https://linkedin.com/in/amy-serrano",
+    "github_url": "https://github.com/amyserrano",
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Kotlin, Python, TypeScript with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Created authentication and authorization system using Redis, securing 50000+ user accounts\nDesigned and implemented message queue system using MySQL, processing 500+ messages/hour\nDesigned and implemented message queue system using Event-Driven Architecture, processing 50000+ messages/hour\nDesigned and implemented message queue system using MySQL, processing 1000+ messages/hour",
+      "technologies": [
+        "MySQL",
+        "Actix",
+        "Google Gemini",
+        "Event-Driven Architecture",
+        "AWS",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-12",
+      "end_date": "2024-09",
+      "duration": "2023-12 – 2024-09",
+      "duration_months": 9,
+      "description": "Built automated CI/CD pipelines with Kotlin, reducing deployment time by 44%\nOptimized database queries using Anthropic, improving query performance by 53%\nLed migration from monolithic to microservices using Cloudflare, improving system scalability by 19%\nDeveloped real-time data processing pipeline using Cloudflare, handling 5000+ queries/second",
+      "technologies": [
+        "Terraform",
+        "Cloudflare",
+        "LLM Integration",
+        "Kotlin",
+        "Anthropic"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-05",
+      "end_date": "2023-11",
+      "duration": "2022-05 – 2023-11",
+      "duration_months": 18,
+      "description": "Mentored team of 8 junior developers on LlamaIndex best practices\nReduced infrastructure costs by 59% through optimization using Nginx\nArchitected and built RESTful APIs serving 1000+ requests/day using Nginx, reducing response time by 57%",
+      "technologies": [
+        "TDD",
+        "Redis",
+        "Nginx",
+        "Python",
+        "C#",
+        "LlamaIndex"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-10",
+      "end_date": "2022-04",
+      "duration": "2020-10 – 2022-04",
+      "duration_months": 18,
+      "description": "Created authentication and authorization system using Fly.io, securing 5000+ user accounts\nBuilt automated CI/CD pipelines with Rust, reducing deployment time by 30%\nDesigned and implemented microservices architecture using GCP, handling 1000+ concurrent users\nDeveloped real-time data processing pipeline using Fly.io, handling 100000+ requests/second",
+      "technologies": [
+        "GCP",
+        "Rust",
+        "Fly.io",
+        "Railway"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2020-01",
+      "end_date": "2020-09",
+      "duration": "2020-01 – 2020-09",
+      "duration_months": 8,
+      "description": "Reduced infrastructure costs by 20% through optimization using Ansible\nDesigned and implemented message queue system using Ansible, processing 100000+ messages/hour\nMentored team of 8 junior developers on Ansible best practices",
+      "technologies": [
+        "GCP",
+        "LLM Integration",
+        "Ansible",
+        "Google Gemini",
+        "Express.js"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.69",
+      "activities": "Hackathon Winner"
+    },
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Fletcher Group Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Kotlin",
+    "Python",
+    "TypeScript",
+    "FastAPI",
+    "FastAPI",
+    "Express.js",
+    "PlanetScale",
+    "DynamoDB",
+    "MongoDB",
+    "Cassandra",
+    "Git",
+    "Nginx",
+    "GitHub Actions",
+    "Helm",
+    "Ansible",
+    "Cloudflare",
+    "AWS",
+    "Hugging Face",
+    "Anthropic",
+    "Claude API",
+    "CI/CD",
+    "Agile"
+  ],
+  "companies": [
+    "ParseLab",
+    "OpenAI",
+    "Uber",
+    "Block",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "LLM Engineer",
+    "Platform Engineer",
+    "API Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "EPFL"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8321,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:11:54.147828",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

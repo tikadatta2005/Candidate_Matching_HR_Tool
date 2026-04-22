@@ -1,0 +1,317 @@
+{
+  "full_name": "Richard Reyes",
+  "email": "richard.reyes@reyes.dev",
+  "location": "Craigmouth, Brazil",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Richard Reyes",
+    "email": "richard.reyes@reyes.dev",
+    "phone": "+1-710-440-7629x696",
+    "location": "Craigmouth, Brazil",
+    "linkedin_url": "https://linkedin.com/in/richard-reyes",
+    "github_url": "https://github.com/richardreyes",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in cybersecurity with expertise in Bash, PowerShell, Python. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Created vulnerability management program using Burp Suite, reducing CVEs by 22%\nDesigned zero-trust architecture using Hashicorp Vault, securing 5000+ endpoints\nImplemented identity management using Hashicorp Vault, securing 10000+ user identities",
+      "technologies": [
+        "AWS Security Hub",
+        "Burp Suite",
+        "PowerShell",
+        "Hashicorp Vault",
+        "Trivy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2020-11",
+      "end_date": "2024-07",
+      "duration": "2020-11 – 2024-07",
+      "duration_months": 44,
+      "description": "Conducted penetration testing using AWS Security Hub, identifying 1000+ vulnerabilities\nCreated vulnerability management program using Threat Modeling, reducing CVEs by 70%\nImplemented SIEM solution using GCP Security Command Center, processing 100+ logs/day\nImplemented identity management using AWS Security Hub, securing 500+ user identities",
+      "technologies": [
+        "GCP Security Command Center",
+        "AWS Security Hub",
+        "Threat Modeling",
+        "CrowdStrike",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2017-02",
+      "end_date": "2020-10",
+      "duration": "2017-02 – 2020-10",
+      "duration_months": 44,
+      "description": "Created security awareness training using MongoDB, reducing phishing clicks by 61%\nBuilt security automation using OWASP ZAP, reducing incident response time by 66%\nDesigned zero-trust architecture using Go, securing 100000+ endpoints\nImplemented encryption solution using Figma, protecting 500+ records",
+      "technologies": [
+        "Go",
+        "Splunk",
+        "OWASP ZAP",
+        "Nmap",
+        "MongoDB",
+        "Threat Modeling"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2015-11",
+      "end_date": "2016-11",
+      "duration": "2015-11 – 2016-11",
+      "duration_months": 12,
+      "description": "Built incident response automation using CrowdStrike, reducing recovery time by 29%\nImplemented SIEM solution using Rust, processing 50000+ logs/day\nDesigned zero-trust architecture using Rust, securing 100000+ endpoints",
+      "technologies": [
+        "Azure Sentinel",
+        "CrowdStrike",
+        "PowerShell",
+        "Rust",
+        "Nmap"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Created Penetration Testing Framework leveraging OWASP ZAP for core functionality and Snort for optimization",
+      "technologies": [
+        "OWASP ZAP",
+        "Snort",
+        "PowerShell"
+      ],
+      "url": "https://github.com/richardreyes/config-manager",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Determine program anyone adult after back time least bill\" — ICML 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Python",
+    "Go",
+    "Snort",
+    "OWASP ZAP",
+    "Metasploit",
+    "Sigma",
+    "Burp Suite",
+    "Nmap",
+    "Wireshark",
+    "PostgreSQL",
+    "Redis",
+    "Elasticsearch",
+    "MongoDB",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SOC2 Compliance",
+    "SAST/DAST",
+    "OWASP Top 10",
+    "Threat Modeling",
+    "Incident Response"
+  ],
+  "companies": [
+    "ScaleGrid",
+    "CloudNova",
+    "Shopify",
+    "OpenAI"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "SOC Analyst",
+    "Penetration Tester",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1848,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:52:46.418363",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

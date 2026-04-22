@@ -1,0 +1,287 @@
+{
+  "full_name": "Angela Thompson",
+  "email": "angela.thompson@thompson.dev",
+  "location": "East Angela, UK",
+  "years_of_experience": 3.9,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Angela Thompson",
+    "email": "angela.thompson@thompson.dev",
+    "phone": "6154334225",
+    "location": "East Angela, UK",
+    "linkedin_url": "https://linkedin.com/in/angela-thompson",
+    "github_url": "https://github.com/angelathompson",
+    "portfolio_url": "https://angelathompson.dev"
+  },
+  "summary": "Results-driven data science / ml / ai professional with 4 years of experience designing and implementing scalable solutions using Julia, R, SQL. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built ML model serving infrastructure using LightGBM, handling 100+ predictions/day\nCreated feature engineering pipeline using Deep Learning, reducing preprocessing time by 53%\nCreated feature engineering pipeline using PyTorch, reducing preprocessing time by 35%",
+      "technologies": [
+        "DVC",
+        "PyTorch",
+        "LightGBM",
+        "Deep Learning"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-01",
+      "end_date": "2025-06",
+      "duration": "2022-01 – 2025-06",
+      "duration_months": 41,
+      "description": "Implemented A/B testing framework using GCP Vertex AI, running 100000+ experiments\nEstablished MLOps practices using AWS SageMaker, reducing model deployment time by 51%\nImplemented A/B testing framework using Polars, running 5000+ experiments\nDesigned data warehousing solution using DVC, enabling analytics on 10000+ records",
+      "technologies": [
+        "A/B Testing",
+        "DVC",
+        "GCP Vertex AI",
+        "Polars",
+        "AWS SageMaker"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Analytics Club"
+    },
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.09",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Created Computer Vision System leveraging SQL for core functionality and R for optimization",
+      "technologies": [
+        "R",
+        "Julia",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Implemented Computer Vision System using Julia, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "R",
+        "Julia",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Bailey, Peters and Thompson Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ford-Cooper Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Julia",
+    "R",
+    "SQL",
+    "Hugging Face",
+    "Scikit-learn",
+    "LightGBM",
+    "Claude API",
+    "JAX",
+    "Dagster",
+    "NumPy",
+    "Dask",
+    "Qdrant",
+    "MongoDB",
+    "Databricks",
+    "Azure ML",
+    "GCP Vertex AI",
+    "Vector Databases",
+    "Statistical Modeling",
+    "A/B Testing"
+  ],
+  "companies": [
+    "Uber",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9492,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:25:24.636425",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

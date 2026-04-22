@@ -1,0 +1,311 @@
+{
+  "full_name": "Jared Jenkins",
+  "email": "jared.jenkins@gmail.com",
+  "location": "West Robert, Japan",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jared Jenkins",
+    "email": "jared.jenkins@gmail.com",
+    "phone": "001-831-754-4130x6966",
+    "location": "West Robert, Japan",
+    "linkedin_url": "https://linkedin.com/in/jared-jenkins",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in Python, SQL, Julia. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Built ML model serving infrastructure using Polars, handling 1000+ predictions/day\nDeveloped ML models using Qdrant, improving prediction accuracy by 28%",
+      "technologies": [
+        "Qdrant",
+        "Azure ML",
+        "Polars",
+        "Kubeflow",
+        "Snowflake"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2019-12",
+      "end_date": "2023-06",
+      "duration": "2019-12 – 2023-06",
+      "duration_months": 42,
+      "description": "Built ML model serving infrastructure using ChromaDB, handling 100+ predictions/day\nDeveloped ML models using Python, improving prediction accuracy by 45%",
+      "technologies": [
+        "MLOps",
+        "ChromaDB",
+        "Dagster",
+        "Python",
+        "PyTorch",
+        "Scala"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2017-10",
+      "end_date": "2019-10",
+      "duration": "2017-10 – 2019-10",
+      "duration_months": 24,
+      "description": "Developed ML models using Bedrock, improving prediction accuracy by 64%\nImplemented NLP solution using LightGBM, processing 5000+ text documents daily",
+      "technologies": [
+        "MLOps",
+        "LightGBM",
+        "Pinecone",
+        "Bedrock"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": "2.81",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed Computer Vision System leveraging Julia microservices architecture with SQL for caching",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Developed Data Warehouse using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Julia",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Created Data Warehouse leveraging Python for core functionality and SQL for optimization",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Simple population once police choose\" — ArXiv 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "SQL",
+    "Julia",
+    "Scikit-learn",
+    "XGBoost",
+    "TensorFlow",
+    "Dagster",
+    "DVC",
+    "Airflow",
+    "MongoDB",
+    "Pinecone",
+    "Snowflake",
+    "BigQuery",
+    "Databricks",
+    "Hugging Face Endpoints",
+    "Bedrock",
+    "Feature Engineering",
+    "Prompt Engineering",
+    "Vector Databases",
+    "Computer Vision",
+    "NLP"
+  ],
+  "companies": [
+    "Supabase",
+    "AgentForge",
+    "Spotify"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "LLM Engineer",
+    "Data Analyst"
+  ],
+  "universities": [
+    "EPFL",
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5444,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:29:44.291858",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

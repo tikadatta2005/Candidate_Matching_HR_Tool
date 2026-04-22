@@ -1,0 +1,334 @@
+{
+  "full_name": "Robert Gonzalez",
+  "email": "robert.gonzalez@outlook.com",
+  "location": "Samanthatown, Canada",
+  "years_of_experience": 3.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Robert Gonzalez",
+    "email": "robert.gonzalez@outlook.com",
+    "phone": "001-974-909-7136",
+    "location": "Samanthatown, Canada",
+    "linkedin_url": "https://linkedin.com/in/robert-gonzalez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 3 years of experience designing and implementing scalable solutions using Python, Bash, HCL. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Implemented log aggregation using Alibaba Cloud, processing 500+ logs/day\nEstablished GitOps workflows using Pulumi, improving deployment frequency by 27%\nBuilt disaster recovery solution using K3s, achieving RTO of 308ms\nDesigned and implemented infrastructure as code using K3s, managing 100+ servers",
+      "technologies": [
+        "CloudFormation",
+        "CircleCI",
+        "Pulumi",
+        "K3s",
+        "Alibaba Cloud",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-05",
+      "end_date": "2024-12",
+      "duration": "2022-05 – 2024-12",
+      "duration_months": 31,
+      "description": "Established chaos engineering practices using ArgoCD, improving system resilience\nImplemented container orchestration using Ansible, managing 1000+ containers\nBuilt automated backup solution using ArgoCD, ensuring 100% data protection",
+      "technologies": [
+        "Platform Engineering",
+        "Tekton",
+        "ELK Stack",
+        "Ansible",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": "3.12",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Disaster Recovery System using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Implemented Monitoring System using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "Bash",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2022",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Anderson and Sons Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "HCL",
+    "YAML",
+    "Go",
+    "CloudFormation",
+    "Crossplane",
+    "Ansible",
+    "Docker",
+    "K3s",
+    "Azure DevOps",
+    "CircleCI",
+    "Datadog",
+    "ELK Stack",
+    "Prometheus",
+    "PagerDuty",
+    "Oracle Cloud",
+    "Azure",
+    "Linode",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "TorchServe",
+    "Kale",
+    "Seldon",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "OpenAI",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UT Austin",
+    "McGill University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9925,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:29:30.155040",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

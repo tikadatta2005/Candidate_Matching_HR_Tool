@@ -1,0 +1,335 @@
+{
+  "full_name": "Karen Wright",
+  "email": "karen.wright@yahoo.com",
+  "location": "Brianchester, Netherlands",
+  "years_of_experience": 9.5,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Karen Wright",
+    "email": "karen.wright@yahoo.com",
+    "phone": "985.215.7646",
+    "location": "Brianchester, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/karen-wright",
+    "github_url": "https://github.com/karenwright",
+    "portfolio_url": null
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in Rust, PHP, Node.js with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Created authentication and authorization system using Spring Boot, securing 1000+ user accounts\nDesigned and implemented message queue system using AWS Bedrock, processing 5000+ messages/hour\nBuilt automated CI/CD pipelines with Spring Boot, reducing deployment time by 61%",
+      "technologies": [
+        "PHP",
+        "AWS Bedrock",
+        "CockroachDB",
+        "OpenAI API",
+        "Spring Boot"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2019-08",
+      "end_date": "2023-06",
+      "duration": "2019-08 – 2023-06",
+      "duration_months": 46,
+      "description": "Built event-driven architecture using Kafka, processing 1000+ events daily\nReduced infrastructure costs by 51% through optimization using GitHub Actions",
+      "technologies": [
+        "Rails",
+        "Kafka",
+        "GitHub Actions",
+        "Kotlin"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2016-04",
+      "end_date": "2019-06",
+      "duration": "2016-04 – 2019-06",
+      "duration_months": 38,
+      "description": "Built event-driven architecture using Terraform, processing 500+ events daily\nImplemented caching layer with Microservices, reducing database load by 64%\nArchitected and built RESTful APIs serving 1000+ requests/day using Kotlin, reducing response time by 62%",
+      "technologies": [
+        "Spring Boot",
+        "Microservices",
+        "Kotlin",
+        "TypeScript",
+        "Terraform",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.59",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed and implemented Event Streaming Service with Node.js, integrating with LlamaIndex for seamless data flow",
+      "technologies": [
+        "Node.js",
+        "Rust",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Created Message Queue System leveraging Rust for core functionality and PHP for optimization",
+      "technologies": [
+        "Rust",
+        "PHP",
+        "Rails"
+      ],
+      "url": "https://github.com/karenwright/chatbot-framework",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Smith, Franklin and Harris Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "PHP",
+    "Node.js",
+    "Java",
+    "Rails",
+    "LlamaIndex",
+    "Redis",
+    "DynamoDB",
+    "SQLite",
+    "gRPC",
+    "Kubernetes",
+    "ArgoCD",
+    "Git",
+    "Terraform",
+    "Render",
+    "Azure",
+    "Cloudflare",
+    "Fly.io",
+    "AWS Bedrock",
+    "OpenAI API",
+    "Claude API",
+    "Hugging Face",
+    "Replicate",
+    "RAG Architecture",
+    "Microservices",
+    "CI/CD"
+  ],
+  "companies": [
+    "Shopify",
+    "Netflix",
+    "Tesla"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "AI Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "University of Michigan",
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1687,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:51:26.337154",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

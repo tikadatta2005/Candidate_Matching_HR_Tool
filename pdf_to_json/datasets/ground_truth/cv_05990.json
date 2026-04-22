@@ -1,0 +1,408 @@
+{
+  "full_name": "Samantha Williams",
+  "email": "samantha.williams@protonmail.com",
+  "location": "Peterbury, USA",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Samantha Williams",
+    "email": "samantha.williams@protonmail.com",
+    "phone": "992.313.5928",
+    "location": "Peterbury, USA",
+    "linkedin_url": "https://linkedin.com/in/samantha-williams",
+    "github_url": "https://github.com/samanthawilliams",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in YAML, PowerShell, Crossplane with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Built CI/CD pipelines using Linkerd, reducing deployment time from 21s to 457ms\nCreated monitoring and alerting system using PowerShell, reducing MTTR by 26%",
+      "technologies": [
+        "PowerShell",
+        "Linkerd",
+        "Jenkins",
+        "Platform Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-06",
+      "end_date": "2022-06",
+      "duration": "2020-06 – 2022-06",
+      "duration_months": 24,
+      "description": "Built CI/CD pipelines using Skopeo, reducing deployment time from 4s to 486ms\nEstablished chaos engineering practices using SRE Practices, improving system resilience",
+      "technologies": [
+        "GCP",
+        "Oracle Cloud",
+        "ELK Stack",
+        "SRE Practices",
+        "GitLab CI",
+        "Skopeo"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-10",
+      "end_date": "2020-04",
+      "duration": "2016-10 – 2020-04",
+      "duration_months": 42,
+      "description": "Built disaster recovery solution using GitLab CI, achieving RTO of 402ms\nDesigned and implemented infrastructure as code using GitLab CI, managing 100+ servers\nImplemented container orchestration using Python, managing 100+ containers",
+      "technologies": [
+        "Python",
+        "Grafana",
+        "Bash",
+        "GitLab CI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-11",
+      "end_date": "2016-10",
+      "duration": "2015-11 – 2016-10",
+      "duration_months": 11,
+      "description": "Designed and implemented infrastructure as code using Ansible, managing 10000+ servers\nImplemented security scanning using Helm, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Hetzner",
+        "Helm",
+        "Bash",
+        "Linode",
+        "Infrastructure as Code",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": "3.44",
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Created Disaster Recovery System leveraging K3s for core functionality and YAML for optimization",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "K3s"
+      ],
+      "url": "https://github.com/samanthawilliams/prompt-playground",
+      "date": "2025"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Built Infrastructure as Code using DigitalOcean and PowerShell, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "DigitalOcean"
+      ],
+      "url": "https://github.com/samanthawilliams/api-gateway",
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Developed Observability Dashboard using Docker, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "Docker"
+      ],
+      "url": "https://github.com/samanthawilliams/resume-parser",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "Crossplane",
+    "CDK",
+    "Pulumi",
+    "CloudFormation",
+    "Linkerd",
+    "Docker",
+    "Kubernetes",
+    "K3s",
+    "Istio",
+    "Argo Workflows",
+    "Tekton",
+    "Grafana",
+    "ELK Stack",
+    "Datadog",
+    "Prometheus",
+    "Thanos",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Azure",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kale",
+    "Kubeflow",
+    "Zero Trust",
+    "MLOps",
+    "SRE Practices",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "DataPulse",
+    "DeployFast",
+    "Shopify",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "Technion"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5990,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:34:02.827293",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

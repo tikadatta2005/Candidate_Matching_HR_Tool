@@ -1,0 +1,388 @@
+{
+  "full_name": "Emily Brady",
+  "email": "emily.brady@brady.dev",
+  "location": "Dominguezview, Brazil",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Emily Brady",
+    "email": "emily.brady@brady.dev",
+    "phone": "+1-309-687-2312x1554",
+    "location": "Dominguezview, Brazil",
+    "linkedin_url": "https://linkedin.com/in/emily-brady",
+    "github_url": "https://github.com/emilybrady",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, Rust, and HCL. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Implemented security scanning using Infrastructure as Code, identifying 10000+ vulnerabilities\nBuilt disaster recovery solution using Datadog, achieving RTO of 132ms\nImplemented container orchestration using DigitalOcean, managing 5000+ containers\nCreated self-service provisioning portal using Alibaba Cloud, serving 50000+ engineers",
+      "technologies": [
+        "DigitalOcean",
+        "Datadog",
+        "Alibaba Cloud",
+        "Azure DevOps",
+        "Jenkins",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-05",
+      "end_date": "2024-01",
+      "duration": "2021-05 – 2024-01",
+      "duration_months": 32,
+      "description": "Optimized cloud infrastructure using Podman, reducing costs by 53%\nBuilt automated backup solution using Podman, ensuring 5000% data protection\nCreated monitoring and alerting system using PowerShell, reducing MTTR by 69%\nImplemented security scanning using PowerShell, identifying 100+ vulnerabilities",
+      "technologies": [
+        "Podman",
+        "Kubeflow",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-06",
+      "end_date": "2020-11",
+      "duration": "2019-06 – 2020-11",
+      "duration_months": 17,
+      "description": "Created monitoring and alerting system using Linkerd, reducing MTTR by 57%\nOptimized cloud infrastructure using MLOps, reducing costs by 67%",
+      "technologies": [
+        "Linkerd",
+        "MLOps",
+        "TensorFlow Serving",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2015-04",
+      "end_date": "2019-01",
+      "duration": "2015-04 – 2019-01",
+      "duration_months": 45,
+      "description": "Implemented container orchestration using Jenkins, managing 50000+ containers\nDesigned and implemented infrastructure as code using CDK, managing 5000+ servers\nBuilt automated backup solution using PowerShell, ensuring 100% data protection\nBuilt disaster recovery solution using Jenkins, achieving RTO of 470ms",
+      "technologies": [
+        "PowerShell",
+        "Thanos",
+        "HCL",
+        "CDK",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Created Disaster Recovery System leveraging Rust for core functionality and HCL for optimization",
+      "technologies": [
+        "Python",
+        "Rust",
+        "HCL"
+      ],
+      "url": "https://github.com/emilybrady/resume-parser",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Easy prepare voice a professional election hour\" — EMNLP 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "HCL",
+    "Go",
+    "Pulumi",
+    "ArgoCD",
+    "Helm",
+    "Terraform",
+    "CDK",
+    "Skopeo",
+    "Buildah",
+    "Linkerd",
+    "Istio",
+    "K3s",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Tekton",
+    "Grafana",
+    "VictoriaMetrics",
+    "Datadog",
+    "Prometheus",
+    "PagerDuty",
+    "AWS",
+    "GCP",
+    "Linode",
+    "DigitalOcean",
+    "Azure",
+    "Kubeflow",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Seldon",
+    "Platform Engineering",
+    "SRE Practices",
+    "Zero Trust",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Amazon",
+    "HashiCorp",
+    "Apple",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "Cloud Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7426,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:51:39.180713",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

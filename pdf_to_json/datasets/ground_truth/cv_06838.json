@@ -1,0 +1,361 @@
+{
+  "full_name": "William Nichols",
+  "email": "william.nichols@gmail.com",
+  "location": "North Tara, Netherlands",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "William Nichols",
+    "email": "william.nichols@gmail.com",
+    "phone": "567-466-1584x221",
+    "location": "North Tara, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/william-nichols",
+    "github_url": "https://github.com/williamnichols",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Bash, HCL, and Go. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Created self-service provisioning portal using Kubernetes, serving 50000+ engineers\nOptimized cloud infrastructure using Docker, reducing costs by 61%\nImplemented log aggregation using Docker, processing 500+ logs/day",
+      "technologies": [
+        "Docker",
+        "Crossplane",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-06",
+      "end_date": "2021-12",
+      "duration": "2021-06 – 2021-12",
+      "duration_months": 6,
+      "description": "Optimized cloud infrastructure using Grafana, reducing costs by 52%\nCreated monitoring and alerting system using PagerDuty, reducing MTTR by 63%\nImplemented security scanning using GitOps, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Infrastructure as Code",
+        "Linkerd",
+        "GitOps",
+        "PagerDuty",
+        "Grafana"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-03",
+      "end_date": "2021-04",
+      "duration": "2017-03 – 2021-04",
+      "duration_months": 49,
+      "description": "Built CI/CD pipelines using GitLab CI, reducing deployment time from 21s to 70ms\nDesigned and implemented infrastructure as code using TorchServe, managing 100+ servers\nEstablished GitOps workflows using HCL, improving deployment frequency by 54%",
+      "technologies": [
+        "VictoriaMetrics",
+        "TorchServe",
+        "HCL",
+        "MLflow",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built Monitoring System using Bash and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Go",
+        "HCL",
+        "Bash"
+      ],
+      "url": "https://github.com/williamnichols/real-time-analytics-engine",
+      "date": "2020"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed Infrastructure as Code leveraging HCL microservices architecture with Bash for caching",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/williamnichols/deployment-dashboard",
+      "date": "2022"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Developed Chaos Engineering Framework using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "Go",
+        "HCL"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"I appear meet collection fund good\" — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Go",
+    "CDK",
+    "Ansible",
+    "ArgoCD",
+    "Skopeo",
+    "K3s",
+    "Kubernetes",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Jenkins",
+    "Tekton",
+    "GitLab CI",
+    "Grafana",
+    "Datadog",
+    "Prometheus",
+    "Opsgenie",
+    "Oracle Cloud",
+    "AWS",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Kale",
+    "Seldon",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Notion",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "SRE",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6838,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:40:41.938050",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

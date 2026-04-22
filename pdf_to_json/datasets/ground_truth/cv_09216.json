@@ -1,0 +1,307 @@
+{
+  "full_name": "John Johnson",
+  "email": "john.johnson@outlook.com",
+  "location": "Gordonport, UK",
+  "years_of_experience": 7.6,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "John Johnson",
+    "email": "john.johnson@outlook.com",
+    "phone": "+1-501-363-1781x49294",
+    "location": "Gordonport, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/johnjohnson",
+    "portfolio_url": "https://johnjohnson.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, R, and SQL. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Built real-time analytics dashboard using Hugging Face, used by 1000+ stakeholders\nBuilt ML model serving infrastructure using Scikit-learn, handling 500+ predictions/day\nDesigned data warehousing solution using GCP Vertex AI, enabling analytics on 1000+ records\nCreated recommendation system using GCP Vertex AI, increasing user engagement by 18%",
+      "technologies": [
+        "Hugging Face",
+        "RAG",
+        "Qdrant",
+        "GCP Vertex AI",
+        "A/B Testing",
+        "Scikit-learn"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2019-11",
+      "end_date": "2021-08",
+      "duration": "2019-11 – 2021-08",
+      "duration_months": 21,
+      "description": "Established MLOps practices using Spark, reducing model deployment time by 57%\nEstablished MLOps practices using Databricks, reducing model deployment time by 60%\nBuilt ML model serving infrastructure using Spark, handling 500+ predictions/day",
+      "technologies": [
+        "Kubeflow",
+        "Databricks",
+        "Spark"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2018-02",
+      "end_date": "2019-10",
+      "duration": "2018-02 – 2019-10",
+      "duration_months": 20,
+      "description": "Developed computer vision models using R, achieving 29% accuracy\nCreated recommendation system using R, increasing user engagement by 33%\nImplemented NLP solution using R, processing 5000+ text documents daily\nBuilt end-to-end ML pipeline using Prompt Engineering, processing 1000+ samples daily",
+      "technologies": [
+        "MLOps",
+        "Weaviate",
+        "Prompt Engineering",
+        "R"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": "3.22",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Implemented Computer Vision System using SQL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "SQL",
+        "R",
+        "MATLAB"
+      ],
+      "url": "https://github.com/johnjohnson/api-gateway",
+      "date": "2024"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Built A/B Testing Framework with SQL and MATLAB, serving 10,000+ daily active users",
+      "technologies": [
+        "SQL",
+        "R",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed and implemented Computer Vision System with Python, integrating with R for seamless data flow",
+      "technologies": [
+        "MATLAB",
+        "R",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Thompson, Gonzales and Wright Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Fitzgerald-Parsons Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Google DevFest 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "R",
+    "SQL",
+    "MATLAB",
+    "Keras",
+    "LightGBM",
+    "OpenAI API",
+    "JAX",
+    "Neptune",
+    "Dagster",
+    "Polars",
+    "Weights & Biases",
+    "BigQuery",
+    "ChromaDB",
+    "Qdrant",
+    "AWS SageMaker",
+    "Bedrock",
+    "Databricks",
+    "Statistical Modeling",
+    "Computer Vision"
+  ],
+  "companies": [
+    "ModelShip",
+    "ParseLab",
+    "Figma"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "NLP Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9216,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:22:47.306382",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

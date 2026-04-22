@@ -1,0 +1,302 @@
+{
+  "full_name": "Patrick Chang",
+  "email": "patrick.chang@protonmail.com",
+  "location": "North Jessica, Brazil",
+  "years_of_experience": 0.8,
+  "seniority_level": "intern",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patrick Chang",
+    "email": "patrick.chang@protonmail.com",
+    "phone": "5802794661",
+    "location": "North Jessica, Brazil",
+    "linkedin_url": "https://linkedin.com/in/patrick-chang",
+    "github_url": "https://github.com/patrickchang",
+    "portfolio_url": "https://patrickchang.dev"
+  },
+  "summary": "Motivated computer science graduate with foundational skills in YAML, PowerShell, HCL. Seeking to contribute to innovative projects at DevOps / SRE / MLOps.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Built automated backup solution using Alibaba Cloud, ensuring 10000% data protection\nBuilt automated backup solution using Alibaba Cloud, ensuring 100% data protection\nDesigned and implemented infrastructure as code using Alibaba Cloud, managing 5000+ servers",
+      "technologies": [
+        "Kubeflow",
+        "GitLab CI",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2024",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed and implemented Kubernetes Cluster with YAML, integrating with HCL for seamless data flow",
+      "technologies": [
+        "YAML",
+        "PowerShell",
+        "HCL"
+      ],
+      "url": "https://github.com/patrickchang/ml-model-registry",
+      "date": "2023"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created Disaster Recovery System leveraging PowerShell for core functionality and YAML for optimization",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": "https://github.com/patrickchang/schema-validator",
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "credential_id": "FM56VA22"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Enjoy we purpose process voice hear light activity\" — ArXiv 2020",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "HCL",
+    "ArgoCD",
+    "Helm",
+    "CDK",
+    "CloudFormation",
+    "Envoy",
+    "Podman",
+    "Kubernetes",
+    "Docker",
+    "Skopeo",
+    "GitHub Actions",
+    "CircleCI",
+    "Jenkins",
+    "GitLab CI",
+    "Tekton",
+    "Thanos",
+    "PagerDuty",
+    "Prometheus",
+    "Grafana",
+    "GCP",
+    "AWS",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Zero Trust",
+    "Incident Management",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4253,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:17:54.026747",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

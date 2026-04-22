@@ -1,0 +1,349 @@
+{
+  "full_name": "Katie Mills",
+  "email": "katie.mills@yahoo.com",
+  "location": "Geraldside, Singapore",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Katie Mills",
+    "email": "katie.mills@yahoo.com",
+    "phone": "(369)570-3675",
+    "location": "Geraldside, Singapore",
+    "linkedin_url": "https://linkedin.com/in/katie-mills",
+    "github_url": "https://github.com/katiemills",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in HCL, Go, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Designed and implemented infrastructure as code using TensorFlow Serving, managing 100+ servers\nDesigned and implemented infrastructure as code using Linkerd, managing 100000+ servers",
+      "technologies": [
+        "Linkerd",
+        "Crossplane",
+        "TensorFlow Serving",
+        "Terraform",
+        "VictoriaMetrics",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-03",
+      "end_date": "2024-05",
+      "duration": "2020-03 – 2024-05",
+      "duration_months": 50,
+      "description": "Implemented container orchestration using Linkerd, managing 5000+ containers\nBuilt automated backup solution using Envoy, ensuring 1000% data protection\nBuilt automated backup solution using TorchServe, ensuring 10000% data protection\nImplemented log aggregation using Envoy, processing 500+ logs/day",
+      "technologies": [
+        "TorchServe",
+        "Linkerd",
+        "Grafana",
+        "Envoy",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-10",
+      "end_date": "2019-11",
+      "duration": "2018-10 – 2019-11",
+      "duration_months": 13,
+      "description": "Built automated backup solution using Pulumi, ensuring 100000% data protection\nBuilt CI/CD pipelines using Azure, reducing deployment time from 15s to 471ms\nImplemented container orchestration using Pulumi, managing 500+ containers\nImplemented log aggregation using Pulumi, processing 50000+ logs/day",
+      "technologies": [
+        "Argo Workflows",
+        "Azure",
+        "GCP",
+        "Pulumi"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-08",
+      "end_date": "2018-04",
+      "duration": "2017-08 – 2018-04",
+      "duration_months": 8,
+      "description": "Established GitOps workflows using Opsgenie, improving deployment frequency by 57%\nEstablished GitOps workflows using Terraform, improving deployment frequency by 34%\nCreated self-service provisioning portal using K3s, serving 10000+ engineers\nOptimized cloud infrastructure using K3s, reducing costs by 59%",
+      "technologies": [
+        "Datadog",
+        "Opsgenie",
+        "ArgoCD",
+        "Terraform",
+        "K3s"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "Bash",
+    "Crossplane",
+    "CDK",
+    "CloudFormation",
+    "Pulumi",
+    "Ansible",
+    "Docker",
+    "Istio",
+    "Skopeo",
+    "Podman",
+    "Linkerd",
+    "GitLab CI",
+    "CircleCI",
+    "Jenkins",
+    "GitHub Actions",
+    "Datadog",
+    "VictoriaMetrics",
+    "Thanos",
+    "GCP",
+    "Alibaba Cloud",
+    "AWS",
+    "Hetzner",
+    "Kubeflow",
+    "Kale",
+    "TensorFlow Serving",
+    "MLOps",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Incident Management",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Quantum Edge",
+    "NeuroLink Labs",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Platform Engineer",
+    "DevOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4886,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:24:57.987507",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

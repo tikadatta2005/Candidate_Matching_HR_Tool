@@ -1,0 +1,318 @@
+{
+  "full_name": "Carl Evans",
+  "email": "carl.evans@outlook.com",
+  "location": "Carrollchester, Germany",
+  "years_of_experience": 3.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Carl Evans",
+    "email": "carl.evans@outlook.com",
+    "phone": "001-996-905-5782x91611",
+    "location": "Carrollchester, Germany",
+    "linkedin_url": "https://linkedin.com/in/carl-evans",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 3 years of experience designing and implementing scalable solutions using Bash, PowerShell, HCL. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Implemented security scanning using Docker, identifying 50000+ vulnerabilities\nImplemented security scanning using TensorFlow Serving, identifying 10000+ vulnerabilities\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 1000+ servers\nBuilt disaster recovery solution using K3s, achieving RTO of 339ms",
+      "technologies": [
+        "TorchServe",
+        "Docker",
+        "TensorFlow Serving",
+        "K3s",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-06",
+      "end_date": "2025-01",
+      "duration": "2022-06 – 2025-01",
+      "duration_months": 31,
+      "description": "Established GitOps workflows using Hetzner, improving deployment frequency by 37%\nImplemented log aggregation using Hetzner, processing 500+ logs/day\nCreated self-service provisioning portal using Grafana, serving 100+ engineers",
+      "technologies": [
+        "Argo Workflows",
+        "Hetzner",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2022",
+      "gpa": "3.21",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Support operation her position effort it\" — EMNLP 2021",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Kelley Ltd Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "HCL",
+    "YAML",
+    "Rust",
+    "ArgoCD",
+    "Terraform",
+    "Ansible",
+    "CloudFormation",
+    "Skopeo",
+    "Envoy",
+    "Docker",
+    "Istio",
+    "Podman",
+    "GitHub Actions",
+    "Jenkins",
+    "Argo Workflows",
+    "ELK Stack",
+    "Opsgenie",
+    "DigitalOcean",
+    "AWS",
+    "Azure",
+    "Alibaba Cloud",
+    "Seldon",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Kale",
+    "MLflow",
+    "Chaos Engineering",
+    "SRE Practices",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Amazon",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7485,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:52:57.216251",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

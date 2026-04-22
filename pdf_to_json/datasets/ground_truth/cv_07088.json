@@ -1,0 +1,340 @@
+{
+  "full_name": "Ronald Rodriguez",
+  "email": "ronald.rodriguez@yahoo.com",
+  "location": "East Jacob, UAE",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ronald Rodriguez",
+    "email": "ronald.rodriguez@yahoo.com",
+    "phone": "001-211-891-8567x7514",
+    "location": "East Jacob, UAE",
+    "linkedin_url": "https://linkedin.com/in/ronald-rodriguez",
+    "github_url": "https://github.com/ronaldrodriguez",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Go, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Optimized cloud infrastructure using K3s, reducing costs by 42%\nDesigned and implemented infrastructure as code using Skopeo, managing 50000+ servers\nBuilt automated backup solution using Hetzner, ensuring 5000% data protection",
+      "technologies": [
+        "Skopeo",
+        "Hetzner",
+        "Docker",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-02",
+      "end_date": "2022-05",
+      "duration": "2020-02 – 2022-05",
+      "duration_months": 27,
+      "description": "Optimized cloud infrastructure using Argo Workflows, reducing costs by 31%\nOptimized cloud infrastructure using Oracle Cloud, reducing costs by 46%",
+      "technologies": [
+        "GCP",
+        "ELK Stack",
+        "Argo Workflows",
+        "Oracle Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-05",
+      "end_date": "2019-08",
+      "duration": "2018-05 – 2019-08",
+      "duration_months": 15,
+      "description": "Built disaster recovery solution using Kale, achieving RTO of 84ms\nImplemented log aggregation using Kale, processing 5000+ logs/day\nOptimized cloud infrastructure using MLOps, reducing costs by 62%",
+      "technologies": [
+        "PagerDuty",
+        "MLOps",
+        "Kale",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Secrets Management using Bash and Python, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Infrastructure as Code using Go and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "Python",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed and implemented Disaster Recovery System with Go, integrating with Bash for seamless data flow",
+      "technologies": [
+        "Python",
+        "Go",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Go",
+    "Bash",
+    "Python",
+    "Terraform",
+    "Ansible",
+    "K3s",
+    "Istio",
+    "Buildah",
+    "Skopeo",
+    "CircleCI",
+    "Argo Workflows",
+    "Azure DevOps",
+    "Tekton",
+    "ELK Stack",
+    "Thanos",
+    "PagerDuty",
+    "AWS",
+    "DigitalOcean",
+    "Azure",
+    "Linode",
+    "TorchServe",
+    " Triton Inference Server",
+    "Kale",
+    "MLflow",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "SRE Practices",
+    "GitOps"
+  ],
+  "companies": [
+    "ParseLab",
+    "Airbnb",
+    "Datadog"
+  ],
+  "job_titles": [
+    "SRE",
+    "Release Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7088,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:43:56.337117",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "full_name": "Nicholas Guerrero",
+  "email": "nicholas.guerrero@yahoo.com",
+  "location": "Brianafort, Netherlands",
+  "years_of_experience": 10.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicholas Guerrero",
+    "email": "nicholas.guerrero@yahoo.com",
+    "phone": "(954)479-4768",
+    "location": "Brianafort, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/nicholas-guerrero",
+    "github_url": null,
+    "portfolio_url": "https://nicholasguerrero.dev"
+  },
+  "summary": "Engineering leader with deep technical background in YAML, Bash, and PowerShell. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Built disaster recovery solution using  Triton Inference Server, achieving RTO of 312ms\nCreated self-service provisioning portal using MLOps, serving 100000+ engineers\nEstablished chaos engineering practices using HCL, improving system resilience",
+      "technologies": [
+        " Triton Inference Server",
+        "ELK Stack",
+        "GitLab CI",
+        "HCL",
+        "MLOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-01",
+      "end_date": "2023-01",
+      "duration": "2021-01 – 2023-01",
+      "duration_months": 24,
+      "description": "Created monitoring and alerting system using ArgoCD, reducing MTTR by 69%\nEstablished GitOps workflows using Oracle Cloud, improving deployment frequency by 16%\nCreated monitoring and alerting system using GitOps, reducing MTTR by 20%\nBuilt CI/CD pipelines using ArgoCD, reducing deployment time from 8s to 441ms",
+      "technologies": [
+        "GitOps",
+        "ArgoCD",
+        "Oracle Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-12",
+      "end_date": "2020-09",
+      "duration": "2018-12 – 2020-09",
+      "duration_months": 21,
+      "description": "Established GitOps workflows using Infrastructure as Code, improving deployment frequency by 23%\nImplemented log aggregation using PagerDuty, processing 10000+ logs/day\nDesigned and implemented infrastructure as code using Infrastructure as Code, managing 50000+ servers\nBuilt disaster recovery solution using TorchServe, achieving RTO of 103ms",
+      "technologies": [
+        " Triton Inference Server",
+        "TorchServe",
+        "PagerDuty",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2014-08",
+      "end_date": "2018-09",
+      "duration": "2014-08 – 2018-09",
+      "duration_months": 49,
+      "description": "Implemented log aggregation using SRE Practices, processing 50000+ logs/day\nImplemented log aggregation using SRE Practices, processing 10000+ logs/day\nBuilt automated backup solution using SRE Practices, ensuring 50000% data protection\nOptimized cloud infrastructure using SRE Practices, reducing costs by 23%",
+      "technologies": [
+        "SRE Practices",
+        "Opsgenie",
+        "Istio",
+        "VictoriaMetrics",
+        "Chaos Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": "3.87",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Built Auto-scaling Solution with HCL and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "PowerShell",
+        "HCL",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Infrastructure as Code leveraging Bash microservices architecture with PowerShell for caching",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed Container Registry using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Bash",
+    "PowerShell",
+    "HCL",
+    "Terraform",
+    "Crossplane",
+    "Pulumi",
+    "Ansible",
+    "Helm",
+    "K3s",
+    "Docker",
+    "Skopeo",
+    "Linkerd",
+    "Podman",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "GitHub Actions",
+    "Jenkins",
+    "PagerDuty",
+    "Datadog",
+    "VictoriaMetrics",
+    "Grafana",
+    "Thanos",
+    "Linode",
+    "AWS",
+    "Hetzner",
+    "Oracle Cloud",
+    "GCP",
+    "TensorFlow Serving",
+    "Seldon",
+    " Triton Inference Server",
+    "Zero Trust",
+    "Incident Management",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Confluent",
+    "Confluent",
+    "Apple",
+    "Google"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8688,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:17:42.726947",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "full_name": "Kari Buck",
+  "email": "kari.buck@outlook.com",
+  "location": "North Joseph, Netherlands",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kari Buck",
+    "email": "kari.buck@outlook.com",
+    "phone": "001-818-924-9898x0880",
+    "location": "North Joseph, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/kari-buck",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Ruby, Node.js, TypeScript.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Optimized database queries using MySQL, improving query performance by 54%\nDesigned and implemented message queue system using Microservices, processing 10000+ messages/hour",
+      "technologies": [
+        "FastAPI",
+        "MySQL",
+        "Kotlin",
+        "Microservices",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-09",
+      "end_date": "2022-11",
+      "duration": "2018-09 – 2022-11",
+      "duration_months": 50,
+      "description": "Designed and implemented microservices architecture using Python, handling 500+ concurrent users\nDeveloped real-time data processing pipeline using Kotlin, handling 10000+ events/second",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Kotlin",
+        "C#",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Database Proxy with Ruby and Node.js, serving 10,000+ daily active users",
+      "technologies": [
+        "LangChain",
+        "Ruby",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Implemented GraphQL Server using Node.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Node.js",
+        "ASP.NET",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Created Payment Processing System leveraging Express.js for core functionality and ASP.NET for optimization",
+      "technologies": [
+        "Express.js",
+        "ASP.NET",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2019",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Node.js",
+    "TypeScript",
+    "ASP.NET",
+    "Gin",
+    "LangChain",
+    "Express.js",
+    "Cassandra",
+    "DynamoDB",
+    "PostgreSQL",
+    "CockroachDB",
+    "PlanetScale",
+    "Jenkins",
+    "ArgoCD",
+    "Fly.io",
+    "AWS",
+    "Google Gemini",
+    "OpenAI API",
+    "Scrum",
+    "LLM Integration",
+    "CI/CD",
+    "GraphQL",
+    "Agile"
+  ],
+  "companies": [
+    "ParseLab",
+    "Meta"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 777,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:43:48.055564",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

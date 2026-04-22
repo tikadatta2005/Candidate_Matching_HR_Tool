@@ -1,0 +1,336 @@
+{
+  "full_name": "Kelsey Pearson",
+  "email": "kelsey.pearson@pearson.dev",
+  "location": "Lake Evan, India",
+  "years_of_experience": 9.3,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Kelsey Pearson",
+    "email": "kelsey.pearson@pearson.dev",
+    "phone": "231.780.0366x60200",
+    "location": "Lake Evan, India",
+    "linkedin_url": null,
+    "github_url": "https://github.com/kelseypearson",
+    "portfolio_url": null
+  },
+  "summary": "Lead cybersecurity professional with 9 years driving technical strategy and team excellence. Expert in Bash, PowerShell, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Built secure CI/CD pipeline using Suricata, preventing 1000+ security issues\nImplemented SIEM solution using Suricata, processing 100000+ logs/day",
+      "technologies": [
+        "MongoDB",
+        "Azure Sentinel",
+        "Suricata",
+        "SonarQube",
+        "Splunk"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2019-05",
+      "end_date": "2023-03",
+      "duration": "2019-05 – 2023-03",
+      "duration_months": 46,
+      "description": "Built incident response automation using Sigma, reducing recovery time by 15%\nBuilt incident response automation using Azure Sentinel, reducing recovery time by 37%\nImplemented SIEM solution using Threat Modeling, processing 1000+ logs/day",
+      "technologies": [
+        "SonarQube",
+        "SOC2 Compliance",
+        "Threat Modeling",
+        "CrowdStrike",
+        "Azure Sentinel",
+        "Sigma"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2018-02",
+      "end_date": "2019-02",
+      "duration": "2018-02 – 2019-02",
+      "duration_months": 12,
+      "description": "Implemented identity management using PowerShell, securing 5000+ user identities\nImplemented security monitoring using Metasploit, detecting 50000+ threats\nDesigned zero-trust architecture using PowerShell, securing 100+ endpoints\nBuilt security automation using AWS Security Hub, reducing incident response time by 48%",
+      "technologies": [
+        "AWS Security Hub",
+        "PowerShell",
+        "Metasploit"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2015-11",
+      "end_date": "2017-11",
+      "duration": "2015-11 – 2017-11",
+      "duration_months": 24,
+      "description": "Created security awareness training using PowerShell, reducing phishing clicks by 58%\nBuilt secure CI/CD pipeline using Splunk, preventing 50000+ security issues",
+      "technologies": [
+        "Splunk",
+        "Suricata",
+        "Go",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.23",
+      "activities": "CTF Team"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": "3.87",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Built SIEM Integration with C and Rust, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "C",
+        "Bash"
+      ],
+      "url": "https://github.com/kelseypearson/schema-validator",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Cover how their about place force conference each\" — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Rust",
+    "Go",
+    "C",
+    "Snort",
+    "Metasploit",
+    "Burp Suite",
+    "OWASP ZAP",
+    "Splunk",
+    "Wireshark",
+    "Hashicorp Vault",
+    "Trivy",
+    "MongoDB",
+    "Elasticsearch",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SOC2 Compliance",
+    "SAST/DAST",
+    "OWASP Top 10",
+    "Threat Modeling",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Cloudflare",
+    "Confluent",
+    "DataPulse",
+    "Palantir"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "SOC Analyst",
+    "Penetration Tester",
+    "Security Architect"
+  ],
+  "universities": [
+    "TU Delft",
+    "KAIST"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 877,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:44:37.658523",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

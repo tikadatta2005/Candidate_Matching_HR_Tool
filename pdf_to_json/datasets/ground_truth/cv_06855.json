@@ -1,0 +1,327 @@
+{
+  "full_name": "Edward Jones",
+  "email": "edward.jones@outlook.com",
+  "location": "Holmesland, India",
+  "years_of_experience": 7.8,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Edward Jones",
+    "email": "edward.jones@outlook.com",
+    "phone": "(613)422-3741",
+    "location": "Holmesland, India",
+    "linkedin_url": null,
+    "github_url": "https://github.com/edwardjones",
+    "portfolio_url": "https://edwardjones.dev"
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Python, Scala.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Developed ML models using Bedrock, improving prediction accuracy by 44%\nBuilt ML model serving infrastructure using Polars, handling 100000+ predictions/day\nImplemented A/B testing framework using Bedrock, running 5000+ experiments",
+      "technologies": [
+        "Polars",
+        "Bedrock",
+        "AWS SageMaker",
+        "Hugging Face Endpoints"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2020-07",
+      "end_date": "2022-02",
+      "duration": "2020-07 – 2022-02",
+      "duration_months": 19,
+      "description": "Developed ML models using GCP Vertex AI, improving prediction accuracy by 56%\nBuilt ML model serving infrastructure using Fine-tuning, handling 100000+ predictions/day\nImplemented A/B testing framework using Prompt Engineering, running 500+ experiments\nDeveloped data visualization tools using GCP Vertex AI, used by 100+ analysts",
+      "technologies": [
+        "Prompt Engineering",
+        "Pinecone",
+        "Fine-tuning",
+        "GCP Vertex AI",
+        "NLP",
+        "Hugging Face"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2018-11",
+      "end_date": "2020-07",
+      "duration": "2018-11 – 2020-07",
+      "duration_months": 20,
+      "description": "Designed data warehousing solution using AWS SageMaker, enabling analytics on 10000+ records\nCreated feature engineering pipeline using AWS SageMaker, reducing preprocessing time by 60%\nDeveloped computer vision models using GCP Vertex AI, achieving 36% accuracy\nDeveloped computer vision models using OpenAI API, achieving 43% accuracy",
+      "technologies": [
+        "GCP Vertex AI",
+        "AWS SageMaker",
+        "Computer Vision",
+        "OpenAI API"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-10",
+      "end_date": "2018-07",
+      "duration": "2017-10 – 2018-07",
+      "duration_months": 9,
+      "description": "Built end-to-end ML pipeline using Prompt Engineering, processing 100+ samples daily\nCreated feature engineering pipeline using MongoDB, reducing preprocessing time by 22%",
+      "technologies": [
+        "Prompt Engineering",
+        "MATLAB",
+        "LLM Evaluation",
+        "LlamaIndex",
+        "Polars",
+        "MongoDB"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "3.27",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed BI Dashboard leveraging Python microservices architecture with Scala for caching",
+      "technologies": [
+        "Scala",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2021",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Scala",
+    "R",
+    "Keras",
+    "LangChain",
+    "LightGBM",
+    "Weights & Biases",
+    "Airflow",
+    "Spark",
+    "Dagster",
+    "MLflow",
+    "Weaviate",
+    "BigQuery",
+    "Snowflake",
+    "Azure ML",
+    "Bedrock",
+    "AWS SageMaker",
+    "RAG",
+    "Vector Databases",
+    "Statistical Modeling",
+    "MLOps",
+    "Fine-tuning"
+  ],
+  "companies": [
+    "Datadog",
+    "Confluent",
+    "Amazon",
+    "Stripe"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "Data Scientist",
+    "NLP Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6855,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:40:50.153155",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

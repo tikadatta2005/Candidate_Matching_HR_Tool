@@ -1,0 +1,310 @@
+{
+  "full_name": "Karen Hood",
+  "email": "karen.hood@gmail.com",
+  "location": "Port Aaron, UK",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Karen Hood",
+    "email": "karen.hood@gmail.com",
+    "phone": "(697)930-2073",
+    "location": "Port Aaron, UK",
+    "linkedin_url": "https://linkedin.com/in/karen-hood",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Bash, Rust, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Established GitOps workflows using VictoriaMetrics, improving deployment frequency by 40%\nOptimized cloud infrastructure using VictoriaMetrics, reducing costs by 47%\nBuilt automated backup solution using DigitalOcean, ensuring 10000% data protection",
+      "technologies": [
+        "AWS",
+        "VictoriaMetrics",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-09",
+      "end_date": "2022-03",
+      "duration": "2019-09 – 2022-03",
+      "duration_months": 30,
+      "description": "Implemented log aggregation using ArgoCD, processing 100000+ logs/day\nBuilt disaster recovery solution using ArgoCD, achieving RTO of 241ms",
+      "technologies": [
+        "ArgoCD",
+        "Azure DevOps",
+        "Infrastructure as Code"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "2.95",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Kubernetes Cluster using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Implemented Monitoring System using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Auto-scaling Solution with Rust and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "Python",
+    "CloudFormation",
+    "CDK",
+    "ArgoCD",
+    "Pulumi",
+    "Helm",
+    "Skopeo",
+    "Linkerd",
+    "Kubernetes",
+    "Argo Workflows",
+    "GitHub Actions",
+    "CircleCI",
+    "Thanos",
+    "Grafana",
+    "PagerDuty",
+    "Datadog",
+    "Alibaba Cloud",
+    "Linode",
+    "MLflow",
+    "TensorFlow Serving",
+    "Seldon",
+    "Kubeflow",
+    "Kale",
+    "GitOps",
+    "Incident Management"
+  ],
+  "companies": [
+    "ModelShip",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8341,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:12:22.122842",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

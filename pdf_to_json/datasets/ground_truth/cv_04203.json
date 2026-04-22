@@ -1,0 +1,302 @@
+{
+  "full_name": "Kimberly Wade",
+  "email": "kimberly.wade@gmail.com",
+  "location": "Robinsonland, UAE",
+  "years_of_experience": 11.4,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kimberly Wade",
+    "email": "kimberly.wade@gmail.com",
+    "phone": "313.368.6436x8128",
+    "location": "Robinsonland, UAE",
+    "linkedin_url": "https://linkedin.com/in/kimberly-wade",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Bash, Rust, and Metasploit. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Implemented SIEM solution using Wireshark, processing 100+ logs/day\nImplemented identity management using SAST/DAST, securing 50000+ user identities\nImplemented encryption solution using React, protecting 50000+ records\nImplemented SIEM solution using MongoDB, processing 1000+ logs/day",
+      "technologies": [
+        "MongoDB",
+        "Wireshark",
+        "SAST/DAST",
+        "Threat Modeling",
+        "Trivy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2021-08",
+      "end_date": "2022-05",
+      "duration": "2021-08 – 2022-05",
+      "duration_months": 9,
+      "description": "Created security awareness training using Burp Suite, reducing phishing clicks by 21%\nBuilt incident response automation using Trivy, reducing recovery time by 52%\nConducted penetration testing using Trivy, identifying 100000+ vulnerabilities\nCreated security awareness training using Burp Suite, reducing phishing clicks by 36%",
+      "technologies": [
+        "Burp Suite",
+        "Trivy",
+        "Azure Sentinel"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2017-05",
+      "end_date": "2021-07",
+      "duration": "2017-05 – 2021-07",
+      "duration_months": 50,
+      "description": "Designed zero-trust architecture using Wireshark, securing 1000+ endpoints\nCreated vulnerability management program using Splunk, reducing CVEs by 37%",
+      "technologies": [
+        "Splunk",
+        "Burp Suite",
+        "Threat Modeling",
+        "Wireshark",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2014-01",
+      "end_date": "2017-01",
+      "duration": "2014-01 – 2017-01",
+      "duration_months": 36,
+      "description": "Built incident response automation using C, reducing recovery time by 33%\nImplemented encryption solution using Vue, protecting 500+ records\nImplemented identity management using Threat Modeling, securing 1000+ user identities\nCreated security awareness training using Threat Modeling, reducing phishing clicks by 65%",
+      "technologies": [
+        "Threat Modeling",
+        "CrowdStrike",
+        "Elasticsearch",
+        "SAST/DAST",
+        "C",
+        "Snort"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": "3.73",
+      "activities": "CTF Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "C",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Stewart Ltd Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "Metasploit",
+    "Snort",
+    "Sigma",
+    "OWASP ZAP",
+    "Burp Suite",
+    "CrowdStrike",
+    "Nmap",
+    "Splunk",
+    "PostgreSQL",
+    "MongoDB",
+    "Elasticsearch",
+    "Redis",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "SOC2 Compliance",
+    "OWASP Top 10",
+    "Incident Response"
+  ],
+  "companies": [
+    "Notion",
+    "Nvidia",
+    "HashiCorp",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "Security Architect",
+    "Security Architect",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4203,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:17:21.148545",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

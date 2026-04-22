@@ -1,0 +1,302 @@
+{
+  "full_name": "Michael Mendez",
+  "email": "michael.mendez@mendez.dev",
+  "location": "South Wendy, Germany",
+  "years_of_experience": 9.8,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Mendez",
+    "email": "michael.mendez@mendez.dev",
+    "phone": "+1-815-917-4898x62206",
+    "location": "South Wendy, Germany",
+    "linkedin_url": "https://linkedin.com/in/michael-mendez",
+    "github_url": "https://github.com/michaelmendez",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in C#, Node.js, PHP. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Designed and implemented microservices architecture using Claude API, handling 50000+ concurrent users\nBuilt event-driven architecture using Claude API, processing 50000+ events daily\nDesigned and implemented message queue system using DynamoDB, processing 1000+ messages/hour\nCreated authentication and authorization system using Claude API, securing 100+ user accounts",
+      "technologies": [
+        "Claude API",
+        "DynamoDB",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2019-12",
+      "end_date": "2022-04",
+      "duration": "2019-12 – 2022-04",
+      "duration_months": 28,
+      "description": "Optimized database queries using Rust, improving query performance by 51%\nBuilt automated CI/CD pipelines with Jenkins, reducing deployment time by 18%",
+      "technologies": [
+        "RabbitMQ",
+        "Jenkins",
+        "Rust",
+        "Spring Boot"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2015-07",
+      "end_date": "2019-07",
+      "duration": "2015-07 – 2019-07",
+      "duration_months": 48,
+      "description": "Mentored team of 3 junior developers on MySQL best practices\nArchitected and built RESTful APIs serving 5000+ requests/day using MySQL, reducing response time by 36%\nOptimized database queries using Microservices, improving query performance by 33%\nBuilt event-driven architecture using Microservices, processing 5000+ events daily",
+      "technologies": [
+        "FastAPI",
+        "MySQL",
+        "LangChain",
+        "Java",
+        "Microservices"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Java",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Phone others as head eat open she\" — ArXiv 2025",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Node.js",
+    "PHP",
+    "Go",
+    "Spring Boot",
+    "Flask",
+    "Gin",
+    "ASP.NET",
+    "LlamaIndex",
+    "Elasticsearch",
+    "Redis",
+    "SQLite",
+    "GitHub Actions",
+    "gRPC",
+    "RabbitMQ",
+    "Cloudflare",
+    "Heroku",
+    "Railway",
+    "Azure OpenAI",
+    "OpenAI API",
+    "REST API Design",
+    "Agile",
+    "RAG Architecture",
+    "GraphQL"
+  ],
+  "companies": [
+    "Snowflake",
+    "Vercel",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Software Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "Tsinghua University",
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3425,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:08:34.394414",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

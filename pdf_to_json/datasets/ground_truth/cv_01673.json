@@ -1,0 +1,289 @@
+{
+  "full_name": "Nicole Reyes",
+  "email": "nicole.reyes@reyes.dev",
+  "location": "Emilychester, Netherlands",
+  "years_of_experience": 11.2,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicole Reyes",
+    "email": "nicole.reyes@reyes.dev",
+    "phone": "8193412706",
+    "location": "Emilychester, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/nicole-reyes",
+    "github_url": "https://github.com/nicolereyes",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in Python, R, Go. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Developed computer vision models using Weights & Biases, achieving 49% accuracy\nImplemented A/B testing framework using LightGBM, running 5000+ experiments\nCreated recommendation system using Neptune, increasing user engagement by 36%",
+      "technologies": [
+        "MLOps",
+        "Weights & Biases",
+        "LightGBM",
+        "Dagster",
+        "Neptune"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2018-06",
+      "end_date": "2021-08",
+      "duration": "2018-06 – 2021-08",
+      "duration_months": 38,
+      "description": "Created feature engineering pipeline using DVC, reducing preprocessing time by 67%\nCreated feature engineering pipeline using ChromaDB, reducing preprocessing time by 42%\nBuilt end-to-end ML pipeline using PyTorch, processing 100+ samples daily",
+      "technologies": [
+        "Prompt Engineering",
+        "NumPy",
+        "PyTorch",
+        "DVC",
+        "LightGBM",
+        "ChromaDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2014-08",
+      "end_date": "2018-02",
+      "duration": "2014-08 – 2018-02",
+      "duration_months": 42,
+      "description": "Established MLOps practices using LlamaIndex, reducing model deployment time by 28%\nBuilt ML model serving infrastructure using TensorFlow, handling 100+ predictions/day\nDeveloped ML models using Go, improving prediction accuracy by 63%",
+      "technologies": [
+        "TensorFlow",
+        "SQL",
+        "Statistical Modeling",
+        "AWS SageMaker",
+        "Go",
+        "LlamaIndex"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2012",
+      "gpa": "3.97",
+      "activities": "Research Assistant - ML Lab"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2011",
+      "gpa": "3.50",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented Anomaly Detection System using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "R",
+        "Python",
+        "Go"
+      ],
+      "url": "https://github.com/nicolereyes/pdf-parser-toolkit",
+      "date": "2023"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Developed Feature Store using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "R",
+        "Python"
+      ],
+      "url": "https://github.com/nicolereyes/task-scheduler",
+      "date": "2019"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Created Feature Store leveraging Python for core functionality and R for optimization",
+      "technologies": [
+        "Python",
+        "R",
+        "Go"
+      ],
+      "url": "https://github.com/nicolereyes/autoscale-monitor",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Company Internal 2021",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "R",
+    "Go",
+    "TensorFlow",
+    "OpenAI API",
+    "Scikit-learn",
+    "Kubeflow",
+    "Polars",
+    "Neptune",
+    "BigQuery",
+    "Neo4j",
+    "GCP Vertex AI",
+    "Databricks",
+    "Azure ML",
+    "Hugging Face Endpoints",
+    "MLOps",
+    "RAG"
+  ],
+  "companies": [
+    "PromptStack",
+    "Vercel",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "AI Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1673,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:51:19.790965",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

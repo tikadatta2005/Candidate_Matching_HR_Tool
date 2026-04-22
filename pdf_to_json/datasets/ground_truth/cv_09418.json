@@ -1,0 +1,275 @@
+{
+  "full_name": "Brandon Gomez",
+  "email": "brandon.gomez@outlook.com",
+  "location": "Aliciafort, USA",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brandon Gomez",
+    "email": "brandon.gomez@outlook.com",
+    "phone": "9647756863",
+    "location": "Aliciafort, USA",
+    "linkedin_url": "https://linkedin.com/in/brandon-gomez",
+    "github_url": "https://github.com/brandongomez",
+    "portfolio_url": "https://brandongomez.dev"
+  },
+  "summary": "Engineering leader with deep technical background in R, Python, and Scala. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Built real-time analytics dashboard using PostgreSQL, used by 10000+ stakeholders\nBuilt real-time analytics dashboard using RAG, used by 100+ stakeholders\nCreated recommendation system using PostgreSQL, increasing user engagement by 39%\nDeveloped computer vision models using RAG, achieving 32% accuracy",
+      "technologies": [
+        "RAG",
+        "PostgreSQL",
+        "OpenAI API",
+        "Databricks",
+        "OpenCV",
+        "PyTorch"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2018-09",
+      "end_date": "2022-12",
+      "duration": "2018-09 – 2022-12",
+      "duration_months": 51,
+      "description": "Designed data warehousing solution using Polars, enabling analytics on 100+ records\nEstablished MLOps practices using Dagster, reducing model deployment time by 32%\nBuilt real-time analytics dashboard using Dagster, used by 1000+ stakeholders",
+      "technologies": [
+        "RAG",
+        "Polars",
+        "Dagster",
+        "R"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-08",
+      "end_date": "2018-08",
+      "duration": "2017-08 – 2018-08",
+      "duration_months": 12,
+      "description": "Created feature engineering pipeline using ChromaDB, reducing preprocessing time by 41%\nImplemented NLP solution using MLOps, processing 500+ text documents daily",
+      "technologies": [
+        "RAG",
+        "MLOps",
+        "ChromaDB",
+        "Polars",
+        "Snowflake"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.94",
+      "activities": "AI Research"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Created ML Model Training Pipeline leveraging Scala for core functionality and R for optimization",
+      "technologies": [
+        "Scala",
+        "Julia",
+        "R"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Python",
+    "Scala",
+    "Julia",
+    "OpenAI API",
+    "JAX",
+    "NumPy",
+    "Dask",
+    "BigQuery",
+    "Databricks",
+    "GCP Vertex AI",
+    "Bedrock",
+    "Lambda Labs",
+    "Vector Databases",
+    "A/B Testing",
+    "RAG",
+    "LLM Evaluation"
+  ],
+  "companies": [
+    "Spotify",
+    "Microsoft",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "Data Scientist",
+    "AI Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9418,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:24:41.658081",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

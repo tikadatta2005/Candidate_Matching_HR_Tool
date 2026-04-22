@@ -1,0 +1,343 @@
+{
+  "full_name": "Rachel Johnson",
+  "email": "rachel.johnson@johnson.dev",
+  "location": "West Bruce, UK",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Rachel Johnson",
+    "email": "rachel.johnson@johnson.dev",
+    "phone": "734.356.7023x51244",
+    "location": "West Bruce, UK",
+    "linkedin_url": "https://linkedin.com/in/rachel-johnson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Python, Go, HCL. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Designed and implemented infrastructure as code using Grafana, managing 1000+ servers\nImplemented container orchestration using Bash, managing 5000+ containers\nBuilt automated backup solution using ELK Stack, ensuring 1000% data protection\nImplemented log aggregation using ELK Stack, processing 5000+ logs/day",
+      "technologies": [
+        "Grafana",
+        "Bash",
+        "TorchServe",
+        "ELK Stack",
+        "Buildah"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-01",
+      "end_date": "2024-01",
+      "duration": "2023-01 – 2024-01",
+      "duration_months": 12,
+      "description": "Built disaster recovery solution using Podman, achieving RTO of 167ms\nEstablished GitOps workflows using Podman, improving deployment frequency by 47%",
+      "technologies": [
+        "Zero Trust",
+        "Podman",
+        "SRE Practices"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-12",
+      "end_date": "2022-09",
+      "duration": "2018-12 – 2022-09",
+      "duration_months": 45,
+      "description": "Optimized cloud infrastructure using Python, reducing costs by 67%\nCreated self-service provisioning portal using Pulumi, serving 100+ engineers\nCreated self-service provisioning portal using Crossplane, serving 10000+ engineers\nBuilt disaster recovery solution using Crossplane, achieving RTO of 290ms",
+      "technologies": [
+        "Python",
+        "Pulumi",
+        "Terraform",
+        "Seldon",
+        "Crossplane",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2016-04",
+      "end_date": "2018-08",
+      "duration": "2016-04 – 2018-08",
+      "duration_months": 28,
+      "description": "Optimized cloud infrastructure using PowerShell, reducing costs by 68%\nCreated monitoring and alerting system using Skopeo, reducing MTTR by 49%\nImplemented container orchestration using PowerShell, managing 100000+ containers\nBuilt automated backup solution using Pulumi, ensuring 10000% data protection",
+      "technologies": [
+        "PowerShell",
+        "Pulumi",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "2.98",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": "3.75",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "HCL",
+    "PowerShell",
+    "Rust",
+    "CDK",
+    "Crossplane",
+    "Kubernetes",
+    "K3s",
+    "Linkerd",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Jenkins",
+    "Tekton",
+    "Thanos",
+    "Prometheus",
+    "Opsgenie",
+    "Datadog",
+    "PagerDuty",
+    "DigitalOcean",
+    "AWS",
+    "Azure",
+    "GCP",
+    "MLflow",
+    "Kale",
+    "Kubeflow",
+    "Infrastructure as Code",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Uber",
+    "Cloudflare",
+    "Twilio",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "SRE",
+    "SRE",
+    "Release Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8217,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:09:33.202300",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

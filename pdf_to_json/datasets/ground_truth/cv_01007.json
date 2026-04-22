@@ -1,0 +1,327 @@
+{
+  "full_name": "Adriana Wright",
+  "email": "adriana.wright@wright.dev",
+  "location": "South Tracyborough, India",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Adriana Wright",
+    "email": "adriana.wright@wright.dev",
+    "phone": "374-212-5313x7956",
+    "location": "South Tracyborough, India",
+    "linkedin_url": "https://linkedin.com/in/adriana-wright",
+    "github_url": "https://github.com/adrianawright",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Rust, Bash, and ArgoCD. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Built disaster recovery solution using Linode, achieving RTO of 303ms\nImplemented log aggregation using Pulumi, processing 500+ logs/day\nBuilt automated backup solution using SRE Practices, ensuring 5000% data protection\nCreated self-service provisioning portal using Linode, serving 50000+ engineers",
+      "technologies": [
+        "Pulumi",
+        "Hetzner",
+        "Linode",
+        "SRE Practices",
+        "Datadog",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-05",
+      "end_date": "2024-11",
+      "duration": "2021-05 – 2024-11",
+      "duration_months": 42,
+      "description": "Created monitoring and alerting system using Infrastructure as Code, reducing MTTR by 62%\nBuilt automated backup solution using GCP, ensuring 1000% data protection\nBuilt CI/CD pipelines using Jenkins, reducing deployment time from 9s to 61ms\nBuilt automated backup solution using CDK, ensuring 10000% data protection",
+      "technologies": [
+        "CDK",
+        "GCP",
+        "Infrastructure as Code",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-04",
+      "end_date": "2020-11",
+      "duration": "2020-04 – 2020-11",
+      "duration_months": 7,
+      "description": "Implemented log aggregation using TensorFlow Serving, processing 500+ logs/day\nBuilt disaster recovery solution using Zero Trust, achieving RTO of 296ms\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 50000+ servers\nCreated self-service provisioning portal using Zero Trust, serving 100+ engineers",
+      "technologies": [
+        "Datadog",
+        "Zero Trust",
+        "TensorFlow Serving",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jackson, Crawford and Arellano Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "ArgoCD",
+    "Ansible",
+    "CloudFormation",
+    "Docker",
+    "Podman",
+    "K3s",
+    "Kubernetes",
+    "GitLab CI",
+    "Jenkins",
+    "Tekton",
+    "Argo Workflows",
+    "GitHub Actions",
+    "PagerDuty",
+    "Thanos",
+    "Datadog",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "AWS",
+    "Linode",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Seldon",
+    "Kale",
+    "TensorFlow Serving",
+    "Incident Management",
+    "GitOps",
+    "Zero Trust",
+    "Chaos Engineering",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "Google",
+    "Airbnb",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1007,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:41.663613",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

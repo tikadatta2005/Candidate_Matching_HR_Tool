@@ -1,0 +1,285 @@
+{
+  "full_name": "Mr. Robert Daniels",
+  "email": "mr..robert.daniels@gmail.com",
+  "location": "Donovanview, Australia",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mr. Robert Daniels",
+    "email": "mr..robert.daniels@gmail.com",
+    "phone": "458.863.4128x02934",
+    "location": "Donovanview, Australia",
+    "linkedin_url": "https://linkedin.com/in/mr.-robert-daniels",
+    "github_url": "https://github.com/mrrobertdaniels",
+    "portfolio_url": "https://mrrobertdaniels.dev"
+  },
+  "summary": "Senior technical leader specializing in cybersecurity with expertise in Python, Rust, C. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Built secure CI/CD pipeline using OWASP Top 10, preventing 100+ security issues\nBuilt incident response automation using OWASP ZAP, reducing recovery time by 42%\nBuilt incident response automation using OWASP ZAP, reducing recovery time by 18%",
+      "technologies": [
+        "AWS Security Hub",
+        "OWASP Top 10",
+        "OWASP ZAP"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2017-09",
+      "end_date": "2022-02",
+      "duration": "2017-09 – 2022-02",
+      "duration_months": 53,
+      "description": "Implemented identity management using Go, securing 1000+ user identities\nConducted penetration testing using Sigma, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Go",
+        "Bash",
+        "SonarQube",
+        "Trivy",
+        "Sigma"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "CTF Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Built Security Awareness Training using Metasploit and Rust, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "C",
+        "Rust",
+        "Metasploit"
+      ],
+      "url": "https://github.com/mrrobertdaniels/api-gateway",
+      "date": "2023"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Created Malware Detection leveraging Rust for core functionality and Burp Suite for optimization",
+      "technologies": [
+        "Burp Suite",
+        "Rust",
+        "Python"
+      ],
+      "url": "https://github.com/mrrobertdaniels/ml-model-registry",
+      "date": "2021"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed Security Compliance Tool leveraging Metasploit microservices architecture with C for caching",
+      "technologies": [
+        "C",
+        "Python",
+        "Metasploit"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Claim face fall act rich main management drug happen\" — ArXiv 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Rust",
+    "C",
+    "Bash",
+    "PowerShell",
+    "Metasploit",
+    "Burp Suite",
+    "CrowdStrike",
+    "Wireshark",
+    "Nessus",
+    "MongoDB",
+    "Redis",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "Zero Trust Architecture",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Meta",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9068,
+    "tier": "T5",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T14:21:22.018265",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

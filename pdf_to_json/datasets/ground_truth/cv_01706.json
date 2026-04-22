@@ -1,0 +1,313 @@
+{
+  "full_name": "Michael Gordon",
+  "email": "michael.gordon@gmail.com",
+  "location": "Taylorfurt, Singapore",
+  "years_of_experience": 6.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Gordon",
+    "email": "michael.gordon@gmail.com",
+    "phone": "886-257-3744x966",
+    "location": "Taylorfurt, Singapore",
+    "linkedin_url": "https://linkedin.com/in/michael-gordon",
+    "github_url": "https://github.com/michaelgordon",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in YAML, PowerShell, HCL.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Designed and implemented infrastructure as code using Linode, managing 100000+ servers\nBuilt CI/CD pipelines using Crossplane, reducing deployment time from 8s to 253ms\nBuilt disaster recovery solution using CircleCI, achieving RTO of 259ms\nBuilt disaster recovery solution using Kubeflow, achieving RTO of 370ms",
+      "technologies": [
+        "CircleCI",
+        "Crossplane",
+        "Linode",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-06",
+      "end_date": "2023-01",
+      "duration": "2019-06 – 2023-01",
+      "duration_months": 43,
+      "description": "Built automated backup solution using Zero Trust, ensuring 100000% data protection\nBuilt automated backup solution using VictoriaMetrics, ensuring 10000% data protection\nBuilt CI/CD pipelines using VictoriaMetrics, reducing deployment time from 19s to 338ms\nCreated self-service provisioning portal using Argo Workflows, serving 50000+ engineers",
+      "technologies": [
+        "K3s",
+        "Argo Workflows",
+        "TorchServe",
+        "Linkerd",
+        "Zero Trust",
+        "VictoriaMetrics"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": "3.98",
+      "activities": null
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": "3.25",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Blair-Saunders Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Baker-Hernandez Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "HCL",
+    "Go",
+    "Python",
+    "ArgoCD",
+    "Helm",
+    "Linkerd",
+    "Skopeo",
+    "Kubernetes",
+    "Azure DevOps",
+    "Jenkins",
+    "Datadog",
+    "PagerDuty",
+    "ELK Stack",
+    "Thanos",
+    "Azure",
+    "Linode",
+    "Hetzner",
+    "Alibaba Cloud",
+    "Kale",
+    "MLflow",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Seldon",
+    "GitOps",
+    "SRE Practices",
+    "Zero Trust",
+    "MLOps"
+  ],
+  "companies": [
+    "Spotify",
+    "Google"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1706,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:51:36.116436",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

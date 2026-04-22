@@ -1,0 +1,296 @@
+{
+  "full_name": "Michael Sherman",
+  "email": "michael.sherman@yahoo.com",
+  "location": "North Martinport, UK",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Sherman",
+    "email": "michael.sherman@yahoo.com",
+    "phone": "363.655.0047",
+    "location": "North Martinport, UK",
+    "linkedin_url": "https://linkedin.com/in/michael-sherman",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in PHP, Node.js, Gin.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Optimized database queries using FastAPI, improving query performance by 42%\nImplemented caching layer with Anthropic, reducing database load by 32%\nReduced infrastructure costs by 48% through optimization using Supabase",
+      "technologies": [
+        "DynamoDB",
+        "Supabase",
+        "Agile",
+        "Anthropic",
+        "FastAPI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-01",
+      "end_date": "2022-10",
+      "duration": "2020-01 – 2022-10",
+      "duration_months": 33,
+      "description": "Created authentication and authorization system using Cloudflare, securing 10000+ user accounts\nCreated authentication and authorization system using Cloudflare, securing 1000+ user accounts\nDeveloped real-time data processing pipeline using Rust, handling 100+ requests/second",
+      "technologies": [
+        "CockroachDB",
+        "Rust",
+        "Cloudflare"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": "3.22",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": "3.23",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Created User Management API leveraging LlamaIndex for core functionality and Node.js for optimization",
+      "technologies": [
+        "Node.js",
+        "LlamaIndex",
+        "PHP"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Designed Search Engine leveraging LlamaIndex microservices architecture with PHP for caching",
+      "technologies": [
+        "Node.js",
+        "PHP",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented User Management API with LlamaIndex, integrating with Node.js for seamless data flow",
+      "technologies": [
+        "Node.js",
+        "Gin",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2019",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Russian (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Node.js",
+    "Gin",
+    "LlamaIndex",
+    "Neon",
+    "Elasticsearch",
+    "SQLite",
+    "Nginx",
+    "GitHub Actions",
+    "ArgoCD",
+    "Kubernetes",
+    "Fly.io",
+    "GCP",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Anthropic",
+    "Hugging Face",
+    "REST API Design",
+    "GraphQL",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Netflix",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7585,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:55:13.972977",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

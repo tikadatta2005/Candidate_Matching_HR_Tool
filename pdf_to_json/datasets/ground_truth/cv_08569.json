@@ -1,0 +1,316 @@
+{
+  "full_name": "Nicholas Carlson",
+  "email": "nicholas.carlson@yahoo.com",
+  "location": "North Tammy, UAE",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "Mobile Development",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicholas Carlson",
+    "email": "nicholas.carlson@yahoo.com",
+    "phone": "486.212.4390",
+    "location": "North Tammy, UAE",
+    "linkedin_url": "https://linkedin.com/in/nicholas-carlson",
+    "github_url": "https://github.com/nicholascarlson",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in mobile development with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in C++, Dart, Objective-C.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "iOS Developer",
+      "title": "iOS Developer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Built widget functionality using Core Data, increasing daily active users by 55%\nImplemented push notification system using SwiftUI, increasing user engagement by 41%",
+      "technologies": [
+        "Jetpack Compose",
+        "Realm",
+        "Flutter",
+        "Firebase Firestore",
+        "SwiftUI",
+        "Core Data"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Mobile Developer",
+      "title": "Mobile Developer",
+      "start_date": "2020-02",
+      "end_date": "2023-02",
+      "duration": "2020-02 – 2023-02",
+      "duration_months": 36,
+      "description": "Built AR/VR features using Firebase, increasing user retention by 69%\nImplemented biometric authentication using Realm, securing 500+ user accounts\nBuilt AR/VR features using Offline-First, increasing user retention by 21%",
+      "technologies": [
+        "App Store Optimization",
+        "Offline-First",
+        "Firebase",
+        "Swift",
+        "Realm"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Flutter Community"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": "2.84",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C++",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Objective-C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Swift",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flutter",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "KMP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Expo",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Android Studio",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Center",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gradle",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fastlane",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hive",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase Firestore",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Realm",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RevenueCat",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "App Store Optimization",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Clean Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD for Mobile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Offline-First",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MVVM",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jetpack Compose",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SwiftUI",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Core Data",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Created Cross-platform SDK leveraging Flutter for core functionality and Expo for optimization",
+      "technologies": [
+        "Swift",
+        "Flutter",
+        "Expo"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Built In-app Purchase System using Expo and Flutter, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Flutter",
+        "C++",
+        "Expo"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Johnson-Cook Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Jones Ltd Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Robinson-Taylor Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C++",
+    "Dart",
+    "Objective-C",
+    "Kotlin",
+    "Swift",
+    "Flutter",
+    "KMP",
+    "Expo",
+    "Android Studio",
+    "App Center",
+    "Gradle",
+    "Fastlane",
+    "SQLite",
+    "Hive",
+    "Firebase Firestore",
+    "Realm",
+    "Firebase",
+    "RevenueCat",
+    "App Store Optimization",
+    "Clean Architecture",
+    "CI/CD for Mobile",
+    "Offline-First",
+    "MVVM"
+  ],
+  "companies": [
+    "Snowflake",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "iOS Developer",
+    "Mobile Developer"
+  ],
+  "universities": [
+    "Columbia University",
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8569,
+    "tier": "T5",
+    "domain": "mobile",
+    "generated_at": "2026-03-18T14:16:34.031153",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

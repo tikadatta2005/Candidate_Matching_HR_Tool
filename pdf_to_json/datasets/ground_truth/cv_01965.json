@@ -1,0 +1,330 @@
+{
+  "full_name": "Andrea Morgan",
+  "email": "andrea.morgan@yahoo.com",
+  "location": "New Deborah, India",
+  "years_of_experience": 8.3,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Andrea Morgan",
+    "email": "andrea.morgan@yahoo.com",
+    "phone": "5399167812",
+    "location": "New Deborah, India",
+    "linkedin_url": "https://linkedin.com/in/andrea-morgan",
+    "github_url": null,
+    "portfolio_url": "https://andreamorgan.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 8 years driving technical strategy and team excellence. Expert in Go, Rust, HCL with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Built CI/CD pipelines using MLflow, reducing deployment time from 24s to 123ms\nEstablished chaos engineering practices using MLflow, improving system resilience\nEstablished chaos engineering practices using Istio, improving system resilience\nDesigned and implemented infrastructure as code using Istio, managing 100+ servers",
+      "technologies": [
+        "Istio",
+        "Buildah",
+        " Triton Inference Server",
+        "Datadog",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-03",
+      "end_date": "2024-07",
+      "duration": "2022-03 – 2024-07",
+      "duration_months": 28,
+      "description": "Implemented log aggregation using Zero Trust, processing 50000+ logs/day\nEstablished GitOps workflows using VictoriaMetrics, improving deployment frequency by 28%\nBuilt CI/CD pipelines using VictoriaMetrics, reducing deployment time from 5s to 220ms\nDesigned and implemented infrastructure as code using VictoriaMetrics, managing 100+ servers",
+      "technologies": [
+        "VictoriaMetrics",
+        "Zero Trust",
+        "Linode",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2017-05",
+      "end_date": "2021-10",
+      "duration": "2017-05 – 2021-10",
+      "duration_months": 53,
+      "description": "Created monitoring and alerting system using Zero Trust, reducing MTTR by 17%\nImplemented log aggregation using Chaos Engineering, processing 500+ logs/day\nImplemented log aggregation using Datadog, processing 10000+ logs/day\nCreated monitoring and alerting system using Buildah, reducing MTTR by 35%",
+      "technologies": [
+        "Zero Trust",
+        "Datadog",
+        "Chaos Engineering",
+        "Buildah",
+        "Azure",
+        "Grafana"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Implemented GitOps Workflow using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Bullock-Bradley Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "HCL",
+    "Helm",
+    "CDK",
+    "Buildah",
+    "Envoy",
+    "K3s",
+    "GitLab CI",
+    "Jenkins",
+    "ELK Stack",
+    "PagerDuty",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Azure",
+    "Alibaba Cloud",
+    "MLflow",
+    "Seldon",
+    "TensorFlow Serving",
+    "TorchServe",
+    "SRE Practices",
+    "Incident Management",
+    "Chaos Engineering",
+    "Platform Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Twilio",
+    "Vercel",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "SRE",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "Columbia University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1965,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:43.595393",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

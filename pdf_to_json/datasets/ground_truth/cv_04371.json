@@ -1,0 +1,312 @@
+{
+  "full_name": "George Greene",
+  "email": "george.greene@greene.dev",
+  "location": "Rothborough, Australia",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "George Greene",
+    "email": "george.greene@greene.dev",
+    "phone": "001-417-257-8401x3662",
+    "location": "Rothborough, Australia",
+    "linkedin_url": "https://linkedin.com/in/george-greene",
+    "github_url": "https://github.com/georgegreene",
+    "portfolio_url": "https://georgegreene.dev"
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 5 years of experience designing and implementing scalable solutions using Rust, Bash, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Implemented container orchestration using Terraform, managing 5000+ containers\nCreated monitoring and alerting system using DigitalOcean, reducing MTTR by 45%\nBuilt CI/CD pipelines using GitOps, reducing deployment time from 16s to 239ms\nEstablished chaos engineering practices using Terraform, improving system resilience",
+      "technologies": [
+        "Kubeflow",
+        "GitOps",
+        "Prometheus",
+        "Podman",
+        "Terraform",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-08",
+      "end_date": "2025-01",
+      "duration": "2022-08 – 2025-01",
+      "duration_months": 29,
+      "description": "Implemented security scanning using Python, identifying 500+ vulnerabilities\nBuilt automated backup solution using DigitalOcean, ensuring 1000% data protection",
+      "technologies": [
+        "MLOps",
+        "Oracle Cloud",
+        "Skopeo",
+        "DigitalOcean",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-05",
+      "end_date": "2022-08",
+      "duration": "2021-05 – 2022-08",
+      "duration_months": 15,
+      "description": "Built CI/CD pipelines using Seldon, reducing deployment time from 14s to 406ms\nBuilt automated backup solution using TensorFlow Serving, ensuring 500% data protection\nCreated self-service provisioning portal using CircleCI, serving 1000+ engineers\nImplemented container orchestration using Podman, managing 5000+ containers",
+      "technologies": [
+        "Podman",
+        "Seldon",
+        "ELK Stack",
+        "CircleCI",
+        "Datadog",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2022",
+      "gpa": "3.03",
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2025",
+      "credential_id": "ZC36LE06"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Python",
+    "PowerShell",
+    "Pulumi",
+    "Terraform",
+    "Helm",
+    "CloudFormation",
+    "Linkerd",
+    "Kubernetes",
+    "Skopeo",
+    "GitLab CI",
+    "Jenkins",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Thanos",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "Azure",
+    "Linode",
+    "GCP",
+    "AWS",
+    "TorchServe",
+    "MLflow",
+    "Kubeflow",
+    "MLOps",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Airbnb",
+    "HashiCorp",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Release Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Stanford University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4371,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:19:13.512122",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

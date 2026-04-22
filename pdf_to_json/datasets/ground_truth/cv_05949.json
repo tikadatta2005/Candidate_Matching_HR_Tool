@@ -1,0 +1,297 @@
+{
+  "full_name": "Michelle Hendricks",
+  "email": "michelle.hendricks@hendricks.dev",
+  "location": "Edwardsstad, Germany",
+  "years_of_experience": 8.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michelle Hendricks",
+    "email": "michelle.hendricks@hendricks.dev",
+    "phone": "(392)912-5331",
+    "location": "Edwardsstad, Germany",
+    "linkedin_url": "https://linkedin.com/in/michelle-hendricks",
+    "github_url": "https://github.com/michellehendricks",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Rust, Bash. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Designed and implemented infrastructure as code using Seldon, managing 100+ servers\nBuilt automated backup solution using Grafana, ensuring 50000% data protection",
+      "technologies": [
+        "Kale",
+        "Crossplane",
+        "Seldon",
+        "Grafana"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2020-10",
+      "end_date": "2022-08",
+      "duration": "2020-10 – 2022-08",
+      "duration_months": 22,
+      "description": "Created self-service provisioning portal using AWS, serving 1000+ engineers\nCreated monitoring and alerting system using MLflow, reducing MTTR by 31%",
+      "technologies": [
+        "Kale",
+        "AWS",
+        "MLflow",
+        "DigitalOcean",
+        "ELK Stack"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2018-03",
+      "end_date": "2020-10",
+      "duration": "2018-03 – 2020-10",
+      "duration_months": 31,
+      "description": "Established GitOps workflows using GitOps, improving deployment frequency by 16%\nImplemented container orchestration using CircleCI, managing 100000+ containers\nBuilt disaster recovery solution using Platform Engineering, achieving RTO of 180ms\nImplemented log aggregation using Bash, processing 500+ logs/day",
+      "technologies": [
+        "GitOps",
+        "HCL",
+        "Opsgenie",
+        "CircleCI",
+        "Bash",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — IEEE 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "Bash",
+    "Go",
+    "Python",
+    "Helm",
+    "Terraform",
+    "CloudFormation",
+    "Pulumi",
+    "Skopeo",
+    "Linkerd",
+    "Docker",
+    "Tekton",
+    "Jenkins",
+    "GitHub Actions",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Azure",
+    "AWS",
+    "GCP",
+    "Linode",
+    "Kale",
+    "Seldon",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Spotify",
+    "Vercel",
+    "Apple"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5949,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:33:43.907830",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

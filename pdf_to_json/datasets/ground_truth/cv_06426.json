@@ -1,0 +1,320 @@
+{
+  "full_name": "Mr. Robert Dunn",
+  "email": "mr..robert.dunn@protonmail.com",
+  "location": "Griffinmouth, Germany",
+  "years_of_experience": 10.5,
+  "seniority_level": "lead",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Mr. Robert Dunn",
+    "email": "mr..robert.dunn@protonmail.com",
+    "phone": "5345508457",
+    "location": "Griffinmouth, Germany",
+    "linkedin_url": "https://linkedin.com/in/mr.-robert-dunn",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead cybersecurity professional with 10 years driving technical strategy and team excellence. Expert in Go, Rust, PowerShell with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Implemented security monitoring using Snort, detecting 100000+ threats\nBuilt incident response automation using Nmap, reducing recovery time by 27%",
+      "technologies": [
+        "SAST/DAST",
+        "Snort",
+        "Nmap",
+        "Redis",
+        "Hashicorp Vault"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2018-09",
+      "end_date": "2021-08",
+      "duration": "2018-09 – 2021-08",
+      "duration_months": 35,
+      "description": "Conducted penetration testing using Zero Trust Architecture, identifying 100000+ vulnerabilities\nBuilt security automation using Burp Suite, reducing incident response time by 69%\nImplemented identity management using Burp Suite, securing 500+ user identities",
+      "technologies": [
+        "Zero Trust Architecture",
+        "Splunk",
+        "Burp Suite",
+        "Redis"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2016-09",
+      "end_date": "2018-03",
+      "duration": "2016-09 – 2018-03",
+      "duration_months": 18,
+      "description": "Created vulnerability management program using SOC2 Compliance, reducing CVEs by 49%\nImplemented SIEM solution using Suricata, processing 5000+ logs/day\nDesigned zero-trust architecture using MongoDB, securing 100+ endpoints\nBuilt secure CI/CD pipeline using Threat Modeling, preventing 100+ security issues",
+      "technologies": [
+        "Threat Modeling",
+        "Suricata",
+        "Burp Suite",
+        "MongoDB",
+        "Rust",
+        "SOC2 Compliance"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2014-07",
+      "end_date": "2016-07",
+      "duration": "2014-07 – 2016-07",
+      "duration_months": 24,
+      "description": "Implemented identity management using Elasticsearch, securing 10000+ user identities\nImplemented identity management using CrowdStrike, securing 500+ user identities",
+      "technologies": [
+        "Elasticsearch",
+        "CrowdStrike",
+        "Wireshark"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "Ph.D.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": "3.52",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Security Compliance Tool using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Sigma",
+        "PowerShell",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented Penetration Testing Framework with Go, integrating with Sigma for seamless data flow",
+      "technologies": [
+        "Sigma",
+        "Go",
+        "OWASP ZAP"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "PowerShell",
+    "Bash",
+    "Sigma",
+    "Suricata",
+    "OWASP ZAP",
+    "Metasploit",
+    "CrowdStrike",
+    "Nessus",
+    "SonarQube",
+    "Hashicorp Vault",
+    "MongoDB",
+    "Redis",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Threat Modeling",
+    "Incident Response"
+  ],
+  "companies": [
+    "Supabase",
+    "Block",
+    "Block",
+    "OpenAI"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "SOC Analyst",
+    "Penetration Tester",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6426,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:37:27.940613",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

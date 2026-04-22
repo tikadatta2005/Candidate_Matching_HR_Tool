@@ -1,0 +1,281 @@
+{
+  "full_name": "Patricia Raymond",
+  "email": "patricia.raymond@raymond.dev",
+  "location": "Brandtmouth, USA",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patricia Raymond",
+    "email": "patricia.raymond@raymond.dev",
+    "phone": "+1-310-998-8744x0135",
+    "location": "Brandtmouth, USA",
+    "linkedin_url": "https://linkedin.com/in/patricia-raymond",
+    "github_url": "https://github.com/patriciaraymond",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in TypeScript, Ruby, PHP. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Led migration from monolithic to microservices using AWS Bedrock, improving system scalability by 20%\nBuilt event-driven architecture using SQLite, processing 50000+ events daily\nDeveloped real-time data processing pipeline using Render, handling 500+ requests/second\nDeveloped real-time data processing pipeline using Render, handling 10000+ users/second",
+      "technologies": [
+        "GitHub Actions",
+        "SQLite",
+        "Render",
+        "AWS Bedrock",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2018-01",
+      "end_date": "2022-06",
+      "duration": "2018-01 – 2022-06",
+      "duration_months": 53,
+      "description": "Implemented caching layer with Node.js, reducing database load by 61%\nDeveloped real-time data processing pipeline using Node.js, handling 100000+ users/second",
+      "technologies": [
+        "Node.js",
+        "Azure",
+        "Heroku"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.95",
+      "activities": null
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented Cache Layer using PHP, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "PHP",
+        "NestJS",
+        "ASP.NET"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Involve rock sound glass street especially young\" — EMNLP 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Ruby",
+    "PHP",
+    "Python",
+    "ASP.NET",
+    "LangChain",
+    "NestJS",
+    "Spring Boot",
+    "MySQL",
+    "DynamoDB",
+    "RabbitMQ",
+    "GitHub Actions",
+    "Nginx",
+    "Git",
+    "gRPC",
+    "GCP",
+    "AWS",
+    "DigitalOcean",
+    "Claude API",
+    "Replicate",
+    "LLM Integration",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "DeployFast",
+    "Netflix"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8101,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:06:53.388797",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

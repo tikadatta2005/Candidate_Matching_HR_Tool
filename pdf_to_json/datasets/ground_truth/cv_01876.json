@@ -1,0 +1,333 @@
+{
+  "full_name": "Lisa Farley",
+  "email": "lisa.farley@farley.dev",
+  "location": "East Nicole, USA",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Farley",
+    "email": "lisa.farley@farley.dev",
+    "phone": "268.405.3738",
+    "location": "East Nicole, USA",
+    "linkedin_url": "https://linkedin.com/in/lisa-farley",
+    "github_url": "https://github.com/lisafarley",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, YAML, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Designed and implemented infrastructure as code using CDK, managing 500+ servers\nCreated monitoring and alerting system using TorchServe, reducing MTTR by 25%",
+      "technologies": [
+        "TorchServe",
+        "CDK",
+        "PagerDuty",
+        "Zero Trust",
+        "AWS",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-01",
+      "end_date": "2025-04",
+      "duration": "2021-01 – 2025-04",
+      "duration_months": 51,
+      "description": "Designed and implemented infrastructure as code using Infrastructure as Code, managing 5000+ servers\nEstablished GitOps workflows using Zero Trust, improving deployment frequency by 61%\nEstablished GitOps workflows using Rust, improving deployment frequency by 49%",
+      "technologies": [
+        "Infrastructure as Code",
+        "Rust",
+        "Zero Trust"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-05",
+      "end_date": "2020-08",
+      "duration": "2016-05 – 2020-08",
+      "duration_months": 51,
+      "description": "Implemented security scanning using GitHub Actions, identifying 50000+ vulnerabilities\nEstablished chaos engineering practices using Prometheus, improving system resilience",
+      "technologies": [
+        "Prometheus",
+        "GitHub Actions",
+        "CDK",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Auto-scaling Solution using Rust, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Rust"
+      ],
+      "url": "https://github.com/lisafarley/prompt-playground",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Elliott Inc Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "YAML",
+    "Rust",
+    "Python",
+    "HCL",
+    "ArgoCD",
+    "CDK",
+    "Ansible",
+    "CloudFormation",
+    "Docker",
+    "Podman",
+    "Jenkins",
+    "GitHub Actions",
+    "CircleCI",
+    "Azure DevOps",
+    "Opsgenie",
+    "PagerDuty",
+    "Datadog",
+    "VictoriaMetrics",
+    "Linode",
+    "Hetzner",
+    " Triton Inference Server",
+    "MLflow",
+    "Seldon",
+    "MLOps",
+    "Incident Management",
+    "GitOps"
+  ],
+  "companies": [
+    "Amazon",
+    "SkillBridge",
+    "OpenAI"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "MIT",
+    "Stanford University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1876,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:00.143127",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

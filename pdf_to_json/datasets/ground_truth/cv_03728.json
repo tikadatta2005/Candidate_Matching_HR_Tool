@@ -1,0 +1,283 @@
+{
+  "full_name": "Kyle Green",
+  "email": "kyle.green@outlook.com",
+  "location": "West Deborah, Australia",
+  "years_of_experience": 7.0,
+  "seniority_level": "senior",
+  "primary_domain": "General IT",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kyle Green",
+    "email": "kyle.green@outlook.com",
+    "phone": "+1-816-461-4987x10829",
+    "location": "West Deborah, Australia",
+    "linkedin_url": "https://linkedin.com/in/kyle-green",
+    "github_url": "https://github.com/kylegreen",
+    "portfolio_url": "https://kylegreen.dev"
+  },
+  "summary": "Technical leader in general it with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, VBA, SQL.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Help Desk Analyst",
+      "title": "Help Desk Analyst",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Provided tier-2/3 support using System Administration, resolving 10000+ complex issues\nCreated IT documentation using MySQL, serving 50000+ employees\nCreated IT documentation using Network Security, serving 1000+ employees\nCreated network monitoring using Network Security, detecting 500+ incidents",
+      "technologies": [
+        "Network Security",
+        "Hyper-V",
+        "System Administration",
+        "PowerShell",
+        "MySQL",
+        "VMware"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "IT Support Engineer",
+      "title": "IT Support Engineer",
+      "start_date": "2021-12",
+      "end_date": "2024-06",
+      "duration": "2021-12 – 2024-06",
+      "duration_months": 30,
+      "description": "Built monitoring dashboards using SQL, tracking 50000+ metrics\nBuilt automation scripts using SQL, saving 5+ hours/month\nProvided tier-2/3 support using PowerShell, resolving 100000+ complex issues\nManaged cloud infrastructure using PowerShell, optimizing costs by 45%",
+      "technologies": [
+        "AWS",
+        "Network Security",
+        "PowerShell",
+        "Active Directory",
+        "SQL"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2018-08",
+      "end_date": "2021-08",
+      "duration": "2018-08 – 2021-08",
+      "duration_months": 36,
+      "description": "Implemented patch management using AWS, patching 10000+ systems\nImplemented identity management using ITIL, securing 5000+ accounts\nImplemented identity management using Exchange, securing 500+ accounts",
+      "technologies": [
+        "AWS",
+        "Exchange",
+        "ITIL",
+        "Office 365"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "3.51",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VBA",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Active Directory",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SharePoint",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Office 365",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hyper-V",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure AD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nagios",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VMware",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "System Administration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ITIL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Network Security",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed and implemented IT Asset Management with SQL, integrating with Active Directory for seamless data flow",
+      "technologies": [
+        "VBA",
+        "SQL",
+        "Active Directory"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "VBA",
+    "SQL",
+    "Active Directory",
+    "Exchange",
+    "SharePoint",
+    "Office 365",
+    "Hyper-V",
+    "Ansible",
+    "Azure AD",
+    "Nagios",
+    "VMware",
+    "SQL Server",
+    "PostgreSQL",
+    "MySQL",
+    "AWS",
+    "Azure",
+    "Google Workspace",
+    "System Administration",
+    "ITIL",
+    "Incident Management"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Tesla",
+    "Meta"
+  ],
+  "job_titles": [
+    "Help Desk Analyst",
+    "IT Support Engineer",
+    "Network Administrator"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3728,
+    "tier": "T2",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T13:11:58.504894",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

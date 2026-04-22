@@ -1,0 +1,250 @@
+{
+  "full_name": "Francisco Bates",
+  "email": "francisco.bates@gmail.com",
+  "location": "South Victoriaton, Netherlands",
+  "years_of_experience": 5.4,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Francisco Bates",
+    "email": "francisco.bates@gmail.com",
+    "phone": "516.809.4391",
+    "location": "South Victoriaton, Netherlands",
+    "linkedin_url": null,
+    "github_url": "https://github.com/franciscobates",
+    "portfolio_url": null
+  },
+  "summary": "Senior cybersecurity engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Rust, Python, Snort with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Designed zero-trust architecture using C, securing 1000+ endpoints\nDeveloped threat intelligence platform using Splunk, tracking 10000+ threats",
+      "technologies": [
+        "Zero Trust Architecture",
+        "C",
+        "Go",
+        "Splunk",
+        "Wireshark"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2020-07",
+      "end_date": "2021-07",
+      "duration": "2020-07 – 2021-07",
+      "duration_months": 12,
+      "description": "Implemented SIEM solution using Bash, processing 50000+ logs/day\nImplemented security monitoring using Snort, detecting 50000+ threats",
+      "technologies": [
+        "Rust",
+        "PowerShell",
+        "Snort",
+        "Threat Modeling",
+        "Incident Response",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": "3.36",
+      "activities": "Ethical Hacking Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.75",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Built Incident Response Platform with Rust and Sigma, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Python",
+        "Sigma"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Business her generation remember million hospital\" — CVPR 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "Snort",
+    "Sigma",
+    "Metasploit",
+    "SonarQube",
+    "CrowdStrike",
+    "Nessus",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "Incident Response",
+    "OWASP Top 10",
+    "SOC2 Compliance",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Meta",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "Security Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 837,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:44:18.915836",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

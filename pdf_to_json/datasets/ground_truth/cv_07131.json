@@ -1,0 +1,277 @@
+{
+  "full_name": "Manuel Martin",
+  "email": "manuel.martin@gmail.com",
+  "location": "Campbellfurt, UAE",
+  "years_of_experience": 8.5,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Manuel Martin",
+    "email": "manuel.martin@gmail.com",
+    "phone": "001-434-806-1125x865",
+    "location": "Campbellfurt, UAE",
+    "linkedin_url": "https://linkedin.com/in/manuel-martin",
+    "github_url": "https://github.com/manuelmartin",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in Go, MATLAB, XGBoost. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Designed data warehousing solution using Dagster, enabling analytics on 50000+ records\nDeveloped data visualization tools using DVC, used by 5000+ analysts\nDeveloped ML models using A/B Testing, improving prediction accuracy by 15%\nDesigned data warehousing solution using DVC, enabling analytics on 50000+ records",
+      "technologies": [
+        "A/B Testing",
+        "DVC",
+        "Dagster",
+        "LLM Evaluation",
+        "MATLAB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2020-10",
+      "end_date": "2023-11",
+      "duration": "2020-10 – 2023-11",
+      "duration_months": 37,
+      "description": "Created feature engineering pipeline using RAG, reducing preprocessing time by 36%\nDeveloped computer vision models using OpenCV, achieving 23% accuracy",
+      "technologies": [
+        "Dask",
+        "Feature Engineering",
+        "OpenCV",
+        "RAG"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2017-02",
+      "end_date": "2020-06",
+      "duration": "2017-02 – 2020-06",
+      "duration_months": 40,
+      "description": "Implemented A/B testing framework using LightGBM, running 500+ experiments\nDeveloped computer vision models using Polars, achieving 40% accuracy\nEstablished MLOps practices using PyTorch, reducing model deployment time by 34%",
+      "technologies": [
+        "Polars",
+        "Fine-tuning",
+        "LightGBM",
+        "PyTorch"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "AI Research"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed BI Dashboard leveraging Go microservices architecture with TensorFlow for caching",
+      "technologies": [
+        "Go",
+        "MATLAB",
+        "TensorFlow"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Built Anomaly Detection System with AWS SageMaker and MATLAB, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "MATLAB",
+        "AWS SageMaker"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Implemented Feature Store using MATLAB, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "MATLAB",
+        "XGBoost"
+      ],
+      "url": "https://github.com/manuelmartin/code-review-bot",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Green plan result response brother born design she\" — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "MATLAB",
+    "XGBoost",
+    "TensorFlow",
+    "LlamaIndex",
+    "Polars",
+    "Neptune",
+    "ChromaDB",
+    "Redshift",
+    "Azure ML",
+    "AWS SageMaker",
+    "NLP",
+    "MLOps",
+    "RAG"
+  ],
+  "companies": [
+    "Amazon",
+    "Meta",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "AI Product Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7131,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:44:54.888953",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "full_name": "Sean Sandoval",
+  "email": "sean.sandoval@outlook.com",
+  "location": "East Travis, France",
+  "years_of_experience": 3.2,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sean Sandoval",
+    "email": "sean.sandoval@outlook.com",
+    "phone": "996.831.9010",
+    "location": "East Travis, France",
+    "linkedin_url": "https://linkedin.com/in/sean-sandoval",
+    "github_url": null,
+    "portfolio_url": "https://seansandoval.dev"
+  },
+  "summary": "Mid-level cybersecurity specialist with 3 years building production systems. Skilled in Rust, Bash, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2022-12",
+      "end_date": "Present",
+      "duration": "2022-12 – Present",
+      "duration_months": 39,
+      "description": "Implemented SIEM solution using Splunk, processing 50000+ logs/day\nCreated security awareness training using OWASP ZAP, reducing phishing clicks by 53%\nImplemented security monitoring using PowerShell, detecting 100+ threats",
+      "technologies": [
+        "GCP Security Command Center",
+        "Snort",
+        "Splunk",
+        "OWASP ZAP",
+        "PowerShell",
+        "SAST/DAST"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2021",
+      "gpa": "3.83",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Created Vulnerability Scanner leveraging Burp Suite for core functionality and Metasploit for optimization",
+      "technologies": [
+        "OWASP ZAP",
+        "Burp Suite",
+        "Metasploit"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed and implemented Security Audit System with Bash, integrating with Python for seamless data flow",
+      "technologies": [
+        "Bash",
+        "Burp Suite",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed and implemented Incident Response Platform with OWASP ZAP, integrating with Burp Suite for seamless data flow",
+      "technologies": [
+        "Metasploit",
+        "OWASP ZAP",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Python",
+    "Metasploit",
+    "OWASP ZAP",
+    "Burp Suite",
+    "CrowdStrike",
+    "Nmap",
+    "Trivy",
+    "Wireshark",
+    "Nessus",
+    "PostgreSQL",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "SOC2 Compliance",
+    "Incident Response",
+    "Zero Trust Architecture",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "Amazon"
+  ],
+  "job_titles": [
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3741,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:12:07.150075",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

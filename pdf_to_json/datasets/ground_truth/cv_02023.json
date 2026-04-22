@@ -1,0 +1,289 @@
+{
+  "full_name": "Ralph Rios",
+  "email": "ralph.rios@rios.dev",
+  "location": "Juantown, Germany",
+  "years_of_experience": 4.9,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Ralph Rios",
+    "email": "ralph.rios@rios.dev",
+    "phone": "5147739129",
+    "location": "Juantown, Germany",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://ralphrios.dev"
+  },
+  "summary": "Results-driven cybersecurity professional with 5 years of experience designing and implementing scalable solutions using Bash, C, Snort. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Implemented SIEM solution using AWS Security Hub, processing 100+ logs/day\nDeveloped threat intelligence platform using Go, tracking 100000+ threats",
+      "technologies": [
+        "Zero Trust Architecture",
+        "Go",
+        "AWS Security Hub"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2023-09",
+      "end_date": "2024-08",
+      "duration": "2023-09 – 2024-08",
+      "duration_months": 11,
+      "description": "Implemented security monitoring using Zero Trust Architecture, detecting 1000+ threats\nDeveloped threat intelligence platform using SAST/DAST, tracking 5000+ threats\nBuilt incident response automation using Redis, reducing recovery time by 63%\nImplemented security monitoring using Zero Trust Architecture, detecting 1000+ threats",
+      "technologies": [
+        "Redis",
+        "Zero Trust Architecture",
+        "SAST/DAST"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2020-05",
+      "end_date": "2023-03",
+      "duration": "2020-05 – 2023-03",
+      "duration_months": 34,
+      "description": "Implemented security monitoring using Snort, detecting 10000+ threats\nImplemented encryption solution using Vue, protecting 50000+ records\nImplemented security monitoring using Snort, detecting 50000+ threats",
+      "technologies": [
+        "CrowdStrike",
+        "MongoDB",
+        "Hashicorp Vault",
+        "Snort",
+        "SOC2 Compliance"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Created Security Dashboard leveraging Bash for core functionality and C for optimization",
+      "technologies": [
+        "C",
+        "Suricata",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Built Security Compliance Tool with Bash and C, serving 10,000+ daily active users",
+      "technologies": [
+        "C",
+        "Suricata",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented SIEM Integration using OWASP ZAP, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Snort",
+        "OWASP ZAP",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2021",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Care little career kind majority\" — EMNLP 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "C",
+    "Snort",
+    "OWASP ZAP",
+    "Suricata",
+    "Nessus",
+    "Splunk",
+    "Nmap",
+    "PostgreSQL",
+    "Redis",
+    "Elasticsearch",
+    "MongoDB",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Zero Trust Architecture",
+    "SOC2 Compliance",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "OpenAI",
+    "PipelineIO",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "SOC Analyst",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2023,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:54:12.583307",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

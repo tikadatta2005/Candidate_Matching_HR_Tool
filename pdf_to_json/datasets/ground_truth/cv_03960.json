@@ -1,0 +1,276 @@
+{
+  "full_name": "David Anderson",
+  "email": "david.anderson@protonmail.com",
+  "location": "Lewisfort, France",
+  "years_of_experience": 4.0,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Anderson",
+    "email": "david.anderson@protonmail.com",
+    "phone": "001-443-421-5966",
+    "location": "Lewisfort, France",
+    "linkedin_url": "https://linkedin.com/in/david-anderson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Python, SQL, and OpenAI API. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Developed ML models using Hugging Face Endpoints, improving prediction accuracy by 25%\nDesigned data warehousing solution using Julia, enabling analytics on 1000+ records",
+      "technologies": [
+        "Hugging Face Endpoints",
+        "Julia",
+        "TensorFlow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2021-10",
+      "end_date": "2022-04",
+      "duration": "2021-10 – 2022-04",
+      "duration_months": 6,
+      "description": "Created recommendation system using ChromaDB, increasing user engagement by 59%\nImplemented NLP solution using ChromaDB, processing 1000+ text documents daily\nBuilt ML model serving infrastructure using Julia, handling 10000+ predictions/day\nImplemented A/B testing framework using ChromaDB, running 500+ experiments",
+      "technologies": [
+        "GCP Vertex AI",
+        "ChromaDB",
+        "Julia"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": "3.70",
+      "activities": "Analytics Club"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Built Computer Vision System with SQL and RAG, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "SQL",
+        "RAG"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Machine Learning",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "SQL",
+    "OpenAI API",
+    "Keras",
+    "TensorFlow",
+    "Claude API",
+    "Polars",
+    "Airflow",
+    "Pandas",
+    "Dask",
+    "Redshift",
+    "Neo4j",
+    "Weaviate",
+    "GCP Vertex AI",
+    "AWS SageMaker",
+    "Lambda Labs",
+    "Azure ML",
+    "RAG",
+    "A/B Testing",
+    "NLP",
+    "MLOps",
+    "Computer Vision"
+  ],
+  "companies": [
+    "ScaleGrid",
+    "Twilio"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "Data Scientist"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3960,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:14:36.884792",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

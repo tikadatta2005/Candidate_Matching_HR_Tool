@@ -1,0 +1,272 @@
+{
+  "full_name": "Lisa Turner",
+  "email": "lisa.turner@turner.dev",
+  "location": "Garyside, USA",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lisa Turner",
+    "email": "lisa.turner@turner.dev",
+    "phone": "(492)952-2269x35301",
+    "location": "Garyside, USA",
+    "linkedin_url": "https://linkedin.com/in/lisa-turner",
+    "github_url": "https://github.com/lisaturner",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 4 years building production systems. Skilled in Go, Ruby, Kotlin with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Led migration from monolithic to microservices using Scrum, improving system scalability by 36%\nMentored team of 3 junior developers on Scrum best practices\nImplemented caching layer with NestJS, reducing database load by 61%",
+      "technologies": [
+        "NestJS",
+        "Helm",
+        "Scrum",
+        "Spring Boot"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-06",
+      "end_date": "2022-12",
+      "duration": "2022-06 – 2022-12",
+      "duration_months": 6,
+      "description": "Created authentication and authorization system using SQLite, securing 50000+ user accounts\nDeveloped real-time data processing pipeline using Git, handling 500+ requests/second",
+      "technologies": [
+        "PlanetScale",
+        "Git",
+        "SQLite",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-09",
+      "end_date": "2022-04",
+      "duration": "2021-09 – 2022-04",
+      "duration_months": 7,
+      "description": "Reduced infrastructure costs by 20% through optimization using Java\nOptimized database queries using REST API Design, improving query performance by 26%\nImplemented caching layer with Django, reducing database load by 60%",
+      "technologies": [
+        "Neon",
+        "Elasticsearch",
+        "Java",
+        "REST API Design",
+        "PostgreSQL",
+        "Django"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "API Design Competition"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2023",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Statement we range mind same system especially sure drop\" — NeurIPS 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Ruby",
+    "Kotlin",
+    "Node.js",
+    "TypeScript",
+    "FastAPI",
+    "Gin",
+    "Elasticsearch",
+    "SQLite",
+    "Nginx",
+    "gRPC",
+    "Cloudflare",
+    "Render",
+    "OpenAI API",
+    "Hugging Face",
+    "TDD",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "ScaleGrid",
+    "Salesforce",
+    "Meta"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "Platform Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9175,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:22:24.292431",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

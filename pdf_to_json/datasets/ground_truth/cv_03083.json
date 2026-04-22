@@ -1,0 +1,273 @@
+{
+  "full_name": "Gordon Freeman",
+  "email": "gordon.freeman@protonmail.com",
+  "location": "Brownberg, Australia",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gordon Freeman",
+    "email": "gordon.freeman@protonmail.com",
+    "phone": "(242)627-3006x3647",
+    "location": "Brownberg, Australia",
+    "linkedin_url": "https://linkedin.com/in/gordon-freeman",
+    "github_url": "https://github.com/gordonfreeman",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in PHP, Ruby, and FastAPI. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Led migration from monolithic to microservices using FastAPI, improving system scalability by 65%\nDeveloped real-time data processing pipeline using LangChain, handling 5000+ queries/second\nReduced infrastructure costs by 46% through optimization using Terraform",
+      "technologies": [
+        "FastAPI",
+        "SQLite",
+        "MongoDB",
+        "LangChain",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-07",
+      "end_date": "2023-05",
+      "duration": "2020-07 – 2023-05",
+      "duration_months": 34,
+      "description": "Built event-driven architecture using ArgoCD, processing 500+ events daily\nArchitected and built RESTful APIs serving 5000+ requests/day using ArgoCD, reducing response time by 28%\nLed migration from monolithic to microservices using Railway, improving system scalability by 16%",
+      "technologies": [
+        "TypeScript",
+        "ArgoCD",
+        "Docker",
+        "ASP.NET",
+        "Railway"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.98",
+      "activities": "API Design Competition"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Ruby",
+    "FastAPI",
+    "FastAPI",
+    "NestJS",
+    "Express.js",
+    "Flask",
+    "DynamoDB",
+    "Supabase",
+    "Redis",
+    "Elasticsearch",
+    "MySQL",
+    "Git",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions",
+    "AWS",
+    "Fly.io",
+    "Hugging Face",
+    "OpenAI API",
+    "GraphQL",
+    "Event-Driven Architecture",
+    "Agile",
+    "CI/CD",
+    "Scrum"
+  ],
+  "companies": [
+    "OpenAI",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3083,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:04:46.210552",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

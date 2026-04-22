@@ -1,0 +1,271 @@
+{
+  "full_name": "Steven Hopkins",
+  "email": "steven.hopkins@hopkins.dev",
+  "location": "North Nicolas, USA",
+  "years_of_experience": 6.5,
+  "seniority_level": "senior",
+  "primary_domain": "Product Management",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Steven Hopkins",
+    "email": "steven.hopkins@hopkins.dev",
+    "phone": "400-499-7844",
+    "location": "North Nicolas, USA",
+    "linkedin_url": "https://linkedin.com/in/steven-hopkins",
+    "github_url": "https://github.com/stevenhopkins",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in product management with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in SQL, JavaScript, Aha!.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Product Manager",
+      "title": "Product Manager",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Conducted user research using Mixpanel, interviewing 100000+ users\nLed agile product development using Aha!, delivering 10000+ sprints\nCreated product documentation using Azure, serving 100+ stakeholders\nCreated product backlog using Azure, managing 500+ user stories",
+      "technologies": [
+        "Mixpanel",
+        "Aha!",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Technical PM",
+      "title": "Technical PM",
+      "start_date": "2023-05",
+      "end_date": "2024-05",
+      "duration": "2023-05 – 2024-05",
+      "duration_months": 12,
+      "description": "Led product launches using SQL, achieving 5000+ signups\nLed product development using A/B Testing, launching features used by 1000+ users\nImplemented A/B testing using Snowflake, running 5000+ experiments",
+      "technologies": [
+        "Confluence",
+        "Miro",
+        "JavaScript",
+        "SQL",
+        "A/B Testing",
+        "Snowflake"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Product Manager",
+      "title": "Product Manager",
+      "start_date": "2019-06",
+      "end_date": "2023-03",
+      "duration": "2019-06 – 2023-03",
+      "duration_months": 45,
+      "description": "Led product development using GCP, launching features used by 500+ users\nImplemented product analytics using Hotjar, tracking 100+ metrics\nCreated product backlog using JavaScript, managing 50000+ user stories",
+      "technologies": [
+        "A/B Testing",
+        "BigQuery",
+        "JavaScript",
+        "Jira",
+        "GCP",
+        "Hotjar"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": "3.47",
+      "activities": "Business Analytics"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Aha!",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Productboard",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Notion",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Amplitude",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zoom",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Mixpanel",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Product Discovery",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OKRs",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created Analytics Dashboard leveraging Notion for core functionality and SQL for optimization",
+      "technologies": [
+        "SQL",
+        "Notion",
+        "JavaScript"
+      ],
+      "url": "https://github.com/stevenhopkins/deployment-dashboard",
+      "date": "2019"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Stakeholder Reporting with Aha! and Notion, serving 10,000+ daily active users",
+      "technologies": [
+        "SQL",
+        "Notion",
+        "Aha!"
+      ],
+      "url": "https://github.com/stevenhopkins/log-aggregator",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Company Internal 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "JavaScript",
+    "Aha!",
+    "Productboard",
+    "Notion",
+    "Amplitude",
+    "Zoom",
+    "Mixpanel",
+    "BigQuery",
+    "Snowflake",
+    "MySQL",
+    "PostgreSQL",
+    "GCP",
+    "AWS",
+    "Azure",
+    "Scrum",
+    "Product Discovery",
+    "OKRs"
+  ],
+  "companies": [
+    "Notion",
+    "Spotify",
+    "Uber"
+  ],
+  "job_titles": [
+    "Product Manager",
+    "Technical PM",
+    "Product Manager"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1894,
+    "tier": "T1",
+    "domain": "product_management",
+    "generated_at": "2026-03-18T12:53:09.023925",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "full_name": "Greg Hayes",
+  "email": "greg.hayes@gmail.com",
+  "location": "East Danielle, Canada",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Greg Hayes",
+    "email": "greg.hayes@gmail.com",
+    "phone": "(942)322-8115",
+    "location": "East Danielle, Canada",
+    "linkedin_url": "https://linkedin.com/in/greg-hayes",
+    "github_url": null,
+    "portfolio_url": "https://greghayes.dev"
+  },
+  "summary": "Engineering leader with deep technical background in R, Julia, and Scala. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Developed data visualization tools using OpenAI API, used by 5000+ analysts\nBuilt end-to-end ML pipeline using OpenAI API, processing 500+ samples daily",
+      "technologies": [
+        "SQL",
+        "OpenAI API",
+        "Deep Learning",
+        "Azure ML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2020-12",
+      "end_date": "2024-05",
+      "duration": "2020-12 – 2024-05",
+      "duration_months": 41,
+      "description": "Implemented A/B testing framework using Python, running 10000+ experiments\nDeveloped computer vision models using Claude API, achieving 50% accuracy",
+      "technologies": [
+        "Dask",
+        "Claude API",
+        "Prompt Engineering",
+        "Python",
+        "Neptune",
+        "OpenAI API"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2016-02",
+      "end_date": "2020-08",
+      "duration": "2016-02 – 2020-08",
+      "duration_months": 54,
+      "description": "Created feature engineering pipeline using Go, reducing preprocessing time by 27%\nDeveloped data visualization tools using Redshift, used by 50000+ analysts\nBuilt ML model serving infrastructure using Go, handling 5000+ predictions/day\nImplemented NLP solution using Redshift, processing 100+ text documents daily",
+      "technologies": [
+        "Redshift",
+        "DVC",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Implemented BI Dashboard using R, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Julia",
+        "R",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Developed Anomaly Detection System using Julia, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Scala",
+        "R",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Role successful surface little\" — CVPR 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Japanese (Basic)",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "R",
+    "Julia",
+    "Scala",
+    "LangChain",
+    "Scikit-learn",
+    "OpenAI API",
+    "Dagster",
+    "Weights & Biases",
+    "Snowflake",
+    "BigQuery",
+    "Neo4j",
+    "Lambda Labs",
+    "Bedrock",
+    "Azure ML",
+    "AWS SageMaker",
+    "Statistical Modeling",
+    "Computer Vision",
+    "Deep Learning"
+  ],
+  "companies": [
+    "AgentForge",
+    "Uber",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "Data Analyst",
+    "Data Scientist"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8527,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:16:10.334244",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

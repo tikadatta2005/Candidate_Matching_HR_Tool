@@ -1,0 +1,301 @@
+{
+  "full_name": "Leah Thomas",
+  "email": "leah.thomas@outlook.com",
+  "location": "Lake Leslie, Japan",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Leah Thomas",
+    "email": "leah.thomas@outlook.com",
+    "phone": "+1-993-234-8649",
+    "location": "Lake Leslie, Japan",
+    "linkedin_url": "https://linkedin.com/in/leah-thomas",
+    "github_url": "https://github.com/leahthomas",
+    "portfolio_url": "https://leahthomas.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Rust, TypeScript, and Ruby. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Developed real-time data processing pipeline using C#, handling 5000+ users/second\nArchitected and built RESTful APIs serving 100+ requests/day using Terraform, reducing response time by 19%\nOptimized database queries using Ruby, improving query performance by 36%",
+      "technologies": [
+        "Scrum",
+        "ArgoCD",
+        "Ruby",
+        "Terraform",
+        "C#",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2021-09",
+      "end_date": "2024-04",
+      "duration": "2021-09 – 2024-04",
+      "duration_months": 31,
+      "description": "Designed and implemented message queue system using gRPC, processing 100000+ messages/hour\nImplemented caching layer with Go, reducing database load by 33%\nDesigned and implemented microservices architecture using Go, handling 500+ concurrent users",
+      "technologies": [
+        "gRPC",
+        "AWS",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.28",
+      "activities": "Open Source Contributor"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "2.99",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Developed REST API Framework using TypeScript, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "TypeScript",
+        "Java",
+        "Flask"
+      ],
+      "url": "https://github.com/leahthomas/code-review-bot",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "TypeScript",
+    "Ruby",
+    "Java",
+    "Flask",
+    "Express.js",
+    "LlamaIndex",
+    "Django",
+    "Rails",
+    "SQLite",
+    "DynamoDB",
+    "Neon",
+    "Cassandra",
+    "Helm",
+    "gRPC",
+    "RabbitMQ",
+    "Git",
+    "Kubernetes",
+    "Cloudflare",
+    "GCP",
+    "Hugging Face",
+    "OpenAI API",
+    "RAG Architecture",
+    "REST API Design",
+    "LLM Integration",
+    "Scrum"
+  ],
+  "companies": [
+    "Netflix",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "Stanford University",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1054,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:46:05.521258",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

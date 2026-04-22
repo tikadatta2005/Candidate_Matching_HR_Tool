@@ -1,0 +1,285 @@
+{
+  "full_name": "Steven Mills",
+  "email": "steven.mills@yahoo.com",
+  "location": "East Stephanieville, India",
+  "years_of_experience": 5.2,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Steven Mills",
+    "email": "steven.mills@yahoo.com",
+    "phone": "4025197759",
+    "location": "East Stephanieville, India",
+    "linkedin_url": "https://linkedin.com/in/steven-mills",
+    "github_url": "https://github.com/stevenmills",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in SQL, Scala, and Julia. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Established MLOps practices using MongoDB, reducing model deployment time by 48%\nBuilt ML model serving infrastructure using Redshift, handling 100+ predictions/day\nCreated recommendation system using Fine-tuning, increasing user engagement by 63%\nBuilt real-time analytics dashboard using SQL, used by 5000+ stakeholders",
+      "technologies": [
+        "Fine-tuning",
+        "MongoDB",
+        "Redshift",
+        "SQL",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-09",
+      "end_date": "2025-09",
+      "duration": "2024-09 – 2025-09",
+      "duration_months": 12,
+      "description": "Built real-time analytics dashboard using Deep Learning, used by 100+ stakeholders\nEstablished MLOps practices using Deep Learning, reducing model deployment time by 61%\nDeveloped data visualization tools using Vector Databases, used by 5000+ analysts\nImplemented A/B testing framework using Snowflake, running 100000+ experiments",
+      "technologies": [
+        "Deep Learning",
+        "RAG",
+        "Databricks",
+        "Vector Databases",
+        "Snowflake"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2020-08",
+      "end_date": "2024-05",
+      "duration": "2020-08 – 2024-05",
+      "duration_months": 45,
+      "description": "Implemented A/B testing framework using Vector Databases, running 500+ experiments\nDeveloped ML models using Neo4j, improving prediction accuracy by 49%",
+      "technologies": [
+        "Neo4j",
+        "Vector Databases",
+        "Statistical Modeling"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": "3.52",
+      "activities": "Analytics Club"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Implemented ML Model Training Pipeline using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Scala",
+        "R",
+        "Python"
+      ],
+      "url": "https://github.com/stevenmills/event-sourcing-engine",
+      "date": "2022"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Developed Predictive Analytics Platform using SQL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Scala",
+        "R",
+        "SQL"
+      ],
+      "url": "https://github.com/stevenmills/prompt-playground",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"True challenge conference pattern else indicate born grow water whatever\" — CVPR 2023",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Scala",
+    "Julia",
+    "R",
+    "Python",
+    "PyTorch",
+    "XGBoost",
+    "Dask",
+    "Kubeflow",
+    "Airflow",
+    "PostgreSQL",
+    "Databricks",
+    "Databricks",
+    "AWS SageMaker",
+    "Lambda Labs",
+    "Feature Engineering",
+    "Prompt Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Airbnb",
+    "Google",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "Data Analyst",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5468,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:29:55.594934",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

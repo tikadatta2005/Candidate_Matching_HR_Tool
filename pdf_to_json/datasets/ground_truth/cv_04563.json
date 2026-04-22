@@ -1,0 +1,337 @@
+{
+  "full_name": "Edward Howard",
+  "email": "edward.howard@howard.dev",
+  "location": "Jacksonstad, Canada",
+  "years_of_experience": 13.3,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Edward Howard",
+    "email": "edward.howard@howard.dev",
+    "phone": "435.766.5726",
+    "location": "Jacksonstad, Canada",
+    "linkedin_url": "https://linkedin.com/in/edward-howard",
+    "github_url": "https://github.com/edwardhoward",
+    "portfolio_url": "https://edwardhoward.dev"
+  },
+  "summary": "Distinguished technologist with 13 years shaping devops / sre / mlops practice. Deep expertise in Go, Python, HCL and proven ability to influence C-level decisions.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Optimized cloud infrastructure using CDK, reducing costs by 62%\nBuilt automated backup solution using Linkerd, ensuring 100% data protection\nImplemented security scanning using GCP, identifying 500+ vulnerabilities\nBuilt CI/CD pipelines using Linkerd, reducing deployment time from 17s to 125ms",
+      "technologies": [
+        "Linkerd",
+        "CDK",
+        "GCP",
+        "Rust",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2019-05",
+      "end_date": "2022-10",
+      "duration": "2019-05 – 2022-10",
+      "duration_months": 41,
+      "description": "Built automated backup solution using DigitalOcean, ensuring 10000% data protection\nDesigned and implemented infrastructure as code using Kubernetes, managing 500+ servers\nCreated monitoring and alerting system using AWS, reducing MTTR by 65%\nBuilt automated backup solution using DigitalOcean, ensuring 50000% data protection",
+      "technologies": [
+        "Kubernetes",
+        "AWS",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2015-02",
+      "end_date": "2018-11",
+      "duration": "2015-02 – 2018-11",
+      "duration_months": 45,
+      "description": "Created self-service provisioning portal using Tekton, serving 1000+ engineers\nDesigned and implemented infrastructure as code using PowerShell, managing 1000+ servers\nOptimized cloud infrastructure using Tekton, reducing costs by 62%\nBuilt CI/CD pipelines using Tekton, reducing deployment time from 4s to 107ms",
+      "technologies": [
+        "Tekton",
+        "K3s",
+        "PowerShell",
+        "Opsgenie",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2011-10",
+      "end_date": "2014-12",
+      "duration": "2011-10 – 2014-12",
+      "duration_months": 38,
+      "description": "Optimized cloud infrastructure using Incident Management, reducing costs by 68%\nCreated self-service provisioning portal using Podman, serving 100000+ engineers\nEstablished GitOps workflows using Incident Management, improving deployment frequency by 66%\nBuilt CI/CD pipelines using PowerShell, reducing deployment time from 11s to 294ms",
+      "technologies": [
+        "Podman",
+        "PowerShell",
+        "Incident Management",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — Google DevFest 2021",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "HCL",
+    "Ansible",
+    "ArgoCD",
+    "Crossplane",
+    "Terraform",
+    "K3s",
+    "Envoy",
+    "Podman",
+    "Istio",
+    "GitLab CI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Datadog",
+    "Opsgenie",
+    "PagerDuty",
+    "Prometheus",
+    "Linode",
+    "DigitalOcean",
+    "Azure",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "Seldon",
+    "TensorFlow Serving",
+    "GitOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "Salesforce",
+    "PromptStack",
+    "Palantir"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE",
+    "DevOps Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4563,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:19.612431",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

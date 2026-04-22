@@ -1,0 +1,348 @@
+{
+  "full_name": "David Saunders",
+  "email": "david.saunders@protonmail.com",
+  "location": "Stevenburgh, Singapore",
+  "years_of_experience": 6.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Saunders",
+    "email": "david.saunders@protonmail.com",
+    "phone": "497-304-3417x053",
+    "location": "Stevenburgh, Singapore",
+    "linkedin_url": "https://linkedin.com/in/david-saunders",
+    "github_url": "https://github.com/davidsaunders",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Bash, HCL, and Rust. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Built CI/CD pipelines using Platform Engineering, reducing deployment time from 2s to 328ms\nCreated self-service provisioning portal using Platform Engineering, serving 50000+ engineers\nImplemented container orchestration using Ansible, managing 500+ containers",
+      "technologies": [
+        "Platform Engineering",
+        "Ansible",
+        "Kale"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-08",
+      "end_date": "2024-10",
+      "duration": "2023-08 – 2024-10",
+      "duration_months": 14,
+      "description": "Established GitOps workflows using TensorFlow Serving, improving deployment frequency by 36%\nDesigned and implemented infrastructure as code using Prometheus, managing 5000+ servers",
+      "technologies": [
+        "Opsgenie",
+        "Docker",
+        "Prometheus",
+        "TensorFlow Serving"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-12",
+      "end_date": "2023-04",
+      "duration": "2018-12 – 2023-04",
+      "duration_months": 52,
+      "description": "Implemented security scanning using CloudFormation, identifying 50000+ vulnerabilities\nDesigned and implemented infrastructure as code using GitHub Actions, managing 5000+ servers\nBuilt disaster recovery solution using TensorFlow Serving, achieving RTO of 128ms",
+      "technologies": [
+        "GitHub Actions",
+        "CDK",
+        "Seldon",
+        "Tekton",
+        "TensorFlow Serving",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": "3.81",
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2022",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Davis-Perez Youth Program, 2020-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Rust",
+    "YAML",
+    "Ansible",
+    "Helm",
+    "Terraform",
+    "Crossplane",
+    "ArgoCD",
+    "Podman",
+    "Linkerd",
+    "Tekton",
+    "CircleCI",
+    "Azure DevOps",
+    "Jenkins",
+    "ELK Stack",
+    "Thanos",
+    "Datadog",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "Linode",
+    "Oracle Cloud",
+    "Kale",
+    "MLflow",
+    "Seldon",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Snowflake",
+    "Airbnb",
+    "Uber"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9438,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:24:53.403855",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

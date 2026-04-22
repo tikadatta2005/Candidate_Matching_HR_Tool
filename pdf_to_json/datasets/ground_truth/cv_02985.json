@@ -1,0 +1,264 @@
+{
+  "full_name": "James Cameron",
+  "email": "james.cameron@gmail.com",
+  "location": "Connieton, Brazil",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Cameron",
+    "email": "james.cameron@gmail.com",
+    "phone": "3169807328",
+    "location": "Connieton, Brazil",
+    "linkedin_url": "https://linkedin.com/in/james-cameron",
+    "github_url": "https://github.com/jamescameron",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level cybersecurity specialist with 4 years building production systems. Skilled in Bash, Go, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Created security awareness training using Trivy, reducing phishing clicks by 64%\nBuilt secure CI/CD pipeline using C, preventing 100000+ security issues",
+      "technologies": [
+        "PowerShell",
+        "C",
+        "Go",
+        "Metasploit",
+        "Elasticsearch",
+        "Trivy"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2022-03",
+      "end_date": "2024-05",
+      "duration": "2022-03 – 2024-05",
+      "duration_months": 26,
+      "description": "Built security automation using Snort, reducing incident response time by 69%\nImplemented SIEM solution using Snort, processing 10000+ logs/day\nBuilt incident response automation using Snort, reducing recovery time by 34%",
+      "technologies": [
+        "Snort",
+        "Nmap",
+        "PostgreSQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2021-03",
+      "end_date": "2021-09",
+      "duration": "2021-03 – 2021-09",
+      "duration_months": 6,
+      "description": "Developed threat intelligence platform using SOC2 Compliance, tracking 100000+ threats\nBuilt security automation using GCP Security Command Center, reducing incident response time by 70%\nDeveloped threat intelligence platform using GCP Security Command Center, tracking 100+ threats",
+      "technologies": [
+        "CrowdStrike",
+        "GCP Security Command Center",
+        "OWASP Top 10",
+        "SOC2 Compliance"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2021",
+      "gpa": "2.96",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "C",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2020",
+      "credential_id": "GJ77NB21"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "Python",
+    "Rust",
+    "PowerShell",
+    "Metasploit",
+    "Burp Suite",
+    "Hashicorp Vault",
+    "CrowdStrike",
+    "PostgreSQL",
+    "Elasticsearch",
+    "Redis",
+    "MongoDB",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Zero Trust Architecture",
+    "SOC2 Compliance",
+    "OWASP Top 10",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "Meta",
+    "Uber",
+    "Datadog"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Engineer",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2985,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:03:41.220047",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

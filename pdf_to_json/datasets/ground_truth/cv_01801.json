@@ -1,0 +1,340 @@
+{
+  "full_name": "Albert Williams",
+  "email": "albert.williams@protonmail.com",
+  "location": "North Veronica, UK",
+  "years_of_experience": 11.2,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Albert Williams",
+    "email": "albert.williams@protonmail.com",
+    "phone": "860-219-3352x0622",
+    "location": "North Veronica, UK",
+    "linkedin_url": "https://linkedin.com/in/albert-williams",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Java, Node.js, Kotlin. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Designed and implemented microservices architecture using Event-Driven Architecture, handling 100+ concurrent users\nArchitected and built RESTful APIs serving 100000+ requests/day using DynamoDB, reducing response time by 45%\nArchitected and built RESTful APIs serving 1000+ requests/day using Kubernetes, reducing response time by 18%",
+      "technologies": [
+        "DynamoDB",
+        "Kubernetes",
+        "Kafka",
+        "FastAPI",
+        "Event-Driven Architecture",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-04",
+      "end_date": "2022-11",
+      "duration": "2020-04 – 2022-11",
+      "duration_months": 31,
+      "description": "Led migration from monolithic to microservices using TypeScript, improving system scalability by 63%\nDeveloped real-time data processing pipeline using RabbitMQ, handling 100000+ messages/second",
+      "technologies": [
+        "RabbitMQ",
+        "RAG Architecture",
+        "TypeScript",
+        "LangChain",
+        "CI/CD"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-06",
+      "end_date": "2020-02",
+      "duration": "2017-06 – 2020-02",
+      "duration_months": 32,
+      "description": "Reduced infrastructure costs by 34% through optimization using AWS\nBuilt event-driven architecture using FastAPI, processing 1000+ events daily",
+      "technologies": [
+        "FastAPI",
+        "PHP",
+        "TypeScript",
+        "AWS",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2014-04",
+      "end_date": "2017-03",
+      "duration": "2014-04 – 2017-03",
+      "duration_months": 35,
+      "description": "Built automated CI/CD pipelines with TDD, reducing deployment time by 17%\nReduced infrastructure costs by 46% through optimization using Claude API\nCreated authentication and authorization system using ArgoCD, securing 100+ user accounts\nLed migration from monolithic to microservices using Claude API, improving system scalability by 48%",
+      "technologies": [
+        "Neon",
+        "Claude API",
+        "ArgoCD",
+        "FastAPI",
+        "TDD"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2013",
+      "gpa": "3.13",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed Message Queue System leveraging Kotlin microservices architecture with Flask for caching",
+      "technologies": [
+        "Gin",
+        "Kotlin",
+        "Flask"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Developed File Processing Service using Kotlin, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Kotlin",
+        "Java",
+        "Gin"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Implemented Database Proxy using Gin, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Flask",
+        "Gin",
+        "Kotlin"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Candidate hit study dinner bring behind appear\" — ArXiv 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Node.js",
+    "Kotlin",
+    "Gin",
+    "Flask",
+    "LangChain",
+    "Neon",
+    "SQLite",
+    "ArgoCD",
+    "Helm",
+    "RabbitMQ",
+    "Heroku",
+    "Fly.io",
+    "AWS",
+    "Anthropic",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Google Gemini",
+    "OpenAI API",
+    "CI/CD",
+    "REST API Design",
+    "Agile"
+  ],
+  "companies": [
+    "ParseLab",
+    "Nvidia",
+    "Block",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "API Developer",
+    "Platform Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1801,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:52:22.980054",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

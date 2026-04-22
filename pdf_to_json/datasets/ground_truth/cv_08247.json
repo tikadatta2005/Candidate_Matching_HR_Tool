@@ -1,0 +1,333 @@
+{
+  "full_name": "Corey Gross",
+  "email": "corey.gross@protonmail.com",
+  "location": "Hernandezberg, France",
+  "years_of_experience": 9.1,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Corey Gross",
+    "email": "corey.gross@protonmail.com",
+    "phone": "824.495.7036",
+    "location": "Hernandezberg, France",
+    "linkedin_url": "https://linkedin.com/in/corey-gross",
+    "github_url": "https://github.com/coreygross",
+    "portfolio_url": "https://coreygross.dev"
+  },
+  "summary": "Lead backend engineering professional with 9 years driving technical strategy and team excellence. Expert in PHP, Java, TypeScript with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Built event-driven architecture using Nginx, processing 1000+ events daily\nDesigned and implemented message queue system using Nginx, processing 10000+ messages/hour\nDesigned and implemented message queue system using Railway, processing 100+ messages/hour\nCreated authentication and authorization system using GitHub Actions, securing 5000+ user accounts",
+      "technologies": [
+        "Microservices",
+        "GitHub Actions",
+        "Kubernetes",
+        "Nginx",
+        "Railway",
+        "Elasticsearch"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-08",
+      "end_date": "2022-06",
+      "duration": "2021-08 – 2022-06",
+      "duration_months": 10,
+      "description": "Created authentication and authorization system using Claude API, securing 100+ user accounts\nDeveloped real-time data processing pipeline using AWS, handling 100+ users/second",
+      "technologies": [
+        "AWS",
+        "RabbitMQ",
+        "Claude API",
+        "Rails"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2018-12",
+      "end_date": "2021-06",
+      "duration": "2018-12 – 2021-06",
+      "duration_months": 30,
+      "description": "Optimized database queries using Terraform, improving query performance by 62%\nLed migration from monolithic to microservices using DigitalOcean, improving system scalability by 60%\nDesigned and implemented microservices architecture using DigitalOcean, handling 10000+ concurrent users\nBuilt automated CI/CD pipelines with C#, reducing deployment time by 31%",
+      "technologies": [
+        "DigitalOcean",
+        "Terraform",
+        "C#"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2016-08",
+      "end_date": "2018-09",
+      "duration": "2016-08 – 2018-09",
+      "duration_months": 25,
+      "description": "Developed real-time data processing pipeline using NestJS, handling 100000+ queries/second\nLed migration from monolithic to microservices using Anthropic, improving system scalability by 50%\nCreated authentication and authorization system using NestJS, securing 10000+ user accounts",
+      "technologies": [
+        "Anthropic",
+        "Supabase",
+        "Django",
+        "Replicate",
+        "NestJS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": "2.80",
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented REST API Framework with Rust, integrating with Flask for seamless data flow",
+      "technologies": [
+        "Flask",
+        "TypeScript",
+        "Rust"
+      ],
+      "url": "https://github.com/coreygross/log-aggregator",
+      "date": "2019"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Developed File Processing Service using ASP.NET, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Java",
+        "ASP.NET",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Farrell-Romero Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Swedish (Basic)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Java",
+    "TypeScript",
+    "Rust",
+    "ASP.NET",
+    "Flask",
+    "PlanetScale",
+    "Supabase",
+    "RabbitMQ",
+    "Nginx",
+    "Docker",
+    "Kubernetes",
+    "Kafka",
+    "Heroku",
+    "Azure",
+    "GCP",
+    "OpenAI API",
+    "Google Gemini",
+    "Replicate",
+    "Hugging Face",
+    "Event-Driven Architecture",
+    "TDD",
+    "Agile",
+    "GraphQL",
+    "Scrum"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Notion",
+    "Twilio",
+    "Datadog"
+  ],
+  "job_titles": [
+    "API Developer",
+    "LLM Engineer",
+    "Server-Side Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8247,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:10:15.730530",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "full_name": "David Smith",
+  "email": "david.smith@protonmail.com",
+  "location": "South Timothyton, USA",
+  "years_of_experience": 7.0,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Smith",
+    "email": "david.smith@protonmail.com",
+    "phone": "+1-880-942-0192x791",
+    "location": "South Timothyton, USA",
+    "linkedin_url": "https://linkedin.com/in/david-smith",
+    "github_url": "https://github.com/davidsmith",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, MATLAB, Python.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Built real-time analytics dashboard using LLM Evaluation, used by 5000+ stakeholders\nBuilt real-time analytics dashboard using LLM Evaluation, used by 50000+ stakeholders",
+      "technologies": [
+        "MATLAB",
+        "Redshift",
+        "Neo4j",
+        "PyTorch",
+        "LangChain",
+        "LLM Evaluation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2021-12",
+      "end_date": "2023-02",
+      "duration": "2021-12 – 2023-02",
+      "duration_months": 14,
+      "description": "Created feature engineering pipeline using SQL, reducing preprocessing time by 25%\nEstablished MLOps practices using SQL, reducing model deployment time by 31%\nImplemented NLP solution using Dagster, processing 100000+ text documents daily",
+      "technologies": [
+        "TensorFlow",
+        "Databricks",
+        "Dagster",
+        "SQL",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2018-07",
+      "end_date": "2021-07",
+      "duration": "2018-07 – 2021-07",
+      "duration_months": 36,
+      "description": "Developed ML models using Deep Learning, improving prediction accuracy by 41%\nBuilt ML model serving infrastructure using Go, handling 100+ predictions/day",
+      "technologies": [
+        "Fine-tuning",
+        "Go",
+        "A/B Testing",
+        "Databricks",
+        "Deep Learning"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built Data Quality Monitor using MATLAB and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "MATLAB",
+        "Go"
+      ],
+      "url": "https://github.com/davidsmith/real-time-analytics-engine",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Turn focus stage five after pressure\" — ArXiv 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Mission politics time modern under\" — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Deal produce rest remember yes point tax whose history dream\" — ArXiv 2025",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Course yeah usually artist according trouble from travel government\" — CVPR 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "MATLAB",
+    "Python",
+    "Keras",
+    "LlamaIndex",
+    "Spark",
+    "Polars",
+    "Airflow",
+    "Databricks",
+    "Snowflake",
+    "Azure ML",
+    "GCP Vertex AI",
+    "Deep Learning",
+    "Statistical Modeling",
+    "Feature Engineering",
+    "MLOps",
+    "RAG"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Figma",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "ML Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9454,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:25:02.284483",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "full_name": "Anita Jordan",
+  "email": "anita.jordan@jordan.dev",
+  "location": "New Johnhaven, Australia",
+  "years_of_experience": 5.6,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Anita Jordan",
+    "email": "anita.jordan@jordan.dev",
+    "phone": "+1-726-914-8109",
+    "location": "New Johnhaven, Australia",
+    "linkedin_url": "https://linkedin.com/in/anita-jordan",
+    "github_url": "https://github.com/anitajordan",
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Go, TypeScript, C# with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2024-10",
+      "end_date": "Present",
+      "duration": "2024-10 – Present",
+      "duration_months": 17,
+      "description": "Optimized database queries using FastAPI, improving query performance by 40%\nImplemented caching layer with FastAPI, reducing database load by 16%",
+      "technologies": [
+        "ASP.NET",
+        "FastAPI",
+        "MongoDB",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-10",
+      "end_date": "2024-04",
+      "duration": "2023-10 – 2024-04",
+      "duration_months": 6,
+      "description": "Developed real-time data processing pipeline using PHP, handling 5000+ queries/second\nDesigned and implemented microservices architecture using Jenkins, handling 500+ concurrent users",
+      "technologies": [
+        "Jenkins",
+        "Heroku",
+        "PHP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-10",
+      "end_date": "2023-06",
+      "duration": "2019-10 – 2023-06",
+      "duration_months": 44,
+      "description": "Implemented caching layer with Elasticsearch, reducing database load by 47%\nDesigned and implemented microservices architecture using Docker, handling 1000+ concurrent users\nArchitected and built RESTful APIs serving 5000+ requests/day using Cassandra, reducing response time by 22%",
+      "technologies": [
+        "Elasticsearch",
+        "Cassandra",
+        "AWS",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": "2.98",
+      "activities": "Hackathon Winner"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented Data Sync Platform with Express.js, integrating with TypeScript for seamless data flow",
+      "technologies": [
+        "TypeScript",
+        "Express.js",
+        "Django"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed GraphQL Server leveraging Go microservices architecture with Express.js for caching",
+      "technologies": [
+        "C#",
+        "Express.js",
+        "Go"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Developed Cache Layer using C#, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Express.js",
+        "TypeScript",
+        "C#"
+      ],
+      "url": "https://github.com/anitajordan/real-time-analytics-engine",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "TypeScript",
+    "C#",
+    "Django",
+    "Express.js",
+    "PlanetScale",
+    "Supabase",
+    "Jenkins",
+    "Docker",
+    "Render",
+    "Fly.io",
+    "Anthropic",
+    "Claude API",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Agile",
+    "REST API Design",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Netflix",
+    "Microsoft",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2860,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:02:14.879420",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

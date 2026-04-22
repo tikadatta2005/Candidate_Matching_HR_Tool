@@ -1,0 +1,286 @@
+{
+  "full_name": "David Thompson",
+  "email": "david.thompson@yahoo.com",
+  "location": "East Jessica, Brazil",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "David Thompson",
+    "email": "david.thompson@yahoo.com",
+    "phone": "(937)551-5463x803",
+    "location": "East Jessica, Brazil",
+    "linkedin_url": "https://linkedin.com/in/david-thompson",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level cybersecurity specialist with 5 years building production systems. Skilled in Python, C, PowerShell with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Implemented SIEM solution using Elasticsearch, processing 10000+ logs/day\nImplemented security monitoring using Snort, detecting 100+ threats\nCreated security awareness training using Hashicorp Vault, reducing phishing clicks by 18%",
+      "technologies": [
+        "Hashicorp Vault",
+        "Elasticsearch",
+        "CrowdStrike",
+        "Snort"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2021-10",
+      "end_date": "2022-06",
+      "duration": "2021-10 – 2022-06",
+      "duration_months": 8,
+      "description": "Implemented identity management using Nmap, securing 100000+ user identities\nCreated vulnerability management program using Nessus, reducing CVEs by 19%\nBuilt security automation using SOC2 Compliance, reducing incident response time by 46%",
+      "technologies": [
+        "SOC2 Compliance",
+        "Nmap",
+        "PostgreSQL",
+        "AWS Security Hub",
+        "Splunk",
+        "Nessus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2020-11",
+      "end_date": "2021-07",
+      "duration": "2020-11 – 2021-07",
+      "duration_months": 8,
+      "description": "Created vulnerability management program using OWASP ZAP, reducing CVEs by 16%\nImplemented SIEM solution using Zero Trust Architecture, processing 100+ logs/day",
+      "technologies": [
+        "Bash",
+        "C",
+        "OWASP ZAP",
+        "Zero Trust Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "2.81",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2020",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Again difficult serve loss establish under best news adult almost\" — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "C",
+    "PowerShell",
+    "Go",
+    "Bash",
+    "Suricata",
+    "OWASP ZAP",
+    "Splunk",
+    "Wireshark",
+    "SonarQube",
+    "Hashicorp Vault",
+    "Redis",
+    "MongoDB",
+    "PostgreSQL",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "Threat Modeling",
+    "Incident Response",
+    "OWASP Top 10",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "Figma",
+    "Figma",
+    "Vercel"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "AppSec Engineer",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6504,
+    "tier": "T3",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:38:04.219683",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "full_name": "Ruben Rosales",
+  "email": "ruben.rosales@yahoo.com",
+  "location": "Garymouth, Australia",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ruben Rosales",
+    "email": "ruben.rosales@yahoo.com",
+    "phone": "+1-330-263-4437",
+    "location": "Garymouth, Australia",
+    "linkedin_url": "https://linkedin.com/in/ruben-rosales",
+    "github_url": "https://github.com/rubenrosales",
+    "portfolio_url": "https://rubenrosales.dev"
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, C#, TypeScript.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Developed real-time data processing pipeline using Gin, handling 100000+ users/second\nCreated authentication and authorization system using TypeScript, securing 10000+ user accounts\nDesigned and implemented microservices architecture using Kubernetes, handling 1000+ concurrent users",
+      "technologies": [
+        "TypeScript",
+        "OpenAI API",
+        "Git",
+        "Helm",
+        "Kubernetes",
+        "Gin"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2019-11",
+      "end_date": "2023-06",
+      "duration": "2019-11 – 2023-06",
+      "duration_months": 43,
+      "description": "Developed real-time data processing pipeline using Ansible, handling 1000+ queries/second\nReduced infrastructure costs by 39% through optimization using ASP.NET",
+      "technologies": [
+        "Ansible",
+        "ASP.NET",
+        "Claude API"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2018-07",
+      "end_date": "2019-08",
+      "duration": "2018-07 – 2019-08",
+      "duration_months": 13,
+      "description": "Built automated CI/CD pipelines with Kafka, reducing deployment time by 47%\nBuilt automated CI/CD pipelines with OpenAI API, reducing deployment time by 53%\nBuilt automated CI/CD pipelines with Claude API, reducing deployment time by 47%",
+      "technologies": [
+        "NestJS",
+        "Kafka",
+        "Claude API",
+        "OpenAI API"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Message Queue System leveraging FastAPI microservices architecture with C# for caching",
+      "technologies": [
+        "TypeScript",
+        "FastAPI",
+        "C#"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Created Event Streaming Service leveraging FastAPI for core functionality and Rust for optimization",
+      "technologies": [
+        "LangChain",
+        "Rust",
+        "FastAPI"
+      ],
+      "url": "https://github.com/rubenrosales/code-review-bot",
+      "date": "2020"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Developed Notification Service using Spring Boot, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Rust",
+        "Spring Boot",
+        "FastAPI"
+      ],
+      "url": "https://github.com/rubenrosales/api-gateway",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C#",
+    "TypeScript",
+    "LangChain",
+    "FastAPI",
+    "Spring Boot",
+    "PlanetScale",
+    "Cassandra",
+    "ArgoCD",
+    "Jenkins",
+    "RabbitMQ",
+    "GCP",
+    "Render",
+    "Vercel",
+    "Azure OpenAI",
+    "OpenAI API",
+    "Hugging Face",
+    "CI/CD",
+    "Event-Driven Architecture",
+    "Agile"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "AgentForge",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Backend Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2558,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:58:50.405688",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

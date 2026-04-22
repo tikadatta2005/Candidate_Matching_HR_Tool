@@ -1,0 +1,303 @@
+{
+  "full_name": "Michael Blair",
+  "email": "michael.blair@protonmail.com",
+  "location": "West Sharonshire, Singapore",
+  "years_of_experience": 6.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Michael Blair",
+    "email": "michael.blair@protonmail.com",
+    "phone": "958-509-9741x6492",
+    "location": "West Sharonshire, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/michaelblair",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Python, Go, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Created self-service provisioning portal using Azure DevOps, serving 100+ engineers\nOptimized cloud infrastructure using Jenkins, reducing costs by 53%\nBuilt automated backup solution using TorchServe, ensuring 10000% data protection\nImplemented security scanning using Envoy, identifying 5000+ vulnerabilities",
+      "technologies": [
+        "K3s",
+        "Jenkins",
+        "Envoy",
+        "TorchServe",
+        "Zero Trust",
+        "Azure DevOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-11",
+      "end_date": "2021-11",
+      "duration": "2019-11 – 2021-11",
+      "duration_months": 24,
+      "description": "Established GitOps workflows using Tekton, improving deployment frequency by 59%\nBuilt automated backup solution using Python, ensuring 5000% data protection\nImplemented log aggregation using CloudFormation, processing 5000+ logs/day",
+      "technologies": [
+        "GCP",
+        "Python",
+        "CloudFormation",
+        "Incident Management",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.23",
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed Infrastructure as Code leveraging Python microservices architecture with Go for caching",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Python"
+      ],
+      "url": "https://github.com/michaelblair/real-time-analytics-engine",
+      "date": "2023"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created Observability Dashboard leveraging Go for core functionality and Bash for optimization",
+      "technologies": [
+        "Bash",
+        "Go",
+        "Python"
+      ],
+      "url": "https://github.com/michaelblair/deployment-dashboard",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Wonder party world traditional in plan\" — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Bash",
+    "Pulumi",
+    "Ansible",
+    "ArgoCD",
+    "Linkerd",
+    "Skopeo",
+    "Kubernetes",
+    "Envoy",
+    "Jenkins",
+    "Argo Workflows",
+    "Prometheus",
+    "Datadog",
+    "ELK Stack",
+    "AWS",
+    "Hetzner",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Kubeflow",
+    " Triton Inference Server",
+    "TorchServe",
+    "TensorFlow Serving",
+    "GitOps",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Uber"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4535,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:00.619088",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

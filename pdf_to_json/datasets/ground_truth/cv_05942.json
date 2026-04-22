@@ -1,0 +1,361 @@
+{
+  "full_name": "Ross Foster",
+  "email": "ross.foster@outlook.com",
+  "location": "South Elizabethshire, Canada",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ross Foster",
+    "email": "ross.foster@outlook.com",
+    "phone": "5529920274",
+    "location": "South Elizabethshire, Canada",
+    "linkedin_url": "https://linkedin.com/in/ross-foster",
+    "github_url": "https://github.com/rossfoster",
+    "portfolio_url": null
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in Java, Kotlin, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Optimized database queries using Vercel, improving query performance by 63%\nDesigned and implemented message queue system using Vercel, processing 5000+ messages/hour\nDesigned and implemented message queue system using Vercel, processing 10000+ messages/hour\nImplemented caching layer with Flask, reducing database load by 16%",
+      "technologies": [
+        "Flask",
+        "Vercel",
+        "TDD",
+        "Google Gemini"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-07",
+      "end_date": "2022-10",
+      "duration": "2021-07 – 2022-10",
+      "duration_months": 15,
+      "description": "Built automated CI/CD pipelines with LlamaIndex, reducing deployment time by 55%\nOptimized database queries using Redis, improving query performance by 21%\nOptimized database queries using LlamaIndex, improving query performance by 35%",
+      "technologies": [
+        "Git",
+        "LlamaIndex",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2017-03",
+      "end_date": "2021-02",
+      "duration": "2017-03 – 2021-02",
+      "duration_months": 47,
+      "description": "Mentored team of 4 junior developers on Elasticsearch best practices\nDeveloped real-time data processing pipeline using LLM Integration, handling 10000+ logs/second\nReduced infrastructure costs by 69% through optimization using OpenAI API\nArchitected and built RESTful APIs serving 5000+ requests/day using LLM Integration, reducing response time by 66%",
+      "technologies": [
+        "Cassandra",
+        "OpenAI API",
+        "Elasticsearch",
+        "LLM Integration"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2014-11",
+      "end_date": "2017-02",
+      "duration": "2014-11 – 2017-02",
+      "duration_months": 27,
+      "description": "Built automated CI/CD pipelines with Ruby, reducing deployment time by 56%\nDeveloped real-time data processing pipeline using TypeScript, handling 10000+ documents/second\nArchitected and built RESTful APIs serving 100000+ requests/day using Ruby, reducing response time by 51%\nDeveloped real-time data processing pipeline using FastAPI, handling 5000+ transactions/second",
+      "technologies": [
+        "FastAPI",
+        "TypeScript",
+        "Google Gemini",
+        "Ruby",
+        "Spring Boot",
+        "Elasticsearch"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2015",
+      "gpa": "3.71",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Volunteering at local shelters",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "Kotlin",
+    "Rust",
+    "Node.js",
+    "LlamaIndex",
+    "Flask",
+    "Actix",
+    "FastAPI",
+    "Rails",
+    "PostgreSQL",
+    "CockroachDB",
+    "Neon",
+    "GitHub Actions",
+    "ArgoCD",
+    "Terraform",
+    "gRPC",
+    "Helm",
+    "DigitalOcean",
+    "Fly.io",
+    "Vercel",
+    "GCP",
+    "Railway",
+    "Google Gemini",
+    "Replicate",
+    "Azure OpenAI",
+    "Anthropic",
+    "Claude API",
+    "Agile",
+    "TDD",
+    "CI/CD",
+    "Scrum",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "Netflix",
+    "DataPulse",
+    "ParseLab",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Platform Engineer",
+    "API Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5942,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:33:40.651355",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

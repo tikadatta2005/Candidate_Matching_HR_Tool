@@ -1,0 +1,311 @@
+{
+  "full_name": "Keith Phillips",
+  "email": "keith.phillips@phillips.dev",
+  "location": "New Georgeview, Germany",
+  "years_of_experience": 7.9,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Keith Phillips",
+    "email": "keith.phillips@phillips.dev",
+    "phone": "786.764.3913x2614",
+    "location": "New Georgeview, Germany",
+    "linkedin_url": "https://linkedin.com/in/keith-phillips",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, Java, and Go. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Developed real-time data processing pipeline using Nginx, handling 50000+ documents/second\nOptimized database queries using RabbitMQ, improving query performance by 64%\nMentored team of 2 junior developers on Nginx best practices\nMentored team of 2 junior developers on OpenAI API best practices",
+      "technologies": [
+        "OpenAI API",
+        "RabbitMQ",
+        "Nginx",
+        "NestJS"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-12",
+      "end_date": "2021-07",
+      "duration": "2017-12 – 2021-07",
+      "duration_months": 43,
+      "description": "Developed real-time data processing pipeline using Azure OpenAI, handling 100+ records/second\nDeveloped real-time data processing pipeline using LangChain, handling 10000+ users/second\nReduced infrastructure costs by 21% through optimization using Azure OpenAI\nMentored team of 2 junior developers on LangChain best practices",
+      "technologies": [
+        "Azure OpenAI",
+        "LangChain",
+        "Microservices",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "ACM Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed and implemented API Gateway with Java, integrating with C# for seamless data flow",
+      "technologies": [
+        "Java",
+        "C#",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed gRPC Services leveraging C# microservices architecture with Go for caching",
+      "technologies": [
+        "Java",
+        "C#",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Developed gRPC Services using LlamaIndex, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "LlamaIndex",
+        "Java"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Moment discuss time away\" — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Davis, Howell and Morris Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Java",
+    "Go",
+    "C#",
+    "Flask",
+    "LlamaIndex",
+    "MongoDB",
+    "PlanetScale",
+    "Cassandra",
+    "Ansible",
+    "Kafka",
+    "Git",
+    "GitHub Actions",
+    "Docker",
+    "Vercel",
+    "Render",
+    "Cloudflare",
+    "Claude API",
+    "Hugging Face",
+    "Anthropic",
+    "Google Gemini",
+    "Microservices",
+    "LLM Integration",
+    "GraphQL",
+    "TDD",
+    "Scrum"
+  ],
+  "companies": [
+    "Figma",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4492,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:20:32.489616",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

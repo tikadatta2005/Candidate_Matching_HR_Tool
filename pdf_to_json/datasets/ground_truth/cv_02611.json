@@ -1,0 +1,363 @@
+{
+  "full_name": "Theresa Davidson",
+  "email": "theresa.davidson@davidson.dev",
+  "location": "East Michael, Singapore",
+  "years_of_experience": 10.5,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Theresa Davidson",
+    "email": "theresa.davidson@davidson.dev",
+    "phone": "832-340-6214",
+    "location": "East Michael, Singapore",
+    "linkedin_url": null,
+    "github_url": "https://github.com/theresadavidson",
+    "portfolio_url": null
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in PHP, Node.js, FastAPI with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Optimized database queries using Claude API, improving query performance by 56%\nDeveloped real-time data processing pipeline using Claude API, handling 100+ messages/second\nCreated authentication and authorization system using NestJS, securing 100000+ user accounts",
+      "technologies": [
+        "NestJS",
+        "Claude API",
+        "CockroachDB"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2019-11",
+      "end_date": "2022-12",
+      "duration": "2019-11 – 2022-12",
+      "duration_months": 37,
+      "description": "Created authentication and authorization system using Azure, securing 50000+ user accounts\nDesigned and implemented microservices architecture using GraphQL, handling 1000+ concurrent users\nBuilt automated CI/CD pipelines with Cloudflare, reducing deployment time by 30%",
+      "technologies": [
+        "Cloudflare",
+        "GraphQL",
+        "Azure",
+        "Scrum"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2016-10",
+      "end_date": "2019-07",
+      "duration": "2016-10 – 2019-07",
+      "duration_months": 33,
+      "description": "Mentored team of 4 junior developers on Fly.io best practices\nDesigned and implemented microservices architecture using ArgoCD, handling 50000+ concurrent users",
+      "technologies": [
+        "Node.js",
+        "Event-Driven Architecture",
+        "C#",
+        "Fly.io",
+        "ArgoCD",
+        "TypeScript"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2015-08",
+      "end_date": "2016-10",
+      "duration": "2015-08 – 2016-10",
+      "duration_months": 14,
+      "description": "Created authentication and authorization system using RabbitMQ, securing 1000+ user accounts\nDesigned and implemented microservices architecture using Render, handling 500+ concurrent users",
+      "technologies": [
+        "Jenkins",
+        "Docker",
+        "Render",
+        "RabbitMQ"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2015-01",
+      "end_date": "2015-08",
+      "duration": "2015-01 – 2015-08",
+      "duration_months": 7,
+      "description": "Created authentication and authorization system using Google Gemini, securing 100000+ user accounts\nDesigned and implemented message queue system using Git, processing 500+ messages/hour\nBuilt event-driven architecture using Google Gemini, processing 100+ events daily",
+      "technologies": [
+        "Git",
+        "Gin",
+        "MySQL",
+        "Google Gemini"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": "3.54",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented File Processing Service using Spring Boot, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Spring Boot",
+        "Node.js",
+        "PHP"
+      ],
+      "url": "https://github.com/theresadavidson/autoscale-monitor",
+      "date": "2019"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Implemented Event Streaming Service using Node.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "FastAPI",
+        "Flask",
+        "Node.js"
+      ],
+      "url": "https://github.com/theresadavidson/event-sourcing-engine",
+      "date": "2024"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Developed Microservices Platform using Flask, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Actix",
+        "Flask",
+        "LangChain"
+      ],
+      "url": "https://github.com/theresadavidson/health-check-service",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Music production",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Node.js",
+    "FastAPI",
+    "Actix",
+    "LangChain",
+    "Flask",
+    "Spring Boot",
+    "DynamoDB",
+    "PlanetScale",
+    "Neon",
+    "Cassandra",
+    "Supabase",
+    "Ansible",
+    "RabbitMQ",
+    "Git",
+    "Railway",
+    "DigitalOcean",
+    "Heroku",
+    "AWS",
+    "Azure OpenAI",
+    "AWS Bedrock",
+    "Event-Driven Architecture",
+    "Agile"
+  ],
+  "companies": [
+    "Anthropic",
+    "ScaleGrid",
+    "Amazon",
+    "VectorDB Inc",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Backend Developer",
+    "Backend Developer",
+    "Software Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "UT Austin"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2611,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:59:27.047768",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

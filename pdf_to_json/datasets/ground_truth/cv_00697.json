@@ -1,0 +1,269 @@
+{
+  "full_name": "Lauren Rojas",
+  "email": "lauren.rojas@yahoo.com",
+  "location": "West Alicialand, Singapore",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lauren Rojas",
+    "email": "lauren.rojas@yahoo.com",
+    "phone": "(308)528-3230",
+    "location": "West Alicialand, Singapore",
+    "linkedin_url": "https://linkedin.com/in/lauren-rojas",
+    "github_url": "https://github.com/laurenrojas",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in cybersecurity with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, C, OWASP ZAP.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Built secure CI/CD pipeline using Sigma, preventing 5000+ security issues\nImplemented encryption solution using React, protecting 50000+ records\nImplemented security monitoring using SOC2 Compliance, detecting 100+ threats\nDeveloped threat intelligence platform using Splunk, tracking 1000+ threats",
+      "technologies": [
+        "SOC2 Compliance",
+        "Splunk",
+        "OWASP Top 10",
+        "Burp Suite",
+        "Sigma"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2019-07",
+      "end_date": "2023-01",
+      "duration": "2019-07 – 2023-01",
+      "duration_months": 42,
+      "description": "Designed zero-trust architecture using Snort, securing 10000+ endpoints\nDesigned zero-trust architecture using OWASP Top 10, securing 10000+ endpoints\nImplemented encryption solution using Figma, protecting 100000+ records\nImplemented SIEM solution using OWASP Top 10, processing 50000+ logs/day",
+      "technologies": [
+        "Snort",
+        "Zero Trust Architecture",
+        "OWASP Top 10",
+        "Redis"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Carnegie Mellon University",
+      "university": "Carnegie Mellon University",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": "2.93",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SonarQube",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed and implemented SIEM Integration with OWASP ZAP, integrating with C for seamless data flow",
+      "technologies": [
+        "Rust",
+        "OWASP ZAP",
+        "C"
+      ],
+      "url": "https://github.com/laurenrojas/deployment-dashboard",
+      "date": "2020"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed Vulnerability Scanner leveraging OWASP ZAP microservices architecture with Rust for caching",
+      "technologies": [
+        "C",
+        "Rust",
+        "OWASP ZAP"
+      ],
+      "url": "https://github.com/laurenrojas/real-time-analytics-engine",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"End nature stock analysis make study cause\" — ACM 2021",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C",
+    "OWASP ZAP",
+    "Suricata",
+    "Nessus",
+    "SonarQube",
+    "Elasticsearch",
+    "Redis",
+    "MongoDB",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "OWASP Top 10",
+    "SOC2 Compliance",
+    "Zero Trust Architecture",
+    "Threat Modeling",
+    "SAST/DAST"
+  ],
+  "companies": [
+    "Datadog",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "AppSec Engineer"
+  ],
+  "universities": [
+    "Carnegie Mellon University",
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 697,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:43:07.775108",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

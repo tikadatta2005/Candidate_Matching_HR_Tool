@@ -1,0 +1,300 @@
+{
+  "full_name": "Maria Romero MD",
+  "email": "maria.romero.md@outlook.com",
+  "location": "Alvarezland, USA",
+  "years_of_experience": 6.6,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Maria Romero MD",
+    "email": "maria.romero.md@outlook.com",
+    "phone": "(284)905-4165x2370",
+    "location": "Alvarezland, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/mariaromeromd",
+    "portfolio_url": "https://mariaromeromd.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, PowerShell, and Rust. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Established GitOps workflows using ArgoCD, improving deployment frequency by 68%\nImplemented security scanning using Rust, identifying 50000+ vulnerabilities\nEstablished GitOps workflows using ArgoCD, improving deployment frequency by 25%\nImplemented container orchestration using Python, managing 500+ containers",
+      "technologies": [
+        "ArgoCD",
+        "Zero Trust",
+        "Python",
+        "Rust",
+        "Grafana",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-03",
+      "end_date": "2022-07",
+      "duration": "2020-03 – 2022-07",
+      "duration_months": 28,
+      "description": "Implemented log aggregation using Bash, processing 500+ logs/day\nImplemented log aggregation using Bash, processing 10000+ logs/day",
+      "technologies": [
+        "Bash",
+        "TensorFlow Serving",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-02",
+      "end_date": "2020-01",
+      "duration": "2019-02 – 2020-01",
+      "duration_months": 11,
+      "description": "Implemented log aggregation using K3s, processing 100+ logs/day\nCreated monitoring and alerting system using Crossplane, reducing MTTR by 31%",
+      "technologies": [
+        "K3s",
+        "Tekton",
+        "Crossplane",
+        "HCL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": "2.89",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Secrets Management leveraging PowerShell microservices architecture with Go for caching",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "Rust"
+      ],
+      "url": "https://github.com/mariaromeromd/code-review-bot",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Rust",
+    "Ansible",
+    "CloudFormation",
+    "Buildah",
+    "Podman",
+    "Skopeo",
+    "Jenkins",
+    "Argo Workflows",
+    "Tekton",
+    "CircleCI",
+    "GitHub Actions",
+    "Grafana",
+    "Datadog",
+    "PagerDuty",
+    "GCP",
+    "DigitalOcean",
+    "Linode",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Seldon",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Quantum Edge",
+    "Supabase",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Cloud Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2389,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:57:15.043600",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

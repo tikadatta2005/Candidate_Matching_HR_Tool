@@ -1,0 +1,314 @@
+{
+  "full_name": "Debra Franklin",
+  "email": "debra.franklin@franklin.dev",
+  "location": "Duncantown, Germany",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Debra Franklin",
+    "email": "debra.franklin@franklin.dev",
+    "phone": "995-411-4101x089",
+    "location": "Duncantown, Germany",
+    "linkedin_url": "https://linkedin.com/in/debra-franklin",
+    "github_url": "https://github.com/debrafranklin",
+    "portfolio_url": "https://debrafranklin.dev"
+  },
+  "summary": "Seasoned software professional with deep expertise in TypeScript, Kotlin, and Django. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Built automated CI/CD pipelines with ASP.NET, reducing deployment time by 59%\nReduced infrastructure costs by 67% through optimization using gRPC",
+      "technologies": [
+        "Helm",
+        "gRPC",
+        "ASP.NET",
+        "TDD",
+        "Django",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-11",
+      "end_date": "2022-08",
+      "duration": "2020-11 – 2022-08",
+      "duration_months": 21,
+      "description": "Developed real-time data processing pipeline using C#, handling 100000+ logs/second\nCreated authentication and authorization system using Actix, securing 50000+ user accounts",
+      "technologies": [
+        "Actix",
+        "C#",
+        "Elasticsearch"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "3.98",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Search Engine leveraging TypeScript for core functionality and Flask for optimization",
+      "technologies": [
+        "TypeScript",
+        "Express.js",
+        "Flask"
+      ],
+      "url": "https://github.com/debrafranklin/datapipe-cli",
+      "date": "2025"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Built Event Streaming Service using TypeScript and Actix, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Actix",
+        "TypeScript",
+        "Flask"
+      ],
+      "url": "https://github.com/debrafranklin/smartcache",
+      "date": "2024"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Developed GraphQL Server using Django, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "TypeScript",
+        "Django",
+        "Flask"
+      ],
+      "url": "https://github.com/debrafranklin/log-aggregator",
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "Kotlin",
+    "Django",
+    "Flask",
+    "Express.js",
+    "Actix",
+    "DynamoDB",
+    "SQLite",
+    "Cassandra",
+    "MongoDB",
+    "Supabase",
+    "Kafka",
+    "Terraform",
+    "ArgoCD",
+    "GitHub Actions",
+    "Kubernetes",
+    "Railway",
+    "Vercel",
+    "GCP",
+    "OpenAI API",
+    "Anthropic",
+    "Replicate",
+    "REST API Design",
+    "Agile",
+    "LLM Integration",
+    "Scrum"
+  ],
+  "companies": [
+    "ParseLab",
+    "Supabase"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3591,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:10:26.158212",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

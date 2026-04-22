@@ -1,0 +1,338 @@
+{
+  "full_name": "Samuel Harmon",
+  "email": "samuel.harmon@outlook.com",
+  "location": "Lisaland, France",
+  "years_of_experience": 9.9,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Samuel Harmon",
+    "email": "samuel.harmon@outlook.com",
+    "phone": "6875700691",
+    "location": "Lisaland, France",
+    "linkedin_url": "https://linkedin.com/in/samuel-harmon",
+    "github_url": "https://github.com/samuelharmon",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Java, TypeScript, PHP. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Created authentication and authorization system using ASP.NET, securing 50000+ user accounts\nArchitected and built RESTful APIs serving 5000+ requests/day using Rails, reducing response time by 35%\nImplemented caching layer with Rails, reducing database load by 51%\nImplemented caching layer with ASP.NET, reducing database load by 36%",
+      "technologies": [
+        "Git",
+        "ASP.NET",
+        "Rails"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-11",
+      "end_date": "2022-05",
+      "duration": "2017-11 – 2022-05",
+      "duration_months": 54,
+      "description": "Built automated CI/CD pipelines with Redis, reducing deployment time by 66%\nOptimized database queries using FastAPI, improving query performance by 61%",
+      "technologies": [
+        "Neon",
+        "Fly.io",
+        "FastAPI",
+        "Redis",
+        "Nginx"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2015-10",
+      "end_date": "2017-10",
+      "duration": "2015-10 – 2017-10",
+      "duration_months": 24,
+      "description": "Created authentication and authorization system using Jenkins, securing 100+ user accounts\nOptimized database queries using Railway, improving query performance by 38%\nBuilt event-driven architecture using Jenkins, processing 500+ events daily",
+      "technologies": [
+        "Ruby",
+        "Jenkins",
+        "Railway"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Created Data Sync Platform leveraging PHP for core functionality and Java for optimization",
+      "technologies": [
+        "Java",
+        "PHP",
+        "Express.js"
+      ],
+      "url": "https://github.com/samuelharmon/deployment-dashboard",
+      "date": "2023"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented Data Sync Platform with FastAPI, integrating with TypeScript for seamless data flow",
+      "technologies": [
+        "FastAPI",
+        "Java",
+        "TypeScript"
+      ],
+      "url": "https://github.com/samuelharmon/real-time-analytics-engine",
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Cooking",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Berry-Sherman Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Java",
+    "TypeScript",
+    "PHP",
+    "Express.js",
+    "FastAPI",
+    "Flask",
+    "Neon",
+    "DynamoDB",
+    "PlanetScale",
+    "SQLite",
+    "Ansible",
+    "ArgoCD",
+    "RabbitMQ",
+    "Jenkins",
+    "Render",
+    "Heroku",
+    "Fly.io",
+    "Railway",
+    "Vercel",
+    "Azure OpenAI",
+    "Hugging Face",
+    "AWS Bedrock",
+    "OpenAI API",
+    "Microservices",
+    "Agile",
+    "TDD",
+    "GraphQL",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "Stripe",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "AI Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4652,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:22:18.685313",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

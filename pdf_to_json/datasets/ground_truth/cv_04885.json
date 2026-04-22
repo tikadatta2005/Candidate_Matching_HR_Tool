@@ -1,0 +1,303 @@
+{
+  "full_name": "Michael Gray",
+  "email": "michael.gray@yahoo.com",
+  "location": "South Robertstad, UK",
+  "years_of_experience": 4.3,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Gray",
+    "email": "michael.gray@yahoo.com",
+    "phone": "970.498.9045x08394",
+    "location": "South Robertstad, UK",
+    "linkedin_url": "https://linkedin.com/in/michael-gray",
+    "github_url": "https://github.com/michaelgray",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in Python, Bash, PowerShell with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Built disaster recovery solution using TorchServe, achieving RTO of 103ms\nImplemented log aggregation using TorchServe, processing 50000+ logs/day\nCreated self-service provisioning portal using TorchServe, serving 1000+ engineers",
+      "technologies": [
+        "Ansible",
+        "HCL",
+        "PowerShell",
+        "CDK",
+        "TorchServe",
+        "Envoy"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-10",
+      "end_date": "2022-10",
+      "duration": "2021-10 – 2022-10",
+      "duration_months": 12,
+      "description": "Implemented log aggregation using Infrastructure as Code, processing 5000+ logs/day\nEstablished GitOps workflows using Ansible, improving deployment frequency by 50%\nEstablished chaos engineering practices using Infrastructure as Code, improving system resilience\nDesigned and implemented infrastructure as code using CDK, managing 5000+ servers",
+      "technologies": [
+        "Infrastructure as Code",
+        "CDK",
+        "Ansible",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Implemented CI/CD Pipeline using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Created Secrets Management leveraging Bash for core functionality and PowerShell for optimization",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "Bash"
+      ],
+      "url": "https://github.com/michaelgray/resume-parser",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2024",
+      "credential_id": "JL36KH89"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "PowerShell",
+    "HCL",
+    "Rust",
+    "Terraform",
+    "Helm",
+    "Ansible",
+    "Skopeo",
+    "Envoy",
+    "Jenkins",
+    "Argo Workflows",
+    "Grafana",
+    "Opsgenie",
+    "DigitalOcean",
+    "AWS",
+    "TorchServe",
+    "Kubeflow",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "MLflow",
+    "Incident Management",
+    "SRE Practices",
+    "MLOps"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "Stanford University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4885,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:24:57.432372",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

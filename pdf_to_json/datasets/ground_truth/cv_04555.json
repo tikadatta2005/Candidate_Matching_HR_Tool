@@ -1,0 +1,344 @@
+{
+  "full_name": "Clifford Johnson",
+  "email": "clifford.johnson@yahoo.com",
+  "location": "New Marie, Brazil",
+  "years_of_experience": 13.8,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Clifford Johnson",
+    "email": "clifford.johnson@yahoo.com",
+    "phone": "983.352.7561",
+    "location": "New Marie, Brazil",
+    "linkedin_url": "https://linkedin.com/in/clifford-johnson",
+    "github_url": "https://github.com/cliffordjohnson",
+    "portfolio_url": null
+  },
+  "summary": "Principal devops / sre / mlops architect with 14+ years defining technical strategy for enterprise transformations. Subject matter expert in Bash, HCL, Helm.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-03",
+      "end_date": "Present",
+      "duration": "2022-03 – Present",
+      "duration_months": 48,
+      "description": "Established GitOps workflows using HCL, improving deployment frequency by 37%\nOptimized cloud infrastructure using Thanos, reducing costs by 42%",
+      "technologies": [
+        "MLOps",
+        "HCL",
+        "Grafana",
+        "Chaos Engineering",
+        "Thanos"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-09",
+      "end_date": "2022-01",
+      "duration": "2020-09 – 2022-01",
+      "duration_months": 16,
+      "description": "Implemented log aggregation using AWS, processing 500+ logs/day\nOptimized cloud infrastructure using Linode, reducing costs by 46%\nImplemented container orchestration using Kubernetes, managing 1000+ containers\nImplemented security scanning using PagerDuty, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Linode",
+        "AWS",
+        "Kubernetes",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-06",
+      "end_date": "2020-08",
+      "duration": "2016-06 – 2020-08",
+      "duration_months": 50,
+      "description": "Built CI/CD pipelines using  Triton Inference Server, reducing deployment time from 29s to 461ms\nCreated monitoring and alerting system using TensorFlow Serving, reducing MTTR by 63%\nImplemented container orchestration using TensorFlow Serving, managing 100+ containers",
+      "technologies": [
+        "ELK Stack",
+        " Triton Inference Server",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2012-01",
+      "end_date": "2016-05",
+      "duration": "2012-01 – 2016-05",
+      "duration_months": 52,
+      "description": "Implemented log aggregation using Ansible, processing 100000+ logs/day\nBuilt CI/CD pipelines using Envoy, reducing deployment time from 12s to 373ms",
+      "technologies": [
+        "Hetzner",
+        "Envoy",
+        "Ansible",
+        "Prometheus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2010",
+      "gpa": "3.49",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Developed Observability Dashboard using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "HCL",
+        "TorchServe"
+      ],
+      "url": "https://github.com/cliffordjohnson/resume-parser",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Helm",
+    "Crossplane",
+    "Pulumi",
+    "CDK",
+    "Skopeo",
+    "Buildah",
+    "Istio",
+    "CircleCI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitLab CI",
+    "Opsgenie",
+    "Prometheus",
+    "ELK Stack",
+    "Hetzner",
+    "Azure",
+    "Alibaba Cloud",
+    "Kale",
+    "TorchServe",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    "Chaos Engineering",
+    "SRE Practices",
+    "GitOps",
+    "Incident Management",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Twilio",
+    "AgentForge",
+    "Shopify",
+    "Uber"
+  ],
+  "job_titles": [
+    "SRE",
+    "Release Engineer",
+    "Cloud Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4555,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:14.213471",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

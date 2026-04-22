@@ -1,0 +1,354 @@
+{
+  "full_name": "Jessica Jones",
+  "email": "jessica.jones@outlook.com",
+  "location": "Beverlyton, India",
+  "years_of_experience": 10.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jessica Jones",
+    "email": "jessica.jones@outlook.com",
+    "phone": "(466)871-4168",
+    "location": "Beverlyton, India",
+    "linkedin_url": "https://linkedin.com/in/jessica-jones",
+    "github_url": "https://github.com/jessicajones",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, PowerShell, and Terraform. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Created monitoring and alerting system using  Triton Inference Server, reducing MTTR by 35%\nBuilt disaster recovery solution using PagerDuty, achieving RTO of 445ms",
+      "technologies": [
+        "DigitalOcean",
+        "PagerDuty",
+        "Seldon",
+        "Bash",
+        " Triton Inference Server"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-04",
+      "end_date": "2022-02",
+      "duration": "2021-04 – 2022-02",
+      "duration_months": 10,
+      "description": "Optimized cloud infrastructure using Kubeflow, reducing costs by 61%\nEstablished chaos engineering practices using YAML, improving system resilience",
+      "technologies": [
+        "DigitalOcean",
+        "CDK",
+        "Kubeflow",
+        "VictoriaMetrics",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2018-06",
+      "end_date": "2021-04",
+      "duration": "2018-06 – 2021-04",
+      "duration_months": 34,
+      "description": "Built disaster recovery solution using Azure DevOps, achieving RTO of 359ms\nBuilt CI/CD pipelines using Azure DevOps, reducing deployment time from 26s to 326ms",
+      "technologies": [
+        "Argo Workflows",
+        "Kale",
+        "Hetzner",
+        "Azure DevOps",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-01",
+      "end_date": "2018-05",
+      "duration": "2015-01 – 2018-05",
+      "duration_months": 40,
+      "description": "Established chaos engineering practices using Rust, improving system resilience\nBuilt CI/CD pipelines using CloudFormation, reducing deployment time from 3s to 424ms\nImplemented container orchestration using Python, managing 10000+ containers\nOptimized cloud infrastructure using Rust, reducing costs by 35%",
+      "technologies": [
+        "Python",
+        "CloudFormation",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": "3.01",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Built Infrastructure as Code with Python and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "PagerDuty"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built Monitoring System using Python and CDK, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "CDK"
+      ],
+      "url": "https://github.com/jessicajones/code-review-bot",
+      "date": "2024"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Auto-scaling Solution with Python and PowerShell, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "TorchServe"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Terraform",
+    "Crossplane",
+    "ArgoCD",
+    "CDK",
+    "CloudFormation",
+    "Istio",
+    "Linkerd",
+    "Tekton",
+    "GitHub Actions",
+    "PagerDuty",
+    "Thanos",
+    "Datadog",
+    "Opsgenie",
+    "ELK Stack",
+    "Linode",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "MLflow",
+    " Triton Inference Server",
+    "TorchServe",
+    "Zero Trust",
+    "SRE Practices"
+  ],
+  "companies": [
+    "SkillBridge",
+    "CloudNova",
+    "PipelineIO",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Tsinghua University",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3005,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:03:54.140596",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

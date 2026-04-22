@@ -1,0 +1,332 @@
+{
+  "full_name": "James Atkinson",
+  "email": "james.atkinson@gmail.com",
+  "location": "Johnmouth, UK",
+  "years_of_experience": 10.6,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "James Atkinson",
+    "email": "james.atkinson@gmail.com",
+    "phone": "916.678.5043",
+    "location": "Johnmouth, UK",
+    "linkedin_url": "https://linkedin.com/in/james-atkinson",
+    "github_url": "https://github.com/jamesatkinson",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in TypeScript, PHP, and Go. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Built event-driven architecture using Claude API, processing 5000+ events daily\nBuilt automated CI/CD pipelines with GCP, reducing deployment time by 21%\nCreated authentication and authorization system using GCP, securing 5000+ user accounts\nMentored team of 4 junior developers on LlamaIndex best practices",
+      "technologies": [
+        "LlamaIndex",
+        "GCP",
+        "Claude API",
+        "Azure",
+        "Railway"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-05",
+      "end_date": "2023-01",
+      "duration": "2019-05 – 2023-01",
+      "duration_months": 44,
+      "description": "Optimized database queries using TDD, improving query performance by 51%\nBuilt automated CI/CD pipelines with Rust, reducing deployment time by 41%",
+      "technologies": [
+        "ASP.NET",
+        "Rails",
+        "Rust",
+        "gRPC",
+        "Nginx",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2015-02",
+      "end_date": "2019-05",
+      "duration": "2015-02 – 2019-05",
+      "duration_months": 51,
+      "description": "Developed real-time data processing pipeline using Kubernetes, handling 5000+ requests/second\nCreated authentication and authorization system using Hugging Face, securing 100+ user accounts\nBuilt event-driven architecture using Azure OpenAI, processing 1000+ events daily\nDesigned and implemented microservices architecture using Azure OpenAI, handling 10000+ concurrent users",
+      "technologies": [
+        "Anthropic",
+        "Azure OpenAI",
+        "Gin",
+        "Fly.io",
+        "Hugging Face",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.50",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Created Event Streaming Service leveraging Go for core functionality and Rails for optimization",
+      "technologies": [
+        "Go",
+        "Rails",
+        "Django"
+      ],
+      "url": "https://github.com/jamesatkinson/chatbot-framework",
+      "date": "2025"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Created User Management API leveraging Actix for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "TypeScript",
+        "Actix"
+      ],
+      "url": "https://github.com/jamesatkinson/smartcache",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Else difference law choose across black scientist nice\" — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "PHP",
+    "Go",
+    "Rails",
+    "Django",
+    "FastAPI",
+    "Actix",
+    "SQLite",
+    "Redis",
+    "MySQL",
+    "PlanetScale",
+    "Supabase",
+    "ArgoCD",
+    "GitHub Actions",
+    "gRPC",
+    "Kubernetes",
+    "Helm",
+    "Azure",
+    "Vercel",
+    "Hugging Face",
+    "Google Gemini",
+    "Azure OpenAI",
+    "Claude API",
+    "AWS Bedrock",
+    "Scrum",
+    "GraphQL"
+  ],
+  "companies": [
+    "Notion",
+    "Quantum Edge",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "API Developer",
+    "API Developer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "Technion"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4281,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:18:12.766487",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

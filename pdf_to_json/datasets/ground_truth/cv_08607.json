@@ -1,0 +1,342 @@
+{
+  "full_name": "Jennifer Baker",
+  "email": "jennifer.baker@protonmail.com",
+  "location": "Owenshaven, Australia",
+  "years_of_experience": 7.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Baker",
+    "email": "jennifer.baker@protonmail.com",
+    "phone": "+1-563-844-0675x736",
+    "location": "Owenshaven, Australia",
+    "linkedin_url": "https://linkedin.com/in/jennifer-baker",
+    "github_url": null,
+    "portfolio_url": "https://jenniferbaker.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in YAML, HCL, Go.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Implemented security scanning using CloudFormation, identifying 10000+ vulnerabilities\nImplemented container orchestration using Ansible, managing 500+ containers",
+      "technologies": [
+        "Crossplane",
+        "CloudFormation",
+        "Ansible",
+        "Kubeflow",
+        "SRE Practices"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-12",
+      "end_date": "2023-04",
+      "duration": "2020-12 – 2023-04",
+      "duration_months": 28,
+      "description": "Created self-service provisioning portal using TorchServe, serving 10000+ engineers\nEstablished GitOps workflows using TorchServe, improving deployment frequency by 67%",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "GitOps",
+        "TorchServe",
+        "PowerShell",
+        "Istio"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-09",
+      "end_date": "2020-07",
+      "duration": "2018-09 – 2020-07",
+      "duration_months": 22,
+      "description": "Created self-service provisioning portal using Opsgenie, serving 100+ engineers\nBuilt CI/CD pipelines using Zero Trust, reducing deployment time from 10s to 437ms\nDesigned and implemented infrastructure as code using Oracle Cloud, managing 10000+ servers\nCreated self-service provisioning portal using Azure, serving 5000+ engineers",
+      "technologies": [
+        "Zero Trust",
+        "Podman",
+        "Opsgenie",
+        "Oracle Cloud",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Way fall true should ground door include record\" — ACM 2021",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Right surface event institution whatever blood buy\" — ArXiv 2021",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Action ball tax left push how\" — NeurIPS 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Golden-Fisher Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Moore-Carrillo Youth Program, 2024-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "Go",
+    "Python",
+    "Bash",
+    "Crossplane",
+    "Helm",
+    "Terraform",
+    "Ansible",
+    "ArgoCD",
+    "Kubernetes",
+    "K3s",
+    "Envoy",
+    "Linkerd",
+    "Podman",
+    "CircleCI",
+    "Argo Workflows",
+    "Jenkins",
+    "Datadog",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Oracle Cloud",
+    "GCP",
+    "Linode",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Kubeflow",
+    "Chaos Engineering",
+    "MLOps",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Cloudflare",
+    "Palantir"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8607,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:16:55.910069",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

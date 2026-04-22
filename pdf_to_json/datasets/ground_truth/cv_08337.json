@@ -1,0 +1,338 @@
+{
+  "full_name": "Alejandra Sullivan",
+  "email": "alejandra.sullivan@protonmail.com",
+  "location": "Pereztown, UK",
+  "years_of_experience": 10.3,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alejandra Sullivan",
+    "email": "alejandra.sullivan@protonmail.com",
+    "phone": "399-439-2263x225",
+    "location": "Pereztown, UK",
+    "linkedin_url": "https://linkedin.com/in/alejandra-sullivan",
+    "github_url": null,
+    "portfolio_url": "https://alejandrasullivan.dev"
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in PHP, Rust, TypeScript with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Designed and implemented microservices architecture using CockroachDB, handling 100+ concurrent users\nBuilt automated CI/CD pipelines with Go, reducing deployment time by 36%",
+      "technologies": [
+        "Go",
+        "MongoDB",
+        "CockroachDB",
+        "Scrum",
+        "RAG Architecture",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-04",
+      "end_date": "2021-09",
+      "duration": "2018-04 – 2021-09",
+      "duration_months": 41,
+      "description": "Implemented caching layer with Ansible, reducing database load by 35%\nBuilt automated CI/CD pipelines with Cloudflare, reducing deployment time by 43%",
+      "technologies": [
+        "Ansible",
+        "Cloudflare",
+        "Fly.io",
+        "Claude API",
+        "gRPC"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2016-09",
+      "end_date": "2018-04",
+      "duration": "2016-09 – 2018-04",
+      "duration_months": 19,
+      "description": "Implemented caching layer with Flask, reducing database load by 60%\nArchitected and built RESTful APIs serving 1000+ requests/day using Java, reducing response time by 28%",
+      "technologies": [
+        "LLM Integration",
+        "Gin",
+        "Redis",
+        "Flask",
+        "Java",
+        "Heroku"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2015-06",
+      "end_date": "2016-08",
+      "duration": "2015-06 – 2016-08",
+      "duration_months": 14,
+      "description": "Designed and implemented message queue system using SQLite, processing 100+ messages/hour\nImplemented caching layer with ASP.NET, reducing database load by 30%\nDesigned and implemented message queue system using NestJS, processing 1000+ messages/hour\nDesigned and implemented message queue system using MySQL, processing 5000+ messages/hour",
+      "technologies": [
+        "NestJS",
+        "Spring Boot",
+        "MySQL",
+        "ASP.NET",
+        "ArgoCD",
+        "SQLite"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sanford-Lam Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Rust",
+    "TypeScript",
+    "Django",
+    "Rails",
+    "FastAPI",
+    "Express.js",
+    "NestJS",
+    "Cassandra",
+    "PostgreSQL",
+    "Redis",
+    "Supabase",
+    "PlanetScale",
+    "Terraform",
+    "Ansible",
+    "GCP",
+    "Cloudflare",
+    "Render",
+    "Azure",
+    "Heroku",
+    "Azure OpenAI",
+    "Google Gemini",
+    "Claude API",
+    "OpenAI API",
+    "Anthropic",
+    "REST API Design",
+    "Event-Driven Architecture",
+    "Microservices"
+  ],
+  "companies": [
+    "Snowflake",
+    "Meta",
+    "Google",
+    "Google"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Platform Engineer",
+    "LLM Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8337,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:12:17.104154",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

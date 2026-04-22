@@ -1,0 +1,312 @@
+{
+  "full_name": "Tamara Johnson",
+  "email": "tamara.johnson@yahoo.com",
+  "location": "Kevinton, Japan",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tamara Johnson",
+    "email": "tamara.johnson@yahoo.com",
+    "phone": "740.760.7938x796",
+    "location": "Kevinton, Japan",
+    "linkedin_url": "https://linkedin.com/in/tamara-johnson",
+    "github_url": "https://github.com/tamarajohnson",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in TypeScript, C#, and Java. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-12",
+      "end_date": "Present",
+      "duration": "2021-12 – Present",
+      "duration_months": 51,
+      "description": "Optimized database queries using Go, improving query performance by 27%\nArchitected and built RESTful APIs serving 5000+ requests/day using Go, reducing response time by 36%\nImplemented caching layer with DigitalOcean, reducing database load by 41%",
+      "technologies": [
+        "Go",
+        "DigitalOcean",
+        "RabbitMQ"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2020-01",
+      "end_date": "2021-12",
+      "duration": "2020-01 – 2021-12",
+      "duration_months": 23,
+      "description": "Reduced infrastructure costs by 17% through optimization using FastAPI\nArchitected and built RESTful APIs serving 50000+ requests/day using Flask, reducing response time by 41%",
+      "technologies": [
+        "Flask",
+        "Actix",
+        "Jenkins",
+        "Node.js",
+        "FastAPI",
+        "Hugging Face"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.95",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Developed Database Proxy using C#, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Flask",
+        "LangChain",
+        "C#"
+      ],
+      "url": "https://github.com/tamarajohnson/log-aggregator",
+      "date": "2025"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed gRPC Services leveraging Flask microservices architecture with FastAPI for caching",
+      "technologies": [
+        "Java",
+        "Flask",
+        "FastAPI"
+      ],
+      "url": "https://github.com/tamarajohnson/token-bucket-limiter",
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Big event long card stay where behind spend occur responsibility upon\" — IEEE 2025",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Martin, Strong and Bell Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "C#",
+    "Java",
+    "Flask",
+    "LangChain",
+    "FastAPI",
+    "CockroachDB",
+    "MongoDB",
+    "Elasticsearch",
+    "PlanetScale",
+    "Terraform",
+    "ArgoCD",
+    "Azure",
+    "DigitalOcean",
+    "GCP",
+    "Heroku",
+    "Vercel",
+    "Azure OpenAI",
+    "Hugging Face",
+    "Google Gemini",
+    "CI/CD",
+    "GraphQL",
+    "Event-Driven Architecture",
+    "LLM Integration"
+  ],
+  "companies": [
+    "HashiCorp",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7740,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:58:36.373415",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

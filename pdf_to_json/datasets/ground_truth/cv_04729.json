@@ -1,0 +1,345 @@
+{
+  "full_name": "Brandi Key",
+  "email": "brandi.key@key.dev",
+  "location": "East Heatherville, Singapore",
+  "years_of_experience": 7.7,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brandi Key",
+    "email": "brandi.key@key.dev",
+    "phone": "+1-504-821-4080x17483",
+    "location": "East Heatherville, Singapore",
+    "linkedin_url": "https://linkedin.com/in/brandi-key",
+    "github_url": "https://github.com/brandikey",
+    "portfolio_url": "https://brandikey.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 8 years of experience architecting and delivering enterprise solutions. Expert in PowerShell, Python, Crossplane with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Implemented log aggregation using Chaos Engineering, processing 5000+ logs/day\nBuilt automated backup solution using Chaos Engineering, ensuring 100000% data protection\nOptimized cloud infrastructure using Chaos Engineering, reducing costs by 65%",
+      "technologies": [
+        "Pulumi",
+        "Python",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-01",
+      "end_date": "2021-08",
+      "duration": "2020-01 – 2021-08",
+      "duration_months": 19,
+      "description": "Created self-service provisioning portal using ArgoCD, serving 500+ engineers\nImplemented container orchestration using Thanos, managing 1000+ containers",
+      "technologies": [
+        "Jenkins",
+        "AWS",
+        "Thanos",
+        "ArgoCD",
+        "Bash"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-01",
+      "end_date": "2019-10",
+      "duration": "2018-01 – 2019-10",
+      "duration_months": 21,
+      "description": "Established GitOps workflows using HCL, improving deployment frequency by 25%\nOptimized cloud infrastructure using HCL, reducing costs by 41%\nBuilt disaster recovery solution using PowerShell, achieving RTO of 376ms",
+      "technologies": [
+        "Tekton",
+        "PowerShell",
+        "HCL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": "3.62",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2020",
+      "credential_id": "OR32HD74"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Robinson-Vega Youth Program, 2023-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Python",
+    "Crossplane",
+    "Terraform",
+    "Envoy",
+    "Kubernetes",
+    "Linkerd",
+    "Buildah",
+    "Tekton",
+    "GitLab CI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Thanos",
+    "PagerDuty",
+    "Opsgenie",
+    "Oracle Cloud",
+    "GCP",
+    "Azure",
+    "Alibaba Cloud",
+    "Linode",
+    "Kale",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Kubeflow",
+    "MLflow",
+    "Incident Management",
+    "SRE Practices",
+    "Zero Trust",
+    "Platform Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "Salesforce",
+    "ModelShip",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Infrastructure Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Imperial College London",
+    "Stanford University"
+  ],
+  "degrees": [
+    "B.A.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4729,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:23:10.238121",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

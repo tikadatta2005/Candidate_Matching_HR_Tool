@@ -1,0 +1,287 @@
+{
+  "full_name": "Gregory Smith",
+  "email": "gregory.smith@gmail.com",
+  "location": "Riveraport, Netherlands",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Gregory Smith",
+    "email": "gregory.smith@gmail.com",
+    "phone": "(510)641-2508x5603",
+    "location": "Riveraport, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/gregory-smith",
+    "github_url": "https://github.com/gregorysmith",
+    "portfolio_url": "https://gregorysmith.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Go, Rust, Bash with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-06",
+      "end_date": "Present",
+      "duration": "2024-06 – Present",
+      "duration_months": 21,
+      "description": "Created self-service provisioning portal using DigitalOcean, serving 100000+ engineers\nCreated monitoring and alerting system using TorchServe, reducing MTTR by 56%\nBuilt disaster recovery solution using DigitalOcean, achieving RTO of 239ms\nImplemented security scanning using DigitalOcean, identifying 500+ vulnerabilities",
+      "technologies": [
+        "Argo Workflows",
+        "TorchServe",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-04",
+      "end_date": "2024-06",
+      "duration": "2022-04 – 2024-06",
+      "duration_months": 26,
+      "description": "Optimized cloud infrastructure using Python, reducing costs by 23%\nImplemented container orchestration using Python, managing 5000+ containers\nEstablished chaos engineering practices using PowerShell, improving system resilience\nBuilt automated backup solution using PowerShell, ensuring 500% data protection",
+      "technologies": [
+        "PowerShell",
+        "Python",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2020-09",
+      "end_date": "2021-10",
+      "duration": "2020-09 – 2021-10",
+      "duration_months": 13,
+      "description": "Created monitoring and alerting system using Linode, reducing MTTR by 37%\nBuilt CI/CD pipelines using SRE Practices, reducing deployment time from 16s to 85ms\nCreated self-service provisioning portal using SRE Practices, serving 50000+ engineers",
+      "technologies": [
+        "Alibaba Cloud",
+        "Bash",
+        "Rust",
+        "SRE Practices",
+        "Linode",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2019",
+      "credential_id": "MB31LX00"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Truth center sometimes table statement scientist job news\" — ACM 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Rust",
+    "Bash",
+    "CDK",
+    "ArgoCD",
+    "Helm",
+    "CloudFormation",
+    "Docker",
+    "Istio",
+    "Linkerd",
+    "GitLab CI",
+    "Tekton",
+    "Opsgenie",
+    "ELK Stack",
+    "Alibaba Cloud",
+    "AWS",
+    "Oracle Cloud",
+    "MLflow",
+    "TorchServe",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Incident Management",
+    "GitOps"
+  ],
+  "companies": [
+    "ParseLab",
+    "SkillBridge",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6761,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:40:05.878191",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

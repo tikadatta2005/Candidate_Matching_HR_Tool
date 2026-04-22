@@ -1,0 +1,298 @@
+{
+  "full_name": "Lance Perez",
+  "email": "lance.perez@protonmail.com",
+  "location": "South Jodyport, Netherlands",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lance Perez",
+    "email": "lance.perez@protonmail.com",
+    "phone": "001-477-238-7704x308",
+    "location": "South Jodyport, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/lance-perez",
+    "github_url": "https://github.com/lanceperez",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in backend engineering with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in C#, PHP, TypeScript.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Mentored team of 5 junior developers on gRPC best practices\nImplemented caching layer with DigitalOcean, reducing database load by 33%\nDeveloped real-time data processing pipeline using DigitalOcean, handling 5000+ records/second\nBuilt event-driven architecture using LangChain, processing 100+ events daily",
+      "technologies": [
+        "GCP",
+        "FastAPI",
+        "Hugging Face",
+        "DigitalOcean",
+        "LangChain",
+        "gRPC"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2020-08",
+      "end_date": "2025-02",
+      "duration": "2020-08 – 2025-02",
+      "duration_months": 54,
+      "description": "Built event-driven architecture using AWS Bedrock, processing 50000+ events daily\nImplemented caching layer with AWS Bedrock, reducing database load by 33%",
+      "technologies": [
+        "AWS Bedrock",
+        "Cassandra",
+        "DigitalOcean",
+        "Google Gemini"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Open Source Contributor"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed and implemented Cache Layer with FastAPI, integrating with PHP for seamless data flow",
+      "technologies": [
+        "FastAPI",
+        "TypeScript",
+        "PHP"
+      ],
+      "url": "https://github.com/lanceperez/event-sourcing-engine",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": "XL52BW75"
+    },
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Five American network people environmental cause attack service thing\" — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "PHP",
+    "TypeScript",
+    "FastAPI",
+    "Spring Boot",
+    "Supabase",
+    "MySQL",
+    "GitHub Actions",
+    "Kafka",
+    "Jenkins",
+    "Docker",
+    "Render",
+    "Railway",
+    "Vercel",
+    "OpenAI API",
+    "Anthropic",
+    "REST API Design",
+    "TDD",
+    "CI/CD"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "Uber"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8611,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:16:58.192597",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

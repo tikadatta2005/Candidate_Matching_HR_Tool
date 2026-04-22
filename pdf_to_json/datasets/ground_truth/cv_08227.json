@@ -1,0 +1,336 @@
+{
+  "full_name": "Sara Santiago",
+  "email": "sara.santiago@gmail.com",
+  "location": "Leslieberg, France",
+  "years_of_experience": 10.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Sara Santiago",
+    "email": "sara.santiago@gmail.com",
+    "phone": "973.216.8050x15633",
+    "location": "Leslieberg, France",
+    "linkedin_url": "https://linkedin.com/in/sara-santiago",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 10 years driving technical strategy and team excellence. Expert in Go, Python, Bash with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Established chaos engineering practices using TorchServe, improving system resilience\nImplemented container orchestration using TorchServe, managing 1000+ containers\nBuilt disaster recovery solution using Jenkins, achieving RTO of 129ms\nBuilt automated backup solution using Jenkins, ensuring 100% data protection",
+      "technologies": [
+        "Python",
+        "Jenkins",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-03",
+      "end_date": "2021-12",
+      "duration": "2019-03 – 2021-12",
+      "duration_months": 33,
+      "description": "Optimized cloud infrastructure using Ansible, reducing costs by 35%\nImplemented security scanning using SRE Practices, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Podman",
+        "SRE Practices",
+        "K3s",
+        "Kale",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2016-04",
+      "end_date": "2019-03",
+      "duration": "2016-04 – 2019-03",
+      "duration_months": 35,
+      "description": "Built automated backup solution using Tekton, ensuring 100000% data protection\nBuilt CI/CD pipelines using Tekton, reducing deployment time from 29s to 360ms\nBuilt CI/CD pipelines using Tekton, reducing deployment time from 21s to 488ms",
+      "technologies": [
+        "Hetzner",
+        "TensorFlow Serving",
+        "Kubeflow",
+        "Tekton"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2015-06",
+      "end_date": "2016-01",
+      "duration": "2015-06 – 2016-01",
+      "duration_months": 7,
+      "description": "Established chaos engineering practices using TorchServe, improving system resilience\nCreated self-service provisioning portal using Chaos Engineering, serving 500+ engineers\nBuilt automated backup solution using TorchServe, ensuring 1000% data protection",
+      "technologies": [
+        "TorchServe",
+        "YAML",
+        "Chaos Engineering"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Azure Administrator Associate",
+      "issuer": "Microsoft",
+      "date": "2022",
+      "credential_id": "UB67AV95"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sherman, Weiss and Hogan Youth Program, 2020-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Data gas surface affect skill father true really wish\" — CVPR 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Bash",
+    "Terraform",
+    "ArgoCD",
+    "CloudFormation",
+    "Pulumi",
+    "Kubernetes",
+    "Docker",
+    "Buildah",
+    "Linkerd",
+    "Azure DevOps",
+    "CircleCI",
+    "Tekton",
+    "GitHub Actions",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Linode",
+    "DigitalOcean",
+    "TensorFlow Serving",
+    "MLflow",
+    "Seldon",
+    "TorchServe",
+    "Kale",
+    "Chaos Engineering",
+    "Incident Management",
+    "GitOps"
+  ],
+  "companies": [
+    "TechFlow AI",
+    "DeployFast",
+    "DeployFast",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Release Engineer",
+    "SRE",
+    "SRE"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8227,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:09:49.520289",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

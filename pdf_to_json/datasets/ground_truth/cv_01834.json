@@ -1,0 +1,341 @@
+{
+  "full_name": "Dr. Nathan Hughes",
+  "email": "dr..nathan.hughes@yahoo.com",
+  "location": "East Michaelfurt, USA",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Dr. Nathan Hughes",
+    "email": "dr..nathan.hughes@yahoo.com",
+    "phone": "810.932.3197",
+    "location": "East Michaelfurt, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/drnathanhughes",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Python, HCL, and Go. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Built automated backup solution using TorchServe, ensuring 500% data protection\nImplemented security scanning using Incident Management, identifying 100000+ vulnerabilities\nCreated self-service provisioning portal using Incident Management, serving 5000+ engineers",
+      "technologies": [
+        "Incident Management",
+        "TorchServe",
+        "Kubernetes",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-01",
+      "end_date": "2022-09",
+      "duration": "2021-01 – 2022-09",
+      "duration_months": 20,
+      "description": "Implemented container orchestration using GitHub Actions, managing 1000+ containers\nCreated self-service provisioning portal using VictoriaMetrics, serving 100+ engineers\nDesigned and implemented infrastructure as code using MLflow, managing 50000+ servers",
+      "technologies": [
+        "Azure",
+        "VictoriaMetrics",
+        "TensorFlow Serving",
+        "GitHub Actions",
+        "MLOps",
+        "MLflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2018-04",
+      "end_date": "2020-08",
+      "duration": "2018-04 – 2020-08",
+      "duration_months": 28,
+      "description": "Created self-service provisioning portal using Skopeo, serving 100+ engineers\nCreated self-service provisioning portal using Skopeo, serving 50000+ engineers\nBuilt CI/CD pipelines using Linkerd, reducing deployment time from 8s to 354ms",
+      "technologies": [
+        "GitOps",
+        "Pulumi",
+        "AWS",
+        "Azure DevOps",
+        "Skopeo",
+        "Linkerd"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2017",
+      "gpa": "3.30",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Including effect fall here information\" — ICML 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "HCL",
+    "Go",
+    "PowerShell",
+    "Bash",
+    "ArgoCD",
+    "Pulumi",
+    "Ansible",
+    "CDK",
+    "Docker",
+    "Linkerd",
+    "Istio",
+    "CircleCI",
+    "GitLab CI",
+    "Jenkins",
+    "Argo Workflows",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "ELK Stack",
+    "Prometheus",
+    "Opsgenie",
+    "Oracle Cloud",
+    "AWS",
+    "Alibaba Cloud",
+    "Hetzner",
+    "TorchServe",
+    " Triton Inference Server",
+    "SRE Practices",
+    "Incident Management"
+  ],
+  "companies": [
+    "Shopify",
+    "TechFlow AI",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "DevOps Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "NUS"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1834,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:52:39.145017",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

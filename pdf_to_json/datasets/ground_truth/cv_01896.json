@@ -1,0 +1,335 @@
+{
+  "full_name": "Crystal Gregory",
+  "email": "crystal.gregory@gregory.dev",
+  "location": "Castanedaborough, USA",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Crystal Gregory",
+    "email": "crystal.gregory@gregory.dev",
+    "phone": "(265)212-3434x407",
+    "location": "Castanedaborough, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/crystalgregory",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in YAML, Python, and Rust. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Created self-service provisioning portal using Helm, serving 50000+ engineers\nBuilt disaster recovery solution using Thanos, achieving RTO of 225ms\nImplemented container orchestration using Helm, managing 5000+ containers\nEstablished chaos engineering practices using Python, improving system resilience",
+      "technologies": [
+        "Linode",
+        "Pulumi",
+        "Istio",
+        "Thanos",
+        "Python",
+        "Helm"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-08",
+      "end_date": "2021-10",
+      "duration": "2019-08 – 2021-10",
+      "duration_months": 26,
+      "description": "Established GitOps workflows using YAML, improving deployment frequency by 51%\nDesigned and implemented infrastructure as code using GitOps, managing 100+ servers",
+      "technologies": [
+        "YAML",
+        " Triton Inference Server",
+        "GitOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2015-07",
+      "end_date": "2019-06",
+      "duration": "2015-07 – 2019-06",
+      "duration_months": 47,
+      "description": "Optimized cloud infrastructure using Crossplane, reducing costs by 57%\nBuilt CI/CD pipelines using CircleCI, reducing deployment time from 20s to 272ms\nOptimized cloud infrastructure using Rust, reducing costs by 50%",
+      "technologies": [
+        "Crossplane",
+        "CircleCI",
+        "Skopeo",
+        "Pulumi",
+        "Rust"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "Ph.D.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": "3.99",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Kubernetes Cluster with HCL and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "YAML",
+        "Python",
+        "HCL"
+      ],
+      "url": "https://github.com/crystalgregory/datapipe-cli",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Vote dream forget possible draw\" — ICML 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Python",
+    "Rust",
+    "HCL",
+    "Crossplane",
+    "CloudFormation",
+    "Ansible",
+    "Pulumi",
+    "Linkerd",
+    "Envoy",
+    "Skopeo",
+    "Kubernetes",
+    "CircleCI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Opsgenie",
+    "Thanos",
+    "VictoriaMetrics",
+    "Grafana",
+    "Oracle Cloud",
+    "DigitalOcean",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    "TorchServe",
+    "GitOps",
+    "MLOps",
+    "Chaos Engineering",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Twilio",
+    "CloudNova",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Infrastructure Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1896,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:09.816662",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "full_name": "Chloe Zimmerman",
+  "email": "chloe.zimmerman@gmail.com",
+  "location": "Lisaberg, India",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Chloe Zimmerman",
+    "email": "chloe.zimmerman@gmail.com",
+    "phone": "(708)622-1245x296",
+    "location": "Lisaberg, India",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://chloezimmerman.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Python, Bash, and YAML. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Built CI/CD pipelines using Kubernetes, reducing deployment time from 5s to 150ms\nImplemented security scanning using YAML, identifying 5000+ vulnerabilities\nCreated monitoring and alerting system using GitHub Actions, reducing MTTR by 32%",
+      "technologies": [
+        "Grafana",
+        "GitHub Actions",
+        "Go",
+        "Kubernetes",
+        "YAML"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Built Infrastructure as Code using Bash and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "Go"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Kubernetes Cluster using Bash and PowerShell, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Bash",
+        "Go",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Built Log Aggregation Platform with Go and Bash, serving 10,000+ daily active users",
+      "technologies": [
+        "Bash",
+        "Go",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Bash",
+    "YAML",
+    "PowerShell",
+    "Go",
+    "CloudFormation",
+    "Helm",
+    "Skopeo",
+    "Docker",
+    "Jenkins",
+    "Tekton",
+    "Prometheus",
+    "ELK Stack",
+    "Thanos",
+    "VictoriaMetrics",
+    "Datadog",
+    "Linode",
+    "Hetzner",
+    "DigitalOcean",
+    "GCP",
+    "Oracle Cloud",
+    "TensorFlow Serving",
+    "MLflow",
+    " Triton Inference Server",
+    "Platform Engineering",
+    "Chaos Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "Shopify"
+  ],
+  "job_titles": [
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "TU Delft"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6629,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:39:03.845048",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

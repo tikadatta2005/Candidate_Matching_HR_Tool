@@ -1,0 +1,287 @@
+{
+  "full_name": "Brian Brown",
+  "email": "brian.brown@gmail.com",
+  "location": "Jeffreyfurt, UAE",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brian Brown",
+    "email": "brian.brown@gmail.com",
+    "phone": "6104205475",
+    "location": "Jeffreyfurt, UAE",
+    "linkedin_url": "https://linkedin.com/in/brian-brown",
+    "github_url": "https://github.com/brianbrown",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 5 years building production systems. Skilled in Go, YAML, Bash with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Built CI/CD pipelines using Docker, reducing deployment time from 4s to 123ms\nOptimized cloud infrastructure using Platform Engineering, reducing costs by 35%",
+      "technologies": [
+        "Infrastructure as Code",
+        "Docker",
+        "Azure DevOps",
+        "ELK Stack",
+        "Kubeflow",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-04",
+      "end_date": "2022-07",
+      "duration": "2021-04 – 2022-07",
+      "duration_months": 15,
+      "description": "Built automated backup solution using ArgoCD, ensuring 100000% data protection\nEstablished chaos engineering practices using Argo Workflows, improving system resilience",
+      "technologies": [
+        "ArgoCD",
+        "GitOps",
+        "TorchServe",
+        "CDK",
+        "Argo Workflows"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": "2.89",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "YAML",
+    "Bash",
+    "PowerShell",
+    "Rust",
+    "ArgoCD",
+    "CloudFormation",
+    "Crossplane",
+    "Linkerd",
+    "Istio",
+    "Kubernetes",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "ELK Stack",
+    "PagerDuty",
+    "Alibaba Cloud",
+    "AWS",
+    "DigitalOcean",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Seldon",
+    "TorchServe",
+    "Incident Management",
+    "Platform Engineering",
+    "GitOps",
+    "SRE Practices",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Google",
+    "CodeReview.io"
+  ],
+  "job_titles": [
+    "SRE",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UIUC"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6450,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:37:38.728021",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

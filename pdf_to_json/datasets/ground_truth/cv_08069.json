@@ -1,0 +1,281 @@
+{
+  "full_name": "Michael Francis",
+  "email": "michael.francis@francis.dev",
+  "location": "New Edward, India",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Michael Francis",
+    "email": "michael.francis@francis.dev",
+    "phone": "(386)550-8658",
+    "location": "New Edward, India",
+    "linkedin_url": null,
+    "github_url": "https://github.com/michaelfrancis",
+    "portfolio_url": "https://michaelfrancis.dev"
+  },
+  "summary": "Experienced software engineer with expertise in Python, Go, and Scala. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Established MLOps practices using Julia, reducing model deployment time by 17%\nCreated recommendation system using Julia, increasing user engagement by 67%",
+      "technologies": [
+        "Julia",
+        "Dagster",
+        "Databricks"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2022-01",
+      "end_date": "2022-12",
+      "duration": "2022-01 – 2022-12",
+      "duration_months": 11,
+      "description": "Developed computer vision models using Hugging Face Endpoints, achieving 67% accuracy\nImplemented NLP solution using Hugging Face Endpoints, processing 100000+ text documents daily\nDeveloped data visualization tools using Hugging Face Endpoints, used by 5000+ analysts\nImplemented NLP solution using Go, processing 5000+ text documents daily",
+      "technologies": [
+        "Hugging Face Endpoints",
+        "Go",
+        "XGBoost"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTorch",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Polars",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Implemented Feature Store using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "SQL",
+        "Python",
+        "Go"
+      ],
+      "url": "https://github.com/michaelfrancis/config-manager",
+      "date": "2021"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Developed Recommendation Engine using SQL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Scala",
+        "SQL"
+      ],
+      "url": "https://github.com/michaelfrancis/smartcache",
+      "date": "2023"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Developed Data Quality Monitor using SQL, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "SQL",
+        "Python",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": "MM78JF56"
+    },
+    {
+      "name": "Microsoft Certified: Azure Data Scientist",
+      "issuer": "Microsoft",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Scala",
+    "SQL",
+    "PyTorch",
+    "JAX",
+    "Scikit-learn",
+    "MLflow",
+    "Neptune",
+    "Pandas",
+    "Polars",
+    "Weaviate",
+    "Pinecone",
+    "ChromaDB",
+    "Hugging Face Endpoints",
+    "Azure ML",
+    "AWS SageMaker",
+    "Databricks",
+    "Vector Databases",
+    "RAG"
+  ],
+  "companies": [
+    "Spotify",
+    "Cloudflare"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "Research Scientist"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8069,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:06:11.092365",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "full_name": "Matthew Simmons",
+  "email": "matthew.simmons@gmail.com",
+  "location": "East Joanne, USA",
+  "years_of_experience": 5.1,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Matthew Simmons",
+    "email": "matthew.simmons@gmail.com",
+    "phone": "(476)237-6076x0694",
+    "location": "East Joanne, USA",
+    "linkedin_url": "https://linkedin.com/in/matthew-simmons",
+    "github_url": "https://github.com/matthewsimmons",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, Go, PowerShell.",
+  "work_experience": [
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Built disaster recovery solution using Argo Workflows, achieving RTO of 421ms\nCreated self-service provisioning portal using Argo Workflows, serving 5000+ engineers\nBuilt disaster recovery solution using Kale, achieving RTO of 119ms",
+      "technologies": [
+        "SRE Practices",
+        "VictoriaMetrics",
+        "Kale",
+        "Argo Workflows",
+        "Helm",
+        "Podman"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-08",
+      "end_date": "2023-11",
+      "duration": "2020-08 – 2023-11",
+      "duration_months": 39,
+      "description": "Implemented log aggregation using TensorFlow Serving, processing 10000+ logs/day\nEstablished GitOps workflows using Python, improving deployment frequency by 20%",
+      "technologies": [
+        "Seldon",
+        "Prometheus",
+        "TensorFlow Serving",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": "3.23",
+      "activities": null
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Google DevFest 2023",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Go",
+    "PowerShell",
+    "HCL",
+    "Crossplane",
+    "CDK",
+    "Docker",
+    "Envoy",
+    "Podman",
+    "Buildah",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "Thanos",
+    "Opsgenie",
+    "Datadog",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    " Triton Inference Server",
+    "Seldon",
+    "TorchServe",
+    "MLflow",
+    "TensorFlow Serving",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "SkillBridge",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "Technion"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4085,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:16:02.548968",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

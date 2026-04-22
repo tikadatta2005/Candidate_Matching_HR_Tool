@@ -1,0 +1,349 @@
+{
+  "full_name": "Richard Perez",
+  "email": "richard.perez@yahoo.com",
+  "location": "Longmouth, UAE",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Richard Perez",
+    "email": "richard.perez@yahoo.com",
+    "phone": "(976)539-1694",
+    "location": "Longmouth, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/richardperez",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 5 years of experience designing and implementing scalable solutions using Bash, Python, Rust. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Established chaos engineering practices using Helm, improving system resilience\nDesigned and implemented infrastructure as code using Opsgenie, managing 10000+ servers",
+      "technologies": [
+        "TorchServe",
+        "Helm",
+        "Opsgenie",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-06",
+      "end_date": "2025-03",
+      "duration": "2021-06 – 2025-03",
+      "duration_months": 45,
+      "description": "Created self-service provisioning portal using Prometheus, serving 500+ engineers\nEstablished GitOps workflows using Ansible, improving deployment frequency by 59%\nDesigned and implemented infrastructure as code using Prometheus, managing 5000+ servers",
+      "technologies": [
+        "Ansible",
+        "ArgoCD",
+        "Argo Workflows",
+        "Prometheus",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "B.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed GitOps Workflow leveraging Bash microservices architecture with Python for caching",
+      "technologies": [
+        "Rust",
+        "Bash",
+        "Python"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Developed Chaos Engineering Framework using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed Observability Dashboard leveraging Python microservices architecture with Bash for caching",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "Python"
+      ],
+      "url": "https://github.com/richardperez/real-time-analytics-engine",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Benson, Richardson and Solomon Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "Rust",
+    "CloudFormation",
+    "ArgoCD",
+    "Terraform",
+    "Pulumi",
+    "Buildah",
+    "Skopeo",
+    "Istio",
+    "Argo Workflows",
+    "Azure DevOps",
+    "Tekton",
+    "GitHub Actions",
+    "CircleCI",
+    "ELK Stack",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Thanos",
+    "Opsgenie",
+    "Azure",
+    "DigitalOcean",
+    "Kale",
+    "Seldon",
+    "MLflow",
+    "Kubeflow",
+    "TorchServe",
+    "SRE Practices",
+    "MLOps",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "Anthropic",
+    "Vercel"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "UT Austin",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2670,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:00:05.776858",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

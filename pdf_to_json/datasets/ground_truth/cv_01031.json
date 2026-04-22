@@ -1,0 +1,299 @@
+{
+  "full_name": "Amanda Ross",
+  "email": "amanda.ross@ross.dev",
+  "location": "Derekport, Japan",
+  "years_of_experience": 11.7,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Amanda Ross",
+    "email": "amanda.ross@ross.dev",
+    "phone": "770-470-3850x3605",
+    "location": "Derekport, Japan",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead backend engineering professional with 12 years driving technical strategy and team excellence. Expert in Rust, C#, Kotlin with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Designed and implemented microservices architecture using Vercel, handling 500+ concurrent users\nDeveloped real-time data processing pipeline using Ansible, handling 5000+ logs/second\nBuilt event-driven architecture using Ansible, processing 100000+ events daily",
+      "technologies": [
+        "Ansible",
+        "Cloudflare",
+        "Vercel"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2017-10",
+      "end_date": "2021-06",
+      "duration": "2017-10 – 2021-06",
+      "duration_months": 44,
+      "description": "Created authentication and authorization system using Azure, securing 500+ user accounts\nDesigned and implemented microservices architecture using Terraform, handling 10000+ concurrent users\nArchitected and built RESTful APIs serving 500+ requests/day using Azure OpenAI, reducing response time by 31%\nDesigned and implemented message queue system using TDD, processing 500+ messages/hour",
+      "technologies": [
+        "gRPC",
+        "TDD",
+        "Azure OpenAI",
+        "Terraform",
+        "Kubernetes",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2013-10",
+      "end_date": "2017-04",
+      "duration": "2013-10 – 2017-04",
+      "duration_months": 42,
+      "description": "Reduced infrastructure costs by 32% through optimization using Claude API\nCreated authentication and authorization system using GraphQL, securing 100+ user accounts",
+      "technologies": [
+        "Claude API",
+        "LLM Integration",
+        "Java",
+        "GraphQL",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": "3.31",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2012",
+      "gpa": "3.23",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Spanish (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "C#",
+    "Kotlin",
+    "Gin",
+    "LlamaIndex",
+    "NestJS",
+    "Redis",
+    "CockroachDB",
+    "Supabase",
+    "DynamoDB",
+    "Jenkins",
+    "Nginx",
+    "Helm",
+    "RabbitMQ",
+    "DigitalOcean",
+    "GCP",
+    "Azure OpenAI",
+    "Replicate",
+    "Google Gemini",
+    "AWS Bedrock",
+    "REST API Design",
+    "CI/CD",
+    "Agile",
+    "Scrum"
+  ],
+  "companies": [
+    "Tesla",
+    "Spotify",
+    "Spotify"
+  ],
+  "job_titles": [
+    "LLM Engineer",
+    "Software Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1031,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:45:53.743033",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

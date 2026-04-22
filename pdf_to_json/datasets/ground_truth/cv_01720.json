@@ -1,0 +1,322 @@
+{
+  "full_name": "Keith Lawson",
+  "email": "keith.lawson@yahoo.com",
+  "location": "Port Nicole, UAE",
+  "years_of_experience": 8.5,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Keith Lawson",
+    "email": "keith.lawson@yahoo.com",
+    "phone": "8434881767",
+    "location": "Port Nicole, UAE",
+    "linkedin_url": "https://linkedin.com/in/keith-lawson",
+    "github_url": "https://github.com/keithlawson",
+    "portfolio_url": "https://keithlawson.dev"
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Go, PHP, LangChain. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2022-11",
+      "end_date": "Present",
+      "duration": "2022-11 – Present",
+      "duration_months": 40,
+      "description": "Built event-driven architecture using NestJS, processing 1000+ events daily\nDeveloped real-time data processing pipeline using Kotlin, handling 1000+ transactions/second\nDeveloped real-time data processing pipeline using NestJS, handling 10000+ transactions/second\nImplemented caching layer with NestJS, reducing database load by 16%",
+      "technologies": [
+        "Kotlin",
+        "gRPC",
+        "CI/CD",
+        "ArgoCD",
+        "NestJS",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-06",
+      "end_date": "2022-06",
+      "duration": "2021-06 – 2022-06",
+      "duration_months": 12,
+      "description": "Created authentication and authorization system using TypeScript, securing 5000+ user accounts\nImplemented caching layer with RAG Architecture, reducing database load by 52%\nImplemented caching layer with TypeScript, reducing database load by 16%\nArchitected and built RESTful APIs serving 5000+ requests/day using Replicate, reducing response time by 30%",
+      "technologies": [
+        "Claude API",
+        "Replicate",
+        "TypeScript",
+        "RAG Architecture",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-08",
+      "end_date": "2021-04",
+      "duration": "2019-08 – 2021-04",
+      "duration_months": 20,
+      "description": "Designed and implemented microservices architecture using Heroku, handling 100000+ concurrent users\nMentored team of 8 junior developers on Flask best practices\nImplemented caching layer with FastAPI, reducing database load by 48%\nDeveloped real-time data processing pipeline using Flask, handling 10000+ documents/second",
+      "technologies": [
+        "Flask",
+        "FastAPI",
+        "Heroku",
+        "Google Gemini"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2016-10",
+      "end_date": "2019-04",
+      "duration": "2016-10 – 2019-04",
+      "duration_months": 30,
+      "description": "Mentored team of 2 junior developers on Ruby best practices\nDeveloped real-time data processing pipeline using Ruby, handling 100+ events/second\nDesigned and implemented microservices architecture using MySQL, handling 1000+ concurrent users",
+      "technologies": [
+        "Ruby",
+        "MySQL",
+        "DigitalOcean",
+        "RAG Architecture",
+        "Java",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.51",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Database Proxy using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Spring Boot",
+        "LangChain",
+        "Go"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Implemented Event Streaming Service using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "LangChain",
+        "Spring Boot"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed and implemented GraphQL Server with LangChain, integrating with LlamaIndex for seamless data flow",
+      "technologies": [
+        "LlamaIndex",
+        "Go",
+        "LangChain"
+      ],
+      "url": "https://github.com/keithlawson/token-bucket-limiter",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Century girl east author policy\" — ICML 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PHP",
+    "LangChain",
+    "Spring Boot",
+    "LlamaIndex",
+    "Supabase",
+    "Neon",
+    "Redis",
+    "SQLite",
+    "Docker",
+    "Kubernetes",
+    "GCP",
+    "Railway",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Azure OpenAI",
+    "Replicate",
+    "OpenAI API",
+    "Scrum",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "Anthropic",
+    "Snowflake",
+    "HashiCorp",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "Server-Side Developer",
+    "API Developer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1720,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:51:43.024370",
+    "content_source": "template",
+    "template": "T1_functional"
+  }
+}

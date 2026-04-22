@@ -1,0 +1,293 @@
+{
+  "full_name": "Jacob Pearson",
+  "email": "jacob.pearson@gmail.com",
+  "location": "Santanafurt, Australia",
+  "years_of_experience": 8.9,
+  "seniority_level": "lead",
+  "primary_domain": "Product Management",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jacob Pearson",
+    "email": "jacob.pearson@gmail.com",
+    "phone": "323-911-2327x48979",
+    "location": "Santanafurt, Australia",
+    "linkedin_url": "https://linkedin.com/in/jacob-pearson",
+    "github_url": "https://github.com/jacobpearson",
+    "portfolio_url": "https://jacobpearson.dev"
+  },
+  "summary": "Engineering leader with deep technical background in SQL, Python, and Roadmunk. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "Product Owner",
+      "title": "Product Owner",
+      "start_date": "2023-01",
+      "end_date": "Present",
+      "duration": "2023-01 – Present",
+      "duration_months": 38,
+      "description": "Implemented A/B testing using Roadmunk, running 50000+ experiments\nLed product launches using Roadmunk, achieving 100+ signups\nImplemented product analytics using Amplitude, tracking 500+ metrics\nLed product development using Amplitude, launching features used by 100000+ users",
+      "technologies": [
+        "Zoom",
+        "Amplitude",
+        "R",
+        "Roadmunk"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "VP of Product",
+      "title": "VP of Product",
+      "start_date": "2019-09",
+      "end_date": "2022-11",
+      "duration": "2019-09 – 2022-11",
+      "duration_months": 38,
+      "description": "Led agile product development using R, delivering 10000+ sprints\nLed product development using BigQuery, launching features used by 10000+ users\nLed agile product development using BigQuery, delivering 100000+ sprints\nConducted user research using R, interviewing 50000+ users",
+      "technologies": [
+        "JavaScript",
+        "R",
+        "Python",
+        "BigQuery"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Technical PM",
+      "title": "Technical PM",
+      "start_date": "2016-08",
+      "end_date": "2019-03",
+      "duration": "2016-08 – 2019-03",
+      "duration_months": 31,
+      "description": "Conducted user research using Miro, interviewing 100000+ users\nImplemented product analytics using Hotjar, tracking 1000+ metrics\nDeveloped OKR tracking using GCP, achieving 17% of quarterly goals",
+      "technologies": [
+        "R",
+        "GCP",
+        "Miro",
+        "Figma",
+        "Hotjar",
+        "Confluence"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Roadmunk",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Productboard",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zoom",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tableau",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Mixpanel",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Roadmap Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "User Research",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Product Discovery",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kanban",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Amplitude",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Hotjar",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Implemented OKR Tracking using SQL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Productboard",
+        "Python",
+        "SQL"
+      ],
+      "url": "https://github.com/jacobpearson/token-bucket-limiter",
+      "date": "2021"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Designed and implemented Feature Prioritization with Python, integrating with Roadmunk for seamless data flow",
+      "technologies": [
+        "Python",
+        "Productboard",
+        "Roadmunk"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "PMP - Project Management Professional",
+      "issuer": "PMI",
+      "date": "2019",
+      "credential_id": "FK33BM42"
+    },
+    {
+      "name": "CSPO - Certified Scrum Product Owner",
+      "issuer": "Scrum Alliance",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ryan, Cohen and Weiss Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Python",
+    "Roadmunk",
+    "Productboard",
+    "Zoom",
+    "Tableau",
+    "Mixpanel",
+    "BigQuery",
+    "MySQL",
+    "Snowflake",
+    "PostgreSQL",
+    "GCP",
+    "Azure",
+    "Roadmap Planning",
+    "User Research",
+    "A/B Testing",
+    "Product Discovery",
+    "Kanban"
+  ],
+  "companies": [
+    "CloudNova",
+    "Microsoft",
+    "Stripe"
+  ],
+  "job_titles": [
+    "Product Owner",
+    "VP of Product",
+    "Technical PM"
+  ],
+  "universities": [
+    "University of Michigan"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 787,
+    "tier": "T1",
+    "domain": "product_management",
+    "generated_at": "2026-03-18T12:43:53.351432",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "full_name": "Margaret Meyers",
+  "email": "margaret.meyers@yahoo.com",
+  "location": "Ayalashire, UK",
+  "years_of_experience": 8.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Margaret Meyers",
+    "email": "margaret.meyers@yahoo.com",
+    "phone": "759-994-8482x75965",
+    "location": "Ayalashire, UK",
+    "linkedin_url": "https://linkedin.com/in/margaret-meyers",
+    "github_url": "https://github.com/margaretmeyers",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 9 years driving technical strategy and team excellence. Expert in Bash, Rust, HCL with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Created monitoring and alerting system using Terraform, reducing MTTR by 27%\nBuilt CI/CD pipelines using ArgoCD, reducing deployment time from 8s to 130ms",
+      "technologies": [
+        "PagerDuty",
+        "Buildah",
+        "Terraform",
+        "ArgoCD",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2019-10",
+      "end_date": "2023-02",
+      "duration": "2019-10 – 2023-02",
+      "duration_months": 40,
+      "description": "Optimized cloud infrastructure using Linode, reducing costs by 36%\nCreated monitoring and alerting system using Chaos Engineering, reducing MTTR by 38%\nEstablished chaos engineering practices using Chaos Engineering, improving system resilience",
+      "technologies": [
+        "Alibaba Cloud",
+        "Linode",
+        "Chaos Engineering",
+        "Infrastructure as Code",
+        "Jenkins",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-11",
+      "end_date": "2019-10",
+      "duration": "2016-11 – 2019-10",
+      "duration_months": 35,
+      "description": "Built CI/CD pipelines using Datadog, reducing deployment time from 10s to 62ms\nEstablished GitOps workflows using Datadog, improving deployment frequency by 50%",
+      "technologies": [
+        "Datadog",
+        "Envoy",
+        "Hetzner"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.03",
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Developed GitOps Workflow using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Bash",
+        "Rust",
+        "HCL"
+      ],
+      "url": "https://github.com/margaretmeyers/schema-validator",
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2023",
+      "credential_id": "AG41ZW30"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Behavior instead detail should possible hour defense blue contain\" — EMNLP 2025",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Rust",
+    "HCL",
+    "Python",
+    "YAML",
+    "Crossplane",
+    "CDK",
+    "CloudFormation",
+    "Ansible",
+    "Helm",
+    "Buildah",
+    "Istio",
+    "Kubernetes",
+    "K3s",
+    "Envoy",
+    "CircleCI",
+    "GitLab CI",
+    "Argo Workflows",
+    "Jenkins",
+    "Opsgenie",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Grafana",
+    "Datadog",
+    "Alibaba Cloud",
+    "DigitalOcean",
+    "Linode",
+    "AWS",
+    "Azure",
+    "MLflow",
+    " Triton Inference Server",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "MLOps",
+    "GitOps"
+  ],
+  "companies": [
+    "CodeCraft Studios",
+    "DataPulse",
+    "InfraCore"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3541,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:09:52.550095",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

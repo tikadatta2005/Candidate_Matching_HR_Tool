@@ -1,0 +1,311 @@
+{
+  "full_name": "Tanner Moon",
+  "email": "tanner.moon@yahoo.com",
+  "location": "Port Kennethmouth, Japan",
+  "years_of_experience": 6.9,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tanner Moon",
+    "email": "tanner.moon@yahoo.com",
+    "phone": "5363776750",
+    "location": "Port Kennethmouth, Japan",
+    "linkedin_url": "https://linkedin.com/in/tanner-moon",
+    "github_url": "https://github.com/tannermoon",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Bash, YAML, PowerShell with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Designed and implemented infrastructure as code using Linkerd, managing 100+ servers\nBuilt automated backup solution using Crossplane, ensuring 100% data protection\nOptimized cloud infrastructure using Jenkins, reducing costs by 43%\nOptimized cloud infrastructure using Jenkins, reducing costs by 49%",
+      "technologies": [
+        "Oracle Cloud",
+        "Jenkins",
+        "Linkerd",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2022-10",
+      "end_date": "2023-06",
+      "duration": "2022-10 – 2023-06",
+      "duration_months": 8,
+      "description": "Established GitOps workflows using ArgoCD, improving deployment frequency by 69%\nBuilt disaster recovery solution using Linkerd, achieving RTO of 237ms",
+      "technologies": [
+        "Azure",
+        "Linkerd",
+        "MLOps",
+        "ArgoCD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-03",
+      "end_date": "2022-10",
+      "duration": "2019-03 – 2022-10",
+      "duration_months": 43,
+      "description": "Built CI/CD pipelines using Azure, reducing deployment time from 23s to 484ms\nImplemented container orchestration using Azure, managing 5000+ containers",
+      "technologies": [
+        "TorchServe",
+        "Linode",
+        "Terraform",
+        "Azure DevOps",
+        "AWS",
+        "Azure"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": "2.90",
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Necessary push yourself stand owner\" — IEEE 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Game development as hobby",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "YAML",
+    "PowerShell",
+    "Python",
+    "HCL",
+    "CloudFormation",
+    "Terraform",
+    "Pulumi",
+    "Ansible",
+    "Docker",
+    "Kubernetes",
+    "CircleCI",
+    "GitLab CI",
+    "Datadog",
+    "ELK Stack",
+    "VictoriaMetrics",
+    "Prometheus",
+    "GCP",
+    "Hetzner",
+    "Kale",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "MLflow",
+    "TorchServe",
+    "Zero Trust",
+    "Infrastructure as Code",
+    "Platform Engineering"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "Nvidia",
+    "ModelShip"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Cloud Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8615,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:17:00.441258",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "full_name": "Nicole Rosales",
+  "email": "nicole.rosales@outlook.com",
+  "location": "East Lisa, France",
+  "years_of_experience": 0.9,
+  "seniority_level": "intern",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicole Rosales",
+    "email": "nicole.rosales@outlook.com",
+    "phone": "317-645-5393x458",
+    "location": "East Lisa, France",
+    "linkedin_url": "https://linkedin.com/in/nicole-rosales",
+    "github_url": "https://github.com/nicolerosales",
+    "portfolio_url": null
+  },
+  "summary": "Motivated computer science graduate with foundational skills in C#, PHP, Go. Seeking to contribute to innovative projects at Backend Engineering.",
+  "work_experience": [
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Designed and implemented message queue system using DigitalOcean, processing 100000+ messages/hour\nBuilt automated CI/CD pipelines with Elasticsearch, reducing deployment time by 34%\nOptimized database queries using Supabase, improving query performance by 38%",
+      "technologies": [
+        "NestJS",
+        "Supabase",
+        "Fly.io",
+        "Elasticsearch",
+        "Render",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2025",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2025",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Implemented Cache Layer using C#, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "C#",
+        "PHP",
+        "Flask"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Developed Payment Processing System using PHP, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "C#",
+        "Flask",
+        "PHP"
+      ],
+      "url": "https://github.com/nicolerosales/chatbot-framework",
+      "date": "2025"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Message Queue System using ASP.NET, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Flask",
+        "ASP.NET",
+        "PHP"
+      ],
+      "url": "https://github.com/nicolerosales/prompt-playground",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "PHP",
+    "Go",
+    "Flask",
+    "Rails",
+    "ASP.NET",
+    "NestJS",
+    "LlamaIndex",
+    "MySQL",
+    "MongoDB",
+    "Neon",
+    "Git",
+    "Kubernetes",
+    "Docker",
+    "Helm",
+    "Fly.io",
+    "AWS",
+    "Vercel",
+    "Render",
+    "Cloudflare",
+    "AWS Bedrock",
+    "Anthropic",
+    "Hugging Face",
+    "Claude API",
+    "Scrum",
+    "REST API Design"
+  ],
+  "companies": [
+    "Amazon"
+  ],
+  "job_titles": [
+    "AI Engineer"
+  ],
+  "universities": [
+    "Tsinghua University",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4782,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:23:47.058967",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

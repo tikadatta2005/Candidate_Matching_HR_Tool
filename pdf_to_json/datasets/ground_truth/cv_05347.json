@@ -1,0 +1,303 @@
+{
+  "full_name": "Debra Thomas",
+  "email": "debra.thomas@yahoo.com",
+  "location": "Vanessachester, India",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Debra Thomas",
+    "email": "debra.thomas@yahoo.com",
+    "phone": "558.814.9117x1599",
+    "location": "Vanessachester, India",
+    "linkedin_url": "https://linkedin.com/in/debra-thomas",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Python, MATLAB, SQL.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Implemented NLP solution using JAX, processing 100000+ text documents daily\nBuilt real-time analytics dashboard using MLflow, used by 100000+ stakeholders\nDesigned data warehousing solution using OpenCV, enabling analytics on 100+ records\nBuilt end-to-end ML pipeline using MongoDB, processing 10000+ samples daily",
+      "technologies": [
+        "MLflow",
+        "OpenCV",
+        "MongoDB",
+        "JAX"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2019-06",
+      "end_date": "2021-05",
+      "duration": "2019-06 – 2021-05",
+      "duration_months": 23,
+      "description": "Created recommendation system using DVC, increasing user engagement by 59%\nDeveloped data visualization tools using NLP, used by 500+ analysts\nDeveloped ML models using Pinecone, improving prediction accuracy by 68%\nCreated feature engineering pipeline using NLP, reducing preprocessing time by 61%",
+      "technologies": [
+        "PostgreSQL",
+        "Pinecone",
+        "NLP",
+        "DVC"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "M.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "UT Austin",
+      "university": "UT Austin",
+      "degree": "M.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": "3.08",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented Data Quality Monitor with SQL, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "SQL",
+        "Julia",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Implemented Data Warehouse using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "SQL",
+        "MATLAB",
+        "Python"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented Anomaly Detection System with Python, integrating with Julia for seamless data flow",
+      "technologies": [
+        "Python",
+        "SQL",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "MATLAB",
+    "SQL",
+    "Julia",
+    "Go",
+    "Keras",
+    "JAX",
+    "OpenCV",
+    "LangChain",
+    "Airflow",
+    "Pandas",
+    "Dagster",
+    "Dask",
+    "Neo4j",
+    "MongoDB",
+    "Azure ML",
+    "AWS SageMaker",
+    "GCP Vertex AI",
+    "Bedrock",
+    "Computer Vision",
+    "Prompt Engineering",
+    "Deep Learning"
+  ],
+  "companies": [
+    "DeployFast",
+    "Supabase"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "UT Austin"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5347,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:28:57.877935",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

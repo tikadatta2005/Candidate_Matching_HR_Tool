@@ -1,0 +1,296 @@
+{
+  "full_name": "Kyle Smith",
+  "email": "kyle.smith@gmail.com",
+  "location": "Mathisfort, UK",
+  "years_of_experience": 8.8,
+  "seniority_level": "lead",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kyle Smith",
+    "email": "kyle.smith@gmail.com",
+    "phone": "+1-873-628-8573",
+    "location": "Mathisfort, UK",
+    "linkedin_url": "https://linkedin.com/in/kyle-smith",
+    "github_url": "https://github.com/kylesmith",
+    "portfolio_url": null
+  },
+  "summary": "Lead frontend engineering professional with 9 years driving technical strategy and team excellence. Expert in CSS, TypeScript, Dart with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "React Developer",
+      "title": "React Developer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Improved website accessibility score to 19% using Astro\nBuilt real-time collaboration features using Python, serving 100000+ concurrent users",
+      "technologies": [
+        "HTML",
+        "Prettier",
+        "Netlify",
+        "Progressive Web Apps",
+        "Python",
+        "Astro"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "UI Engineer",
+      "title": "UI Engineer",
+      "start_date": "2018-11",
+      "end_date": "2023-02",
+      "duration": "2018-11 – 2023-02",
+      "duration_months": 51,
+      "description": "Developed responsive web applications using React, improving page load time by 26%\nBuilt reusable component library using Accessibility (WCAG), used by 5000+ developers\nDeveloped responsive web applications using Cypress, improving page load time by 21%\nImplemented state management solution using Webpack, reducing API calls by 69%",
+      "technologies": [
+        "Cypress",
+        "Webpack",
+        "React",
+        "Astro",
+        "Accessibility (WCAG)",
+        "Render"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "React Developer",
+      "title": "React Developer",
+      "start_date": "2016-06",
+      "end_date": "2018-05",
+      "duration": "2016-06 – 2018-05",
+      "duration_months": 23,
+      "description": "Developed responsive web applications using Material UI, improving page load time by 65%\nDeveloped responsive web applications using Firebase, improving page load time by 33%\nImplemented state management solution using Firebase, reducing API calls by 60%",
+      "technologies": [
+        "Material UI",
+        "MongoDB",
+        "Storybook",
+        "Firebase",
+        "Angular"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2017",
+      "gpa": "3.81",
+      "activities": "Web Development Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "CSS",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tailwind CSS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vue.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Next.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Remix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Astro",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vite",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Storybook",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Progressive Web Apps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Angular",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed React Component Library leveraging CSS microservices architecture with Next.js for caching",
+      "technologies": [
+        "CSS",
+        "Vue.js",
+        "Next.js"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed E-commerce Platform leveraging Astro microservices architecture with Dart for caching",
+      "technologies": [
+        "CSS",
+        "Dart",
+        "Astro"
+      ],
+      "url": "https://github.com/kylesmith/deployment-dashboard",
+      "date": "2020"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Created Dashboard Application leveraging Remix for core functionality and Astro for optimization",
+      "technologies": [
+        "Remix",
+        "Astro",
+        "Next.js"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "CSS",
+    "TypeScript",
+    "Dart",
+    "JavaScript",
+    "Tailwind CSS",
+    "Vue.js",
+    "Next.js",
+    "Remix",
+    "Astro",
+    "Playwright",
+    "Vite",
+    "Storybook",
+    "MongoDB",
+    "PostgreSQL",
+    "Vercel",
+    "Netlify",
+    "AWS Amplify",
+    "Render",
+    "Progressive Web Apps",
+    "Responsive Design"
+  ],
+  "companies": [
+    "Spotify",
+    "PipelineIO",
+    "Block"
+  ],
+  "job_titles": [
+    "React Developer",
+    "UI Engineer",
+    "React Developer"
+  ],
+  "universities": [
+    "TU Delft"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7804,
+    "tier": "T4",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T14:00:06.508972",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "full_name": "Larry Hart",
+  "email": "larry.hart@hart.dev",
+  "location": "Dixonborough, Brazil",
+  "years_of_experience": 11.6,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Larry Hart",
+    "email": "larry.hart@hart.dev",
+    "phone": "721-248-5344x4287",
+    "location": "Dixonborough, Brazil",
+    "linkedin_url": "https://linkedin.com/in/larry-hart",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 12 years driving technical strategy and team excellence. Expert in Python, Go, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-10",
+      "end_date": "Present",
+      "duration": "2023-10 – Present",
+      "duration_months": 29,
+      "description": "Built CI/CD pipelines using Prometheus, reducing deployment time from 18s to 278ms\nImplemented log aggregation using Podman, processing 10000+ logs/day",
+      "technologies": [
+        "Incident Management",
+        "Prometheus",
+        "Podman"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-09",
+      "end_date": "2023-08",
+      "duration": "2020-09 – 2023-08",
+      "duration_months": 35,
+      "description": "Built automated backup solution using GitHub Actions, ensuring 50000% data protection\nDesigned and implemented infrastructure as code using Go, managing 10000+ servers\nImplemented container orchestration using Linkerd, managing 100+ containers",
+      "technologies": [
+        "Go",
+        "Linkerd",
+        "GitHub Actions",
+        "Tekton",
+        "Argo Workflows",
+        "Datadog"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2016-04",
+      "end_date": "2020-06",
+      "duration": "2016-04 – 2020-06",
+      "duration_months": 50,
+      "description": "Implemented security scanning using Kubernetes, identifying 100+ vulnerabilities\nOptimized cloud infrastructure using Rust, reducing costs by 36%\nCreated monitoring and alerting system using Rust, reducing MTTR by 46%\nCreated self-service provisioning portal using Crossplane, serving 500+ engineers",
+      "technologies": [
+        "Rust",
+        "Kubernetes",
+        "Crossplane",
+        "SRE Practices",
+        "PagerDuty",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2013-11",
+      "end_date": "2015-12",
+      "duration": "2013-11 – 2015-12",
+      "duration_months": 25,
+      "description": "Optimized cloud infrastructure using TensorFlow Serving, reducing costs by 22%\nCreated monitoring and alerting system using TensorFlow Serving, reducing MTTR by 61%\nDesigned and implemented infrastructure as code using Azure DevOps, managing 50000+ servers",
+      "technologies": [
+        "Azure DevOps",
+        "Tekton",
+        "MLOps",
+        "TensorFlow Serving"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Designed Secrets Management leveraging Rust microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed Auto-scaling Solution leveraging Rust microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Reading sci-fi novels",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Rust",
+    "Pulumi",
+    "CDK",
+    "Envoy",
+    "Docker",
+    "Buildah",
+    "Tekton",
+    "Jenkins",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Azure DevOps",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Datadog",
+    "Grafana",
+    "Thanos",
+    "GCP",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Linode",
+    "Seldon",
+    "Kubeflow",
+    "Incident Management",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "MLOps"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Notion",
+    "Vercel",
+    "Twilio"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "SRE",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7716,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:58:03.455011",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

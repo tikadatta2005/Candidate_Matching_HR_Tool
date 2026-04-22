@@ -1,0 +1,276 @@
+{
+  "full_name": "Gary Barnes",
+  "email": "gary.barnes@yahoo.com",
+  "location": "Wallacestad, Australia",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Gary Barnes",
+    "email": "gary.barnes@yahoo.com",
+    "phone": "(584)806-1632",
+    "location": "Wallacestad, Australia",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven data science / ml / ai professional with 4 years of experience designing and implementing scalable solutions using Scala, SQL, Go. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2025-06",
+      "end_date": "Present",
+      "duration": "2025-06 – Present",
+      "duration_months": 9,
+      "description": "Designed data warehousing solution using Pinecone, enabling analytics on 1000+ records\nBuilt real-time analytics dashboard using Feature Engineering, used by 100000+ stakeholders\nCreated recommendation system using Feature Engineering, increasing user engagement by 67%\nDeveloped computer vision models using ChromaDB, achieving 46% accuracy",
+      "technologies": [
+        "Pinecone",
+        "ChromaDB",
+        "Feature Engineering",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-11",
+      "end_date": "2025-03",
+      "duration": "2022-11 – 2025-03",
+      "duration_months": 28,
+      "description": "Built end-to-end ML pipeline using LLM Evaluation, processing 100000+ samples daily\nBuilt ML model serving infrastructure using Snowflake, handling 500+ predictions/day\nImplemented A/B testing framework using MLflow, running 100000+ experiments",
+      "technologies": [
+        "MLflow",
+        "Snowflake",
+        "ChromaDB",
+        "NLP",
+        "LLM Evaluation",
+        "LightGBM"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-01",
+      "end_date": "2022-05",
+      "duration": "2021-01 – 2022-05",
+      "duration_months": 16,
+      "description": "Implemented NLP solution using Pinecone, processing 10000+ text documents daily\nImplemented A/B testing framework using Keras, running 100000+ experiments\nBuilt end-to-end ML pipeline using Kubeflow, processing 50000+ samples daily\nBuilt ML model serving infrastructure using Pinecone, handling 500+ predictions/day",
+      "technologies": [
+        "Keras",
+        "Pinecone",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "M.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Predictive Analytics Platform using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "SQL",
+        "Go",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built Anomaly Detection System with SQL and Scala, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "SQL",
+        "Scala"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Feature Store with SQL and Scala, serving 10,000+ daily active users",
+      "technologies": [
+        "MATLAB",
+        "Scala",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "TensorFlow Developer Certificate",
+      "issuer": "Google",
+      "date": "2020",
+      "credential_id": "WQ72BD98"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Fear region same new quality\" — EMNLP 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "SQL",
+    "Go",
+    "MATLAB",
+    "OpenCV",
+    "Keras",
+    "Dask",
+    "DVC",
+    "Kubeflow",
+    "Airflow",
+    "ChromaDB",
+    "MongoDB",
+    "Pinecone",
+    "GCP Vertex AI",
+    "Lambda Labs",
+    "Fine-tuning",
+    "A/B Testing"
+  ],
+  "companies": [
+    "Cloudflare",
+    "DeployFast",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "LLM Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4364,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:19:08.626722",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

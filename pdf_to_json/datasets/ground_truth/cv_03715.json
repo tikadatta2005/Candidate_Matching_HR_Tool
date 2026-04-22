@@ -1,0 +1,286 @@
+{
+  "full_name": "Amanda Gordon",
+  "email": "amanda.gordon@gmail.com",
+  "location": "East Scottland, UK",
+  "years_of_experience": 7.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Amanda Gordon",
+    "email": "amanda.gordon@gmail.com",
+    "phone": "610-773-5527",
+    "location": "East Scottland, UK",
+    "linkedin_url": "https://linkedin.com/in/amanda-gordon",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Rust, Bash, YAML with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Created self-service provisioning portal using Rust, serving 100+ engineers\nBuilt disaster recovery solution using GitLab CI, achieving RTO of 66ms\nImplemented security scanning using CDK, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "PowerShell",
+        "CDK",
+        "Rust",
+        "GitLab CI"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-02",
+      "end_date": "2022-10",
+      "duration": "2022-02 – 2022-10",
+      "duration_months": 8,
+      "description": "Built CI/CD pipelines using SRE Practices, reducing deployment time from 25s to 76ms\nEstablished GitOps workflows using Crossplane, improving deployment frequency by 64%",
+      "technologies": [
+        "Datadog",
+        "Linode",
+        "Crossplane",
+        "PagerDuty",
+        "SRE Practices"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-02",
+      "end_date": "2021-12",
+      "duration": "2018-02 – 2021-12",
+      "duration_months": 46,
+      "description": "Implemented log aggregation using Crossplane, processing 100000+ logs/day\nCreated monitoring and alerting system using CloudFormation, reducing MTTR by 55%",
+      "technologies": [
+        "Crossplane",
+        "Terraform",
+        "CloudFormation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Tech.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.43",
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed Container Registry leveraging YAML microservices architecture with Go for caching",
+      "technologies": [
+        "Go",
+        "YAML",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "YAML",
+    "PowerShell",
+    "Go",
+    "ArgoCD",
+    "Helm",
+    "Pulumi",
+    "Istio",
+    "Podman",
+    "Buildah",
+    "Argo Workflows",
+    "Azure DevOps",
+    "ELK Stack",
+    "Opsgenie",
+    "Azure",
+    "Oracle Cloud",
+    "MLflow",
+    "Kubeflow",
+    "Chaos Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "Microsoft",
+    "Anthropic",
+    "ParseLab"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "Platform Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Columbia University",
+    "McGill University"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3715,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:11:49.426821",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

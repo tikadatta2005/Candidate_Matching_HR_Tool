@@ -1,0 +1,336 @@
+{
+  "full_name": "Kathleen Anthony",
+  "email": "kathleen.anthony@yahoo.com",
+  "location": "Richardtown, France",
+  "years_of_experience": 6.6,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kathleen Anthony",
+    "email": "kathleen.anthony@yahoo.com",
+    "phone": "537-251-0520x0229",
+    "location": "Richardtown, France",
+    "linkedin_url": "https://linkedin.com/in/kathleen-anthony",
+    "github_url": "https://github.com/kathleenanthony",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, HCL, and Terraform. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Implemented container orchestration using PagerDuty, managing 10000+ containers\nImplemented security scanning using VictoriaMetrics, identifying 10000+ vulnerabilities\nImplemented security scanning using PagerDuty, identifying 500+ vulnerabilities",
+      "technologies": [
+        "PagerDuty",
+        "Linode",
+        "AWS",
+        "Crossplane",
+        "CircleCI",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-04",
+      "end_date": "2023-12",
+      "duration": "2022-04 – 2023-12",
+      "duration_months": 20,
+      "description": "Implemented log aggregation using Go, processing 5000+ logs/day\nBuilt disaster recovery solution using Chaos Engineering, achieving RTO of 240ms\nBuilt disaster recovery solution using Go, achieving RTO of 155ms",
+      "technologies": [
+        "SRE Practices",
+        "Linode",
+        "Go",
+        "MLOps",
+        "Chaos Engineering",
+        "GitLab CI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-07",
+      "end_date": "2022-04",
+      "duration": "2019-07 – 2022-04",
+      "duration_months": 33,
+      "description": "Optimized cloud infrastructure using Oracle Cloud, reducing costs by 19%\nDesigned and implemented infrastructure as code using Oracle Cloud, managing 100000+ servers\nImplemented container orchestration using DigitalOcean, managing 100+ containers\nEstablished chaos engineering practices using Oracle Cloud, improving system resilience",
+      "technologies": [
+        "Jenkins",
+        "ArgoCD",
+        "DigitalOcean",
+        "Oracle Cloud",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sloan, Williams and Beasley Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Capital little attack case order\" — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "Terraform",
+    "CloudFormation",
+    "CDK",
+    "Helm",
+    "Crossplane",
+    "Linkerd",
+    "Podman",
+    "Skopeo",
+    "K3s",
+    "Envoy",
+    "Tekton",
+    "CircleCI",
+    "GitHub Actions",
+    "Thanos",
+    "Grafana",
+    "PagerDuty",
+    "DigitalOcean",
+    "AWS",
+    "TorchServe",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "Seldon",
+    "Kale",
+    "MLOps",
+    "GitOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Shopify",
+    "Datadog",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Release Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "University of Toronto",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9017,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:20:52.253123",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "full_name": "Tamara Morse",
+  "email": "tamara.morse@morse.dev",
+  "location": "North Jamesberg, Germany",
+  "years_of_experience": 6.7,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tamara Morse",
+    "email": "tamara.morse@morse.dev",
+    "phone": "445-650-3424x898",
+    "location": "North Jamesberg, Germany",
+    "linkedin_url": "https://linkedin.com/in/tamara-morse",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Python, Node.js, Kotlin with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-07",
+      "end_date": "Present",
+      "duration": "2022-07 – Present",
+      "duration_months": 44,
+      "description": "Designed and implemented microservices architecture using DigitalOcean, handling 10000+ concurrent users\nImplemented caching layer with C#, reducing database load by 37%",
+      "technologies": [
+        "DigitalOcean",
+        "C#",
+        "PlanetScale"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2019-07",
+      "end_date": "2022-07",
+      "duration": "2019-07 – 2022-07",
+      "duration_months": 36,
+      "description": "Implemented caching layer with Heroku, reducing database load by 22%\nDeveloped real-time data processing pipeline using Vercel, handling 50000+ requests/second\nBuilt automated CI/CD pipelines with Heroku, reducing deployment time by 54%",
+      "technologies": [
+        "Git",
+        "Neon",
+        "Vercel",
+        "Heroku",
+        "TDD"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "M.Sc.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed and implemented REST API Framework with FastAPI, integrating with Node.js for seamless data flow",
+      "technologies": [
+        "Node.js",
+        "Python",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Developed Microservices Platform using TypeScript, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Kotlin",
+        "TypeScript",
+        "Actix"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Node.js",
+    "Kotlin",
+    "TypeScript",
+    "FastAPI",
+    "Actix",
+    "SQLite",
+    "PlanetScale",
+    "MongoDB",
+    "Cassandra",
+    "Neon",
+    "Helm",
+    "Jenkins",
+    "gRPC",
+    "Railway",
+    "AWS",
+    "Fly.io",
+    "GCP",
+    "OpenAI API",
+    "Azure OpenAI",
+    "GraphQL",
+    "RAG Architecture",
+    "Microservices",
+    "Event-Driven Architecture",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Microsoft",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6462,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:37:44.237065",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

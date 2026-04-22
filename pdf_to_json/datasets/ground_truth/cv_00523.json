@@ -1,0 +1,297 @@
+{
+  "full_name": "William Walton",
+  "email": "william.walton@gmail.com",
+  "location": "Lake Dylanburgh, UAE",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "William Walton",
+    "email": "william.walton@gmail.com",
+    "phone": "(450)914-2576",
+    "location": "Lake Dylanburgh, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/williamwalton",
+    "portfolio_url": null
+  },
+  "summary": "Lead frontend engineering professional with 8 years driving technical strategy and team excellence. Expert in TypeScript, CSS, Dart with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Built reusable component library using ESLint, used by 100+ developers\nCreated accessible UI components using Accessibility (WCAG), achieving WCAG AA compliance\nBuilt interactive data visualizations using Git, serving 10000+ daily users",
+      "technologies": [
+        "ESLint",
+        "Angular",
+        "Remix",
+        "CSS",
+        "Git",
+        "Accessibility (WCAG)"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2021-11",
+      "end_date": "2023-07",
+      "duration": "2021-11 – 2023-07",
+      "duration_months": 20,
+      "description": "Built reusable component library using PostgreSQL, used by 100000+ developers\nOptimized frontend bundle size using IndexedDB, reducing load time by 35%",
+      "technologies": [
+        "Git",
+        "Python",
+        "IndexedDB",
+        "PostgreSQL",
+        "Responsive Design",
+        "Tailwind CSS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2017-06",
+      "end_date": "2021-11",
+      "duration": "2017-06 – 2021-11",
+      "duration_months": 53,
+      "description": "Integrated third-party APIs using Figma, reducing integration time by 33%\nOptimized frontend bundle size using Webpack, reducing load time by 27%\nDeveloped responsive web applications using ESLint, improving page load time by 64%",
+      "technologies": [
+        "ESLint",
+        "Webpack",
+        "Vercel",
+        "Next.js",
+        "PostgreSQL",
+        "Figma"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Design Team Lead"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CSS",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HTML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vue.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bootstrap",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Svelte",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Material UI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Astro",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ESLint",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prettier",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Progressive Web Apps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Angular",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented UI Design System using Vue.js, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Vue.js",
+        "Bootstrap",
+        "Astro"
+      ],
+      "url": "https://github.com/williamwalton/pdf-parser-toolkit",
+      "date": "2020"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Built Progressive Web App with Material UI and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "Material UI",
+        "HTML"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Designed Form Builder leveraging Python microservices architecture with Astro for caching",
+      "technologies": [
+        "Python",
+        "Astro",
+        "HTML"
+      ],
+      "url": "https://github.com/williamwalton/real-time-analytics-engine",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "CSS",
+    "Dart",
+    "Python",
+    "HTML",
+    "Vue.js",
+    "Bootstrap",
+    "Svelte",
+    "Material UI",
+    "Astro",
+    "ESLint",
+    "Prettier",
+    "PostgreSQL",
+    "MongoDB",
+    "Supabase",
+    "Netlify",
+    "Cloudflare Pages",
+    "AWS Amplify",
+    "Agile",
+    "Progressive Web Apps"
+  ],
+  "companies": [
+    "Airbnb",
+    "CodeCraft Studios",
+    "Datadog"
+  ],
+  "job_titles": [
+    "Full-Stack Developer",
+    "Frontend Developer",
+    "Frontend Developer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 523,
+    "tier": "T1",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T12:41:40.347093",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

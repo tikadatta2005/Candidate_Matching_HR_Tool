@@ -1,0 +1,302 @@
+{
+  "full_name": "Jessica Davis",
+  "email": "jessica.davis@yahoo.com",
+  "location": "West Charles, UK",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jessica Davis",
+    "email": "jessica.davis@yahoo.com",
+    "phone": "725-385-7934x7097",
+    "location": "West Charles, UK",
+    "linkedin_url": null,
+    "github_url": "https://github.com/jessicadavis",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in C#, Python, and Cypress. 6 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2025-03",
+      "end_date": "Present",
+      "duration": "2025-03 – Present",
+      "duration_months": 12,
+      "description": "Developed API testing framework using GCP, testing 50000+ endpoints\nImplemented shift-left testing using PyTest, reducing bug escape rate by 54%\nImplemented shift-left testing using PyTest, reducing bug escape rate by 34%",
+      "technologies": [
+        "PostgreSQL",
+        "Python",
+        "Docker",
+        "Redis",
+        "GCP",
+        "PyTest"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "SDET",
+      "title": "SDET",
+      "start_date": "2023-02",
+      "end_date": "2025-01",
+      "duration": "2023-02 – 2025-01",
+      "duration_months": 23,
+      "description": "Built mobile testing automation using Playwright, testing on 1000+ devices\nCreated performance testing suite using TDD, identifying 500+ bottlenecks",
+      "technologies": [
+        "TDD",
+        "Playwright",
+        "Selenium"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Nvidia",
+      "organization": "Nvidia",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2019-11",
+      "end_date": "2022-08",
+      "duration": "2019-11 – 2022-08",
+      "duration_months": 33,
+      "description": "Implemented CI/CD testing using Jira, catching 100+ defects pre-production\nBuilt security testing automation using Java, finding 1000+ vulnerabilities",
+      "technologies": [
+        "Jira",
+        "Java",
+        "Azure",
+        "Git",
+        "BDD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": "3.89",
+      "activities": "Quality Assurance"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.41",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented Regression Suite with Playwright, integrating with Python for seamless data flow",
+      "technologies": [
+        "Selenium",
+        "Playwright",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Built CI/CD Testing using C# and Playwright, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "C#",
+        "TestNG",
+        "Playwright"
+      ],
+      "url": "https://github.com/jessicadavis/code-review-bot",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Python",
+    "Cypress",
+    "Playwright",
+    "TestNG",
+    "Selenium",
+    "Postman",
+    "Docker",
+    "MongoDB",
+    "PostgreSQL",
+    "Redis",
+    "MySQL",
+    "GCP",
+    "Azure",
+    "AWS",
+    "Agile Testing",
+    "Performance Testing",
+    "BDD",
+    "Security Testing"
+  ],
+  "companies": [
+    "Spotify",
+    "OpenAI",
+    "Nvidia"
+  ],
+  "job_titles": [
+    "SDET",
+    "SDET",
+    "Test Automation Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4883,
+    "tier": "T2",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:24:55.936241",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

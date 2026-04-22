@@ -1,0 +1,388 @@
+{
+  "full_name": "Troy Moss",
+  "email": "troy.moss@outlook.com",
+  "location": "Port Daniel, Australia",
+  "years_of_experience": 7.4,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Troy Moss",
+    "email": "troy.moss@outlook.com",
+    "phone": "797.311.3810",
+    "location": "Port Daniel, Australia",
+    "linkedin_url": "https://linkedin.com/in/troy-moss",
+    "github_url": "https://github.com/troymoss",
+    "portfolio_url": null
+  },
+  "summary": "Senior devops / sre / mlops engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Bash, HCL, Python with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-11",
+      "end_date": "Present",
+      "duration": "2024-11 – Present",
+      "duration_months": 16,
+      "description": "Established chaos engineering practices using Linkerd, improving system resilience\nImplemented container orchestration using YAML, managing 10000+ containers\nImplemented log aggregation using YAML, processing 5000+ logs/day\nCreated self-service provisioning portal using YAML, serving 50000+ engineers",
+      "technologies": [
+        "YAML",
+        "K3s",
+        "Go",
+        "Linkerd"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-11",
+      "end_date": "2024-06",
+      "duration": "2022-11 – 2024-06",
+      "duration_months": 19,
+      "description": "Built automated backup solution using Thanos, ensuring 500% data protection\nBuilt CI/CD pipelines using Skopeo, reducing deployment time from 23s to 457ms\nEstablished GitOps workflows using Istio, improving deployment frequency by 59%",
+      "technologies": [
+        "Ansible",
+        "Thanos",
+        "Istio",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-10",
+      "end_date": "2022-06",
+      "duration": "2020-10 – 2022-06",
+      "duration_months": 20,
+      "description": "Implemented log aggregation using MLOps, processing 5000+ logs/day\nOptimized cloud infrastructure using Helm, reducing costs by 32%\nDesigned and implemented infrastructure as code using Thanos, managing 50000+ servers\nBuilt automated backup solution using Chaos Engineering, ensuring 10000% data protection",
+      "technologies": [
+        "Thanos",
+        "Chaos Engineering",
+        "Helm",
+        "MLOps",
+        "VictoriaMetrics"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-07",
+      "end_date": "2020-05",
+      "duration": "2017-07 – 2020-05",
+      "duration_months": 34,
+      "description": "Built automated backup solution using Infrastructure as Code, ensuring 100000% data protection\nOptimized cloud infrastructure using Go, reducing costs by 46%\nImplemented container orchestration using Buildah, managing 1000+ containers",
+      "technologies": [
+        "Infrastructure as Code",
+        "Buildah",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.96",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.03",
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed and implemented Infrastructure as Code with Bash, integrating with HCL for seamless data flow",
+      "technologies": [
+        "Python",
+        "Bash",
+        "HCL"
+      ],
+      "url": "https://github.com/troymoss/chatbot-framework",
+      "date": "2023"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Designed and implemented Kubernetes Cluster with HCL, integrating with Bash for seamless data flow",
+      "technologies": [
+        "HCL",
+        "Python",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Kubernetes Cluster leveraging Python microservices architecture with Bash for caching",
+      "technologies": [
+        "HCL",
+        "Python",
+        "Bash"
+      ],
+      "url": "https://github.com/troymoss/autoscale-monitor",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2024",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Python",
+    "Terraform",
+    "Crossplane",
+    "Pulumi",
+    "ArgoCD",
+    "Kubernetes",
+    "Istio",
+    "K3s",
+    "GitLab CI",
+    "Azure DevOps",
+    "CircleCI",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Linode",
+    "AWS",
+    "GCP",
+    "Alibaba Cloud",
+    "Hetzner",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "TorchServe",
+    "MLflow",
+    "Seldon",
+    "GitOps",
+    "Incident Management",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Uber",
+    "DataPulse",
+    "Google",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "University of Washington",
+    "UC Berkeley"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8989,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:20:35.471438",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

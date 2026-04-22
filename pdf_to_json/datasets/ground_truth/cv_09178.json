@@ -1,0 +1,374 @@
+{
+  "full_name": "Angela Shelton",
+  "email": "angela.shelton@yahoo.com",
+  "location": "New Jennifer, France",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Angela Shelton",
+    "email": "angela.shelton@yahoo.com",
+    "phone": "580.642.9084x184",
+    "location": "New Jennifer, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/angelashelton",
+    "portfolio_url": "https://angelashelton.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in Bash, PowerShell, ArgoCD with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Established GitOps workflows using Hetzner, improving deployment frequency by 65%\nCreated monitoring and alerting system using Alibaba Cloud, reducing MTTR by 21%\nImplemented log aggregation using Alibaba Cloud, processing 5000+ logs/day",
+      "technologies": [
+        "PowerShell",
+        "Hetzner",
+        "Podman",
+        "PagerDuty",
+        "Buildah",
+        "Alibaba Cloud"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-01",
+      "end_date": "2023-11",
+      "duration": "2021-01 – 2023-11",
+      "duration_months": 34,
+      "description": "Built automated backup solution using Zero Trust, ensuring 100000% data protection\nImplemented container orchestration using Kubeflow, managing 5000+ containers\nImplemented security scanning using Kubeflow, identifying 5000+ vulnerabilities\nBuilt disaster recovery solution using Kubeflow, achieving RTO of 433ms",
+      "technologies": [
+        "MLOps",
+        "Kubeflow",
+        "Zero Trust"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-01",
+      "end_date": "2020-09",
+      "duration": "2020-01 – 2020-09",
+      "duration_months": 8,
+      "description": "Implemented container orchestration using Skopeo, managing 5000+ containers\nEstablished GitOps workflows using Infrastructure as Code, improving deployment frequency by 64%\nImplemented security scanning using Crossplane, identifying 100000+ vulnerabilities\nImplemented security scanning using Infrastructure as Code, identifying 1000+ vulnerabilities",
+      "technologies": [
+        "GitLab CI",
+        "Thanos",
+        "Crossplane",
+        "Infrastructure as Code",
+        "Skopeo",
+        "SRE Practices"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.A.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.79",
+      "activities": null
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2020",
+      "gpa": "3.58",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Ray, Brown and Ramirez Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Fill reason so goal south kind today reality fear\" — IEEE 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "ArgoCD",
+    "Terraform",
+    "CDK",
+    "Pulumi",
+    "Ansible",
+    "Kubernetes",
+    "Istio",
+    "Linkerd",
+    "Docker",
+    "GitLab CI",
+    "CircleCI",
+    "GitHub Actions",
+    "Argo Workflows",
+    "Tekton",
+    "Thanos",
+    "Grafana",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "DigitalOcean",
+    "Azure",
+    "Linode",
+    "Oracle Cloud",
+    "Hetzner",
+    "Seldon",
+    " Triton Inference Server",
+    "Kale",
+    "TorchServe",
+    "TensorFlow Serving",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Apple",
+    "DataPulse",
+    "Figma"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9178,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:22:25.814609",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

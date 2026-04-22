@@ -1,0 +1,303 @@
+{
+  "full_name": "Paula Bailey",
+  "email": "paula.bailey@protonmail.com",
+  "location": "Palmerview, Germany",
+  "years_of_experience": 9.5,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Paula Bailey",
+    "email": "paula.bailey@protonmail.com",
+    "phone": "343.939.3134",
+    "location": "Palmerview, Germany",
+    "linkedin_url": "https://linkedin.com/in/paula-bailey",
+    "github_url": "https://github.com/paulabailey",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in C#, Node.js, and Express.js. 10 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "duration": "2022-04 – Present",
+      "duration_months": 47,
+      "description": "Developed real-time data processing pipeline using Python, handling 50000+ transactions/second\nDesigned and implemented microservices architecture using Terraform, handling 1000+ concurrent users\nOptimized database queries using Python, improving query performance by 16%",
+      "technologies": [
+        "Fly.io",
+        "Spring Boot",
+        "Python",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2020-02",
+      "end_date": "2022-04",
+      "duration": "2020-02 – 2022-04",
+      "duration_months": 26,
+      "description": "Architected and built RESTful APIs serving 5000+ requests/day using MongoDB, reducing response time by 18%\nDeveloped real-time data processing pipeline using MongoDB, handling 50000+ transactions/second\nImplemented caching layer with MongoDB, reducing database load by 70%\nLed migration from monolithic to microservices using Heroku, improving system scalability by 56%",
+      "technologies": [
+        "Helm",
+        "Heroku",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2016-09",
+      "end_date": "2020-02",
+      "duration": "2016-09 – 2020-02",
+      "duration_months": 41,
+      "description": "Built event-driven architecture using OpenAI API, processing 100000+ events daily\nDeveloped real-time data processing pipeline using Terraform, handling 1000+ documents/second",
+      "technologies": [
+        "Cassandra",
+        "Python",
+        "OpenAI API",
+        "Terraform",
+        "SQLite"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Hackathon Winner"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Built REST API Framework using Express.js and Actix, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Actix",
+        "Express.js",
+        "Flask"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed Auth Service leveraging Express.js microservices architecture with C# for caching",
+      "technologies": [
+        "C#",
+        "Actix",
+        "Express.js"
+      ],
+      "url": "https://github.com/paulabailey/autoscale-monitor",
+      "date": "2023"
+    },
+    {
+      "name": "Log Aggregator",
+      "description": "Built Payment Processing System using C# and Actix, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Actix",
+        "C#",
+        "Express.js"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Certified Professional Java SE",
+      "issuer": "Oracle",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Node.js",
+    "Express.js",
+    "Flask",
+    "Actix",
+    "Elasticsearch",
+    "CockroachDB",
+    "Nginx",
+    "RabbitMQ",
+    "Terraform",
+    "Helm",
+    "Render",
+    "GCP",
+    "Replicate",
+    "Azure OpenAI",
+    "Hugging Face",
+    "OpenAI API",
+    "Scrum",
+    "LLM Integration",
+    "RAG Architecture"
+  ],
+  "companies": [
+    "ScaleGrid",
+    "Palantir",
+    "HashiCorp"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Server-Side Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7959,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:03:45.004711",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

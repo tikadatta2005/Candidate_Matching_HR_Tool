@@ -1,0 +1,344 @@
+{
+  "full_name": "Sean Washington",
+  "email": "sean.washington@protonmail.com",
+  "location": "Matthewport, USA",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Sean Washington",
+    "email": "sean.washington@protonmail.com",
+    "phone": "(727)504-5816x34280",
+    "location": "Matthewport, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/seanwashington",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in Go, PowerShell, Rust. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Built disaster recovery solution using Rust, achieving RTO of 214ms\nImplemented security scanning using Istio, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "Podman",
+        "Istio",
+        "Pulumi",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2020-06",
+      "end_date": "2021-11",
+      "duration": "2020-06 – 2021-11",
+      "duration_months": 17,
+      "description": "Built disaster recovery solution using CircleCI, achieving RTO of 383ms\nOptimized cloud infrastructure using CircleCI, reducing costs by 43%\nEstablished GitOps workflows using Platform Engineering, improving deployment frequency by 26%\nImplemented security scanning using TorchServe, identifying 50000+ vulnerabilities",
+      "technologies": [
+        "TorchServe",
+        "Platform Engineering",
+        "GitOps",
+        "Envoy",
+        "Alibaba Cloud",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2016-03",
+      "end_date": "2020-06",
+      "duration": "2016-03 – 2020-06",
+      "duration_months": 51,
+      "description": "Implemented security scanning using Python, identifying 100000+ vulnerabilities\nOptimized cloud infrastructure using Python, reducing costs by 45%\nBuilt disaster recovery solution using GCP, achieving RTO of 96ms\nEstablished GitOps workflows using GCP, improving deployment frequency by 35%",
+      "technologies": [
+        "Crossplane",
+        "Podman",
+        "Chaos Engineering",
+        "GCP",
+        "SRE Practices",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2015-04",
+      "end_date": "2015-10",
+      "duration": "2015-04 – 2015-10",
+      "duration_months": 6,
+      "description": "Designed and implemented infrastructure as code using Tekton, managing 1000+ servers\nImplemented security scanning using Tekton, identifying 500+ vulnerabilities\nBuilt CI/CD pipelines using AWS, reducing deployment time from 14s to 379ms\nBuilt automated backup solution using Buildah, ensuring 1000% data protection",
+      "technologies": [
+        "AWS",
+        "Buildah",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "university": "Columbia University",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented Kubernetes Cluster using Python, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Rust",
+        "Go"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Designed and implemented Infrastructure as Code with PowerShell, integrating with Python for seamless data flow",
+      "technologies": [
+        "Python",
+        "Go",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Created Infrastructure as Code leveraging Python for core functionality and PowerShell for optimization",
+      "technologies": [
+        "Rust",
+        "Python",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PowerShell",
+    "Rust",
+    "Python",
+    "Pulumi",
+    "Ansible",
+    "Skopeo",
+    "Buildah",
+    "Jenkins",
+    "Azure DevOps",
+    "Thanos",
+    "VictoriaMetrics",
+    "Datadog",
+    "DigitalOcean",
+    "Hetzner",
+    "Kubeflow",
+    "Seldon",
+    "MLflow",
+    "TorchServe",
+    " Triton Inference Server",
+    "Incident Management",
+    "Chaos Engineering",
+    "GitOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Spotify",
+    "Stripe",
+    "Airbnb",
+    "Amazon"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "SRE",
+    "Cloud Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "Columbia University"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6984,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:41:50.630672",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

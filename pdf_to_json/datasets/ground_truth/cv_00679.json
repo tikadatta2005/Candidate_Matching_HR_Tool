@@ -1,0 +1,305 @@
+{
+  "full_name": "Adrienne Edwards",
+  "email": "adrienne.edwards@outlook.com",
+  "location": "Port Marymouth, Australia",
+  "years_of_experience": 6.6,
+  "seniority_level": "senior",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Adrienne Edwards",
+    "email": "adrienne.edwards@outlook.com",
+    "phone": "712.319.8819x277",
+    "location": "Port Marymouth, Australia",
+    "linkedin_url": null,
+    "github_url": "https://github.com/adrienneedwards",
+    "portfolio_url": null
+  },
+  "summary": "Senior backend engineering engineer with 7 years of experience architecting and delivering enterprise solutions. Expert in Ruby, Go, Gin with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Developed real-time data processing pipeline using Azure, handling 5000+ queries/second\nBuilt event-driven architecture using Azure, processing 50000+ events daily\nBuilt automated CI/CD pipelines with Azure, reducing deployment time by 63%\nLed migration from monolithic to microservices using Cloudflare, improving system scalability by 50%",
+      "technologies": [
+        "Cloudflare",
+        "Azure",
+        "Microservices"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2020-07",
+      "end_date": "2021-11",
+      "duration": "2020-07 – 2021-11",
+      "duration_months": 16,
+      "description": "Implemented caching layer with C#, reducing database load by 34%\nCreated authentication and authorization system using Fly.io, securing 5000+ user accounts\nLed migration from monolithic to microservices using C#, improving system scalability by 21%\nCreated authentication and authorization system using C#, securing 100+ user accounts",
+      "technologies": [
+        "C#",
+        "Fly.io",
+        "Kubernetes"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2018-09",
+      "end_date": "2020-02",
+      "duration": "2018-09 – 2020-02",
+      "duration_months": 17,
+      "description": "Created authentication and authorization system using Azure, securing 100000+ user accounts\nOptimized database queries using Azure, improving query performance by 59%\nDesigned and implemented microservices architecture using Azure, handling 100000+ concurrent users",
+      "technologies": [
+        "Jenkins",
+        "Azure",
+        "Fly.io"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "University of Edinburgh",
+      "university": "University of Edinburgh",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Gin",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2021",
+      "credential_id": "SC34GD86"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Go",
+    "Gin",
+    "LlamaIndex",
+    "FastAPI",
+    "Cassandra",
+    "Neon",
+    "SQLite",
+    "PostgreSQL",
+    "Supabase",
+    "ArgoCD",
+    "Jenkins",
+    "RabbitMQ",
+    "Helm",
+    "DigitalOcean",
+    "Vercel",
+    "OpenAI API",
+    "AWS Bedrock",
+    "Google Gemini",
+    "Anthropic",
+    "TDD",
+    "CI/CD",
+    "GraphQL"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "VectorDB Inc",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "API Developer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "University of Edinburgh"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 679,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:42:58.434680",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

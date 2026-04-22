@@ -1,0 +1,302 @@
+{
+  "full_name": "Amanda Hobbs",
+  "email": "amanda.hobbs@hobbs.dev",
+  "location": "New Sonya, India",
+  "years_of_experience": 3.7,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Amanda Hobbs",
+    "email": "amanda.hobbs@hobbs.dev",
+    "phone": "808.480.8172",
+    "location": "New Sonya, India",
+    "linkedin_url": "https://linkedin.com/in/amanda-hobbs",
+    "github_url": "https://github.com/amandahobbs",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in PowerShell, Rust, and Python. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Optimized cloud infrastructure using Linode, reducing costs by 32%\nBuilt CI/CD pipelines using GitOps, reducing deployment time from 2s to 115ms\nBuilt disaster recovery solution using CDK, achieving RTO of 432ms\nImplemented container orchestration using Jenkins, managing 5000+ containers",
+      "technologies": [
+        "CDK",
+        "Jenkins",
+        "Linode",
+        "GitOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-04",
+      "end_date": "2023-01",
+      "duration": "2022-04 – 2023-01",
+      "duration_months": 9,
+      "description": "Implemented log aggregation using Kubeflow, processing 10000+ logs/day\nImplemented container orchestration using Kubeflow, managing 5000+ containers",
+      "technologies": [
+        "Go",
+        "PagerDuty",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2019",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PowerShell",
+    "Rust",
+    "Python",
+    "Go",
+    "Helm",
+    "Ansible",
+    "ArgoCD",
+    "Pulumi",
+    "CloudFormation",
+    "Skopeo",
+    "Docker",
+    "Buildah",
+    "Envoy",
+    "Argo Workflows",
+    "Jenkins",
+    "CircleCI",
+    "GitLab CI",
+    "ELK Stack",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Datadog",
+    "Opsgenie",
+    "DigitalOcean",
+    "AWS",
+    "Linode",
+    "Oracle Cloud",
+    "Hetzner",
+    " Triton Inference Server",
+    "MLflow",
+    "Zero Trust",
+    "Platform Engineering",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "PromptStack",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 993,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:45:35.147662",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

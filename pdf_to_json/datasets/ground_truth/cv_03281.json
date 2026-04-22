@@ -1,0 +1,354 @@
+{
+  "full_name": "Katie Perez",
+  "email": "katie.perez@yahoo.com",
+  "location": "Kyleland, UK",
+  "years_of_experience": 15.8,
+  "seniority_level": "principal",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Katie Perez",
+    "email": "katie.perez@yahoo.com",
+    "phone": "367-916-2996",
+    "location": "Kyleland, UK",
+    "linkedin_url": "https://linkedin.com/in/katie-perez",
+    "github_url": "https://github.com/katieperez",
+    "portfolio_url": "https://katieperez.dev"
+  },
+  "summary": "Principal cybersecurity architect with 16+ years defining technical strategy for enterprise transformations. Subject matter expert in Bash, Python, PowerShell.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Implemented security monitoring using Threat Modeling, detecting 100+ threats\nConducted penetration testing using SAST/DAST, identifying 50000+ vulnerabilities\nConducted penetration testing using Go, identifying 50000+ vulnerabilities\nImplemented identity management using Go, securing 500+ user identities",
+      "technologies": [
+        "Go",
+        "SAST/DAST",
+        "Sigma",
+        "Redis",
+        "Threat Modeling"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CodeCraft Studios",
+      "organization": "CodeCraft Studios",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2017-09",
+      "end_date": "2021-07",
+      "duration": "2017-09 – 2021-07",
+      "duration_months": 46,
+      "description": "Built incident response automation using AWS Security Hub, reducing recovery time by 26%\nCreated security awareness training using AWS Security Hub, reducing phishing clicks by 39%",
+      "technologies": [
+        "Python",
+        "SAST/DAST",
+        "Incident Response",
+        "AWS Security Hub",
+        "Hashicorp Vault"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2014-08",
+      "end_date": "2017-08",
+      "duration": "2014-08 – 2017-08",
+      "duration_months": 36,
+      "description": "Implemented security monitoring using OWASP ZAP, detecting 100+ threats\nDesigned zero-trust architecture using Python, securing 10000+ endpoints\nImplemented SIEM solution using Elasticsearch, processing 1000+ logs/day\nBuilt security automation using Python, reducing incident response time by 28%",
+      "technologies": [
+        "Python",
+        "Elasticsearch",
+        "OWASP ZAP"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2012-04",
+      "end_date": "2014-06",
+      "duration": "2012-04 – 2014-06",
+      "duration_months": 26,
+      "description": "Created vulnerability management program using MongoDB, reducing CVEs by 46%\nCreated vulnerability management program using Go, reducing CVEs by 67%\nBuilt incident response automation using Wireshark, reducing recovery time by 38%\nBuilt incident response automation using AWS Security Hub, reducing recovery time by 20%",
+      "technologies": [
+        "MongoDB",
+        "Wireshark",
+        "AWS Security Hub",
+        "Sigma",
+        "Go",
+        "GCP Security Command Center"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2009-08",
+      "end_date": "2011-12",
+      "duration": "2009-08 – 2011-12",
+      "duration_months": 28,
+      "description": "Developed threat intelligence platform using Bash, tracking 500+ threats\nImplemented encryption solution using React, protecting 5000+ records\nCreated security awareness training using Sigma, reducing phishing clicks by 39%\nImplemented SIEM solution using GCP Security Command Center, processing 10000+ logs/day",
+      "technologies": [
+        "GCP Security Command Center",
+        "OWASP ZAP",
+        "Sigma",
+        "PostgreSQL",
+        "OWASP Top 10",
+        "Bash"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2008",
+      "gpa": null,
+      "activities": "Ethical Hacking Club"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2010",
+      "gpa": "3.89",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Go",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Created Security Awareness Training leveraging PowerShell for core functionality and Metasploit for optimization",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "Metasploit"
+      ],
+      "url": "https://github.com/katieperez/prompt-playground",
+      "date": "2025"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Designed Threat Intelligence Feed leveraging OWASP ZAP microservices architecture with Python for caching",
+      "technologies": [
+        "OWASP ZAP",
+        "Metasploit",
+        "Python"
+      ],
+      "url": "https://github.com/katieperez/ml-model-registry",
+      "date": "2022"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Built Access Control System with Bash and Metasploit, serving 10,000+ daily active users",
+      "technologies": [
+        "Bash",
+        "PowerShell",
+        "Metasploit"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Dutch (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "Python",
+    "PowerShell",
+    "Metasploit",
+    "OWASP ZAP",
+    "Burp Suite",
+    "Sigma",
+    "Nmap",
+    "CrowdStrike",
+    "Splunk",
+    "Elasticsearch",
+    "PostgreSQL",
+    "Redis",
+    "MongoDB",
+    "AWS Security Hub",
+    "Azure Sentinel",
+    "GCP Security Command Center",
+    "Incident Response",
+    "OWASP Top 10",
+    "Threat Modeling"
+  ],
+  "companies": [
+    "InfraCore",
+    "CodeCraft Studios",
+    "Shopify",
+    "ResumeAI",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "SOC Analyst",
+    "SOC Analyst",
+    "AppSec Engineer",
+    "SOC Analyst",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "UIUC",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3281,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:06:58.575075",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

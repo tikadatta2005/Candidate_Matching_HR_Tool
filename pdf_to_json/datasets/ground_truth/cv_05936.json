@@ -1,0 +1,385 @@
+{
+  "full_name": "Tommy Woodward",
+  "email": "tommy.woodward@outlook.com",
+  "location": "Port Leslie, USA",
+  "years_of_experience": 9.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Tommy Woodward",
+    "email": "tommy.woodward@outlook.com",
+    "phone": "+1-376-716-4570",
+    "location": "Port Leslie, USA",
+    "linkedin_url": null,
+    "github_url": "https://github.com/tommywoodward",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, PowerShell, and HCL. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Implemented container orchestration using YAML, managing 1000+ containers\nBuilt disaster recovery solution using K3s, achieving RTO of 294ms",
+      "technologies": [
+        "TensorFlow Serving",
+        "Python",
+        " Triton Inference Server",
+        "K3s",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2020-07",
+      "end_date": "2024-09",
+      "duration": "2020-07 – 2024-09",
+      "duration_months": 50,
+      "description": "Established chaos engineering practices using MLOps, improving system resilience\nEstablished GitOps workflows using YAML, improving deployment frequency by 36%\nBuilt automated backup solution using MLOps, ensuring 100% data protection",
+      "technologies": [
+        "YAML",
+        "K3s",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2016-07",
+      "end_date": "2020-03",
+      "duration": "2016-07 – 2020-03",
+      "duration_months": 44,
+      "description": "Established chaos engineering practices using Helm, improving system resilience\nEstablished chaos engineering practices using Podman, improving system resilience\nEstablished GitOps workflows using TorchServe, improving deployment frequency by 21%",
+      "technologies": [
+        "TorchServe",
+        "Thanos",
+        "Podman",
+        "Helm",
+        "Terraform",
+        "Skopeo"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "3.55",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Implemented Secrets Management using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "YAML",
+        "Python",
+        "HCL"
+      ],
+      "url": "https://github.com/tommywoodward/schema-validator",
+      "date": "2024"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Created Infrastructure as Code leveraging YAML for core functionality and HCL for optimization",
+      "technologies": [
+        "Bash",
+        "YAML",
+        "HCL"
+      ],
+      "url": "https://github.com/tommywoodward/vector-search-api",
+      "date": "2019"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Developed Monitoring System using Bash, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "Python"
+      ],
+      "url": "https://github.com/tommywoodward/resume-parser",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Hindi (Native)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — ACM 2019",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — ACM 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "HCL",
+    "Bash",
+    "YAML",
+    "ArgoCD",
+    "CDK",
+    "Ansible",
+    "Pulumi",
+    "Skopeo",
+    "Linkerd",
+    "Podman",
+    "GitHub Actions",
+    "GitLab CI",
+    "ELK Stack",
+    "Grafana",
+    "VictoriaMetrics",
+    "Oracle Cloud",
+    "Azure",
+    "GCP",
+    "Hetzner",
+    " Triton Inference Server",
+    "Seldon",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    "Chaos Engineering",
+    "MLOps",
+    "Incident Management",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Uber",
+    "Stripe",
+    "Notion"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "McGill University",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5936,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:33:37.833737",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

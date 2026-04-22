@@ -1,0 +1,270 @@
+{
+  "full_name": "Brian James",
+  "email": "brian.james@gmail.com",
+  "location": "New Paulaland, USA",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brian James",
+    "email": "brian.james@gmail.com",
+    "phone": "528.606.0604x4335",
+    "location": "New Paulaland, USA",
+    "linkedin_url": "https://linkedin.com/in/brian-james",
+    "github_url": "https://github.com/brianjames",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in SQL, Go, TensorFlow.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Built ML model serving infrastructure using Neo4j, handling 100000+ predictions/day\nBuilt real-time analytics dashboard using Scikit-learn, used by 100000+ stakeholders\nDeveloped computer vision models using Scikit-learn, achieving 15% accuracy\nBuilt end-to-end ML pipeline using Airflow, processing 1000+ samples daily",
+      "technologies": [
+        "Airflow",
+        "Scikit-learn",
+        "Neo4j"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2018-06",
+      "end_date": "2022-07",
+      "duration": "2018-06 – 2022-07",
+      "duration_months": 49,
+      "description": "Developed data visualization tools using MongoDB, used by 5000+ analysts\nCreated feature engineering pipeline using MongoDB, reducing preprocessing time by 55%\nBuilt end-to-end ML pipeline using Claude API, processing 100+ samples daily\nDeveloped computer vision models using Qdrant, achieving 58% accuracy",
+      "technologies": [
+        "Bedrock",
+        "Claude API",
+        "Keras",
+        "Qdrant",
+        "MongoDB",
+        "Databricks"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scikit-learn",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented Recommendation Engine with Go, integrating with SQL for seamless data flow",
+      "technologies": [
+        "SQL",
+        "Go",
+        "SQL"
+      ],
+      "url": "https://github.com/brianjames/code-review-bot",
+      "date": "2025"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Built Recommendation Engine with SQL and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "SQL",
+        "Go",
+        "Bedrock"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Open-source contributing",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Go",
+    "TensorFlow",
+    "JAX",
+    "Keras",
+    "Claude API",
+    "Dagster",
+    "MLflow",
+    "NumPy",
+    "Spark",
+    "Qdrant",
+    "ChromaDB",
+    "MongoDB",
+    "Neo4j",
+    "Redshift",
+    "Bedrock",
+    "Lambda Labs",
+    "Statistical Modeling",
+    "NLP"
+  ],
+  "companies": [
+    "Google",
+    "Snowflake"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "AI Product Engineer"
+  ],
+  "universities": [
+    "TU Munich",
+    "NUS"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8612,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:16:58.807144",
+    "content_source": "template",
+    "template": "T5_minimal"
+  }
+}

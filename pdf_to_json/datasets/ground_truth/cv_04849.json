@@ -1,0 +1,352 @@
+{
+  "full_name": "Maria Perez",
+  "email": "maria.perez@gmail.com",
+  "location": "Chenmouth, Japan",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Maria Perez",
+    "email": "maria.perez@gmail.com",
+    "phone": "4575979270",
+    "location": "Chenmouth, Japan",
+    "linkedin_url": "https://linkedin.com/in/maria-perez",
+    "github_url": "https://github.com/mariaperez",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Rust, Helm. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Established GitOps workflows using Infrastructure as Code, improving deployment frequency by 55%\nBuilt CI/CD pipelines using PagerDuty, reducing deployment time from 5s to 133ms\nCreated monitoring and alerting system using GCP, reducing MTTR by 27%",
+      "technologies": [
+        "GCP",
+        "Infrastructure as Code",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-12",
+      "end_date": "2022-10",
+      "duration": "2021-12 – 2022-10",
+      "duration_months": 10,
+      "description": "Created monitoring and alerting system using Hetzner, reducing MTTR by 58%\nImplemented security scanning using Kale, identifying 500+ vulnerabilities",
+      "technologies": [
+        "ArgoCD",
+        "Hetzner",
+        "Kale",
+        "Chaos Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2019-10",
+      "end_date": "2021-08",
+      "duration": "2019-10 – 2021-08",
+      "duration_months": 22,
+      "description": "Implemented security scanning using GCP, identifying 100000+ vulnerabilities\nImplemented log aggregation using Jenkins, processing 50000+ logs/day\nBuilt CI/CD pipelines using Jenkins, reducing deployment time from 20s to 175ms\nOptimized cloud infrastructure using Jenkins, reducing costs by 30%",
+      "technologies": [
+        "Jenkins",
+        "Pulumi",
+        "GCP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2017-03",
+      "end_date": "2019-07",
+      "duration": "2017-03 – 2019-07",
+      "duration_months": 28,
+      "description": "Established GitOps workflows using GitOps, improving deployment frequency by 45%\nOptimized cloud infrastructure using GitOps, reducing costs by 28%",
+      "technologies": [
+        " Triton Inference Server",
+        "K3s",
+        "GitOps",
+        "Skopeo",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2016",
+      "gpa": "3.80",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Developed Secrets Management using Prometheus, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Prometheus"
+      ],
+      "url": "https://github.com/mariaperez/real-time-analytics-engine",
+      "date": "2022"
+    },
+    {
+      "name": "Prompt Playground",
+      "description": "Designed Container Registry leveraging Kubeflow microservices architecture with HCL for caching",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "Kubeflow"
+      ],
+      "url": "https://github.com/mariaperez/prompt-playground",
+      "date": "2023"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Created Auto-scaling Solution leveraging HCL for core functionality and Rust for optimization",
+      "technologies": [
+        "HCL",
+        "Rust",
+        "CloudFormation"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — MLH 2023",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Energy tough single receive century agency\" — ArXiv 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "Helm",
+    "Crossplane",
+    "CloudFormation",
+    "ArgoCD",
+    "Pulumi",
+    "Skopeo",
+    "Linkerd",
+    "Docker",
+    "Kubernetes",
+    "Buildah",
+    "Tekton",
+    "Argo Workflows",
+    "Prometheus",
+    "ELK Stack",
+    "PagerDuty",
+    "Opsgenie",
+    "VictoriaMetrics",
+    "Linode",
+    "Hetzner",
+    "MLflow",
+    "Seldon",
+    "Kubeflow",
+    "Platform Engineering",
+    "Incident Management"
+  ],
+  "companies": [
+    "AgentForge",
+    "Confluent",
+    "DeployFast",
+    "Shopify"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4849,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:24:32.977648",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

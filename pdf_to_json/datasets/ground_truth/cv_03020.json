@@ -1,0 +1,293 @@
+{
+  "full_name": "Michelle Stewart",
+  "email": "michelle.stewart@protonmail.com",
+  "location": "East Matthewshire, UK",
+  "years_of_experience": 2.9,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michelle Stewart",
+    "email": "michelle.stewart@protonmail.com",
+    "phone": "001-357-414-2709x319",
+    "location": "East Matthewshire, UK",
+    "linkedin_url": "https://linkedin.com/in/michelle-stewart",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level backend engineering specialist with 3 years building production systems. Skilled in Node.js, Go, Python with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Implemented caching layer with LangChain, reducing database load by 33%\nBuilt event-driven architecture using Docker, processing 100000+ events daily",
+      "technologies": [
+        "PlanetScale",
+        "Docker",
+        "LangChain",
+        "GCP",
+        "RabbitMQ"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2023-02",
+      "end_date": "2025-07",
+      "duration": "2023-02 – 2025-07",
+      "duration_months": 29,
+      "description": "Built automated CI/CD pipelines with Cassandra, reducing deployment time by 18%\nBuilt automated CI/CD pipelines with PHP, reducing deployment time by 68%\nDesigned and implemented message queue system using Agile, processing 5000+ messages/hour",
+      "technologies": [
+        "Agile",
+        "Neon",
+        "Django",
+        "PHP",
+        "Cassandra"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2022",
+      "gpa": null,
+      "activities": "Teaching Assistant - Data Structures"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Node.js",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Built Notification Service using TypeScript and Node.js, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "TypeScript",
+        "C#",
+        "Node.js"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Built Search Engine with Go and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "C#",
+        "Go",
+        "Python"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2020",
+      "credential_id": "OI53US53"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Node.js",
+    "Go",
+    "Python",
+    "TypeScript",
+    "C#",
+    "ASP.NET",
+    "FastAPI",
+    "SQLite",
+    "MySQL",
+    "DynamoDB",
+    "Elasticsearch",
+    "ArgoCD",
+    "Helm",
+    "gRPC",
+    "Ansible",
+    "Docker",
+    "Railway",
+    "AWS",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Claude API",
+    "REST API Design",
+    "TDD",
+    "Scrum",
+    "Agile"
+  ],
+  "companies": [
+    "PipelineIO",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3020,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:04:04.629669",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

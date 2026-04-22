@@ -1,0 +1,299 @@
+{
+  "full_name": "Joseph Cox",
+  "email": "joseph.cox@gmail.com",
+  "location": "Larsonchester, India",
+  "years_of_experience": 7.2,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joseph Cox",
+    "email": "joseph.cox@gmail.com",
+    "phone": "(885)291-6649x37909",
+    "location": "Larsonchester, India",
+    "linkedin_url": "https://linkedin.com/in/joseph-cox",
+    "github_url": "https://github.com/josephcox",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Bash, HCL, Python.",
+  "work_experience": [
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Established chaos engineering practices using Linode, improving system resilience\nEstablished chaos engineering practices using ELK Stack, improving system resilience\nImplemented log aggregation using ELK Stack, processing 1000+ logs/day\nImplemented container orchestration using Linode, managing 1000+ containers",
+      "technologies": [
+        "ELK Stack",
+        "Linode",
+        "Infrastructure as Code",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Snowflake",
+      "organization": "Snowflake",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-07",
+      "end_date": "2022-02",
+      "duration": "2021-07 – 2022-02",
+      "duration_months": 7,
+      "description": "Created monitoring and alerting system using Azure DevOps, reducing MTTR by 42%\nImplemented security scanning using Bash, identifying 100000+ vulnerabilities\nEstablished GitOps workflows using Azure DevOps, improving deployment frequency by 26%",
+      "technologies": [
+        "Bash",
+        "GitLab CI",
+        "Azure DevOps",
+        "Argo Workflows",
+        "Hetzner",
+        "Linode"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-04",
+      "end_date": "2021-05",
+      "duration": "2018-04 – 2021-05",
+      "duration_months": 37,
+      "description": "Established chaos engineering practices using AWS, improving system resilience\nImplemented container orchestration using Grafana, managing 100+ containers",
+      "technologies": [
+        "AWS",
+        "Docker",
+        "Zero Trust",
+        "Grafana",
+        "Tekton",
+        "Opsgenie"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Day remember easy including scientist pick increase generation true view\" — ArXiv 2025",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"History guess manage above bill nothing contain\" — ICML 2023",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Baby amount job simply nothing moment myself me imagine forget\" — IEEE 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "HCL",
+    "Python",
+    "ArgoCD",
+    "Ansible",
+    "Buildah",
+    "Envoy",
+    "Kubernetes",
+    "Linkerd",
+    "CircleCI",
+    "GitLab CI",
+    "Datadog",
+    "VictoriaMetrics",
+    "ELK Stack",
+    "Thanos",
+    "GCP",
+    "Azure",
+    "DigitalOcean",
+    "Alibaba Cloud",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Snowflake",
+    "Snowflake",
+    "Notion"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "MLOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9883,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:29:05.611165",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

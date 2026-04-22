@@ -1,0 +1,376 @@
+{
+  "full_name": "Erin Wells",
+  "email": "erin.wells@wells.dev",
+  "location": "Jonathanland, Brazil",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Erin Wells",
+    "email": "erin.wells@wells.dev",
+    "phone": "(595)666-7188",
+    "location": "Jonathanland, Brazil",
+    "linkedin_url": "https://linkedin.com/in/erin-wells",
+    "github_url": "https://github.com/erinwells",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in YAML, Rust, Pulumi. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2025-04",
+      "end_date": "Present",
+      "duration": "2025-04 – Present",
+      "duration_months": 11,
+      "description": "Established GitOps workflows using Podman, improving deployment frequency by 50%\nBuilt disaster recovery solution using Podman, achieving RTO of 378ms",
+      "technologies": [
+        "Podman",
+        "Platform Engineering",
+        "VictoriaMetrics"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-07",
+      "end_date": "2025-01",
+      "duration": "2022-07 – 2025-01",
+      "duration_months": 30,
+      "description": "Established GitOps workflows using Python, improving deployment frequency by 45%\nEstablished chaos engineering practices using Docker, improving system resilience\nDesigned and implemented infrastructure as code using Python, managing 100+ servers\nImplemented container orchestration using Infrastructure as Code, managing 10000+ containers",
+      "technologies": [
+        "Python",
+        "Infrastructure as Code",
+        "PowerShell",
+        "Pulumi",
+        "Docker"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2018-10",
+      "end_date": "2022-04",
+      "duration": "2018-10 – 2022-04",
+      "duration_months": 42,
+      "description": "Created monitoring and alerting system using GitOps, reducing MTTR by 35%\nImplemented log aggregation using Rust, processing 1000+ logs/day\nImplemented log aggregation using Prometheus, processing 5000+ logs/day",
+      "technologies": [
+        "Kale",
+        "Rust",
+        "GitOps",
+        "Prometheus"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2017-02",
+      "end_date": "2018-05",
+      "duration": "2017-02 – 2018-05",
+      "duration_months": 15,
+      "description": "Designed and implemented infrastructure as code using YAML, managing 100000+ servers\nBuilt automated backup solution using Incident Management, ensuring 5000% data protection\nEstablished chaos engineering practices using Kale, improving system resilience",
+      "technologies": [
+        "ArgoCD",
+        "Incident Management",
+        "Python",
+        "YAML",
+        "MLOps",
+        "Kale"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-08",
+      "end_date": "2016-09",
+      "duration": "2015-08 – 2016-09",
+      "duration_months": 13,
+      "description": "Built CI/CD pipelines using Argo Workflows, reducing deployment time from 15s to 119ms\nBuilt CI/CD pipelines using Argo Workflows, reducing deployment time from 28s to 228ms\nOptimized cloud infrastructure using Platform Engineering, reducing costs by 70%\nDesigned and implemented infrastructure as code using Istio, managing 1000+ servers",
+      "technologies": [
+        "Argo Workflows",
+        "Platform Engineering",
+        "Istio"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "M.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": "3.88",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Harris-Smith Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "Pulumi",
+    "ArgoCD",
+    "Crossplane",
+    "CDK",
+    "Ansible",
+    "Linkerd",
+    "Buildah",
+    "Skopeo",
+    "Istio",
+    "K3s",
+    "Argo Workflows",
+    "GitHub Actions",
+    "CircleCI",
+    "Tekton",
+    "Prometheus",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Grafana",
+    "Opsgenie",
+    "Linode",
+    "GCP",
+    "Oracle Cloud",
+    "Azure",
+    "Seldon",
+    "TorchServe",
+    "Infrastructure as Code",
+    "GitOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Palantir",
+    "TechFlow AI",
+    "ScaleGrid",
+    "CodeReview.io",
+    "Palantir"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "SRE",
+    "DevOps Engineer",
+    "SRE",
+    "Release Engineer"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "NUS"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7826,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:00:35.994762",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

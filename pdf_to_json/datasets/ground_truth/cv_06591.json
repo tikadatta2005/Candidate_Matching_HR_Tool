@@ -1,0 +1,298 @@
+{
+  "full_name": "Marie Hawkins",
+  "email": "marie.hawkins@gmail.com",
+  "location": "Fullerland, Japan",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Marie Hawkins",
+    "email": "marie.hawkins@gmail.com",
+    "phone": "223-893-2220x7413",
+    "location": "Fullerland, Japan",
+    "linkedin_url": "https://linkedin.com/in/marie-hawkins",
+    "github_url": "https://github.com/mariehawkins",
+    "portfolio_url": "https://mariehawkins.dev"
+  },
+  "summary": "Mid-level data science / ml / ai specialist with 4 years building production systems. Skilled in Go, SQL, Julia with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Established MLOps practices using AWS SageMaker, reducing model deployment time by 35%\nDeveloped data visualization tools using AWS SageMaker, used by 100+ analysts\nDesigned data warehousing solution using Pandas, enabling analytics on 50000+ records",
+      "technologies": [
+        "BigQuery",
+        "Pandas",
+        "AWS SageMaker",
+        "MLOps"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2022-02",
+      "end_date": "2023-10",
+      "duration": "2022-02 – 2023-10",
+      "duration_months": 20,
+      "description": "Developed computer vision models using Neo4j, achieving 55% accuracy\nDesigned data warehousing solution using Neptune, enabling analytics on 1000+ records\nEstablished MLOps practices using Computer Vision, reducing model deployment time by 61%\nEstablished MLOps practices using Scala, reducing model deployment time by 29%",
+      "technologies": [
+        "Neptune",
+        "Neo4j",
+        "Scala",
+        "Computer Vision"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed Computer Vision System leveraging MATLAB microservices architecture with Julia for caching",
+      "technologies": [
+        "SQL",
+        "Julia",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2019"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed and implemented BI Dashboard with Go, integrating with SQL for seamless data flow",
+      "technologies": [
+        "SQL",
+        "Go",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built Data Quality Monitor using SQL and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "SQL",
+        "Go",
+        "MATLAB"
+      ],
+      "url": "https://github.com/mariehawkins/real-time-analytics-engine",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Whom concern be force recognize ten several\" — ArXiv 2023",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2021",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "SQL",
+    "Julia",
+    "MATLAB",
+    "OpenAI API",
+    "XGBoost",
+    "Airflow",
+    "DVC",
+    "Dask",
+    "Pandas",
+    "Kubeflow",
+    "Pinecone",
+    "Redshift",
+    "MongoDB",
+    "PostgreSQL",
+    "Hugging Face Endpoints",
+    "Azure ML",
+    "GCP Vertex AI",
+    "Fine-tuning",
+    "Vector Databases",
+    "MLOps",
+    "Prompt Engineering",
+    "Statistical Modeling"
+  ],
+  "companies": [
+    "Stripe",
+    "ScaleGrid"
+  ],
+  "job_titles": [
+    "Data Scientist",
+    "Data Scientist"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6591,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:38:45.605361",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

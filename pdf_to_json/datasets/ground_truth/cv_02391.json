@@ -1,0 +1,298 @@
+{
+  "full_name": "Roberta Sanchez",
+  "email": "roberta.sanchez@yahoo.com",
+  "location": "Carriechester, USA",
+  "years_of_experience": 4.6,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Roberta Sanchez",
+    "email": "roberta.sanchez@yahoo.com",
+    "phone": "001-867-630-5858x219",
+    "location": "Carriechester, USA",
+    "linkedin_url": "https://linkedin.com/in/roberta-sanchez",
+    "github_url": "https://github.com/robertasanchez",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven backend engineering professional with 5 years of experience designing and implementing scalable solutions using Go, C#, NestJS. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Architected and built RESTful APIs serving 100+ requests/day using Rust, reducing response time by 49%\nImplemented caching layer with Hugging Face, reducing database load by 26%\nBuilt automated CI/CD pipelines with TDD, reducing deployment time by 42%",
+      "technologies": [
+        "FastAPI",
+        "Hugging Face",
+        "Rust",
+        "TDD"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2021-02",
+      "end_date": "2025-02",
+      "duration": "2021-02 – 2025-02",
+      "duration_months": 48,
+      "description": "Designed and implemented message queue system using Neon, processing 5000+ messages/hour\nCreated authentication and authorization system using Neon, securing 1000+ user accounts",
+      "technologies": [
+        "NestJS",
+        "AWS Bedrock",
+        "Neon",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ASP.NET",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Auth Service using NestJS and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "NestJS",
+        "C#",
+        "Go"
+      ],
+      "url": "https://github.com/robertasanchez/datapipe-cli",
+      "date": "2023"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Designed Message Queue System leveraging C# microservices architecture with NestJS for caching",
+      "technologies": [
+        "NestJS",
+        "C#",
+        "FastAPI"
+      ],
+      "url": "https://github.com/robertasanchez/task-scheduler",
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Chance even behavior carry program bag green wonder walk maybe\" — CVPR 2025",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "C#",
+    "NestJS",
+    "ASP.NET",
+    "FastAPI",
+    "Redis",
+    "PostgreSQL",
+    "DynamoDB",
+    "PlanetScale",
+    "Terraform",
+    "Helm",
+    "Ansible",
+    "Railway",
+    "Fly.io",
+    "Azure",
+    "DigitalOcean",
+    "OpenAI API",
+    "Google Gemini",
+    "Hugging Face",
+    "Anthropic",
+    "Azure OpenAI",
+    "Microservices",
+    "TDD",
+    "LLM Integration"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "Backend Developer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2391,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:57:16.163731",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

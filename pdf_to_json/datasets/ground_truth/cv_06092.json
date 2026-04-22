@@ -1,0 +1,331 @@
+{
+  "full_name": "Jennifer Anderson",
+  "email": "jennifer.anderson@outlook.com",
+  "location": "Staceytown, Brazil",
+  "years_of_experience": 16.3,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jennifer Anderson",
+    "email": "jennifer.anderson@outlook.com",
+    "phone": "254-457-8486",
+    "location": "Staceytown, Brazil",
+    "linkedin_url": "https://linkedin.com/in/jennifer-anderson",
+    "github_url": "https://github.com/jenniferanderson",
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in backend engineering. Expertise in C#, Kotlin, Go with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2023-02",
+      "end_date": "Present",
+      "duration": "2023-02 – Present",
+      "duration_months": 37,
+      "description": "Developed real-time data processing pipeline using Heroku, handling 5000+ queries/second\nOptimized database queries using Docker, improving query performance by 58%\nBuilt event-driven architecture using Docker, processing 1000+ events daily",
+      "technologies": [
+        "Heroku",
+        "MongoDB",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2019-01",
+      "end_date": "2023-02",
+      "duration": "2019-01 – 2023-02",
+      "duration_months": 49,
+      "description": "Implemented caching layer with Supabase, reducing database load by 18%\nCreated authentication and authorization system using Hugging Face, securing 50000+ user accounts",
+      "technologies": [
+        "DigitalOcean",
+        "TDD",
+        "Supabase",
+        "Hugging Face",
+        "Neon"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2016-08",
+      "end_date": "2018-10",
+      "duration": "2016-08 – 2018-10",
+      "duration_months": 26,
+      "description": "Optimized database queries using Node.js, improving query performance by 50%\nMentored team of 5 junior developers on Kafka best practices",
+      "technologies": [
+        "Node.js",
+        "CI/CD",
+        "Kafka"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2013-02",
+      "end_date": "2016-08",
+      "duration": "2013-02 – 2016-08",
+      "duration_months": 42,
+      "description": "Reduced infrastructure costs by 39% through optimization using Java\nDesigned and implemented message queue system using Python, processing 5000+ messages/hour\nLed migration from monolithic to microservices using Python, improving system scalability by 55%",
+      "technologies": [
+        "Java",
+        "REST API Design",
+        "Python",
+        "TypeScript",
+        "Cloudflare",
+        "Kotlin"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2009-04",
+      "end_date": "2012-10",
+      "duration": "2009-04 – 2012-10",
+      "duration_months": 42,
+      "description": "Designed and implemented message queue system using Jenkins, processing 1000+ messages/hour\nCreated authentication and authorization system using CI/CD, securing 500+ user accounts",
+      "technologies": [
+        "Jenkins",
+        "REST API Design",
+        "CI/CD",
+        "Go",
+        "Scrum",
+        "Flask"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2009",
+      "gpa": "3.62",
+      "activities": "Hackathon Winner"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kotlin",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Kafka",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Built gRPC Services using Go and C#, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Kotlin",
+        "Go",
+        "C#"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2020",
+      "credential_id": "ZZ29HV01"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Townsend, Matthews and Contreras Youth Program, 2021-Present",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Carter, Lopez and Conway Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Many nation defense space list rate front bar economy specific\" — ICML 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "Kotlin",
+    "Go",
+    "Ruby",
+    "NestJS",
+    "Spring Boot",
+    "LangChain",
+    "Redis",
+    "PlanetScale",
+    "Docker",
+    "Kubernetes",
+    "Nginx",
+    "GCP",
+    "Railway",
+    "Anthropic",
+    "Azure OpenAI",
+    "OpenAI API",
+    "AWS Bedrock",
+    "CI/CD",
+    "REST API Design"
+  ],
+  "companies": [
+    "PromptStack",
+    "Uber",
+    "ResumeAI",
+    "InfraCore",
+    "Block"
+  ],
+  "job_titles": [
+    "API Developer",
+    "Server-Side Developer",
+    "Server-Side Developer",
+    "LLM Engineer",
+    "AI Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6092,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:34:49.997133",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

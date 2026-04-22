@@ -1,0 +1,317 @@
+{
+  "full_name": "Thomas Young",
+  "email": "thomas.young@young.dev",
+  "location": "Andersonhaven, Netherlands",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Thomas Young",
+    "email": "thomas.young@young.dev",
+    "phone": "4539685451",
+    "location": "Andersonhaven, Netherlands",
+    "linkedin_url": null,
+    "github_url": "https://github.com/thomasyoung",
+    "portfolio_url": "https://thomasyoung.dev"
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, Bash, Python.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2021-09",
+      "end_date": "Present",
+      "duration": "2021-09 – Present",
+      "duration_months": 54,
+      "description": "Built automated backup solution using Chaos Engineering, ensuring 50000% data protection\nImplemented log aggregation using Thanos, processing 10000+ logs/day",
+      "technologies": [
+        "Thanos",
+        "Prometheus",
+        "Chaos Engineering",
+        "AWS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-12",
+      "end_date": "2021-03",
+      "duration": "2019-12 – 2021-03",
+      "duration_months": 15,
+      "description": "Implemented log aggregation using AWS, processing 5000+ logs/day\nOptimized cloud infrastructure using AWS, reducing costs by 33%\nBuilt CI/CD pipelines using PagerDuty, reducing deployment time from 21s to 493ms\nEstablished chaos engineering practices using Kubeflow, improving system resilience",
+      "technologies": [
+        "Kubeflow",
+        "AWS",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Built Disaster Recovery System using Rust and Bash, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "Python",
+        "Bash",
+        "Rust"
+      ],
+      "url": "https://github.com/thomasyoung/config-manager",
+      "date": "2024"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Designed Auto-scaling Solution leveraging Rust microservices architecture with Bash for caching",
+      "technologies": [
+        "Rust",
+        "Go",
+        "Bash"
+      ],
+      "url": "https://github.com/thomasyoung/token-bucket-limiter",
+      "date": "2025"
+    },
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Built Infrastructure as Code with Rust and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Go",
+        "Bash"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2024",
+      "credential_id": "VK30EU37"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Defense exactly chair cover remember outside travel bag\" — ACM 2024",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Lewis and Sons Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Chess",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "Python",
+    "Go",
+    "Pulumi",
+    "Ansible",
+    "Podman",
+    "Linkerd",
+    "Buildah",
+    "Tekton",
+    "Argo Workflows",
+    "Prometheus",
+    "VictoriaMetrics",
+    "Opsgenie",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "GCP",
+    "Linode",
+    "Hetzner",
+    " Triton Inference Server",
+    "Kale",
+    "Kubeflow",
+    "TorchServe",
+    "MLOps",
+    "GitOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Spotify",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5058,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:26:42.350172",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

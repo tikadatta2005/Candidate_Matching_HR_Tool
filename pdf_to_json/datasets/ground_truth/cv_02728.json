@@ -1,0 +1,283 @@
+{
+  "full_name": "Jasmine Sanders",
+  "email": "jasmine.sanders@gmail.com",
+  "location": "Lake Wesley, Germany",
+  "years_of_experience": 8.6,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jasmine Sanders",
+    "email": "jasmine.sanders@gmail.com",
+    "phone": "(359)357-8744",
+    "location": "Lake Wesley, Germany",
+    "linkedin_url": "https://linkedin.com/in/jasmine-sanders",
+    "github_url": "https://github.com/jasminesanders",
+    "portfolio_url": "https://jasminesanders.dev"
+  },
+  "summary": "Senior technical leader specializing in data science / ml / ai with expertise in Python, Go, Keras. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Built ML model serving infrastructure using Python, handling 5000+ predictions/day\nCreated feature engineering pipeline using AWS SageMaker, reducing preprocessing time by 19%\nBuilt ML model serving infrastructure using Go, handling 100000+ predictions/day",
+      "technologies": [
+        "AWS SageMaker",
+        "Computer Vision",
+        "Claude API",
+        "Python",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2020-02",
+      "end_date": "2024-07",
+      "duration": "2020-02 – 2024-07",
+      "duration_months": 53,
+      "description": "Built ML model serving infrastructure using OpenCV, handling 100+ predictions/day\nCreated feature engineering pipeline using GCP Vertex AI, reducing preprocessing time by 62%\nBuilt real-time analytics dashboard using GCP Vertex AI, used by 100+ stakeholders\nDeveloped computer vision models using MongoDB, achieving 63% accuracy",
+      "technologies": [
+        "Databricks",
+        "GCP Vertex AI",
+        "XGBoost",
+        "OpenCV",
+        "MongoDB"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2017-02",
+      "end_date": "2020-02",
+      "duration": "2017-02 – 2020-02",
+      "duration_months": 36,
+      "description": "Built real-time analytics dashboard using Scala, used by 100+ stakeholders\nDesigned data warehousing solution using A/B Testing, enabling analytics on 100000+ records\nEstablished MLOps practices using Scala, reducing model deployment time by 61%",
+      "technologies": [
+        "Hugging Face Endpoints",
+        "A/B Testing",
+        "Azure ML",
+        "MongoDB",
+        "Neo4j",
+        "Scala"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "M.Eng.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2015",
+      "gpa": "3.76",
+      "activities": "Data Science Club"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": "3.91",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Token Bucket Limiter",
+      "description": "Implemented ML Model Training Pipeline using Weights & Biases, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Python",
+        "Go",
+        "Weights & Biases"
+      ],
+      "url": "https://github.com/jasminesanders/token-bucket-limiter",
+      "date": "2022"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Designed NLP Text Analyzer leveraging Go microservices architecture with LlamaIndex for caching",
+      "technologies": [
+        "Python",
+        "Go",
+        "LlamaIndex"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed NLP Text Analyzer leveraging Go microservices architecture with Python for caching",
+      "technologies": [
+        "Python",
+        "Go",
+        "XGBoost"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Expert behavior win compare smile effect too piece back\" — ACM 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Go",
+    "Keras",
+    "LlamaIndex",
+    "XGBoost",
+    "Pandas",
+    "Kubeflow",
+    "DVC",
+    "Weights & Biases",
+    "Neo4j",
+    "Weaviate",
+    "Azure ML",
+    "Databricks",
+    "RAG",
+    "A/B Testing",
+    "Vector Databases",
+    "Deep Learning"
+  ],
+  "companies": [
+    "Shopify",
+    "Notion",
+    "Airbnb"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "AI Engineer",
+    "Data Scientist"
+  ],
+  "universities": [
+    "MIT",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2728,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:00:45.268634",
+    "content_source": "template",
+    "template": "T2_sidebar_timeline"
+  }
+}

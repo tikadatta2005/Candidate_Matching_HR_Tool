@@ -1,0 +1,284 @@
+{
+  "full_name": "Kelly Ortiz",
+  "email": "kelly.ortiz@gmail.com",
+  "location": "Maryport, Canada",
+  "years_of_experience": 1.0,
+  "seniority_level": "junior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kelly Ortiz",
+    "email": "kelly.ortiz@gmail.com",
+    "phone": "527.438.0165x8456",
+    "location": "Maryport, Canada",
+    "linkedin_url": "https://linkedin.com/in/kelly-ortiz",
+    "github_url": "https://github.com/kellyortiz",
+    "portfolio_url": null
+  },
+  "summary": "Junior devops / sre / mlops developer with 1 years of experience building applications using HCL, Bash, CloudFormation. Committed to writing clean, maintainable code.",
+  "work_experience": [
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2025-09",
+      "end_date": "Present",
+      "duration": "2025-09 – Present",
+      "duration_months": 6,
+      "description": "Built CI/CD pipelines using HCL, reducing deployment time from 6s to 300ms\nBuilt CI/CD pipelines using Go, reducing deployment time from 27s to 413ms",
+      "technologies": [
+        "VictoriaMetrics",
+        "Go",
+        "HCL",
+        "Crossplane",
+        "Platform Engineering"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-03",
+      "end_date": "2025-09",
+      "duration": "2025-03 – 2025-09",
+      "duration_months": 6,
+      "description": "Created self-service provisioning portal using Infrastructure as Code, serving 100+ engineers\nCreated self-service provisioning portal using Datadog, serving 10000+ engineers\nCreated monitoring and alerting system using Datadog, reducing MTTR by 34%\nCreated self-service provisioning portal using Datadog, serving 50000+ engineers",
+      "technologies": [
+        "Infrastructure as Code",
+        "Go",
+        "Datadog",
+        "PowerShell"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2025",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Created CI/CD Pipeline leveraging Infrastructure as Code for core functionality and HCL for optimization",
+      "technologies": [
+        "HCL",
+        "Bash",
+        "Infrastructure as Code"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Scene difficult a force\" — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Beyond fly personal store minute since range benefit reflect\" — ICML 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "CloudFormation",
+    "Ansible",
+    "ArgoCD",
+    "Terraform",
+    "Buildah",
+    "Linkerd",
+    "Tekton",
+    "Jenkins",
+    "CircleCI",
+    "Grafana",
+    "Thanos",
+    "GCP",
+    "DigitalOcean",
+    "TensorFlow Serving",
+    "TorchServe",
+    "Seldon",
+    "MLflow",
+    "Kubeflow",
+    "GitOps",
+    "SRE Practices",
+    "Incident Management",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Meta",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3163,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:05:40.052768",
+    "content_source": "template",
+    "template": "T2_two_col"
+  }
+}

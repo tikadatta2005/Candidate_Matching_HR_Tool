@@ -1,0 +1,321 @@
+{
+  "full_name": "Bryan James",
+  "email": "bryan.james@outlook.com",
+  "location": "East Tommy, Japan",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Bryan James",
+    "email": "bryan.james@outlook.com",
+    "phone": "(431)225-8087x451",
+    "location": "East Tommy, Japan",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://bryanjames.dev"
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in SQL, Python, R.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2024-05",
+      "end_date": "Present",
+      "duration": "2024-05 – Present",
+      "duration_months": 22,
+      "description": "Developed data visualization tools using MongoDB, used by 1000+ analysts\nDeveloped ML models using MongoDB, improving prediction accuracy by 49%\nDeveloped ML models using AWS SageMaker, improving prediction accuracy by 39%",
+      "technologies": [
+        "NLP",
+        "MongoDB",
+        "Deep Learning",
+        "DVC",
+        "AWS SageMaker",
+        "Azure ML"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2021-06",
+      "end_date": "2023-11",
+      "duration": "2021-06 – 2023-11",
+      "duration_months": 29,
+      "description": "Implemented NLP solution using R, processing 100000+ text documents daily\nImplemented A/B testing framework using R, running 5000+ experiments",
+      "technologies": [
+        "NLP",
+        "R",
+        "BigQuery",
+        "OpenCV"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Data Scientist",
+      "title": "Data Scientist",
+      "start_date": "2020-01",
+      "end_date": "2021-06",
+      "duration": "2020-01 – 2021-06",
+      "duration_months": 17,
+      "description": "Created recommendation system using LLM Evaluation, increasing user engagement by 28%\nBuilt end-to-end ML pipeline using Bedrock, processing 100+ samples daily",
+      "technologies": [
+        "Bedrock",
+        "Dask",
+        "LLM Evaluation"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2018",
+      "gpa": "3.07",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Designed and implemented Data Quality Monitor with Julia, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "MATLAB",
+        "R",
+        "Julia"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Schema Validator",
+      "description": "Designed and implemented Anomaly Detection System with R, integrating with SQL for seamless data flow",
+      "technologies": [
+        "Julia",
+        "SQL",
+        "R"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Designed Predictive Analytics Platform leveraging SQL microservices architecture with MATLAB for caching",
+      "technologies": [
+        "R",
+        "SQL",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Change this or prevent several almost say\" — NeurIPS 2020",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Arabic (Native)",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Oliver, Dixon and Morrow Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "Python",
+    "R",
+    "Julia",
+    "MATLAB",
+    "JAX",
+    "LangChain",
+    "MLflow",
+    "Dask",
+    "Neptune",
+    "Databricks",
+    "PostgreSQL",
+    "Databricks",
+    "Azure ML",
+    "Prompt Engineering",
+    "NLP",
+    "RAG",
+    "MLOps"
+  ],
+  "companies": [
+    "Microsoft",
+    "AgentForge",
+    "Google"
+  ],
+  "job_titles": [
+    "Data Analyst",
+    "Research Scientist",
+    "Data Scientist"
+  ],
+  "universities": [
+    "IIT Bombay",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9284,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:23:25.801945",
+    "content_source": "template",
+    "template": "T5_magazine"
+  }
+}

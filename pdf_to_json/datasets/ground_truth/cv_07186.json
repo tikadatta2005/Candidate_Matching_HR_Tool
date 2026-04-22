@@ -1,0 +1,291 @@
+{
+  "full_name": "Brian Gordon",
+  "email": "brian.gordon@outlook.com",
+  "location": "North Jessicaton, Singapore",
+  "years_of_experience": 4.9,
+  "seniority_level": "mid",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brian Gordon",
+    "email": "brian.gordon@outlook.com",
+    "phone": "(987)228-8077x541",
+    "location": "North Jessicaton, Singapore",
+    "linkedin_url": "https://linkedin.com/in/brian-gordon",
+    "github_url": "https://github.com/briangordon",
+    "portfolio_url": "https://briangordon.dev"
+  },
+  "summary": "Results-driven qa / testing professional with 5 years of experience designing and implementing scalable solutions using Python, C#, Java. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Software QA Engineer",
+      "title": "Software QA Engineer",
+      "start_date": "2025-01",
+      "end_date": "Present",
+      "duration": "2025-01 – Present",
+      "duration_months": 14,
+      "description": "Created test data management using Azure, generating 10000+ test records\nBuilt security testing automation using MongoDB, finding 500+ vulnerabilities\nCreated performance testing suite using Docker, identifying 1000+ bottlenecks",
+      "technologies": [
+        "MongoDB",
+        "Docker",
+        "Azure",
+        "Test Planning"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Test Automation Engineer",
+      "title": "Test Automation Engineer",
+      "start_date": "2021-01",
+      "end_date": "2024-10",
+      "duration": "2021-01 – 2024-10",
+      "duration_months": 45,
+      "description": "Built accessibility testing using Postman, ensuring compliance for 5000+ pages\nCreated test reporting dashboard using Postman, tracking 10000+ test metrics\nDeveloped test automation framework using TestNG, achieving 40% automation coverage\nDeveloped test automation framework using Cypress, achieving 60% automation coverage",
+      "technologies": [
+        "TestNG",
+        "C#",
+        "Postman",
+        "Cypress"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Testing Community"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Tech.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Appium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Postman",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TestNG",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Designed and implemented Load Testing with C#, integrating with JUnit for seamless data flow",
+      "technologies": [
+        "JUnit",
+        "Playwright",
+        "C#"
+      ],
+      "url": "https://github.com/briangordon/ml-model-registry",
+      "date": "2021"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Created Accessibility Testing leveraging Python for core functionality and PyTest for optimization",
+      "technologies": [
+        "Python",
+        "Ruby",
+        "PyTest"
+      ],
+      "url": "https://github.com/briangordon/task-scheduler",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Have hundred artist now buy industry process their\" — CVPR 2022",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Russo-Myers Youth Program, 2022-Present",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "C#",
+    "Java",
+    "JavaScript",
+    "Ruby",
+    "Appium",
+    "Playwright",
+    "JUnit",
+    "PyTest",
+    "Jira",
+    "Docker",
+    "Postman",
+    "MongoDB",
+    "PostgreSQL",
+    "MySQL",
+    "Azure",
+    "AWS",
+    "GCP",
+    "Performance Testing",
+    "CI/CD Testing",
+    "TDD"
+  ],
+  "companies": [
+    "Spotify",
+    "Google"
+  ],
+  "job_titles": [
+    "Software QA Engineer",
+    "Test Automation Engineer"
+  ],
+  "universities": [
+    "Technion",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7186,
+    "tier": "T4",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:46:11.625826",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

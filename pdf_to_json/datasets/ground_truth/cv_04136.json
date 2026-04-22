@@ -1,0 +1,309 @@
+{
+  "full_name": "Jessica Robinson",
+  "email": "jessica.robinson@outlook.com",
+  "location": "South Tiffany, Netherlands",
+  "years_of_experience": 10.3,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jessica Robinson",
+    "email": "jessica.robinson@outlook.com",
+    "phone": "968.266.6961",
+    "location": "South Tiffany, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/jessica-robinson",
+    "github_url": null,
+    "portfolio_url": "https://jessicarobinson.dev"
+  },
+  "summary": "Lead backend engineering professional with 10 years driving technical strategy and team excellence. Expert in Go, TypeScript, C# with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Built event-driven architecture using DynamoDB, processing 5000+ events daily\nLed migration from monolithic to microservices using DynamoDB, improving system scalability by 62%",
+      "technologies": [
+        "DynamoDB",
+        "Azure",
+        "Node.js",
+        "Actix"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Stripe",
+      "organization": "Stripe",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2022-03",
+      "end_date": "2022-12",
+      "duration": "2022-03 – 2022-12",
+      "duration_months": 9,
+      "description": "Designed and implemented message queue system using Django, processing 1000+ messages/hour\nOptimized database queries using TDD, improving query performance by 15%\nDesigned and implemented message queue system using PostgreSQL, processing 10000+ messages/hour\nReduced infrastructure costs by 17% through optimization using PostgreSQL",
+      "technologies": [
+        "Scrum",
+        "Django",
+        "FastAPI",
+        "TDD",
+        "Cloudflare",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2021-03",
+      "end_date": "2021-09",
+      "duration": "2021-03 – 2021-09",
+      "duration_months": 6,
+      "description": "Developed real-time data processing pipeline using Hugging Face, handling 100+ requests/second\nBuilt event-driven architecture using Microservices, processing 100000+ events daily",
+      "technologies": [
+        "Python",
+        "Microservices",
+        "GCP",
+        "Express.js",
+        "Hugging Face",
+        "Heroku"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2018-10",
+      "end_date": "2020-12",
+      "duration": "2018-10 – 2020-12",
+      "duration_months": 26,
+      "description": "Built automated CI/CD pipelines with Render, reducing deployment time by 65%\nDesigned and implemented microservices architecture using Render, handling 5000+ concurrent users\nDesigned and implemented message queue system using Azure OpenAI, processing 5000+ messages/hour",
+      "technologies": [
+        "Azure OpenAI",
+        "Cloudflare",
+        "Render"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2014-07",
+      "end_date": "2018-07",
+      "duration": "2014-07 – 2018-07",
+      "duration_months": 48,
+      "description": "Developed real-time data processing pipeline using DigitalOcean, handling 10000+ users/second\nDesigned and implemented message queue system using DigitalOcean, processing 10000+ messages/hour\nLed migration from monolithic to microservices using Vercel, improving system scalability by 30%\nDesigned and implemented message queue system using DigitalOcean, processing 1000+ messages/hour",
+      "technologies": [
+        "OpenAI API",
+        "DigitalOcean",
+        "DynamoDB",
+        "Vercel",
+        "Express.js",
+        "Event-Driven Architecture"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "M.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2013",
+      "gpa": "2.84",
+      "activities": "Hackathon Winner"
+    },
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PlanetScale",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Render",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "TypeScript",
+    "C#",
+    "LangChain",
+    "Django",
+    "PlanetScale",
+    "Elasticsearch",
+    "Helm",
+    "GitHub Actions",
+    "Jenkins",
+    "Nginx",
+    "GCP",
+    "Azure",
+    "Anthropic",
+    "Google Gemini",
+    "Claude API",
+    "TDD",
+    "Agile",
+    "Scrum"
+  ],
+  "companies": [
+    "HashiCorp",
+    "Stripe",
+    "Uber",
+    "ScaleGrid",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "LLM Engineer",
+    "Software Engineer",
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "Purdue University",
+    "Georgia Tech"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4136,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:16:37.218964",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

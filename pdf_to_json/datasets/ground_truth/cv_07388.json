@@ -1,0 +1,269 @@
+{
+  "full_name": "Emily Scott",
+  "email": "emily.scott@yahoo.com",
+  "location": "New Juanstad, UK",
+  "years_of_experience": 6.2,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Emily Scott",
+    "email": "emily.scott@yahoo.com",
+    "phone": "3743988608",
+    "location": "New Juanstad, UK",
+    "linkedin_url": "https://linkedin.com/in/emily-scott",
+    "github_url": "https://github.com/emilyscott",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in cybersecurity with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, Python, C.",
+  "work_experience": [
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Developed threat intelligence platform using Zero Trust Architecture, tracking 100000+ threats\nImplemented SIEM solution using Zero Trust Architecture, processing 5000+ logs/day\nCreated vulnerability management program using Azure Sentinel, reducing CVEs by 39%",
+      "technologies": [
+        "CrowdStrike",
+        "Zero Trust Architecture",
+        "Azure Sentinel"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ModelShip",
+      "organization": "ModelShip",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2021-05",
+      "end_date": "2023-05",
+      "duration": "2021-05 – 2023-05",
+      "duration_months": 24,
+      "description": "Built security automation using PowerShell, reducing incident response time by 61%\nBuilt secure CI/CD pipeline using Splunk, preventing 500+ security issues",
+      "technologies": [
+        "PowerShell",
+        "MongoDB",
+        "Splunk",
+        "Burp Suite",
+        "Suricata"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2019-03",
+      "end_date": "2021-01",
+      "duration": "2019-03 – 2021-01",
+      "duration_months": 22,
+      "description": "Conducted penetration testing using Burp Suite, identifying 100+ vulnerabilities\nDeveloped threat intelligence platform using Burp Suite, tracking 10000+ threats\nCreated vulnerability management program using Splunk, reducing CVEs by 36%\nDesigned zero-trust architecture using Suricata, securing 500+ endpoints",
+      "technologies": [
+        "Suricata",
+        "Splunk",
+        "Hashicorp Vault",
+        "CrowdStrike",
+        "Burp Suite"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "University of Michigan",
+      "university": "University of Michigan",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2017",
+      "gpa": "3.11",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "AWS Certified Security Specialty",
+      "issuer": "Amazon Web Services",
+      "date": "2023",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "C",
+    "Rust",
+    "Burp Suite",
+    "Sigma",
+    "Nmap",
+    "Trivy",
+    "Elasticsearch",
+    "PostgreSQL",
+    "MongoDB",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "SAST/DAST",
+    "Zero Trust Architecture",
+    "Incident Response",
+    "SOC2 Compliance"
+  ],
+  "companies": [
+    "DeployFast",
+    "ModelShip",
+    "Confluent"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "AppSec Engineer",
+    "Penetration Tester"
+  ],
+  "universities": [
+    "Stanford University",
+    "University of Michigan"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7388,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:50:45.329107",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

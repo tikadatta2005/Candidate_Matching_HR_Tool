@@ -1,0 +1,375 @@
+{
+  "full_name": "Kristin Hayden",
+  "email": "kristin.hayden@yahoo.com",
+  "location": "Sarahburgh, Singapore",
+  "years_of_experience": 3.3,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kristin Hayden",
+    "email": "kristin.hayden@yahoo.com",
+    "phone": "284.927.2179x825",
+    "location": "Sarahburgh, Singapore",
+    "linkedin_url": "https://linkedin.com/in/kristin-hayden",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in Go, YAML, and PowerShell. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Created monitoring and alerting system using Docker, reducing MTTR by 64%\nBuilt CI/CD pipelines using CDK, reducing deployment time from 15s to 218ms\nDesigned and implemented infrastructure as code using CDK, managing 100+ servers\nBuilt CI/CD pipelines using Alibaba Cloud, reducing deployment time from 14s to 188ms",
+      "technologies": [
+        "CDK",
+        "Docker",
+        "Alibaba Cloud"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2023-02",
+      "end_date": "2024-08",
+      "duration": "2023-02 – 2024-08",
+      "duration_months": 18,
+      "description": "Created monitoring and alerting system using Incident Management, reducing MTTR by 19%\nEstablished chaos engineering practices using Envoy, improving system resilience\nBuilt CI/CD pipelines using DigitalOcean, reducing deployment time from 10s to 448ms\nCreated monitoring and alerting system using DigitalOcean, reducing MTTR by 23%",
+      "technologies": [
+        "DigitalOcean",
+        "PagerDuty",
+        "Incident Management",
+        "Envoy",
+        "ArgoCD",
+        "PowerShell"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-06",
+      "end_date": "2023-01",
+      "duration": "2022-06 – 2023-01",
+      "duration_months": 7,
+      "description": "Built CI/CD pipelines using Kubeflow, reducing deployment time from 7s to 68ms\nImplemented container orchestration using Buildah, managing 100000+ containers\nBuilt disaster recovery solution using Buildah, achieving RTO of 266ms",
+      "technologies": [
+        "Kubernetes",
+        "Azure",
+        "Buildah",
+        "YAML",
+        "Kubeflow"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2023",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "TU Delft",
+      "university": "TU Delft",
+      "degree": "B.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": "3.37",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume Parser",
+      "description": "Implemented Disaster Recovery System using Bash, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Bash",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Created Log Aggregation Platform leveraging Go for core functionality and PowerShell for optimization",
+      "technologies": [
+        "PowerShell",
+        "Go",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Developed Secrets Management using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Bash",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Rock climbing",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Marathon running",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "YAML",
+    "PowerShell",
+    "Bash",
+    "ArgoCD",
+    "Pulumi",
+    "Helm",
+    "Terraform",
+    "Ansible",
+    "Docker",
+    "K3s",
+    "Istio",
+    "Skopeo",
+    "Azure DevOps",
+    "Jenkins",
+    "GitHub Actions",
+    "CircleCI",
+    "GitLab CI",
+    "Thanos",
+    "Opsgenie",
+    "DigitalOcean",
+    "Hetzner",
+    "Linode",
+    "Azure",
+    "GCP",
+    "Seldon",
+    "MLflow",
+    "Kale",
+    "MLOps",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Salesforce",
+    "Quantum Edge",
+    "PromptStack"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "MLOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "TU Delft"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4718,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:23:02.537773",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

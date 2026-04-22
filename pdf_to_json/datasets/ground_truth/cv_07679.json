@@ -1,0 +1,305 @@
+{
+  "full_name": "Angela Taylor",
+  "email": "angela.taylor@gmail.com",
+  "location": "West Victor, Brazil",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Angela Taylor",
+    "email": "angela.taylor@gmail.com",
+    "phone": "814-852-6927x91602",
+    "location": "West Victor, Brazil",
+    "linkedin_url": "https://linkedin.com/in/angela-taylor",
+    "github_url": "https://github.com/angelataylor",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level frontend engineering specialist with 4 years building production systems. Skilled in Dart, TypeScript, HTML with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Created accessible UI components using Netlify, achieving WCAG AA compliance\nOptimized frontend bundle size using Tailwind CSS, reducing load time by 40%\nBuilt real-time collaboration features using Netlify, serving 10000+ concurrent users\nBuilt reusable component library using Component-Driven Development, used by 10000+ developers",
+      "technologies": [
+        "Netlify",
+        "Jest",
+        "Tailwind CSS",
+        "Component-Driven Development"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Web Developer",
+      "title": "Web Developer",
+      "start_date": "2022-09",
+      "end_date": "2025-05",
+      "duration": "2022-09 – 2025-05",
+      "duration_months": 32,
+      "description": "Created accessible UI components using Bootstrap, achieving WCAG AA compliance\nOptimized frontend bundle size using Prettier, reducing load time by 39%",
+      "technologies": [
+        "Jest",
+        "Prettier",
+        "Astro",
+        "Progressive Web Apps",
+        "Responsive Design",
+        "Bootstrap"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "UI Engineer",
+      "title": "UI Engineer",
+      "start_date": "2021-06",
+      "end_date": "2022-05",
+      "duration": "2021-06 – 2022-05",
+      "duration_months": 11,
+      "description": "Built reusable component library using Tailwind CSS, used by 5000+ developers\nBuilt reusable component library using Tailwind CSS, used by 1000+ developers",
+      "technologies": [
+        "Tailwind CSS",
+        "HTML",
+        "Prettier"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Tech.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2020",
+      "gpa": "2.93",
+      "activities": "Design Team Lead"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Dart",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HTML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Astro",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Remix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "React",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Webpack",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ESLint",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prettier",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Accessibility (WCAG)",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Component-Driven Development",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jest",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Created React Component Library leveraging Dart for core functionality and TypeScript for optimization",
+      "technologies": [
+        "TypeScript",
+        "Remix",
+        "Dart"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "DataPipe CLI",
+      "description": "Implemented Mobile Web App using Remix, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "TypeScript",
+        "HTML",
+        "Remix"
+      ],
+      "url": null,
+      "date": "2024"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Developed Progressive Web App using React, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "HTML",
+        "Astro",
+        "React"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2021",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Dart",
+    "TypeScript",
+    "HTML",
+    "Astro",
+    "Remix",
+    "React",
+    "Webpack",
+    "Cypress",
+    "Playwright",
+    "ESLint",
+    "Prettier",
+    "MongoDB",
+    "PostgreSQL",
+    "AWS Amplify",
+    "Render",
+    "Vercel",
+    "Cloudflare Pages",
+    "Netlify",
+    "Responsive Design",
+    "Accessibility (WCAG)",
+    "Component-Driven Development"
+  ],
+  "companies": [
+    "HashiCorp",
+    "ParseLab",
+    "Supabase"
+  ],
+  "job_titles": [
+    "Full-Stack Developer",
+    "Web Developer",
+    "UI Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "M.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7679,
+    "tier": "T4",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:57:12.979545",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

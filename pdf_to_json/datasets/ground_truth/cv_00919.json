@@ -1,0 +1,371 @@
+{
+  "full_name": "Jamie Williams",
+  "email": "jamie.williams@protonmail.com",
+  "location": "New Lindsey, India",
+  "years_of_experience": 11.9,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Jamie Williams",
+    "email": "jamie.williams@protonmail.com",
+    "phone": "971.367.2210x45461",
+    "location": "New Lindsey, India",
+    "linkedin_url": "https://linkedin.com/in/jamie-williams",
+    "github_url": "https://github.com/jamiewilliams",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Bash, and PowerShell. 12 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2025-08",
+      "end_date": "Present",
+      "duration": "2025-08 – Present",
+      "duration_months": 7,
+      "description": "Established chaos engineering practices using Chaos Engineering, improving system resilience\nDesigned and implemented infrastructure as code using ELK Stack, managing 500+ servers\nEstablished GitOps workflows using Rust, improving deployment frequency by 57%",
+      "technologies": [
+        "Chaos Engineering",
+        "ELK Stack",
+        "Rust",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Meta",
+      "organization": "Meta",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-04",
+      "end_date": "2025-08",
+      "duration": "2021-04 – 2025-08",
+      "duration_months": 52,
+      "description": "Built disaster recovery solution using Kale, achieving RTO of 406ms\nCreated self-service provisioning portal using DigitalOcean, serving 500+ engineers",
+      "technologies": [
+        "DigitalOcean",
+        "Skopeo",
+        "Opsgenie",
+        "Kubernetes",
+        "Kale"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-06",
+      "end_date": "2021-02",
+      "duration": "2018-06 – 2021-02",
+      "duration_months": 32,
+      "description": "Created monitoring and alerting system using Seldon, reducing MTTR by 43%\nEstablished GitOps workflows using Seldon, improving deployment frequency by 23%\nDesigned and implemented infrastructure as code using YAML, managing 500+ servers",
+      "technologies": [
+        "YAML",
+        "Seldon",
+        "Buildah",
+        "Docker",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2013-12",
+      "end_date": "2018-04",
+      "duration": "2013-12 – 2018-04",
+      "duration_months": 52,
+      "description": "Created monitoring and alerting system using TorchServe, reducing MTTR by 42%\nImplemented container orchestration using Kale, managing 5000+ containers\nImplemented container orchestration using TorchServe, managing 1000+ containers\nOptimized cloud infrastructure using TorchServe, reducing costs by 40%",
+      "technologies": [
+        "TorchServe",
+        "Kale",
+        "CloudFormation"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2015",
+      "gpa": "3.31",
+      "activities": "Teaching Assistant"
+    },
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Drone building",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — IEEE 2020",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "PowerShell",
+    "CDK",
+    "Helm",
+    "Pulumi",
+    "Istio",
+    "Podman",
+    "Skopeo",
+    "Jenkins",
+    "Tekton",
+    "Argo Workflows",
+    "CircleCI",
+    "ELK Stack",
+    "Thanos",
+    "Grafana",
+    "Prometheus",
+    "Alibaba Cloud",
+    "AWS",
+    "Hetzner",
+    "Azure",
+    "Oracle Cloud",
+    "TensorFlow Serving",
+    "Seldon",
+    "MLflow",
+    "Kubeflow",
+    "TorchServe",
+    "Chaos Engineering",
+    "Zero Trust",
+    "MLOps",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Shopify",
+    "Meta",
+    "Cloudflare",
+    "PipelineIO"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "SRE",
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 919,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:44:58.182103",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

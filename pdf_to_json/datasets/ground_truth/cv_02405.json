@@ -1,0 +1,353 @@
+{
+  "full_name": "William Rhodes",
+  "email": "william.rhodes@outlook.com",
+  "location": "North Theodoremouth, Japan",
+  "years_of_experience": 13.9,
+  "seniority_level": "principal",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "William Rhodes",
+    "email": "william.rhodes@outlook.com",
+    "phone": "784-929-3264",
+    "location": "North Theodoremouth, Japan",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://williamrhodes.dev"
+  },
+  "summary": "Executive-level technology leader with extensive background in cybersecurity. Expertise in C, PowerShell, Python with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "AppSec Engineer",
+      "title": "AppSec Engineer",
+      "start_date": "2022-06",
+      "end_date": "Present",
+      "duration": "2022-06 – Present",
+      "duration_months": 45,
+      "description": "Built secure CI/CD pipeline using Nmap, preventing 1000+ security issues\nCreated vulnerability management program using Wireshark, reducing CVEs by 68%\nCreated vulnerability management program using Nmap, reducing CVEs by 47%",
+      "technologies": [
+        "Splunk",
+        "Wireshark",
+        "Nmap",
+        "CrowdStrike"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2018-02",
+      "end_date": "2022-03",
+      "duration": "2018-02 – 2022-03",
+      "duration_months": 49,
+      "description": "Built security automation using Burp Suite, reducing incident response time by 25%\nDeveloped threat intelligence platform using Sigma, tracking 100000+ threats\nImplemented encryption solution using Vue, protecting 5000+ records",
+      "technologies": [
+        "Burp Suite",
+        "Sigma",
+        "SOC2 Compliance"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Security Architect",
+      "title": "Security Architect",
+      "start_date": "2013-09",
+      "end_date": "2017-10",
+      "duration": "2013-09 – 2017-10",
+      "duration_months": 49,
+      "description": "Implemented identity management using Go, securing 100000+ user identities\nImplemented SIEM solution using AWS Security Hub, processing 50000+ logs/day\nImplemented identity management using PostgreSQL, securing 5000+ user identities",
+      "technologies": [
+        "PostgreSQL",
+        "Trivy",
+        "AWS Security Hub",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2011-07",
+      "end_date": "2013-07",
+      "duration": "2011-07 – 2013-07",
+      "duration_months": 24,
+      "description": "Built incident response automation using Python, reducing recovery time by 42%\nConducted penetration testing using Elasticsearch, identifying 1000+ vulnerabilities\nCreated security awareness training using GCP Security Command Center, reducing phishing clicks by 32%",
+      "technologies": [
+        "Python",
+        "PostgreSQL",
+        "Elasticsearch",
+        "CrowdStrike",
+        "GCP Security Command Center"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2012",
+      "gpa": "3.11",
+      "activities": "Cyber Defense Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2009",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snort",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP ZAP",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Threat Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Go",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Wireshark",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Created Security Compliance Tool leveraging Python for core functionality and Burp Suite for optimization",
+      "technologies": [
+        "C",
+        "Python",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2023"
+    },
+    {
+      "name": "Graph Query Builder",
+      "description": "Developed Incident Response Platform using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "OWASP ZAP",
+        "Python",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CEH - Certified Ethical Hacker",
+      "issuer": "EC-Council",
+      "date": "2024",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Perez Group Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C",
+    "PowerShell",
+    "Python",
+    "Rust",
+    "Snort",
+    "Sigma",
+    "OWASP ZAP",
+    "Burp Suite",
+    "Metasploit",
+    "Nessus",
+    "CrowdStrike",
+    "Hashicorp Vault",
+    "Splunk",
+    "Trivy",
+    "PostgreSQL",
+    "Elasticsearch",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "AWS Security Hub",
+    "SAST/DAST",
+    "Threat Modeling",
+    "SOC2 Compliance",
+    "OWASP Top 10",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Uber",
+    "Block",
+    "Airbnb",
+    "Spotify"
+  ],
+  "job_titles": [
+    "AppSec Engineer",
+    "Security Architect",
+    "Security Architect",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "University of Washington",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2405,
+    "tier": "T1",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T12:57:23.397251",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

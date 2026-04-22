@@ -1,0 +1,279 @@
+{
+  "full_name": "Megan Harris",
+  "email": "megan.harris@yahoo.com",
+  "location": "Lake Cory, Australia",
+  "years_of_experience": 5.8,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Megan Harris",
+    "email": "megan.harris@yahoo.com",
+    "phone": "661.409.4416",
+    "location": "Lake Cory, Australia",
+    "linkedin_url": "https://linkedin.com/in/megan-harris",
+    "github_url": "https://github.com/meganharris",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in data science / ml / ai with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Python, R, MATLAB.",
+  "work_experience": [
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2022-08",
+      "end_date": "Present",
+      "duration": "2022-08 – Present",
+      "duration_months": 43,
+      "description": "Created feature engineering pipeline using Dask, reducing preprocessing time by 26%\nCreated feature engineering pipeline using Dagster, reducing preprocessing time by 39%",
+      "technologies": [
+        "XGBoost",
+        "Scala",
+        "Dagster",
+        "Dask",
+        "MATLAB",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-04",
+      "end_date": "2022-03",
+      "duration": "2021-04 – 2022-03",
+      "duration_months": 11,
+      "description": "Established MLOps practices using Fine-tuning, reducing model deployment time by 44%\nBuilt ML model serving infrastructure using GCP Vertex AI, handling 100000+ predictions/day\nDesigned data warehousing solution using GCP Vertex AI, enabling analytics on 100000+ records\nBuilt end-to-end ML pipeline using Fine-tuning, processing 100+ samples daily",
+      "technologies": [
+        "Pandas",
+        "RAG",
+        "LangChain",
+        "GCP Vertex AI",
+        "Fine-tuning",
+        "OpenCV"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2019-11",
+      "end_date": "2021-03",
+      "duration": "2019-11 – 2021-03",
+      "duration_months": 16,
+      "description": "Created feature engineering pipeline using Statistical Modeling, reducing preprocessing time by 59%\nDeveloped data visualization tools using MongoDB, used by 100000+ analysts\nCreated recommendation system using MLflow, increasing user engagement by 16%\nDeveloped ML models using MLflow, improving prediction accuracy by 56%",
+      "technologies": [
+        "MongoDB",
+        "Statistical Modeling",
+        "MLflow"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Built NLP Text Analyzer with R and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "MATLAB",
+        "R"
+      ],
+      "url": "https://github.com/meganharris/prompt-playground",
+      "date": "2019"
+    },
+    {
+      "name": "Deployment Dashboard",
+      "description": "Built BI Dashboard with Python and R, serving 10,000+ daily active users",
+      "technologies": [
+        "MATLAB",
+        "Python",
+        "R"
+      ],
+      "url": null,
+      "date": "2021"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Data Engineer",
+      "issuer": "Google",
+      "date": "2019",
+      "credential_id": "VM54DL41"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Harrison-Jacobson Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "R",
+    "MATLAB",
+    "TensorFlow",
+    "OpenCV",
+    "LlamaIndex",
+    "Keras",
+    "Kubeflow",
+    "Dagster",
+    "Weaviate",
+    "Pinecone",
+    "GCP Vertex AI",
+    "AWS SageMaker",
+    "Databricks",
+    "Lambda Labs",
+    "Bedrock",
+    "Deep Learning",
+    "RAG",
+    "Vector Databases"
+  ],
+  "companies": [
+    "HashiCorp",
+    "ParseLab",
+    "Confluent"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "LLM Engineer",
+    "NLP Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 978,
+    "tier": "T1",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T12:45:27.653934",
+    "content_source": "template",
+    "template": "T1_fresher"
+  }
+}

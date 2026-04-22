@@ -1,0 +1,333 @@
+{
+  "full_name": "Raven Barker",
+  "email": "raven.barker@outlook.com",
+  "location": "North Sarah, Canada",
+  "years_of_experience": 4.8,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Raven Barker",
+    "email": "raven.barker@outlook.com",
+    "phone": "(387)583-5733",
+    "location": "North Sarah, Canada",
+    "linkedin_url": "https://linkedin.com/in/raven-barker",
+    "github_url": null,
+    "portfolio_url": "https://ravenbarker.dev"
+  },
+  "summary": "Mid-level backend engineering specialist with 5 years building production systems. Skilled in TypeScript, C#, Rails with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Backend Developer",
+      "title": "Backend Developer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Led migration from monolithic to microservices using Heroku, improving system scalability by 65%\nDeveloped real-time data processing pipeline using Heroku, handling 500+ messages/second\nBuilt automated CI/CD pipelines with Azure, reducing deployment time by 20%\nImplemented caching layer with gRPC, reducing database load by 50%",
+      "technologies": [
+        "gRPC",
+        "Heroku",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-07",
+      "end_date": "2023-08",
+      "duration": "2021-07 – 2023-08",
+      "duration_months": 25,
+      "description": "Built event-driven architecture using Vercel, processing 100+ events daily\nArchitected and built RESTful APIs serving 500+ requests/day using Vercel, reducing response time by 30%\nLed migration from monolithic to microservices using MySQL, improving system scalability by 65%",
+      "technologies": [
+        "Agile",
+        "MySQL",
+        "Gin",
+        "Vercel"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-08",
+      "end_date": "2021-03",
+      "duration": "2020-08 – 2021-03",
+      "duration_months": 7,
+      "description": "Architected and built RESTful APIs serving 100000+ requests/day using DynamoDB, reducing response time by 64%\nCreated authentication and authorization system using DynamoDB, securing 10000+ user accounts\nDesigned and implemented microservices architecture using Ansible, handling 50000+ concurrent users\nDeveloped real-time data processing pipeline using Ansible, handling 5000+ transactions/second",
+      "technologies": [
+        "Ansible",
+        "DynamoDB",
+        "LangChain"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Sc.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2020",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Express.js",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure OpenAI",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RAG Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed GraphQL Server using Rails, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "TypeScript",
+        "Rails",
+        "FastAPI"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2025",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "TypeScript",
+    "C#",
+    "Rails",
+    "LlamaIndex",
+    "FastAPI",
+    "Django",
+    "Express.js",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Docker",
+    "RabbitMQ",
+    "Ansible",
+    "Terraform",
+    "Git",
+    "Heroku",
+    "DigitalOcean",
+    "Cloudflare",
+    "AWS",
+    "Railway",
+    "OpenAI API",
+    "Azure OpenAI",
+    "Replicate",
+    "Anthropic",
+    "Google Gemini",
+    "TDD",
+    "RAG Architecture",
+    "Microservices",
+    "GraphQL"
+  ],
+  "companies": [
+    "Netflix",
+    "Google",
+    "Uber"
+  ],
+  "job_titles": [
+    "Backend Developer",
+    "AI Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1274,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:47:57.578508",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

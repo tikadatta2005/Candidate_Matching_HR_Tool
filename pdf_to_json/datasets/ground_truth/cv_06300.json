@@ -1,0 +1,368 @@
+{
+  "full_name": "Timothy Merritt",
+  "email": "timothy.merritt@merritt.dev",
+  "location": "South George, Japan",
+  "years_of_experience": 13.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Timothy Merritt",
+    "email": "timothy.merritt@merritt.dev",
+    "phone": "001-635-425-1337x320",
+    "location": "South George, Japan",
+    "linkedin_url": "https://linkedin.com/in/timothy-merritt",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in Go, HCL, YAML with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2022-02",
+      "end_date": "Present",
+      "duration": "2022-02 – Present",
+      "duration_months": 49,
+      "description": "Created monitoring and alerting system using Terraform, reducing MTTR by 22%\nImplemented log aggregation using Infrastructure as Code, processing 1000+ logs/day\nCreated monitoring and alerting system using Terraform, reducing MTTR by 41%",
+      "technologies": [
+        " Triton Inference Server",
+        "Python",
+        "Seldon",
+        "Infrastructure as Code",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2018-02",
+      "end_date": "2022-01",
+      "duration": "2018-02 – 2022-01",
+      "duration_months": 47,
+      "description": "Implemented security scanning using Crossplane, identifying 50000+ vulnerabilities\nCreated self-service provisioning portal using Ansible, serving 5000+ engineers\nCreated self-service provisioning portal using K3s, serving 100+ engineers",
+      "technologies": [
+        "Azure",
+        "Buildah",
+        "Ansible",
+        "ELK Stack",
+        "K3s",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-08",
+      "end_date": "2017-10",
+      "duration": "2016-08 – 2017-10",
+      "duration_months": 14,
+      "description": "Established GitOps workflows using Azure DevOps, improving deployment frequency by 39%\nEstablished chaos engineering practices using DigitalOcean, improving system resilience\nBuilt disaster recovery solution using Azure DevOps, achieving RTO of 76ms",
+      "technologies": [
+        "DigitalOcean",
+        "Azure DevOps",
+        "Crossplane",
+        "YAML"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2012-06",
+      "end_date": "2016-07",
+      "duration": "2012-06 – 2016-07",
+      "duration_months": 49,
+      "description": "Built automated backup solution using Bash, ensuring 10000% data protection\nBuilt CI/CD pipelines using Grafana, reducing deployment time from 14s to 213ms\nImplemented log aggregation using Terraform, processing 5000+ logs/day",
+      "technologies": [
+        "Bash",
+        "Grafana",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Podcasting",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "YAML",
+    "Bash",
+    "Python",
+    "Terraform",
+    "Helm",
+    "Ansible",
+    "Crossplane",
+    "Linkerd",
+    "K3s",
+    "Podman",
+    "Buildah",
+    "Azure DevOps",
+    "Jenkins",
+    "Thanos",
+    "PagerDuty",
+    "Grafana",
+    "Opsgenie",
+    "Datadog",
+    "Hetzner",
+    "Linode",
+    "GCP",
+    "AWS",
+    "DigitalOcean",
+    " Triton Inference Server",
+    "Kale",
+    "TorchServe",
+    "Kubeflow",
+    "MLflow",
+    "Zero Trust",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "AgentForge",
+    "AgentForge",
+    "Quantum Edge",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "SRE",
+    "SRE",
+    "Infrastructure Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "UIUC"
+  ],
+  "degrees": [
+    "M.Eng.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6300,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:36:29.711611",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

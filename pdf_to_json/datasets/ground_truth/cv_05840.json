@@ -1,0 +1,276 @@
+{
+  "full_name": "John Kline",
+  "email": "john.kline@kline.dev",
+  "location": "Christianbury, Japan",
+  "years_of_experience": 7.5,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "John Kline",
+    "email": "john.kline@kline.dev",
+    "phone": "965.372.4939x5679",
+    "location": "Christianbury, Japan",
+    "linkedin_url": "https://linkedin.com/in/john-kline",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in MATLAB, Go, and Julia. 8 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "CodeReview.io",
+      "organization": "CodeReview.io",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Built end-to-end ML pipeline using Spark, processing 50000+ samples daily\nBuilt ML model serving infrastructure using LightGBM, handling 10000+ predictions/day\nDeveloped computer vision models using Qdrant, achieving 65% accuracy",
+      "technologies": [
+        "Qdrant",
+        "Spark",
+        "LightGBM",
+        "Hugging Face Endpoints",
+        "Neo4j"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2020-01",
+      "end_date": "2022-01",
+      "duration": "2020-01 – 2022-01",
+      "duration_months": 24,
+      "description": "Built ML model serving infrastructure using NLP, handling 10000+ predictions/day\nDeveloped ML models using Polars, improving prediction accuracy by 29%\nImplemented A/B testing framework using NLP, running 10000+ experiments",
+      "technologies": [
+        "NLP",
+        "Polars",
+        "TensorFlow",
+        "PostgreSQL",
+        "BigQuery"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2018-02",
+      "end_date": "2019-10",
+      "duration": "2018-02 – 2019-10",
+      "duration_months": 20,
+      "description": "Implemented NLP solution using GCP Vertex AI, processing 50000+ text documents daily\nDeveloped data visualization tools using Computer Vision, used by 100000+ analysts\nDeveloped computer vision models using Computer Vision, achieving 38% accuracy",
+      "technologies": [
+        "PostgreSQL",
+        "Azure ML",
+        "Computer Vision",
+        "GCP Vertex AI",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Data Science Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neptune",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Snowflake",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redshift",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Built NLP Text Analyzer with MATLAB and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Go",
+        "Julia",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about accessibility and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Technical blogging",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Go",
+    "Julia",
+    "OpenAI API",
+    "LightGBM",
+    "Keras",
+    "NumPy",
+    "Spark",
+    "Neptune",
+    "Databricks",
+    "MongoDB",
+    "Snowflake",
+    "Redshift",
+    "GCP Vertex AI",
+    "Hugging Face Endpoints",
+    "Lambda Labs",
+    "Fine-tuning",
+    "Computer Vision",
+    "MLOps"
+  ],
+  "companies": [
+    "CodeReview.io",
+    "Microsoft",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "NLP Engineer",
+    "Research Scientist",
+    "Research Scientist"
+  ],
+  "universities": [
+    "MIT"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5840,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:32:52.934174",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

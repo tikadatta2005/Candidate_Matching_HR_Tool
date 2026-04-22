@@ -1,0 +1,282 @@
+{
+  "full_name": "Jill Shaffer",
+  "email": "jill.shaffer@gmail.com",
+  "location": "New Michael, India",
+  "years_of_experience": 7.3,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Jill Shaffer",
+    "email": "jill.shaffer@gmail.com",
+    "phone": "001-710-938-5432x50310",
+    "location": "New Michael, India",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Go, Python, and Keras. 7 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Implemented A/B testing framework using Keras, running 100000+ experiments\nBuilt end-to-end ML pipeline using LlamaIndex, processing 500+ samples daily\nDeveloped computer vision models using Scikit-learn, achieving 21% accuracy",
+      "technologies": [
+        "PostgreSQL",
+        "Scikit-learn",
+        "Keras",
+        "Feature Engineering",
+        "LlamaIndex"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "NLP Engineer",
+      "title": "NLP Engineer",
+      "start_date": "2019-09",
+      "end_date": "2022-04",
+      "duration": "2019-09 – 2022-04",
+      "duration_months": 31,
+      "description": "Designed data warehousing solution using BigQuery, enabling analytics on 100000+ records\nBuilt real-time analytics dashboard using BigQuery, used by 100000+ stakeholders\nBuilt ML model serving infrastructure using MATLAB, handling 10000+ predictions/day",
+      "technologies": [
+        "TensorFlow",
+        "BigQuery",
+        "LlamaIndex",
+        "MATLAB"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2018-08",
+      "end_date": "2019-07",
+      "duration": "2018-08 – 2019-07",
+      "duration_months": 11,
+      "description": "Created feature engineering pipeline using Bedrock, reducing preprocessing time by 64%\nCreated recommendation system using Spark, increasing user engagement by 45%\nDeveloped computer vision models using Spark, achieving 69% accuracy",
+      "technologies": [
+        "Scala",
+        "Spark",
+        "Bedrock"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2018",
+      "gpa": "3.03",
+      "activities": "Dean's List"
+    },
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2017",
+      "gpa": "3.12",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dagster",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Vertex AI",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure ML",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vector Databases",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fine-tuning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Feature Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Developed Recommendation Engine using Go, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Go",
+        "Python",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Designed and implemented Computer Vision System with Python, integrating with Go for seamless data flow",
+      "technologies": [
+        "Go",
+        "Python",
+        "Azure ML"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Present successful question teacher\" — NeurIPS 2024",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Church fill woman name herself describe mind police\" — ArXiv 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "Python",
+    "Keras",
+    "LightGBM",
+    "TensorFlow",
+    "NumPy",
+    "Dagster",
+    "MongoDB",
+    "Pinecone",
+    "Bedrock",
+    "GCP Vertex AI",
+    "Azure ML",
+    "Hugging Face Endpoints",
+    "Deep Learning",
+    "Vector Databases",
+    "Fine-tuning"
+  ],
+  "companies": [
+    "CloudNova",
+    "Uber",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "NLP Engineer",
+    "ML Engineer"
+  ],
+  "universities": [
+    "Tsinghua University",
+    "IIT Bombay"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9383,
+    "tier": "T5",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:24:21.667056",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "full_name": "Michael Lopez",
+  "email": "michael.lopez@gmail.com",
+  "location": "Joshuaton, UAE",
+  "years_of_experience": 10.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Michael Lopez",
+    "email": "michael.lopez@gmail.com",
+    "phone": "+1-245-572-9396",
+    "location": "Joshuaton, UAE",
+    "linkedin_url": null,
+    "github_url": "https://github.com/michaellopez",
+    "portfolio_url": "https://michaellopez.dev"
+  },
+  "summary": "Lead devops / sre / mlops professional with 11 years driving technical strategy and team excellence. Expert in Go, YAML, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Designed and implemented infrastructure as code using CDK, managing 100000+ servers\nDesigned and implemented infrastructure as code using GitHub Actions, managing 100000+ servers\nBuilt CI/CD pipelines using Terraform, reducing deployment time from 4s to 251ms\nEstablished chaos engineering practices using Terraform, improving system resilience",
+      "technologies": [
+        "Terraform",
+        "CDK",
+        "ArgoCD",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Vercel",
+      "organization": "Vercel",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-07",
+      "end_date": "2021-10",
+      "duration": "2019-07 – 2021-10",
+      "duration_months": 27,
+      "description": "Created self-service provisioning portal using Azure DevOps, serving 1000+ engineers\nBuilt CI/CD pipelines using GitLab CI, reducing deployment time from 6s to 297ms\nBuilt CI/CD pipelines using Alibaba Cloud, reducing deployment time from 25s to 410ms\nOptimized cloud infrastructure using YAML, reducing costs by 57%",
+      "technologies": [
+        "Alibaba Cloud",
+        "GitLab CI",
+        "YAML",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-01",
+      "end_date": "2019-03",
+      "duration": "2015-01 – 2019-03",
+      "duration_months": 50,
+      "description": "Created monitoring and alerting system using CloudFormation, reducing MTTR by 34%\nImplemented log aggregation using Azure, processing 100+ logs/day\nEstablished GitOps workflows using HCL, improving deployment frequency by 15%\nEstablished chaos engineering practices using Azure DevOps, improving system resilience",
+      "technologies": [
+        "CloudFormation",
+        "Azure DevOps",
+        "PowerShell",
+        "Envoy",
+        "HCL",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "B.Tech.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "German (Professional)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "YAML",
+    "Rust",
+    "Crossplane",
+    "Terraform",
+    "Linkerd",
+    "Istio",
+    "Envoy",
+    "GitHub Actions",
+    "GitLab CI",
+    "Argo Workflows",
+    "Thanos",
+    "Prometheus",
+    "PagerDuty",
+    "DigitalOcean",
+    "Oracle Cloud",
+    "Alibaba Cloud",
+    "Linode",
+    "AWS",
+    "TensorFlow Serving",
+    "Seldon",
+    "Kale",
+    "TorchServe",
+    "Chaos Engineering",
+    "Platform Engineering",
+    "Infrastructure as Code",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Netflix",
+    "Vercel",
+    "Shopify"
+  ],
+  "job_titles": [
+    "Cloud Engineer",
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5514,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:30:17.783855",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

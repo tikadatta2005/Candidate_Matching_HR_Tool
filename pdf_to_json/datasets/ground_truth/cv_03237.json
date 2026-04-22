@@ -1,0 +1,286 @@
+{
+  "full_name": "Kevin Hardin",
+  "email": "kevin.hardin@yahoo.com",
+  "location": "South Ericton, USA",
+  "years_of_experience": 5.7,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Kevin Hardin",
+    "email": "kevin.hardin@yahoo.com",
+    "phone": "7628095279",
+    "location": "South Ericton, USA",
+    "linkedin_url": "https://linkedin.com/in/kevin-hardin",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in cybersecurity with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Go, C, PowerShell.",
+  "work_experience": [
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2024-01",
+      "end_date": "Present",
+      "duration": "2024-01 – Present",
+      "duration_months": 26,
+      "description": "Implemented security monitoring using Incident Response, detecting 50000+ threats\nBuilt secure CI/CD pipeline using Go, preventing 50000+ security issues",
+      "technologies": [
+        "Go",
+        "Wireshark",
+        "OWASP Top 10",
+        "Incident Response"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "SOC Analyst",
+      "title": "SOC Analyst",
+      "start_date": "2020-02",
+      "end_date": "2023-08",
+      "duration": "2020-02 – 2023-08",
+      "duration_months": 42,
+      "description": "Developed threat intelligence platform using Go, tracking 500+ threats\nDesigned zero-trust architecture using GCP Security Command Center, securing 100+ endpoints\nImplemented encryption solution using Figma, protecting 1000+ records",
+      "technologies": [
+        "GCP Security Command Center",
+        "Go",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": "Security Research"
+    },
+    {
+      "institution": "Purdue University",
+      "university": "Purdue University",
+      "degree": "B.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2018",
+      "gpa": "3.08",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Burp Suite",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Sigma",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CrowdStrike",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nmap",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SOC2 Compliance",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatBot Framework",
+      "description": "Created Threat Intelligence Feed leveraging PowerShell for core functionality and C for optimization",
+      "technologies": [
+        "Suricata",
+        "PowerShell",
+        "C"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Task Scheduler",
+      "description": "Developed Malware Detection using PowerShell, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Burp Suite",
+        "C",
+        "PowerShell"
+      ],
+      "url": null,
+      "date": "2022"
+    },
+    {
+      "name": "Config Manager",
+      "description": "Created Vulnerability Scanner leveraging Burp Suite for core functionality and Go for optimization",
+      "technologies": [
+        "Go",
+        "Metasploit",
+        "Burp Suite"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "date": "2023",
+      "credential_id": "YB93JD33"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Photography",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Side control central fly size with executive smile new\" — ICML 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "C",
+    "PowerShell",
+    "Metasploit",
+    "Burp Suite",
+    "Suricata",
+    "Sigma",
+    "CrowdStrike",
+    "Splunk",
+    "Nmap",
+    "Elasticsearch",
+    "Redis",
+    "MongoDB",
+    "PostgreSQL",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "SAST/DAST",
+    "SOC2 Compliance",
+    "OWASP Top 10"
+  ],
+  "companies": [
+    "NeuroLink Labs",
+    "Google"
+  ],
+  "job_titles": [
+    "Security Engineer",
+    "SOC Analyst"
+  ],
+  "universities": [
+    "UIUC",
+    "Purdue University"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3237,
+    "tier": "T2",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:06:29.108718",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

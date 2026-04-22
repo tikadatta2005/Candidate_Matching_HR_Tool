@@ -1,0 +1,315 @@
+{
+  "full_name": "Debbie Fuller",
+  "email": "debbie.fuller@gmail.com",
+  "location": "North Jason, Canada",
+  "years_of_experience": 10.4,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Debbie Fuller",
+    "email": "debbie.fuller@gmail.com",
+    "phone": "4456067363",
+    "location": "North Jason, Canada",
+    "linkedin_url": "https://linkedin.com/in/debbie-fuller",
+    "github_url": "https://github.com/debbiefuller",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in YAML, Go, Pulumi. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-10",
+      "end_date": "Present",
+      "duration": "2022-10 – Present",
+      "duration_months": 41,
+      "description": "Designed and implemented infrastructure as code using Ansible, managing 5000+ servers\nImplemented security scanning using Azure DevOps, identifying 1000+ vulnerabilities\nCreated monitoring and alerting system using Kale, reducing MTTR by 33%\nBuilt CI/CD pipelines using Azure, reducing deployment time from 12s to 410ms",
+      "technologies": [
+        "Alibaba Cloud",
+        "Azure DevOps",
+        "Istio",
+        "Kale",
+        "Azure",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "PromptStack",
+      "organization": "PromptStack",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-03",
+      "end_date": "2022-07",
+      "duration": "2019-03 – 2022-07",
+      "duration_months": 40,
+      "description": "Established GitOps workflows using Rust, improving deployment frequency by 33%\nImplemented security scanning using Rust, identifying 5000+ vulnerabilities\nCreated self-service provisioning portal using GitHub Actions, serving 100+ engineers",
+      "technologies": [
+        "K3s",
+        "Datadog",
+        "Rust",
+        "Jenkins",
+        "GitOps",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-01",
+      "end_date": "2018-09",
+      "duration": "2015-01 – 2018-09",
+      "duration_months": 44,
+      "description": "Implemented log aggregation using PagerDuty, processing 100000+ logs/day\nBuilt automated backup solution using GitOps, ensuring 5000% data protection\nCreated monitoring and alerting system using Docker, reducing MTTR by 43%\nOptimized cloud infrastructure using Pulumi, reducing costs by 29%",
+      "technologies": [
+        "Docker",
+        "Pulumi",
+        "GitOps",
+        "Python",
+        "PagerDuty"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "UC Berkeley",
+      "university": "UC Berkeley",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2014",
+      "gpa": "3.03",
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "MIT",
+      "university": "MIT",
+      "degree": "B.A.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2015",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "API Gateway",
+      "description": "Designed Observability Dashboard leveraging Go microservices architecture with K3s for caching",
+      "technologies": [
+        "YAML",
+        "Go",
+        "K3s"
+      ],
+      "url": "https://github.com/debbiefuller/api-gateway",
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Go",
+    "Pulumi",
+    "CloudFormation",
+    "Helm",
+    "K3s",
+    "Skopeo",
+    "Docker",
+    "Jenkins",
+    "Argo Workflows",
+    "VictoriaMetrics",
+    "PagerDuty",
+    "Prometheus",
+    "Azure",
+    "AWS",
+    "Oracle Cloud",
+    "Kale",
+    "MLflow",
+    "Kubeflow",
+    " Triton Inference Server",
+    "TensorFlow Serving",
+    "MLOps",
+    "Platform Engineering",
+    "Zero Trust",
+    "GitOps"
+  ],
+  "companies": [
+    "Confluent",
+    "PromptStack",
+    "Datadog"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "UC Berkeley",
+    "MIT"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4613,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:52.439347",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "full_name": "Cheryl Lewis",
+  "email": "cheryl.lewis@lewis.dev",
+  "location": "Lawrencefurt, Canada",
+  "years_of_experience": 10.8,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Cheryl Lewis",
+    "email": "cheryl.lewis@lewis.dev",
+    "phone": "001-697-864-9145",
+    "location": "Lawrencefurt, Canada",
+    "linkedin_url": "https://linkedin.com/in/cheryl-lewis",
+    "github_url": "https://github.com/cheryllewis",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, PowerShell, and Go. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Implemented container orchestration using CircleCI, managing 100000+ containers\nBuilt disaster recovery solution using CircleCI, achieving RTO of 481ms\nCreated self-service provisioning portal using Bash, serving 5000+ engineers\nBuilt disaster recovery solution using Linkerd, achieving RTO of 390ms",
+      "technologies": [
+        "Kale",
+        "Bash",
+        "Tekton",
+        "Linkerd",
+        "Linode",
+        "CircleCI"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-09",
+      "end_date": "2023-10",
+      "duration": "2019-09 – 2023-10",
+      "duration_months": 49,
+      "description": "Established GitOps workflows using Docker, improving deployment frequency by 65%\nDesigned and implemented infrastructure as code using Docker, managing 500+ servers",
+      "technologies": [
+        "Ansible",
+        "K3s",
+        "Docker"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2017-02",
+      "end_date": "2019-06",
+      "duration": "2017-02 – 2019-06",
+      "duration_months": 28,
+      "description": "Implemented security scanning using Buildah, identifying 100+ vulnerabilities\nDesigned and implemented infrastructure as code using Buildah, managing 100000+ servers\nEstablished GitOps workflows using CDK, improving deployment frequency by 69%\nImplemented log aggregation using TensorFlow Serving, processing 10000+ logs/day",
+      "technologies": [
+        "Buildah",
+        "TensorFlow Serving",
+        "CDK",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "CloudNova",
+      "organization": "CloudNova",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2015-01",
+      "end_date": "2016-09",
+      "duration": "2015-01 – 2016-09",
+      "duration_months": 20,
+      "description": "Implemented log aggregation using GitHub Actions, processing 50000+ logs/day\nCreated monitoring and alerting system using ArgoCD, reducing MTTR by 59%\nOptimized cloud infrastructure using ArgoCD, reducing costs by 43%\nImplemented container orchestration using YAML, managing 1000+ containers",
+      "technologies": [
+        "YAML",
+        "GitHub Actions",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Confluent",
+      "organization": "Confluent",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2014-02",
+      "end_date": "2014-11",
+      "duration": "2014-02 – 2014-11",
+      "duration_months": 9,
+      "description": "Created self-service provisioning portal using Argo Workflows, serving 500+ engineers\nImplemented security scanning using Argo Workflows, identifying 100000+ vulnerabilities\nImplemented container orchestration using Ansible, managing 500+ containers",
+      "technologies": [
+        "Argo Workflows",
+        "Podman",
+        "Crossplane",
+        "HCL",
+        "Seldon",
+        "Ansible"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2015",
+      "gpa": "2.91",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ML Model Registry",
+      "description": "Created Kubernetes Cluster leveraging PowerShell for core functionality and Python for optimization",
+      "technologies": [
+        "Bash",
+        "PowerShell",
+        "Python"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Harper and Sons Youth Program, 2022-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "Go",
+    "Bash",
+    "CloudFormation",
+    "CDK",
+    "K3s",
+    "Envoy",
+    "Kubernetes",
+    "CircleCI",
+    "GitLab CI",
+    "Jenkins",
+    "Thanos",
+    "PagerDuty",
+    "AWS",
+    "GCP",
+    "Alibaba Cloud",
+    "Azure",
+    "Linode",
+    " Triton Inference Server",
+    "Seldon",
+    "Infrastructure as Code",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "OpenAI",
+    "Palantir",
+    "Twilio",
+    "CloudNova",
+    "Confluent"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Infrastructure Engineer",
+    "DevOps Engineer",
+    "MLOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6168,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:26.642837",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "full_name": "Adam Rodriguez",
+  "email": "adam.rodriguez@gmail.com",
+  "location": "Frazierville, Germany",
+  "years_of_experience": 9.1,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Adam Rodriguez",
+    "email": "adam.rodriguez@gmail.com",
+    "phone": "001-622-963-6229x66738",
+    "location": "Frazierville, Germany",
+    "linkedin_url": "https://linkedin.com/in/adam-rodriguez",
+    "github_url": "https://github.com/adamrodriguez",
+    "portfolio_url": null
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in Go, PHP, Java. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Developed real-time data processing pipeline using Ansible, handling 500+ transactions/second\nDeveloped real-time data processing pipeline using Heroku, handling 10000+ messages/second\nImplemented caching layer with Heroku, reducing database load by 58%\nLed migration from monolithic to microservices using Ansible, improving system scalability by 65%",
+      "technologies": [
+        "Heroku",
+        "GitHub Actions",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-07",
+      "end_date": "2024-03",
+      "duration": "2020-07 – 2024-03",
+      "duration_months": 44,
+      "description": "Optimized database queries using Event-Driven Architecture, improving query performance by 63%\nMentored team of 5 junior developers on Jenkins best practices\nDeveloped real-time data processing pipeline using Spring Boot, handling 500+ logs/second",
+      "technologies": [
+        "Jenkins",
+        "Event-Driven Architecture",
+        "Claude API",
+        "Spring Boot"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2016-04",
+      "end_date": "2020-03",
+      "duration": "2016-04 – 2020-03",
+      "duration_months": 47,
+      "description": "Optimized database queries using Redis, improving query performance by 43%\nBuilt event-driven architecture using Docker, processing 100+ events daily\nReduced infrastructure costs by 61% through optimization using Elasticsearch\nLed migration from monolithic to microservices using Docker, improving system scalability by 33%",
+      "technologies": [
+        "Kubernetes",
+        "Elasticsearch",
+        "Redis",
+        "TDD",
+        "Docker",
+        "Railway"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "B.Sc.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2016",
+      "gpa": "3.33",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rails",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cassandra",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Fly.io",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Graph Query Builder",
+      "description": "Designed API Gateway leveraging Rust microservices architecture with Django for caching",
+      "technologies": [
+        "PHP",
+        "Django",
+        "Rust"
+      ],
+      "url": "https://github.com/adamrodriguez/graph-query-builder",
+      "date": "2024"
+    },
+    {
+      "name": "API Gateway",
+      "description": "Implemented Notification Service using Java, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Java",
+        "PHP",
+        "Django"
+      ],
+      "url": "https://github.com/adamrodriguez/api-gateway",
+      "date": "2022"
+    },
+    {
+      "name": "PDF Parser Toolkit",
+      "description": "Implemented Cache Layer using Go, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Go",
+        "Rust",
+        "Rails"
+      ],
+      "url": "https://github.com/adamrodriguez/pdf-parser-toolkit",
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": "JE37TZ87"
+    },
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Arduino/IoT projects",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Ok Congress hold best\" — CVPR 2021",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "PHP",
+    "Java",
+    "Rust",
+    "Rails",
+    "Django",
+    "Cassandra",
+    "CockroachDB",
+    "Neon",
+    "Supabase",
+    "Redis",
+    "GitHub Actions",
+    "Nginx",
+    "Docker",
+    "Kubernetes",
+    "Helm",
+    "DigitalOcean",
+    "Fly.io",
+    "Anthropic",
+    "AWS Bedrock",
+    "OpenAI API",
+    "Hugging Face",
+    "Replicate",
+    "GraphQL",
+    "TDD",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Datadog",
+    "Amazon",
+    "Amazon"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "Platform Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "NUS"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6507,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:38:05.579531",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

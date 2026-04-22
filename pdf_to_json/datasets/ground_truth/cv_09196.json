@@ -1,0 +1,343 @@
+{
+  "full_name": "Joel Hughes",
+  "email": "joel.hughes@protonmail.com",
+  "location": "Allenborough, France",
+  "years_of_experience": 10.0,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Joel Hughes",
+    "email": "joel.hughes@protonmail.com",
+    "phone": "+1-752-442-5059x896",
+    "location": "Allenborough, France",
+    "linkedin_url": "https://linkedin.com/in/joel-hughes",
+    "github_url": "https://github.com/joelhughes",
+    "portfolio_url": "https://joelhughes.dev"
+  },
+  "summary": "Senior technical leader specializing in backend engineering with expertise in PHP, Rust, Ruby. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "duration": "2023-08 – Present",
+      "duration_months": 31,
+      "description": "Designed and implemented message queue system using Ruby, processing 10000+ messages/hour\nImplemented caching layer with ArgoCD, reducing database load by 22%",
+      "technologies": [
+        "Helm",
+        "Ruby",
+        "LLM Integration",
+        "ArgoCD"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2020-08",
+      "end_date": "2023-03",
+      "duration": "2020-08 – 2023-03",
+      "duration_months": 31,
+      "description": "Architected and built RESTful APIs serving 10000+ requests/day using RabbitMQ, reducing response time by 60%\nOptimized database queries using Python, improving query performance by 67%",
+      "technologies": [
+        "Python",
+        "CI/CD",
+        "Spring Boot",
+        "FastAPI",
+        "RabbitMQ"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-10",
+      "end_date": "2020-05",
+      "duration": "2019-10 – 2020-05",
+      "duration_months": 7,
+      "description": "Built automated CI/CD pipelines with Cassandra, reducing deployment time by 62%\nLed migration from monolithic to microservices using Python, improving system scalability by 51%",
+      "technologies": [
+        "Python",
+        "GCP",
+        "Cassandra",
+        "Node.js"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2015-05",
+      "end_date": "2019-08",
+      "duration": "2015-05 – 2019-08",
+      "duration_months": 51,
+      "description": "Led migration from monolithic to microservices using Actix, improving system scalability by 70%\nOptimized database queries using Elasticsearch, improving query performance by 43%\nReduced infrastructure costs by 45% through optimization using Elasticsearch\nDesigned and implemented message queue system using Anthropic, processing 100000+ messages/hour",
+      "technologies": [
+        "Elasticsearch",
+        "Anthropic",
+        "Actix",
+        "CockroachDB"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "Ph.D.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2015",
+      "gpa": "3.14",
+      "activities": "Hackathon Winner"
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2014",
+      "gpa": "3.67",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "PHP",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Designed and implemented Data Sync Platform with Django, integrating with Ruby for seamless data flow",
+      "technologies": [
+        "Ruby",
+        "Django",
+        "Python"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed Notification Service leveraging Django microservices architecture with Rust for caching",
+      "technologies": [
+        "Django",
+        "Rust",
+        "TypeScript"
+      ],
+      "url": "https://github.com/joelhughes/chatbot-framework",
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2023",
+      "credential_id": "BB25BP43"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — ACM 2025",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "PHP",
+    "Rust",
+    "Ruby",
+    "Python",
+    "TypeScript",
+    "Django",
+    "Spring Boot",
+    "SQLite",
+    "DynamoDB",
+    "Supabase",
+    "Ansible",
+    "RabbitMQ",
+    "Jenkins",
+    "Nginx",
+    "Git",
+    "Azure",
+    "Railway",
+    "DigitalOcean",
+    "Google Gemini",
+    "AWS Bedrock",
+    "Microservices",
+    "Scrum",
+    "Event-Driven Architecture"
+  ],
+  "companies": [
+    "PipelineIO",
+    "Netflix",
+    "Google",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "Platform Engineer",
+    "Platform Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9196,
+    "tier": "T5",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:22:36.030103",
+    "content_source": "template",
+    "template": "T5_creative"
+  }
+}

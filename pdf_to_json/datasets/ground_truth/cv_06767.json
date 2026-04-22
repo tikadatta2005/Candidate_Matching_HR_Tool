@@ -1,0 +1,279 @@
+{
+  "full_name": "Lucas Mckinney",
+  "email": "lucas.mckinney@mckinney.dev",
+  "location": "Lake Kathy, France",
+  "years_of_experience": 8.4,
+  "seniority_level": "lead",
+  "primary_domain": "Backend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Lucas Mckinney",
+    "email": "lucas.mckinney@mckinney.dev",
+    "phone": "001-374-350-4167x3132",
+    "location": "Lake Kathy, France",
+    "linkedin_url": "https://linkedin.com/in/lucas-mckinney",
+    "github_url": "https://github.com/lucasmckinney",
+    "portfolio_url": "https://lucasmckinney.dev"
+  },
+  "summary": "Engineering leader with deep technical background in Rust, Java, and LangChain. 8 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2022-01",
+      "end_date": "Present",
+      "duration": "2022-01 – Present",
+      "duration_months": 50,
+      "description": "Designed and implemented message queue system using CockroachDB, processing 500+ messages/hour\nImplemented caching layer with Event-Driven Architecture, reducing database load by 29%\nDeveloped real-time data processing pipeline using CockroachDB, handling 1000+ users/second",
+      "technologies": [
+        "Event-Driven Architecture",
+        "CockroachDB",
+        "AWS",
+        "Terraform",
+        "LlamaIndex",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "API Developer",
+      "title": "API Developer",
+      "start_date": "2017-06",
+      "end_date": "2021-09",
+      "duration": "2017-06 – 2021-09",
+      "duration_months": 51,
+      "description": "Designed and implemented microservices architecture using Elasticsearch, handling 100000+ concurrent users\nArchitected and built RESTful APIs serving 50000+ requests/day using Kotlin, reducing response time by 69%\nDeveloped real-time data processing pipeline using Node.js, handling 1000+ requests/second",
+      "technologies": [
+        "Kafka",
+        "Node.js",
+        "Git",
+        "Elasticsearch",
+        "Kotlin"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Eng.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2016",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Django",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nginx",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Railway",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Gemini",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Anthropic",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scrum",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Developed GraphQL Server using LangChain, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "LangChain",
+        "Java",
+        "Rust"
+      ],
+      "url": "https://github.com/lucasmckinney/real-time-analytics-engine",
+      "date": "2025"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Designed Notification Service leveraging Rust microservices architecture with Java for caching",
+      "technologies": [
+        "Java",
+        "LangChain",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Java",
+    "LangChain",
+    "Django",
+    "Neon",
+    "Elasticsearch",
+    "SQLite",
+    "CockroachDB",
+    "Nginx",
+    "gRPC",
+    "Kubernetes",
+    "AWS",
+    "DigitalOcean",
+    "Railway",
+    "Hugging Face",
+    "Replicate",
+    "Google Gemini",
+    "AWS Bedrock",
+    "Anthropic",
+    "Agile",
+    "GraphQL",
+    "Scrum"
+  ],
+  "companies": [
+    "Spotify",
+    "Uber"
+  ],
+  "job_titles": [
+    "AI Engineer",
+    "API Developer"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6767,
+    "tier": "T3",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:40:08.541019",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

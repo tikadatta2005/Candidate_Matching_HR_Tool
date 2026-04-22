@@ -1,0 +1,256 @@
+{
+  "full_name": "Michael Lowe",
+  "email": "michael.lowe@yahoo.com",
+  "location": "West Lindaville, USA",
+  "years_of_experience": 3.0,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Lowe",
+    "email": "michael.lowe@yahoo.com",
+    "phone": "307.552.0169x0985",
+    "location": "West Lindaville, USA",
+    "linkedin_url": "https://linkedin.com/in/michael-lowe",
+    "github_url": "https://github.com/michaellowe",
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 3 years building production systems. Skilled in YAML, Rust, Bash with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2023-03",
+      "end_date": "Present",
+      "duration": "2023-03 – Present",
+      "duration_months": 36,
+      "description": "Designed and implemented infrastructure as code using GitHub Actions, managing 100000+ servers\nEstablished GitOps workflows using Tekton, improving deployment frequency by 19%",
+      "technologies": [
+        "Helm",
+        "GitHub Actions",
+        "Tekton"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2022",
+      "gpa": "2.82",
+      "activities": "Research Assistant"
+    },
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "M.Eng.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Task Scheduler",
+      "description": "Built Disaster Recovery System with Bash and YAML, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "YAML",
+        "Bash"
+      ],
+      "url": "https://github.com/michaellowe/task-scheduler",
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Tyler, Weaver and Jensen Youth Program, 2021-Present",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "Rust",
+    "Bash",
+    "ArgoCD",
+    "Helm",
+    "Skopeo",
+    "Istio",
+    "Linkerd",
+    "Jenkins",
+    "CircleCI",
+    "Tekton",
+    "GitLab CI",
+    "Opsgenie",
+    "Datadog",
+    "Linode",
+    "AWS",
+    "Kale",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TorchServe",
+    "SRE Practices",
+    "Platform Engineering",
+    "Zero Trust",
+    "Chaos Engineering"
+  ],
+  "companies": [
+    "ParseLab"
+  ],
+  "job_titles": [
+    "SRE"
+  ],
+  "universities": [
+    "University of Toronto",
+    "ETH Zurich"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6308,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:36:33.339205",
+    "content_source": "template",
+    "template": "T3_nested_tables"
+  }
+}

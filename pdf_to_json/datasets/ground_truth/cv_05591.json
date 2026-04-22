@@ -1,0 +1,280 @@
+{
+  "full_name": "Michael Jenkins",
+  "email": "michael.jenkins@yahoo.com",
+  "location": "New Rebecca, Australia",
+  "years_of_experience": 11.3,
+  "seniority_level": "lead",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Michael Jenkins",
+    "email": "michael.jenkins@yahoo.com",
+    "phone": "2023972779",
+    "location": "New Rebecca, Australia",
+    "linkedin_url": "https://linkedin.com/in/michael-jenkins",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in SQL, R, and MATLAB. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Implemented NLP solution using XGBoost, processing 1000+ text documents daily\nDesigned data warehousing solution using Scikit-learn, enabling analytics on 500+ records\nBuilt ML model serving infrastructure using Keras, handling 1000+ predictions/day",
+      "technologies": [
+        "Neptune",
+        "Scikit-learn",
+        "Keras",
+        "XGBoost"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2017-08",
+      "end_date": "2022-02",
+      "duration": "2017-08 – 2022-02",
+      "duration_months": 54,
+      "description": "Implemented NLP solution using Statistical Modeling, processing 100+ text documents daily\nDeveloped ML models using Scala, improving prediction accuracy by 21%",
+      "technologies": [
+        "Scala",
+        "Statistical Modeling",
+        "LLM Evaluation",
+        "Airflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2014-07",
+      "end_date": "2017-07",
+      "duration": "2014-07 – 2017-07",
+      "duration_months": 36,
+      "description": "Developed ML models using NumPy, improving prediction accuracy by 57%\nCreated feature engineering pipeline using XGBoost, reducing preprocessing time by 25%\nBuilt ML model serving infrastructure using Deep Learning, handling 1000+ predictions/day\nCreated recommendation system using Fine-tuning, increasing user engagement by 24%",
+      "technologies": [
+        "Deep Learning",
+        "NumPy",
+        "Fine-tuning",
+        "XGBoost"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2012",
+      "gpa": null,
+      "activities": "AI Research"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "R",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Julia",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenCV",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Airflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spark",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dask",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Created ML Model Training Pipeline leveraging Python for core functionality and SQL for optimization",
+      "technologies": [
+        "SQL",
+        "Python",
+        "MATLAB"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Mcdonald, James and Price Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "SQL",
+    "R",
+    "MATLAB",
+    "Julia",
+    "Python",
+    "OpenCV",
+    "TensorFlow",
+    "Keras",
+    "Airflow",
+    "Spark",
+    "Dask",
+    "BigQuery",
+    "Pinecone",
+    "MongoDB",
+    "Bedrock",
+    "Lambda Labs",
+    "AWS SageMaker",
+    "Databricks",
+    "Statistical Modeling",
+    "MLOps",
+    "A/B Testing"
+  ],
+  "companies": [
+    "Microsoft",
+    "InfraCore",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "Research Scientist",
+    "AI Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "McGill University"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5591,
+    "tier": "T3",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:30:53.958530",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}

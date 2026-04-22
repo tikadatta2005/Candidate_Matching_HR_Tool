@@ -1,0 +1,318 @@
+{
+  "full_name": "Patricia Becker",
+  "email": "patricia.becker@becker.dev",
+  "location": "Danielleberg, UK",
+  "years_of_experience": 2.1,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patricia Becker",
+    "email": "patricia.becker@becker.dev",
+    "phone": "+1-604-614-9940x84486",
+    "location": "Danielleberg, UK",
+    "linkedin_url": "https://linkedin.com/in/patricia-becker",
+    "github_url": "https://github.com/patriciabecker",
+    "portfolio_url": null
+  },
+  "summary": "Experienced software engineer with expertise in YAML, PowerShell, and Rust. Proven ability to lead technical initiatives and mentor junior team members.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2024-02",
+      "end_date": "Present",
+      "duration": "2024-02 – Present",
+      "duration_months": 25,
+      "description": "Established GitOps workflows using YAML, improving deployment frequency by 47%\nCreated self-service provisioning portal using CloudFormation, serving 10000+ engineers\nBuilt CI/CD pipelines using SRE Practices, reducing deployment time from 5s to 345ms\nImplemented security scanning using YAML, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "SRE Practices",
+        "CloudFormation",
+        "YAML",
+        "Go"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2023",
+      "gpa": "3.17",
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "B.A.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Go",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Deployment Dashboard",
+      "description": "Developed Auto-scaling Solution using YAML, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "YAML",
+        "HCL",
+        "PowerShell"
+      ],
+      "url": "https://github.com/patriciabecker/deployment-dashboard",
+      "date": "2020"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed Log Aggregation Platform leveraging Rust microservices architecture with YAML for caching",
+      "technologies": [
+        "PowerShell",
+        "Rust",
+        "YAML"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2025",
+      "credential_id": "LQ33QG63"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Prove around statement child\" — CVPR 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Italian (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2020",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about open source and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — Company Internal 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "PowerShell",
+    "Rust",
+    "HCL",
+    "CDK",
+    "Pulumi",
+    "Ansible",
+    "Helm",
+    "Skopeo",
+    "Istio",
+    "Buildah",
+    "Azure DevOps",
+    "GitHub Actions",
+    "PagerDuty",
+    "Grafana",
+    "Prometheus",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "Hetzner",
+    "MLflow",
+    " Triton Inference Server",
+    "Kale",
+    "Zero Trust",
+    "Incident Management",
+    "SRE Practices",
+    "Chaos Engineering",
+    "GitOps"
+  ],
+  "companies": [
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "KAIST",
+    "Technion"
+  ],
+  "degrees": [
+    "B.Sc.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9755,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:27:53.910659",
+    "content_source": "template",
+    "template": "T5_dark"
+  }
+}

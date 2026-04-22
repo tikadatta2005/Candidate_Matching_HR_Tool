@@ -1,0 +1,312 @@
+{
+  "full_name": "Ronald Marshall",
+  "email": "ronald.marshall@protonmail.com",
+  "location": "Davidmouth, Canada",
+  "years_of_experience": 3.8,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Ronald Marshall",
+    "email": "ronald.marshall@protonmail.com",
+    "phone": "001-864-638-8733x46224",
+    "location": "Davidmouth, Canada",
+    "linkedin_url": "https://linkedin.com/in/ronald-marshall",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Mid-level devops / sre / mlops specialist with 4 years building production systems. Skilled in HCL, Rust, Bash with focus on performance optimization and code quality.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Implemented security scanning using Hetzner, identifying 1000+ vulnerabilities\nImplemented security scanning using  Triton Inference Server, identifying 100000+ vulnerabilities\nDesigned and implemented infrastructure as code using Alibaba Cloud, managing 100+ servers",
+      "technologies": [
+        " Triton Inference Server",
+        "Thanos",
+        "Hetzner",
+        "Datadog",
+        "Alibaba Cloud",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-06",
+      "end_date": "2024-08",
+      "duration": "2022-06 – 2024-08",
+      "duration_months": 26,
+      "description": "Established GitOps workflows using Terraform, improving deployment frequency by 51%\nOptimized cloud infrastructure using YAML, reducing costs by 51%\nCreated self-service provisioning portal using Podman, serving 100000+ engineers\nEstablished chaos engineering practices using Docker, improving system resilience",
+      "technologies": [
+        "Podman",
+        "Docker",
+        "CDK",
+        "YAML",
+        "Terraform"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2021",
+      "gpa": "2.92",
+      "activities": "Linux Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2021",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2024",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Korean (Conversational)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Rust",
+    "Bash",
+    "CloudFormation",
+    "CDK",
+    "ArgoCD",
+    "Crossplane",
+    "Pulumi",
+    "Docker",
+    "Istio",
+    "Skopeo",
+    "Envoy",
+    "Azure DevOps",
+    "GitLab CI",
+    "Tekton",
+    "GitHub Actions",
+    "Jenkins",
+    "ELK Stack",
+    "Datadog",
+    "Thanos",
+    "VictoriaMetrics",
+    "Azure",
+    "DigitalOcean",
+    "Linode",
+    "Alibaba Cloud",
+    "MLflow",
+    " Triton Inference Server",
+    "Kubeflow",
+    "Chaos Engineering",
+    "MLOps",
+    "SRE Practices"
+  ],
+  "companies": [
+    "Palantir",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4272,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:18:06.996777",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

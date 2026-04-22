@@ -1,0 +1,270 @@
+{
+  "full_name": "Michael Harmon",
+  "email": "michael.harmon@gmail.com",
+  "location": "Port Stephen, Canada",
+  "years_of_experience": 11.4,
+  "seniority_level": "lead",
+  "primary_domain": "QA / Testing",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Michael Harmon",
+    "email": "michael.harmon@gmail.com",
+    "phone": "2019769209",
+    "location": "Port Stephen, Canada",
+    "linkedin_url": null,
+    "github_url": "https://github.com/michaelharmon",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in Python, Java, and JavaScript. 11 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2022-05",
+      "end_date": "Present",
+      "duration": "2022-05 – Present",
+      "duration_months": 46,
+      "description": "Created performance testing suite using Git, identifying 50000+ bottlenecks\nCreated test data management using GCP, generating 10000+ test records\nImplemented exploratory testing using PyTest, discovering 10000+ edge cases\nCreated performance testing suite using GCP, identifying 100000+ bottlenecks",
+      "technologies": [
+        "TDD",
+        "GCP",
+        "PyTest",
+        "Git"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "QA Engineer",
+      "title": "QA Engineer",
+      "start_date": "2018-08",
+      "end_date": "2022-03",
+      "duration": "2018-08 – 2022-03",
+      "duration_months": 43,
+      "description": "Developed BDD framework using Selenium, writing 1000+ scenarios\nImplemented shift-left testing using Test Automation, reducing bug escape rate by 21%\nBuilt security testing automation using Selenium, finding 5000+ vulnerabilities\nCreated test data management using GCP, generating 1000+ test records",
+      "technologies": [
+        "GCP",
+        "Selenium",
+        "Redis",
+        "Test Automation",
+        "PyTest"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "QA Lead",
+      "title": "QA Lead",
+      "start_date": "2014-02",
+      "end_date": "2018-02",
+      "duration": "2014-02 – 2018-02",
+      "duration_months": 48,
+      "description": "Built security testing automation using AWS, finding 500+ vulnerabilities\nImplemented shift-left testing using Ruby, reducing bug escape rate by 24%\nImplemented CI/CD testing using Appium, catching 100000+ defects pre-production\nImplemented exploratory testing using AWS, discovering 10000+ edge cases",
+      "technologies": [
+        "BDD",
+        "Test Automation",
+        "Azure",
+        "AWS",
+        "Appium",
+        "Ruby"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2013",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Selenium",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JUnit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jira",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BrowserStack",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Test Planning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Performance Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Security Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PyTest",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Git",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Feature Store",
+      "description": "Designed and implemented Test Data Generator with Selenium, integrating with JavaScript for seamless data flow",
+      "technologies": [
+        "Selenium",
+        "JavaScript",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — IEEE 2024",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "Ruby",
+    "Selenium",
+    "JUnit",
+    "Jira",
+    "BrowserStack",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "AWS",
+    "Azure",
+    "Test Planning",
+    "Performance Testing",
+    "BDD",
+    "Security Testing",
+    "CI/CD Testing"
+  ],
+  "companies": [
+    "Apple",
+    "ScaleGrid",
+    "DataPulse"
+  ],
+  "job_titles": [
+    "QA Lead",
+    "QA Engineer",
+    "QA Lead"
+  ],
+  "universities": [
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4460,
+    "tier": "T2",
+    "domain": "qa_testing",
+    "generated_at": "2026-03-18T13:20:11.354232",
+    "content_source": "template",
+    "template": "T2_sidebar_icons"
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "full_name": "Danielle Johnson",
+  "email": "danielle.johnson@yahoo.com",
+  "location": "Garciaburgh, France",
+  "years_of_experience": 8.1,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Danielle Johnson",
+    "email": "danielle.johnson@yahoo.com",
+    "phone": "766-708-0439",
+    "location": "Garciaburgh, France",
+    "linkedin_url": null,
+    "github_url": "https://github.com/daniellejohnson",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 8 years driving technical strategy and team excellence. Expert in Python, YAML, HCL with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Implemented log aggregation using Tekton, processing 500+ logs/day\nOptimized cloud infrastructure using Tekton, reducing costs by 29%",
+      "technologies": [
+        "Tekton",
+        "Infrastructure as Code",
+        "Crossplane"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Tesla",
+      "organization": "Tesla",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2022-11",
+      "end_date": "2024-02",
+      "duration": "2022-11 – 2024-02",
+      "duration_months": 15,
+      "description": "Established chaos engineering practices using K3s, improving system resilience\nCreated monitoring and alerting system using K3s, reducing MTTR by 63%",
+      "technologies": [
+        "DigitalOcean",
+        "Alibaba Cloud",
+        "Tekton",
+        "PowerShell",
+        "K3s"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2018-03",
+      "end_date": "2022-06",
+      "duration": "2018-03 – 2022-06",
+      "duration_months": 51,
+      "description": "Built CI/CD pipelines using YAML, reducing deployment time from 19s to 470ms\nCreated monitoring and alerting system using YAML, reducing MTTR by 43%",
+      "technologies": [
+        "Envoy",
+        "YAML",
+        "Argo Workflows",
+        "TensorFlow Serving",
+        "Opsgenie"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2017-02",
+      "end_date": "2017-09",
+      "duration": "2017-02 – 2017-09",
+      "duration_months": 7,
+      "description": "Implemented security scanning using VictoriaMetrics, identifying 1000+ vulnerabilities\nBuilt CI/CD pipelines using VictoriaMetrics, reducing deployment time from 29s to 226ms",
+      "technologies": [
+        "VictoriaMetrics",
+        "PowerShell",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Tech.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "SRE Team"
+    },
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.A.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AutoScale Monitor",
+      "description": "Developed Observability Dashboard using Python, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "HCL",
+        "Python",
+        "YAML"
+      ],
+      "url": "https://github.com/daniellejohnson/autoscale-monitor",
+      "date": "2020"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2022",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about mentoring junior engineers and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "YAML",
+    "HCL",
+    "Crossplane",
+    "Helm",
+    "CDK",
+    "Pulumi",
+    "CloudFormation",
+    "Skopeo",
+    "Podman",
+    "CircleCI",
+    "Tekton",
+    "GitLab CI",
+    "GitHub Actions",
+    "Grafana",
+    "Opsgenie",
+    "Datadog",
+    "PagerDuty",
+    "Hetzner",
+    "GCP",
+    "Linode",
+    "Oracle Cloud",
+    "MLflow",
+    "Kale",
+    "TensorFlow Serving",
+    "Seldon",
+    "TorchServe",
+    "MLOps",
+    "GitOps"
+  ],
+  "companies": [
+    "VectorDB Inc",
+    "Tesla",
+    "Spotify",
+    "Anthropic"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer",
+    "Platform Engineer"
+  ],
+  "universities": [
+    "University of Melbourne",
+    "University of Waterloo"
+  ],
+  "degrees": [
+    "M.Tech.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5927,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:33:33.279401",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

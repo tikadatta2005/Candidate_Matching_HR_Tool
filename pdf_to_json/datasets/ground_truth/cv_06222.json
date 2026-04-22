@@ -1,0 +1,368 @@
+{
+  "full_name": "Miranda Jones",
+  "email": "miranda.jones@gmail.com",
+  "location": "New Karenfurt, Brazil",
+  "years_of_experience": 10.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Miranda Jones",
+    "email": "miranda.jones@gmail.com",
+    "phone": "6676678571",
+    "location": "New Karenfurt, Brazil",
+    "linkedin_url": null,
+    "github_url": "https://github.com/mirandajones",
+    "portfolio_url": null
+  },
+  "summary": "Lead devops / sre / mlops professional with 11 years driving technical strategy and team excellence. Expert in Go, HCL, Rust with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-11",
+      "end_date": "Present",
+      "duration": "2021-11 – Present",
+      "duration_months": 52,
+      "description": "Established GitOps workflows using Zero Trust, improving deployment frequency by 43%\nCreated monitoring and alerting system using Zero Trust, reducing MTTR by 58%\nDesigned and implemented infrastructure as code using VictoriaMetrics, managing 50000+ servers\nEstablished GitOps workflows using Zero Trust, improving deployment frequency by 61%",
+      "technologies": [
+        "VictoriaMetrics",
+        "Zero Trust",
+        "Rust"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Cloudflare",
+      "organization": "Cloudflare",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2020-09",
+      "end_date": "2021-06",
+      "duration": "2020-09 – 2021-06",
+      "duration_months": 9,
+      "description": "Established GitOps workflows using Azure DevOps, improving deployment frequency by 54%\nImplemented container orchestration using Kale, managing 500+ containers\nBuilt automated backup solution using Azure DevOps, ensuring 1000% data protection",
+      "technologies": [
+        "Thanos",
+        "Kale",
+        "Seldon",
+        "Skopeo",
+        "Pulumi",
+        "Azure DevOps"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ScaleGrid",
+      "organization": "ScaleGrid",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2019-03",
+      "end_date": "2020-06",
+      "duration": "2019-03 – 2020-06",
+      "duration_months": 15,
+      "description": "Built automated backup solution using Chaos Engineering, ensuring 5000% data protection\nCreated monitoring and alerting system using Hetzner, reducing MTTR by 41%",
+      "technologies": [
+        "Chaos Engineering",
+        "Rust",
+        "Hetzner",
+        "GitHub Actions"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2015-07",
+      "end_date": "2018-09",
+      "duration": "2015-07 – 2018-09",
+      "duration_months": 38,
+      "description": "Created self-service provisioning portal using Prometheus, serving 500+ engineers\nCreated monitoring and alerting system using Prometheus, reducing MTTR by 17%\nEstablished GitOps workflows using Skopeo, improving deployment frequency by 53%",
+      "technologies": [
+        "Prometheus",
+        "Skopeo",
+        "Kubernetes"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "NeuroLink Labs",
+      "organization": "NeuroLink Labs",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2014-04",
+      "end_date": "2015-06",
+      "duration": "2014-04 – 2015-06",
+      "duration_months": 14,
+      "description": "Designed and implemented infrastructure as code using Infrastructure as Code, managing 5000+ servers\nCreated monitoring and alerting system using Docker, reducing MTTR by 64%",
+      "technologies": [
+        "Docker",
+        "Infrastructure as Code",
+        "PowerShell",
+        "GCP"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2015",
+      "gpa": "3.27",
+      "activities": "SRE Team"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Real-time Analytics Engine",
+      "description": "Built Kubernetes Cluster with Rust and Go, serving 10,000+ daily active users",
+      "technologies": [
+        "Rust",
+        "Go",
+        "HCL"
+      ],
+      "url": "https://github.com/mirandajones/real-time-analytics-engine",
+      "date": "2024"
+    },
+    {
+      "name": "ML Model Registry",
+      "description": "Built Monitoring System using Rust and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Rust"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Health Check Service",
+      "description": "Built Log Aggregation Platform using Rust and Go, enabling automated processing and improving efficiency by 40%",
+      "technologies": [
+        "HCL",
+        "Go",
+        "Rust"
+      ],
+      "url": "https://github.com/mirandajones/health-check-service",
+      "date": "2025"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Mandarin (Native)",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Go",
+    "HCL",
+    "Rust",
+    "CDK",
+    "CloudFormation",
+    "Ansible",
+    "Pulumi",
+    "ArgoCD",
+    "Podman",
+    "K3s",
+    "Kubernetes",
+    "GitHub Actions",
+    "Argo Workflows",
+    "CircleCI",
+    "Tekton",
+    "Azure DevOps",
+    "PagerDuty",
+    "Grafana",
+    "AWS",
+    "Linode",
+    "Oracle Cloud",
+    "Kale",
+    "TorchServe",
+    "Chaos Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Notion",
+    "Cloudflare",
+    "ScaleGrid",
+    "Airbnb",
+    "NeuroLink Labs"
+  ],
+  "job_titles": [
+    "SRE",
+    "Cloud Engineer",
+    "Cloud Engineer",
+    "Release Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "University of Washington"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6222,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:52.663941",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

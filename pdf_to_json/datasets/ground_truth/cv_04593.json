@@ -1,0 +1,308 @@
+{
+  "full_name": "Laura Mccormick",
+  "email": "laura.mccormick@yahoo.com",
+  "location": "Michellechester, USA",
+  "years_of_experience": 5.0,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Laura Mccormick",
+    "email": "laura.mccormick@yahoo.com",
+    "phone": "545.618.4813x2673",
+    "location": "Michellechester, USA",
+    "linkedin_url": "https://linkedin.com/in/laura-mccormick",
+    "github_url": "https://github.com/lauramccormick",
+    "portfolio_url": "https://lauramccormick.dev"
+  },
+  "summary": "Senior devops / sre / mlops engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Bash, YAML, CDK with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2023-09",
+      "end_date": "Present",
+      "duration": "2023-09 – Present",
+      "duration_months": 30,
+      "description": "Implemented security scanning using Bash, identifying 10000+ vulnerabilities\nDesigned and implemented infrastructure as code using Bash, managing 1000+ servers",
+      "technologies": [
+        "Rust",
+        "GitOps",
+        "AWS",
+        "Bash",
+        "MLflow"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "HashiCorp",
+      "organization": "HashiCorp",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2021-11",
+      "end_date": "2023-07",
+      "duration": "2021-11 – 2023-07",
+      "duration_months": 20,
+      "description": "Built automated backup solution using PowerShell, ensuring 10000% data protection\nEstablished GitOps workflows using Pulumi, improving deployment frequency by 61%\nBuilt CI/CD pipelines using Terraform, reducing deployment time from 6s to 150ms\nEstablished chaos engineering practices using Seldon, improving system resilience",
+      "technologies": [
+        "Kale",
+        "Terraform",
+        "Seldon",
+        "PowerShell",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "SRE",
+      "title": "SRE",
+      "start_date": "2021-01",
+      "end_date": "2021-11",
+      "duration": "2021-01 – 2021-11",
+      "duration_months": 10,
+      "description": "Built automated backup solution using CloudFormation, ensuring 1000% data protection\nOptimized cloud infrastructure using Incident Management, reducing costs by 42%\nBuilt CI/CD pipelines using Rust, reducing deployment time from 22s to 157ms",
+      "technologies": [
+        " Triton Inference Server",
+        "Incident Management",
+        "Grafana",
+        "Rust",
+        "CloudFormation",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Infrastructure Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2023",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "Portuguese (Professional)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — ACM 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "YAML",
+    "CDK",
+    "ArgoCD",
+    "CloudFormation",
+    "Terraform",
+    "Pulumi",
+    "Buildah",
+    "Skopeo",
+    "Jenkins",
+    "GitLab CI",
+    "Azure DevOps",
+    "Argo Workflows",
+    "Prometheus",
+    "Thanos",
+    "Hetzner",
+    "Alibaba Cloud",
+    "GCP",
+    "Azure",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "Seldon",
+    " Triton Inference Server",
+    "TorchServe",
+    "Incident Management",
+    "Infrastructure as Code",
+    "MLOps"
+  ],
+  "companies": [
+    "Datadog",
+    "HashiCorp",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "SRE"
+  ],
+  "universities": [
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4593,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:21:39.980185",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

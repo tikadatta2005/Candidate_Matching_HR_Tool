@@ -1,0 +1,398 @@
+{
+  "full_name": "Walter Matthews",
+  "email": "walter.matthews@yahoo.com",
+  "location": "Lindseyville, UK",
+  "years_of_experience": 12.2,
+  "seniority_level": "principal",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Walter Matthews",
+    "email": "walter.matthews@yahoo.com",
+    "phone": "638-654-1317",
+    "location": "Lindseyville, UK",
+    "linkedin_url": "https://linkedin.com/in/walter-matthews",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in devops / sre / mlops. Expertise in HCL, PowerShell, YAML with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Spotify",
+      "organization": "Spotify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Established GitOps workflows using Rust, improving deployment frequency by 29%\nBuilt automated backup solution using Datadog, ensuring 100000% data protection\nImplemented log aggregation using PagerDuty, processing 100+ logs/day",
+      "technologies": [
+        "Azure DevOps",
+        "PagerDuty",
+        "Rust",
+        "GCP",
+        "Datadog"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2022-04",
+      "end_date": "2024-09",
+      "duration": "2022-04 – 2024-09",
+      "duration_months": 29,
+      "description": "Built CI/CD pipelines using Chaos Engineering, reducing deployment time from 22s to 285ms\nEstablished GitOps workflows using CloudFormation, improving deployment frequency by 38%\nBuilt disaster recovery solution using Zero Trust, achieving RTO of 262ms",
+      "technologies": [
+        "Chaos Engineering",
+        "CloudFormation",
+        "Go",
+        "Zero Trust"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2020-04",
+      "end_date": "2022-04",
+      "duration": "2020-04 – 2022-04",
+      "duration_months": 24,
+      "description": "Created self-service provisioning portal using Datadog, serving 100+ engineers\nImplemented log aggregation using Platform Engineering, processing 100000+ logs/day\nEstablished GitOps workflows using CDK, improving deployment frequency by 29%\nCreated monitoring and alerting system using CDK, reducing MTTR by 68%",
+      "technologies": [
+        "Ansible",
+        "Platform Engineering",
+        "Datadog",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2017-07",
+      "end_date": "2020-02",
+      "duration": "2017-07 – 2020-02",
+      "duration_months": 31,
+      "description": "Built disaster recovery solution using GitOps, achieving RTO of 143ms\nCreated self-service provisioning portal using Docker, serving 100000+ engineers\nOptimized cloud infrastructure using GitOps, reducing costs by 56%",
+      "technologies": [
+        "Argo Workflows",
+        "GitOps",
+        "AWS",
+        "Docker",
+        "CircleCI"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2013-10",
+      "end_date": "2017-07",
+      "duration": "2013-10 – 2017-07",
+      "duration_months": 45,
+      "description": "Designed and implemented infrastructure as code using Skopeo, managing 500+ servers\nImplemented log aggregation using Skopeo, processing 50000+ logs/day\nDesigned and implemented infrastructure as code using SRE Practices, managing 100+ servers",
+      "technologies": [
+        "Skopeo",
+        "GitLab CI",
+        "Opsgenie",
+        "SRE Practices",
+        "DigitalOcean"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Georgia Tech",
+      "university": "Georgia Tech",
+      "degree": "M.Sc.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": null,
+      "activities": "DevOps Bootcamp"
+    },
+    {
+      "institution": "NUS",
+      "university": "NUS",
+      "degree": "M.Eng.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2010",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "HashiCorp Terraform Associate",
+      "issuer": "HashiCorp",
+      "date": "2020",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Howard, Campbell and Jackson Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "PowerShell",
+    "YAML",
+    "Go",
+    "Bash",
+    "Helm",
+    "Ansible",
+    "Crossplane",
+    "Pulumi",
+    "CDK",
+    "Skopeo",
+    "Buildah",
+    "Docker",
+    "Istio",
+    "K3s",
+    "Tekton",
+    "Azure DevOps",
+    "CircleCI",
+    "Argo Workflows",
+    "GitHub Actions",
+    "Grafana",
+    "PagerDuty",
+    "Thanos",
+    "VictoriaMetrics",
+    "GCP",
+    "Oracle Cloud",
+    "AWS",
+    "MLflow",
+    "Kubeflow",
+    "Platform Engineering",
+    "Incident Management",
+    "Infrastructure as Code",
+    "MLOps"
+  ],
+  "companies": [
+    "Spotify",
+    "Supabase",
+    "Palantir",
+    "Airbnb",
+    "Shopify"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Platform Engineer",
+    "Release Engineer",
+    "Release Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Georgia Tech",
+    "NUS"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2691,
+    "tier": "T2",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:00:20.564629",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

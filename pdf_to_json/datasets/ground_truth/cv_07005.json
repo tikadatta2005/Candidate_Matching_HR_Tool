@@ -1,0 +1,346 @@
+{
+  "full_name": "Natasha Dean",
+  "email": "natasha.dean@gmail.com",
+  "location": "Chadbury, Singapore",
+  "years_of_experience": 4.4,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Natasha Dean",
+    "email": "natasha.dean@gmail.com",
+    "phone": "+1-318-853-4121x13986",
+    "location": "Chadbury, Singapore",
+    "linkedin_url": "https://linkedin.com/in/natasha-dean",
+    "github_url": "https://github.com/natashadean",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using HCL, Bash, Python. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "ParseLab",
+      "organization": "ParseLab",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Established GitOps workflows using CloudFormation, improving deployment frequency by 16%\nOptimized cloud infrastructure using CDK, reducing costs by 54%\nImplemented security scanning using Crossplane, identifying 100000+ vulnerabilities",
+      "technologies": [
+        "Istio",
+        "CloudFormation",
+        "Platform Engineering",
+        "GitLab CI",
+        "CDK",
+        "Crossplane"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-11",
+      "end_date": "2024-02",
+      "duration": "2021-11 – 2024-02",
+      "duration_months": 27,
+      "description": "Built automated backup solution using Zero Trust, ensuring 10000% data protection\nImplemented security scanning using PagerDuty, identifying 100+ vulnerabilities\nImplemented log aggregation using PagerDuty, processing 500+ logs/day",
+      "technologies": [
+        "Crossplane",
+        "Zero Trust",
+        "CloudFormation",
+        "PagerDuty",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Microsoft",
+      "organization": "Microsoft",
+      "job_title": "Cloud Engineer",
+      "title": "Cloud Engineer",
+      "start_date": "2021-05",
+      "end_date": "2021-11",
+      "duration": "2021-05 – 2021-11",
+      "duration_months": 6,
+      "description": "Implemented container orchestration using Zero Trust, managing 100+ containers\nEstablished chaos engineering practices using Zero Trust, improving system resilience\nBuilt CI/CD pipelines using PowerShell, reducing deployment time from 13s to 446ms",
+      "technologies": [
+        "PowerShell",
+        "Platform Engineering",
+        "Ansible",
+        "Zero Trust",
+        "ELK Stack"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "M.Sc.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2021",
+      "gpa": "3.05",
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "M.Eng.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Dean's List"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2022",
+      "credential_id": "PB82AE95"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Bash",
+    "Python",
+    "PowerShell",
+    "CloudFormation",
+    "Terraform",
+    "Helm",
+    "Ansible",
+    "Pulumi",
+    "Istio",
+    "Linkerd",
+    "Buildah",
+    "Skopeo",
+    "Argo Workflows",
+    "CircleCI",
+    "Tekton",
+    "GitHub Actions",
+    "Jenkins",
+    "PagerDuty",
+    "Prometheus",
+    "Datadog",
+    "AWS",
+    "GCP",
+    "DigitalOcean",
+    "Oracle Cloud",
+    " Triton Inference Server",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    "Zero Trust",
+    "SRE Practices",
+    "Incident Management"
+  ],
+  "companies": [
+    "ParseLab",
+    "Anthropic",
+    "Microsoft"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "MLOps Engineer",
+    "Cloud Engineer"
+  ],
+  "universities": [
+    "Imperial College London",
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "M.Sc.",
+    "M.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7005,
+    "tier": "T4",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:42:06.474006",
+    "content_source": "template",
+    "template": "T1_classic"
+  }
+}

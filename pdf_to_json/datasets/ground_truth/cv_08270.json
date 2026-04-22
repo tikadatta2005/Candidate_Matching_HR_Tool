@@ -1,0 +1,294 @@
+{
+  "full_name": "Adrian Robbins",
+  "email": "adrian.robbins@gmail.com",
+  "location": "Amyville, Japan",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Adrian Robbins",
+    "email": "adrian.robbins@gmail.com",
+    "phone": "+1-278-712-9837x69972",
+    "location": "Amyville, Japan",
+    "linkedin_url": "https://linkedin.com/in/adrian-robbins",
+    "github_url": "https://github.com/adrianrobbins",
+    "portfolio_url": "https://adrianrobbins.dev"
+  },
+  "summary": "Senior data science / ml / ai engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in Scala, Go, SQL with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "DataPulse",
+      "organization": "DataPulse",
+      "job_title": "ML Engineer",
+      "title": "ML Engineer",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "duration": "2023-07 – Present",
+      "duration_months": 32,
+      "description": "Implemented A/B testing framework using Scala, running 10000+ experiments\nBuilt end-to-end ML pipeline using Prompt Engineering, processing 10000+ samples daily\nBuilt ML model serving infrastructure using LightGBM, handling 10000+ predictions/day\nCreated feature engineering pipeline using Prompt Engineering, reducing preprocessing time by 55%",
+      "technologies": [
+        "Prompt Engineering",
+        "LightGBM",
+        "Statistical Modeling",
+        "Scala",
+        "PyTorch"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "Data Analyst",
+      "title": "Data Analyst",
+      "start_date": "2020-06",
+      "end_date": "2023-02",
+      "duration": "2020-06 – 2023-02",
+      "duration_months": 32,
+      "description": "Designed data warehousing solution using Redshift, enabling analytics on 10000+ records\nImplemented NLP solution using Weaviate, processing 1000+ text documents daily\nDeveloped data visualization tools using Hugging Face, used by 500+ analysts",
+      "technologies": [
+        "A/B Testing",
+        "Weaviate",
+        "Databricks",
+        "Redshift",
+        "Hugging Face",
+        "SQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zurich",
+      "university": "ETH Zurich",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "B.Tech.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2018",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Keras",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LangChain",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weights & Biases",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Evaluation",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NLP",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Computer Vision",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "LightGBM",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Log Aggregator",
+      "description": "Designed and implemented Anomaly Detection System with MATLAB, integrating with SQL for seamless data flow",
+      "technologies": [
+        "SQL",
+        "MATLAB",
+        "Scala"
+      ],
+      "url": "https://github.com/adrianrobbins/log-aggregator",
+      "date": "2025"
+    },
+    {
+      "name": "Code Review Bot",
+      "description": "Designed and implemented MLOps Platform with Go, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "Go",
+        "MATLAB",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2023"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Sawyer, Coffey and Ramirez Youth Program, 2024-Present",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    },
+    {
+      "label": "spoken_language",
+      "raw_text": "English (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Scala",
+    "Go",
+    "SQL",
+    "MATLAB",
+    "JAX",
+    "Keras",
+    "LangChain",
+    "OpenAI API",
+    "TensorFlow",
+    "Kubeflow",
+    "NumPy",
+    "Weights & Biases",
+    "MongoDB",
+    "Databricks",
+    "Lambda Labs",
+    "Hugging Face Endpoints",
+    "MLOps",
+    "LLM Evaluation",
+    "NLP",
+    "Prompt Engineering",
+    "Computer Vision"
+  ],
+  "companies": [
+    "DataPulse",
+    "Shopify"
+  ],
+  "job_titles": [
+    "ML Engineer",
+    "Data Analyst"
+  ],
+  "universities": [
+    "ETH Zurich",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8270,
+    "tier": "T4",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T14:10:47.579285",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

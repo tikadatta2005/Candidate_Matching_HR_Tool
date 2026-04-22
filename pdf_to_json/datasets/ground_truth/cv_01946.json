@@ -1,0 +1,319 @@
+{
+  "full_name": "Alicia Simmons",
+  "email": "alicia.simmons@protonmail.com",
+  "location": "Jamesland, France",
+  "years_of_experience": 9.2,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Alicia Simmons",
+    "email": "alicia.simmons@protonmail.com",
+    "phone": "001-954-473-5642",
+    "location": "Jamesland, France",
+    "linkedin_url": "https://linkedin.com/in/alicia-simmons",
+    "github_url": "https://github.com/aliciasimmons",
+    "portfolio_url": null
+  },
+  "summary": "Engineering leader with deep technical background in YAML, HCL, and Python. 9 years of experience delivering enterprise-scale solutions.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-09",
+      "end_date": "Present",
+      "duration": "2024-09 – Present",
+      "duration_months": 18,
+      "description": "Built disaster recovery solution using Grafana, achieving RTO of 265ms\nDesigned and implemented infrastructure as code using Grafana, managing 10000+ servers\nBuilt disaster recovery solution using Bash, achieving RTO of 185ms\nImplemented container orchestration using Istio, managing 100+ containers",
+      "technologies": [
+        "Bash",
+        "Grafana",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2021-05",
+      "end_date": "2024-04",
+      "duration": "2021-05 – 2024-04",
+      "duration_months": 35,
+      "description": "Implemented container orchestration using VictoriaMetrics, managing 5000+ containers\nBuilt automated backup solution using MLflow, ensuring 5000% data protection\nDesigned and implemented infrastructure as code using VictoriaMetrics, managing 100+ servers\nEstablished GitOps workflows using Infrastructure as Code, improving deployment frequency by 25%",
+      "technologies": [
+        "Helm",
+        "VictoriaMetrics",
+        "TensorFlow Serving",
+        "ArgoCD",
+        "MLflow",
+        "Infrastructure as Code"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Amazon",
+      "organization": "Amazon",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2019-11",
+      "end_date": "2021-03",
+      "duration": "2019-11 – 2021-03",
+      "duration_months": 16,
+      "description": "Created self-service provisioning portal using TensorFlow Serving, serving 5000+ engineers\nBuilt disaster recovery solution using TensorFlow Serving, achieving RTO of 168ms",
+      "technologies": [
+        "Zero Trust",
+        "TensorFlow Serving",
+        "Jenkins"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Infrastructure Engineer",
+      "title": "Infrastructure Engineer",
+      "start_date": "2016-04",
+      "end_date": "2019-10",
+      "duration": "2016-04 – 2019-10",
+      "duration_months": 42,
+      "description": "Established chaos engineering practices using Python, improving system resilience\nImplemented security scanning using Python, identifying 50000+ vulnerabilities\nBuilt automated backup solution using MLflow, ensuring 100% data protection\nImplemented container orchestration using Python, managing 1000+ containers",
+      "technologies": [
+        "Chaos Engineering",
+        "MLflow",
+        "Pulumi",
+        "Python"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "B.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2016",
+      "gpa": "3.07",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "YAML",
+    "HCL",
+    "Python",
+    "Bash",
+    "CloudFormation",
+    "Pulumi",
+    "Terraform",
+    "Linkerd",
+    "Istio",
+    "GitHub Actions",
+    "Jenkins",
+    "Argo Workflows",
+    "ELK Stack",
+    "Prometheus",
+    "Thanos",
+    "Datadog",
+    "GCP",
+    "Linode",
+    "Kale",
+    " Triton Inference Server",
+    "Seldon",
+    "Zero Trust",
+    "MLOps",
+    "Chaos Engineering",
+    "Infrastructure as Code",
+    "GitOps"
+  ],
+  "companies": [
+    "Airbnb",
+    "Shopify",
+    "Amazon",
+    "ResumeAI"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "Infrastructure Engineer",
+    "Infrastructure Engineer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1946,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:53:34.613116",
+    "content_source": "template",
+    "template": "T1_modern"
+  }
+}

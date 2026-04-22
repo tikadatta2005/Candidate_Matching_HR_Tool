@@ -1,0 +1,278 @@
+{
+  "full_name": "Brandon Gray",
+  "email": "brandon.gray@protonmail.com",
+  "location": "Carpenterville, USA",
+  "years_of_experience": 5.3,
+  "seniority_level": "senior",
+  "primary_domain": "Cybersecurity",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Brandon Gray",
+    "email": "brandon.gray@protonmail.com",
+    "phone": "(631)968-8100",
+    "location": "Carpenterville, USA",
+    "linkedin_url": "https://linkedin.com/in/brandon-gray",
+    "github_url": "https://github.com/brandongray",
+    "portfolio_url": null
+  },
+  "summary": "Seasoned software professional with deep expertise in Bash, PowerShell, and Metasploit. 5 years of experience delivering mission-critical systems.",
+  "work_experience": [
+    {
+      "company": "Figma",
+      "organization": "Figma",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2023-05",
+      "end_date": "Present",
+      "duration": "2023-05 – Present",
+      "duration_months": 34,
+      "description": "Conducted penetration testing using Snort, identifying 500+ vulnerabilities\nConducted penetration testing using Snort, identifying 100+ vulnerabilities\nImplemented SIEM solution using C, processing 100000+ logs/day\nImplemented SIEM solution using C, processing 1000+ logs/day",
+      "technologies": [
+        "Metasploit",
+        "C",
+        "Python",
+        "Snort"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Supabase",
+      "organization": "Supabase",
+      "job_title": "Penetration Tester",
+      "title": "Penetration Tester",
+      "start_date": "2022-01",
+      "end_date": "2023-02",
+      "duration": "2022-01 – 2023-02",
+      "duration_months": 13,
+      "description": "Conducted penetration testing using Trivy, identifying 1000+ vulnerabilities\nImplemented security monitoring using Trivy, detecting 100+ threats",
+      "technologies": [
+        "Hashicorp Vault",
+        "PostgreSQL",
+        "Trivy",
+        "Nessus"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "SkillBridge",
+      "organization": "SkillBridge",
+      "job_title": "Security Engineer",
+      "title": "Security Engineer",
+      "start_date": "2020-05",
+      "end_date": "2021-10",
+      "duration": "2020-05 – 2021-10",
+      "duration_months": 17,
+      "description": "Implemented SIEM solution using SonarQube, processing 10000+ logs/day\nImplemented encryption solution using Angular, protecting 5000+ records\nDesigned zero-trust architecture using Wireshark, securing 10000+ endpoints\nBuilt incident response automation using Elasticsearch, reducing recovery time by 42%",
+      "technologies": [
+        "MongoDB",
+        "OWASP ZAP",
+        "Elasticsearch",
+        "Metasploit",
+        "SonarQube",
+        "Wireshark"
+      ],
+      "is_remote": true,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tsinghua University",
+      "university": "Tsinghua University",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "InfoSec Society"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Metasploit",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Suricata",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Splunk",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hashicorp Vault",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Trivy",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nessus",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Elasticsearch",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Security Hub",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP Security Command Center",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure Sentinel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OWASP Top 10",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Response",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SAST/DAST",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Schema Validator",
+      "description": "Designed and implemented Security Awareness Training with PowerShell, integrating with Suricata for seamless data flow",
+      "technologies": [
+        "Suricata",
+        "PowerShell",
+        "Metasploit"
+      ],
+      "url": "https://github.com/brandongray/schema-validator",
+      "date": "2023"
+    },
+    {
+      "name": "AutoScale Monitor",
+      "description": "Implemented Security Compliance Tool using PowerShell, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Suricata",
+        "PowerShell",
+        "Metasploit"
+      ],
+      "url": null,
+      "date": "2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CISSP",
+      "issuer": "ISC2",
+      "date": "2025",
+      "credential_id": "BQ26ZA83"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Bash",
+    "PowerShell",
+    "Metasploit",
+    "Suricata",
+    "Splunk",
+    "Hashicorp Vault",
+    "Trivy",
+    "Nessus",
+    "Redis",
+    "Elasticsearch",
+    "PostgreSQL",
+    "MongoDB",
+    "AWS Security Hub",
+    "GCP Security Command Center",
+    "Azure Sentinel",
+    "OWASP Top 10",
+    "Incident Response",
+    "SAST/DAST",
+    "Zero Trust Architecture"
+  ],
+  "companies": [
+    "Figma",
+    "Supabase",
+    "SkillBridge"
+  ],
+  "job_titles": [
+    "Penetration Tester",
+    "Penetration Tester",
+    "Security Engineer"
+  ],
+  "universities": [
+    "Tsinghua University"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7434,
+    "tier": "T4",
+    "domain": "cybersecurity",
+    "generated_at": "2026-03-18T13:51:50.522527",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

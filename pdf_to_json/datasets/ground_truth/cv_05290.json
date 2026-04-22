@@ -1,0 +1,344 @@
+{
+  "full_name": "Stacey Williams",
+  "email": "stacey.williams@williams.dev",
+  "location": "West Michael, Brazil",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Stacey Williams",
+    "email": "stacey.williams@williams.dev",
+    "phone": "(559)856-9065x2753",
+    "location": "West Michael, Brazil",
+    "linkedin_url": "https://linkedin.com/in/stacey-williams",
+    "github_url": "https://github.com/staceywilliams",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using HCL, PowerShell, CloudFormation. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Palantir",
+      "organization": "Palantir",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2024-07",
+      "end_date": "Present",
+      "duration": "2024-07 – Present",
+      "duration_months": 20,
+      "description": "Built disaster recovery solution using Helm, achieving RTO of 202ms\nImplemented container orchestration using Platform Engineering, managing 100+ containers",
+      "technologies": [
+        "Azure",
+        "Helm",
+        "GitLab CI",
+        "Platform Engineering",
+        "MLflow",
+        "Datadog"
+      ],
+      "is_remote": true,
+      "employment_type": "internship"
+    },
+    {
+      "company": "DeployFast",
+      "organization": "DeployFast",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2021-06",
+      "end_date": "2024-01",
+      "duration": "2021-06 – 2024-01",
+      "duration_months": 31,
+      "description": "Built automated backup solution using TensorFlow Serving, ensuring 10000% data protection\nEstablished chaos engineering practices using Istio, improving system resilience\nBuilt automated backup solution using ArgoCD, ensuring 5000% data protection\nDesigned and implemented infrastructure as code using TensorFlow Serving, managing 100+ servers",
+      "technologies": [
+        "TensorFlow Serving",
+        "ArgoCD",
+        "Pulumi",
+        "Crossplane",
+        "Istio"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.Eng.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2022",
+      "gpa": "2.93",
+      "activities": "Linux Club"
+    },
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Config Manager",
+      "description": "Built Disaster Recovery System with HCL and DigitalOcean, serving 10,000+ daily active users",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "DigitalOcean"
+      ],
+      "url": null,
+      "date": "2025"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Implemented Infrastructure as Code using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "Envoy"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Implemented Chaos Engineering Framework using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "HCL",
+        "PowerShell",
+        "GitOps"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "volunteering",
+      "raw_text": "Volunteer coding instructor at Branch, Payne and Reyes Youth Program, 2023-Present",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Best Paper Award — MLH 2025",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "PowerShell",
+    "CloudFormation",
+    "Crossplane",
+    "Pulumi",
+    "Helm",
+    "ArgoCD",
+    "Podman",
+    "Kubernetes",
+    "Docker",
+    "Envoy",
+    "Linkerd",
+    "Argo Workflows",
+    "Azure DevOps",
+    "GitHub Actions",
+    "CircleCI",
+    "ELK Stack",
+    "PagerDuty",
+    "Thanos",
+    "Prometheus",
+    "AWS",
+    "Linode",
+    "DigitalOcean",
+    "TensorFlow Serving",
+    " Triton Inference Server",
+    "TorchServe",
+    "MLflow",
+    "MLOps",
+    "GitOps",
+    "Zero Trust"
+  ],
+  "companies": [
+    "Palantir",
+    "DeployFast"
+  ],
+  "job_titles": [
+    "Release Engineer",
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5290,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:28:31.509098",
+    "content_source": "template",
+    "template": "T3_europass"
+  }
+}

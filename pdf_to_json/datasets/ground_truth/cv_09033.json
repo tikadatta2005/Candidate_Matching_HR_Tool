@@ -1,0 +1,302 @@
+{
+  "full_name": "Tiffany Williams",
+  "email": "tiffany.williams@gmail.com",
+  "location": "Lake Lisa, Japan",
+  "years_of_experience": 0.8,
+  "seniority_level": "intern",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Tiffany Williams",
+    "email": "tiffany.williams@gmail.com",
+    "phone": "802-607-7130x44623",
+    "location": "Lake Lisa, Japan",
+    "linkedin_url": "https://linkedin.com/in/tiffany-williams",
+    "github_url": "https://github.com/tiffanywilliams",
+    "portfolio_url": "https://tiffanywilliams.dev"
+  },
+  "summary": "Recent graduate with coursework in Rust and passion for learning. Ready to bring fresh perspective to DevOps / SRE / MLOps challenges.",
+  "work_experience": [
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2025-05",
+      "end_date": "Present",
+      "duration": "2025-05 – Present",
+      "duration_months": 10,
+      "description": "Designed and implemented infrastructure as code using Alibaba Cloud, managing 1000+ servers\nBuilt CI/CD pipelines using TorchServe, reducing deployment time from 4s to 217ms\nCreated self-service provisioning portal using Kale, serving 500+ engineers\nImplemented log aggregation using GitHub Actions, processing 5000+ logs/day",
+      "technologies": [
+        "GitHub Actions",
+        "Alibaba Cloud",
+        "TorchServe",
+        "Kale",
+        "Kubeflow"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.A.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2026",
+      "gpa": "3.15",
+      "activities": null
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "B.Sc.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2023",
+      "gpa": "3.09",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "YAML",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Opsgenie",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kale",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prompt Playground",
+      "description": "Implemented Infrastructure as Code using HCL, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "Python"
+      ],
+      "url": "https://github.com/tiffanywilliams/prompt-playground",
+      "date": "2022"
+    },
+    {
+      "name": "Feature Store",
+      "description": "Designed Observability Dashboard leveraging Rust microservices architecture with Python for caching",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "Python"
+      ],
+      "url": "https://github.com/tiffanywilliams/feature-store",
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Drive power season specific fall though series help family here\" — IEEE 2025",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — MLH 2020",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about AI ethics and building technology that makes a difference.",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "YAML",
+    "HCL",
+    "Python",
+    "Ansible",
+    "Crossplane",
+    "Helm",
+    "Terraform",
+    "ArgoCD",
+    "Istio",
+    "Buildah",
+    "Tekton",
+    "Azure DevOps",
+    "Jenkins",
+    "VictoriaMetrics",
+    "Prometheus",
+    "PagerDuty",
+    "Grafana",
+    "Opsgenie",
+    "Alibaba Cloud",
+    "Hetzner",
+    "DigitalOcean",
+    "Kubeflow",
+    "Seldon",
+    "Incident Management",
+    "Platform Engineering",
+    "Infrastructure as Code"
+  ],
+  "companies": [
+    "Notion"
+  ],
+  "job_titles": [
+    "MLOps Engineer"
+  ],
+  "universities": [
+    "University of Washington",
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 9033,
+    "tier": "T5",
+    "domain": "devops",
+    "generated_at": "2026-03-18T14:21:01.843697",
+    "content_source": "template",
+    "template": "T5_infographic"
+  }
+}

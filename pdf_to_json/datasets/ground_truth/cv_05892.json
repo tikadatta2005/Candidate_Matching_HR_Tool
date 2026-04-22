@@ -1,0 +1,331 @@
+{
+  "full_name": "Karen Hicks",
+  "email": "karen.hicks@yahoo.com",
+  "location": "Hillchester, UK",
+  "years_of_experience": 8.7,
+  "seniority_level": "lead",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": false,
+  "has_linkedin": false,
+  "contact_info": {
+    "full_name": "Karen Hicks",
+    "email": "karen.hicks@yahoo.com",
+    "phone": "001-475-343-4809",
+    "location": "Hillchester, UK",
+    "linkedin_url": null,
+    "github_url": null,
+    "portfolio_url": "https://karenhicks.dev"
+  },
+  "summary": "Senior technical leader specializing in devops / sre / mlops with expertise in HCL, Go, PowerShell. Proven success in technical vision, team development, and stakeholder management.",
+  "work_experience": [
+    {
+      "company": "Google",
+      "organization": "Google",
+      "job_title": "MLOps Engineer",
+      "title": "MLOps Engineer",
+      "start_date": "2024-08",
+      "end_date": "Present",
+      "duration": "2024-08 – Present",
+      "duration_months": 19,
+      "description": "Implemented log aggregation using Incident Management, processing 500+ logs/day\nOptimized cloud infrastructure using Alibaba Cloud, reducing costs by 26%\nBuilt automated backup solution using Incident Management, ensuring 5000% data protection\nImplemented container orchestration using Infrastructure as Code, managing 5000+ containers",
+      "technologies": [
+        "Alibaba Cloud",
+        "Kubernetes",
+        "Infrastructure as Code",
+        "Incident Management"
+      ],
+      "is_remote": false,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "PipelineIO",
+      "organization": "PipelineIO",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-10",
+      "end_date": "2024-02",
+      "duration": "2019-10 – 2024-02",
+      "duration_months": 52,
+      "description": "Built automated backup solution using GitHub Actions, ensuring 100000% data protection\nBuilt automated backup solution using Tekton, ensuring 100% data protection\nCreated self-service provisioning portal using Prometheus, serving 100000+ engineers\nImplemented container orchestration using Tekton, managing 100000+ containers",
+      "technologies": [
+        "Prometheus",
+        "MLflow",
+        "Tekton",
+        "Jenkins",
+        "GitHub Actions"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2016-12",
+      "end_date": "2019-09",
+      "duration": "2016-12 – 2019-09",
+      "duration_months": 33,
+      "description": "Built disaster recovery solution using DigitalOcean, achieving RTO of 369ms\nEstablished GitOps workflows using Infrastructure as Code, improving deployment frequency by 28%\nImplemented log aggregation using DigitalOcean, processing 500+ logs/day",
+      "technologies": [
+        "Istio",
+        "Infrastructure as Code",
+        "DigitalOcean"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Melbourne",
+      "university": "University of Melbourne",
+      "degree": "Ph.D.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CDK",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Istio",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Argo Workflows",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Thanos",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hetzner",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2022",
+      "credential_id": null
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Yoga",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "HCL",
+    "Go",
+    "PowerShell",
+    "Python",
+    "ArgoCD",
+    "CDK",
+    "Pulumi",
+    "Ansible",
+    "CloudFormation",
+    "Linkerd",
+    "Istio",
+    "Podman",
+    "Tekton",
+    "Azure DevOps",
+    "CircleCI",
+    "GitHub Actions",
+    "Argo Workflows",
+    "PagerDuty",
+    "VictoriaMetrics",
+    "Datadog",
+    "Thanos",
+    "Oracle Cloud",
+    "GCP",
+    "AWS",
+    "Hetzner",
+    "DigitalOcean",
+    "Kubeflow",
+    "TensorFlow Serving",
+    "MLflow",
+    "Chaos Engineering",
+    "Zero Trust",
+    "MLOps"
+  ],
+  "companies": [
+    "Google",
+    "PipelineIO",
+    "OpenAI"
+  ],
+  "job_titles": [
+    "MLOps Engineer",
+    "DevOps Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "University of Melbourne"
+  ],
+  "degrees": [
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 5892,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:33:17.220814",
+    "content_source": "template",
+    "template": "T3_header_footer"
+  }
+}

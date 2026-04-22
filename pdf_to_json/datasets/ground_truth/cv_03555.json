@@ -1,0 +1,301 @@
+{
+  "full_name": "Penny Jensen",
+  "email": "penny.jensen@gmail.com",
+  "location": "North Richardland, Germany",
+  "years_of_experience": 6.3,
+  "seniority_level": "senior",
+  "primary_domain": "Frontend Engineering",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Penny Jensen",
+    "email": "penny.jensen@gmail.com",
+    "phone": "457-864-9478x979",
+    "location": "North Richardland, Germany",
+    "linkedin_url": "https://linkedin.com/in/penny-jensen",
+    "github_url": "https://github.com/pennyjensen",
+    "portfolio_url": null
+  },
+  "summary": "Senior frontend engineering engineer with 6 years of experience architecting and delivering enterprise solutions. Expert in JavaScript, TypeScript, Remix with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Frontend Developer",
+      "title": "Frontend Developer",
+      "start_date": "2024-12",
+      "end_date": "Present",
+      "duration": "2024-12 – Present",
+      "duration_months": 15,
+      "description": "Integrated third-party APIs using React, reducing integration time by 33%\nCreated progressive web app using HTML, increasing user engagement by 68%",
+      "technologies": [
+        "JavaScript",
+        "Vercel",
+        "HTML",
+        "React",
+        "Firebase"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Full-Stack Developer",
+      "title": "Full-Stack Developer",
+      "start_date": "2023-01",
+      "end_date": "2024-06",
+      "duration": "2023-01 – 2024-06",
+      "duration_months": 17,
+      "description": "Created progressive web app using Vue.js, increasing user engagement by 40%\nIntegrated third-party APIs using Figma, reducing integration time by 44%\nBuilt interactive data visualizations using Vue.js, serving 100+ daily users\nImproved website accessibility score to 63% using CSS",
+      "technologies": [
+        "Vue.js",
+        "Dart",
+        "Figma",
+        "CSS"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Netflix",
+      "organization": "Netflix",
+      "job_title": "UI Engineer",
+      "title": "UI Engineer",
+      "start_date": "2019-01",
+      "end_date": "2022-09",
+      "duration": "2019-01 – 2022-09",
+      "duration_months": 44,
+      "description": "Developed responsive web applications using Firebase, improving page load time by 56%\nBuilt reusable component library using AWS Amplify, used by 100000+ developers",
+      "technologies": [
+        "Dart",
+        "Prettier",
+        "AWS Amplify",
+        "Playwright",
+        "Supabase",
+        "Firebase"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Technion",
+      "university": "Technion",
+      "degree": "M.Sc.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2017",
+      "gpa": "3.58",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "JavaScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Remix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Material UI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vite",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Figma",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Playwright",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cypress",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "IndexedDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Firebase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Netlify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Amplify",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare Pages",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Agile",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Responsive Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Dart",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Health Check Service",
+      "description": "Created Content Management UI leveraging Material UI for core functionality and Remix for optimization",
+      "technologies": [
+        "JavaScript",
+        "Material UI",
+        "Remix"
+      ],
+      "url": "https://github.com/pennyjensen/health-check-service",
+      "date": "2020"
+    },
+    {
+      "name": "ChatBot Framework",
+      "description": "Implemented SPA Framework using JavaScript, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "Material UI",
+        "Remix",
+        "JavaScript"
+      ],
+      "url": "https://github.com/pennyjensen/chatbot-framework",
+      "date": "2020"
+    },
+    {
+      "name": "Resume Parser",
+      "description": "Developed UI Design System using JavaScript, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "Material UI",
+        "Remix",
+        "JavaScript"
+      ],
+      "url": "https://github.com/pennyjensen/resume-parser",
+      "date": "2023"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer Associate",
+      "issuer": "Amazon Web Services",
+      "date": "2021",
+      "credential_id": "ZQ64ON66"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Learning new languages",
+      "structured": null
+    },
+    {
+      "label": "publication",
+      "raw_text": "\"Itself development religious ball myself others\" — CVPR 2022",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "JavaScript",
+    "TypeScript",
+    "Remix",
+    "Material UI",
+    "Vite",
+    "Figma",
+    "Playwright",
+    "Cypress",
+    "Supabase",
+    "MongoDB",
+    "IndexedDB",
+    "PostgreSQL",
+    "Firebase",
+    "Netlify",
+    "Vercel",
+    "Render",
+    "AWS Amplify",
+    "Cloudflare Pages",
+    "Agile",
+    "Responsive Design"
+  ],
+  "companies": [
+    "InfraCore",
+    "Notion",
+    "Netflix"
+  ],
+  "job_titles": [
+    "Frontend Developer",
+    "Full-Stack Developer",
+    "UI Engineer"
+  ],
+  "universities": [
+    "Technion"
+  ],
+  "degrees": [
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3555,
+    "tier": "T2",
+    "domain": "frontend",
+    "generated_at": "2026-03-18T13:10:02.092408",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

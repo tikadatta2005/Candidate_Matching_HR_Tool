@@ -1,0 +1,319 @@
+{
+  "full_name": "Daniel Robinson",
+  "email": "daniel.robinson@yahoo.com",
+  "location": "Port Kayla, UAE",
+  "years_of_experience": 13.6,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Daniel Robinson",
+    "email": "daniel.robinson@yahoo.com",
+    "phone": "230-339-9492",
+    "location": "Port Kayla, UAE",
+    "linkedin_url": "https://linkedin.com/in/daniel-robinson",
+    "github_url": null,
+    "portfolio_url": "https://danielrobinson.dev"
+  },
+  "summary": "Executive-level technology leader with extensive background in backend engineering. Expertise in C#, TypeScript, Spring Boot with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Apple",
+      "organization": "Apple",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2022-09",
+      "end_date": "Present",
+      "duration": "2022-09 – Present",
+      "duration_months": 42,
+      "description": "Created authentication and authorization system using Spring Boot, securing 100+ user accounts\nOptimized database queries using Spring Boot, improving query performance by 59%\nReduced infrastructure costs by 22% through optimization using Terraform\nBuilt event-driven architecture using Terraform, processing 100+ events daily",
+      "technologies": [
+        "Azure",
+        "Microservices",
+        "Spring Boot",
+        "Terraform"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "AI Engineer",
+      "title": "AI Engineer",
+      "start_date": "2021-06",
+      "end_date": "2022-04",
+      "duration": "2021-06 – 2022-04",
+      "duration_months": 10,
+      "description": "Created authentication and authorization system using Express.js, securing 5000+ user accounts\nMentored team of 8 junior developers on Express.js best practices",
+      "technologies": [
+        "Express.js",
+        "Neon",
+        "Redis"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2016-12",
+      "end_date": "2021-05",
+      "duration": "2016-12 – 2021-05",
+      "duration_months": 53,
+      "description": "Led migration from monolithic to microservices using Azure OpenAI, improving system scalability by 18%\nBuilt event-driven architecture using TDD, processing 5000+ events daily\nMentored team of 8 junior developers on Agile best practices\nDeveloped real-time data processing pipeline using TDD, handling 100+ requests/second",
+      "technologies": [
+        "Azure OpenAI",
+        "Agile",
+        "TDD",
+        "Ansible"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2015-03",
+      "end_date": "2016-12",
+      "duration": "2015-03 – 2016-12",
+      "duration_months": 21,
+      "description": "Developed real-time data processing pipeline using Redis, handling 100000+ queries/second\nLed migration from monolithic to microservices using Redis, improving system scalability by 22%\nDesigned and implemented microservices architecture using Redis, handling 100000+ concurrent users\nLed migration from monolithic to microservices using Docker, improving system scalability by 24%",
+      "technologies": [
+        "Docker",
+        "Redis",
+        "REST API Design"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2011-08",
+      "end_date": "2014-09",
+      "duration": "2011-08 – 2014-09",
+      "duration_months": 37,
+      "description": "Built automated CI/CD pipelines with NestJS, reducing deployment time by 51%\nLed migration from monolithic to microservices using DigitalOcean, improving system scalability by 35%\nLed migration from monolithic to microservices using DigitalOcean, improving system scalability by 68%\nOptimized database queries using DigitalOcean, improving query performance by 41%",
+      "technologies": [
+        "DigitalOcean",
+        "Google Gemini",
+        "Actix",
+        "NestJS"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Imperial College London",
+      "university": "Imperial College London",
+      "degree": "B.Tech.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2011",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Spring Boot",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Supabase",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "RabbitMQ",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubernetes",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Cloudflare",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Microservices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Implemented Search Engine using Spring Boot, achieving 99.9% uptime and handling 50k+ requests daily",
+      "technologies": [
+        "NestJS",
+        "Spring Boot",
+        "TypeScript"
+      ],
+      "url": null,
+      "date": "2020"
+    },
+    {
+      "name": "Vector Search API",
+      "description": "Designed Data Sync Platform leveraging Spring Boot microservices architecture with NestJS for caching",
+      "technologies": [
+        "Actix",
+        "NestJS",
+        "Spring Boot"
+      ],
+      "url": null,
+      "date": "2021"
+    },
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Designed API Gateway leveraging NestJS microservices architecture with Actix for caching",
+      "technologies": [
+        "NestJS",
+        "Spring Boot",
+        "Actix"
+      ],
+      "url": null,
+      "date": "2024"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Developer",
+      "issuer": "Google",
+      "date": "2024",
+      "credential_id": "KI03KK42"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "French (Conversational)",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Hackathon 1st Place — Company Internal 2024",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "C#",
+    "TypeScript",
+    "Spring Boot",
+    "NestJS",
+    "Actix",
+    "Redis",
+    "Supabase",
+    "GitHub Actions",
+    "RabbitMQ",
+    "Kubernetes",
+    "Vercel",
+    "Cloudflare",
+    "AWS Bedrock",
+    "Hugging Face",
+    "Microservices",
+    "GraphQL"
+  ],
+  "companies": [
+    "Apple",
+    "Block",
+    "VectorDB Inc",
+    "Quantum Edge",
+    "Salesforce"
+  ],
+  "job_titles": [
+    "Software Engineer",
+    "AI Engineer",
+    "Software Engineer",
+    "Platform Engineer",
+    "Server-Side Developer"
+  ],
+  "universities": [
+    "Imperial College London"
+  ],
+  "degrees": [
+    "B.Tech."
+  ],
+  "parsing_metadata": {
+    "cv_id": 3654,
+    "tier": "T2",
+    "domain": "backend",
+    "generated_at": "2026-03-18T13:11:07.494803",
+    "content_source": "template",
+    "template": "T2_sidebar_right"
+  }
+}

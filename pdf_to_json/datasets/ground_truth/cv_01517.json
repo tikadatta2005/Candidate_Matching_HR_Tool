@@ -1,0 +1,341 @@
+{
+  "full_name": "Bobby Gonzalez",
+  "email": "bobby.gonzalez@gmail.com",
+  "location": "West John, Singapore",
+  "years_of_experience": 16.7,
+  "seniority_level": "principal",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Bobby Gonzalez",
+    "email": "bobby.gonzalez@gmail.com",
+    "phone": "001-864-569-1267x191",
+    "location": "West John, Singapore",
+    "linkedin_url": "https://linkedin.com/in/bobby-gonzalez",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Executive-level technology leader with extensive background in backend engineering. Expertise in Rust, Python, TypeScript with track record of transforming organizations through technology.",
+  "work_experience": [
+    {
+      "company": "Anthropic",
+      "organization": "Anthropic",
+      "job_title": "Server-Side Developer",
+      "title": "Server-Side Developer",
+      "start_date": "2021-10",
+      "end_date": "Present",
+      "duration": "2021-10 – Present",
+      "duration_months": 53,
+      "description": "Designed and implemented microservices architecture using DynamoDB, handling 50000+ concurrent users\nLed migration from monolithic to microservices using Flask, improving system scalability by 69%\nLed migration from monolithic to microservices using Cassandra, improving system scalability by 57%\nArchitected and built RESTful APIs serving 500+ requests/day using Cassandra, reducing response time by 30%",
+      "technologies": [
+        "ArgoCD",
+        "Flask",
+        "Cassandra",
+        "LlamaIndex",
+        "DynamoDB",
+        "Cloudflare"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2019-12",
+      "end_date": "2021-07",
+      "duration": "2019-12 – 2021-07",
+      "duration_months": 19,
+      "description": "Developed real-time data processing pipeline using LangChain, handling 50000+ logs/second\nDesigned and implemented message queue system using LangChain, processing 10000+ messages/hour\nBuilt automated CI/CD pipelines with SQLite, reducing deployment time by 19%\nImplemented caching layer with Jenkins, reducing database load by 31%",
+      "technologies": [
+        "Vercel",
+        "SQLite",
+        "Jenkins",
+        "LangChain",
+        "MongoDB",
+        "MySQL"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Shopify",
+      "organization": "Shopify",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2016-03",
+      "end_date": "2019-08",
+      "duration": "2016-03 – 2019-08",
+      "duration_months": 41,
+      "description": "Reduced infrastructure costs by 26% through optimization using Spring Boot\nOptimized database queries using Go, improving query performance by 45%",
+      "technologies": [
+        "Render",
+        "Microservices",
+        "Terraform",
+        "Spring Boot",
+        "Go"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2011-10",
+      "end_date": "2015-10",
+      "duration": "2011-10 – 2015-10",
+      "duration_months": 48,
+      "description": "Designed and implemented microservices architecture using gRPC, handling 100+ concurrent users\nOptimized database queries using Java, improving query performance by 19%\nLed migration from monolithic to microservices using Scrum, improving system scalability by 43%\nOptimized database queries using Java, improving query performance by 36%",
+      "technologies": [
+        "Java",
+        "Scrum",
+        "Railway",
+        "MongoDB",
+        "gRPC"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "VectorDB Inc",
+      "organization": "VectorDB Inc",
+      "job_title": "Software Engineer",
+      "title": "Software Engineer",
+      "start_date": "2008-05",
+      "end_date": "2011-08",
+      "duration": "2008-05 – 2011-08",
+      "duration_months": 39,
+      "description": "Mentored team of 7 junior developers on PHP best practices\nLed migration from monolithic to microservices using Python, improving system scalability by 47%\nLed migration from monolithic to microservices using PHP, improving system scalability by 16%",
+      "technologies": [
+        "PHP",
+        "PlanetScale",
+        "ArgoCD",
+        "Kafka",
+        "Python"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "university": "Stanford University",
+      "degree": "B.A.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2008",
+      "gpa": "3.01",
+      "activities": "ACM Club"
+    },
+    {
+      "institution": "University of Toronto",
+      "university": "University of Toronto",
+      "degree": "M.Sc.",
+      "field_of_study": "Computer Science",
+      "graduation_date": "2007",
+      "gpa": "2.81",
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Java",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LlamaIndex",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neon",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Redis",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Terraform",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DigitalOcean",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Vercel",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS Bedrock",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CI/CD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "REST API Design",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Flask",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "gRPC",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Playing guitar",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "TypeScript",
+    "Java",
+    "FastAPI",
+    "LlamaIndex",
+    "CockroachDB",
+    "Neon",
+    "Redis",
+    "Helm",
+    "Jenkins",
+    "Terraform",
+    "GCP",
+    "DigitalOcean",
+    "Render",
+    "Vercel",
+    "AWS",
+    "Hugging Face",
+    "AWS Bedrock",
+    "Replicate",
+    "Claude API",
+    "LLM Integration",
+    "CI/CD",
+    "REST API Design"
+  ],
+  "companies": [
+    "Anthropic",
+    "TechFlow AI",
+    "Shopify",
+    "Notion",
+    "VectorDB Inc"
+  ],
+  "job_titles": [
+    "Server-Side Developer",
+    "Platform Engineer",
+    "LLM Engineer",
+    "Software Engineer",
+    "Software Engineer"
+  ],
+  "universities": [
+    "Stanford University",
+    "University of Toronto"
+  ],
+  "degrees": [
+    "B.A.",
+    "M.Sc."
+  ],
+  "parsing_metadata": {
+    "cv_id": 1517,
+    "tier": "T1",
+    "domain": "backend",
+    "generated_at": "2026-03-18T12:50:00.044962",
+    "content_source": "template",
+    "template": "T1_executive"
+  }
+}

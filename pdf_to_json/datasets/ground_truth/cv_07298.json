@@ -1,0 +1,278 @@
+{
+  "full_name": "George Roy",
+  "email": "george.roy@protonmail.com",
+  "location": "Port Julie, Netherlands",
+  "years_of_experience": 8.2,
+  "seniority_level": "lead",
+  "primary_domain": "General IT",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "George Roy",
+    "email": "george.roy@protonmail.com",
+    "phone": "906.944.9550",
+    "location": "Port Julie, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/george-roy",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Lead general it professional with 8 years driving technical strategy and team excellence. Expert in Python, PowerShell, VBA with track record of building and scaling engineering teams.",
+  "work_experience": [
+    {
+      "company": "OpenAI",
+      "organization": "OpenAI",
+      "job_title": "System Administrator",
+      "title": "System Administrator",
+      "start_date": "2024-03",
+      "end_date": "Present",
+      "duration": "2024-03 – Present",
+      "duration_months": 24,
+      "description": "Built automation scripts using Help Desk, saving 18+ hours/month\nManaged cloud infrastructure using Help Desk, optimizing costs by 41%\nImplemented backup and recovery using Help Desk, achieving 100000% data protection\nCreated user training materials using System Administration, training 100+ employees",
+      "technologies": [
+        "System Administration",
+        "Help Desk",
+        "SolarWinds"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Salesforce",
+      "organization": "Salesforce",
+      "job_title": "IT Specialist",
+      "title": "IT Specialist",
+      "start_date": "2022-03",
+      "end_date": "2024-03",
+      "duration": "2022-03 – 2024-03",
+      "duration_months": 24,
+      "description": "Created IT documentation using Help Desk, serving 10000+ employees\nProvided tier-2/3 support using MySQL, resolving 50000+ complex issues\nImplemented patch management using Help Desk, patching 1000+ systems\nProvided tier-2/3 support using Help Desk, resolving 100000+ complex issues",
+      "technologies": [
+        "Help Desk",
+        "Docker",
+        "MySQL",
+        "SQL Server"
+      ],
+      "is_remote": true,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "Twilio",
+      "organization": "Twilio",
+      "job_title": "Network Administrator",
+      "title": "Network Administrator",
+      "start_date": "2017-11",
+      "end_date": "2022-02",
+      "duration": "2017-11 – 2022-02",
+      "duration_months": 51,
+      "description": "Created IT documentation using System Administration, serving 1000+ employees\nCreated network monitoring using System Administration, detecting 500+ incidents\nBuilt automation scripts using Azure AD, saving 10+ hours/month\nImplemented backup and recovery using PostgreSQL, achieving 100000% data protection",
+      "technologies": [
+        "Azure AD",
+        "Docker",
+        "System Administration",
+        "PostgreSQL"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Waterloo",
+      "university": "University of Waterloo",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "IT Support Club"
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.A.",
+      "field_of_study": "Artificial Intelligence",
+      "graduation_date": "2014",
+      "gpa": "3.58",
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VBA",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Exchange",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SharePoint",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Nagios",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SolarWinds",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hyper-V",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQL Server",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Google Workspace",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Change Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Help Desk",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "DataPipe CLI",
+      "description": "Built Active Directory with Python and SQL, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "VBA",
+        "SQL"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Daughter sort four bad my such music my he scene\" — EMNLP 2024",
+      "structured": null
+    },
+    {
+      "label": "personal_statement",
+      "raw_text": "Passionate about developer tools and building technology that makes a difference.",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Python",
+    "PowerShell",
+    "VBA",
+    "Bash",
+    "SQL",
+    "Exchange",
+    "SharePoint",
+    "Docker",
+    "Nagios",
+    "Ansible",
+    "SolarWinds",
+    "Hyper-V",
+    "SQL Server",
+    "PostgreSQL",
+    "MySQL",
+    "Azure",
+    "Google Workspace",
+    "Change Management",
+    "Incident Management"
+  ],
+  "companies": [
+    "OpenAI",
+    "Salesforce",
+    "Twilio"
+  ],
+  "job_titles": [
+    "System Administrator",
+    "IT Specialist",
+    "Network Administrator"
+  ],
+  "universities": [
+    "University of Waterloo",
+    "TU Munich"
+  ],
+  "degrees": [
+    "B.A.",
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 7298,
+    "tier": "T4",
+    "domain": "general_it",
+    "generated_at": "2026-03-18T13:48:39.060194",
+    "content_source": "template",
+    "template": "T2_sidebar_left"
+  }
+}

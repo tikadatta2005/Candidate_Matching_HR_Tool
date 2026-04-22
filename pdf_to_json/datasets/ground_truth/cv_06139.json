@@ -1,0 +1,338 @@
+{
+  "full_name": "Patricia Perkins",
+  "email": "patricia.perkins@perkins.dev",
+  "location": "Jerryport, Netherlands",
+  "years_of_experience": 6.8,
+  "seniority_level": "senior",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Patricia Perkins",
+    "email": "patricia.perkins@perkins.dev",
+    "phone": "727-208-0214x718",
+    "location": "Jerryport, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/patricia-perkins",
+    "github_url": "https://github.com/patriciaperkins",
+    "portfolio_url": null
+  },
+  "summary": "Technical leader in devops / sre / mlops with extensive experience designing microservices, optimizing performance, and building high-performing teams. Proficiency in Rust, Bash, PowerShell.",
+  "work_experience": [
+    {
+      "company": "ResumeAI",
+      "organization": "ResumeAI",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2024-04",
+      "end_date": "Present",
+      "duration": "2024-04 – Present",
+      "duration_months": 23,
+      "description": "Built CI/CD pipelines using Datadog, reducing deployment time from 4s to 96ms\nImplemented container orchestration using TensorFlow Serving, managing 100+ containers\nDesigned and implemented infrastructure as code using Datadog, managing 1000+ servers\nBuilt disaster recovery solution using GitHub Actions, achieving RTO of 406ms",
+      "technologies": [
+        "CloudFormation",
+        "GitHub Actions",
+        "Datadog",
+        "TensorFlow Serving",
+        "Grafana"
+      ],
+      "is_remote": true,
+      "employment_type": "part-time"
+    },
+    {
+      "company": "Notion",
+      "organization": "Notion",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2022-08",
+      "end_date": "2024-03",
+      "duration": "2022-08 – 2024-03",
+      "duration_months": 19,
+      "description": "Established GitOps workflows using Envoy, improving deployment frequency by 39%\nEstablished GitOps workflows using Datadog, improving deployment frequency by 18%\nImplemented security scanning using Kale, identifying 10000+ vulnerabilities\nImplemented container orchestration using Kale, managing 100000+ containers",
+      "technologies": [
+        "Bash",
+        "Datadog",
+        "Thanos",
+        "Kale",
+        "Envoy"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    },
+    {
+      "company": "Uber",
+      "organization": "Uber",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2019-02",
+      "end_date": "2022-06",
+      "duration": "2019-02 – 2022-06",
+      "duration_months": 40,
+      "description": "Created monitoring and alerting system using SRE Practices, reducing MTTR by 50%\nEstablished GitOps workflows using CDK, improving deployment frequency by 59%\nCreated monitoring and alerting system using K3s, reducing MTTR by 60%",
+      "technologies": [
+        "SRE Practices",
+        "Oracle Cloud",
+        "K3s",
+        "CDK"
+      ],
+      "is_remote": false,
+      "employment_type": "contract"
+    }
+  ],
+  "education": [
+    {
+      "institution": "KAIST",
+      "university": "KAIST",
+      "degree": "B.A.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2017",
+      "gpa": null,
+      "activities": "Cloud Computing Club"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bash",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PowerShell",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Helm",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Crossplane",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pulumi",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Docker",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "K3s",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Podman",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Buildah",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Tekton",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Datadog",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Linode",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Seldon",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Infrastructure as Code",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Incident Management",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TensorFlow Serving",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Engineer",
+      "issuer": "Google",
+      "date": "2025",
+      "credential_id": "GY19WH67"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "publication",
+      "raw_text": "\"Middle despite think military\" — NeurIPS 2025",
+      "structured": null
+    },
+    {
+      "label": "reference",
+      "raw_text": "References available upon request",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Bash",
+    "PowerShell",
+    "Ansible",
+    "Helm",
+    "Crossplane",
+    "Pulumi",
+    "Docker",
+    "K3s",
+    "Podman",
+    "Buildah",
+    "Linkerd",
+    "Tekton",
+    "Azure DevOps",
+    "GitHub Actions",
+    "GitLab CI",
+    "Jenkins",
+    "Prometheus",
+    "Datadog",
+    "PagerDuty",
+    "Grafana",
+    "VictoriaMetrics",
+    "Azure",
+    "AWS",
+    "Linode",
+    "GCP",
+    "Seldon",
+    "Kubeflow",
+    "SRE Practices",
+    "Infrastructure as Code",
+    "Incident Management",
+    "MLOps"
+  ],
+  "companies": [
+    "ResumeAI",
+    "Notion",
+    "Uber"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "DevOps Engineer",
+    "DevOps Engineer"
+  ],
+  "universities": [
+    "KAIST"
+  ],
+  "degrees": [
+    "B.A."
+  ],
+  "parsing_metadata": {
+    "cv_id": 6139,
+    "tier": "T3",
+    "domain": "devops",
+    "generated_at": "2026-03-18T13:35:12.664188",
+    "content_source": "template",
+    "template": "T3_card_layout"
+  }
+}

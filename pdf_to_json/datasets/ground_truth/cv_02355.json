@@ -1,0 +1,362 @@
+{
+  "full_name": "Nicholas Burke",
+  "email": "nicholas.burke@burke.dev",
+  "location": "Trevorland, Netherlands",
+  "years_of_experience": 4.2,
+  "seniority_level": "mid",
+  "primary_domain": "DevOps / SRE / MLOps",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Nicholas Burke",
+    "email": "nicholas.burke@burke.dev",
+    "phone": "852-558-3851",
+    "location": "Trevorland, Netherlands",
+    "linkedin_url": "https://linkedin.com/in/nicholas-burke",
+    "github_url": "https://github.com/nicholasburke",
+    "portfolio_url": null
+  },
+  "summary": "Results-driven devops / sre / mlops professional with 4 years of experience designing and implementing scalable solutions using Rust, Python, HCL. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Datadog",
+      "organization": "Datadog",
+      "job_title": "DevOps Engineer",
+      "title": "DevOps Engineer",
+      "start_date": "2023-11",
+      "end_date": "Present",
+      "duration": "2023-11 – Present",
+      "duration_months": 28,
+      "description": "Established GitOps workflows using GCP, improving deployment frequency by 64%\nImplemented security scanning using TorchServe, identifying 10000+ vulnerabilities",
+      "technologies": [
+        "Alibaba Cloud",
+        "GitOps",
+        "GCP",
+        "Crossplane",
+        "Thanos",
+        "TorchServe"
+      ],
+      "is_remote": false,
+      "employment_type": "freelance"
+    },
+    {
+      "company": "InfraCore",
+      "organization": "InfraCore",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2022-11",
+      "end_date": "2023-10",
+      "duration": "2022-11 – 2023-10",
+      "duration_months": 11,
+      "description": "Created monitoring and alerting system using YAML, reducing MTTR by 61%\nEstablished GitOps workflows using Pulumi, improving deployment frequency by 35%\nBuilt CI/CD pipelines using Pulumi, reducing deployment time from 22s to 494ms",
+      "technologies": [
+        "YAML",
+        "ArgoCD",
+        "Pulumi"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    },
+    {
+      "company": "Quantum Edge",
+      "organization": "Quantum Edge",
+      "job_title": "Release Engineer",
+      "title": "Release Engineer",
+      "start_date": "2021-06",
+      "end_date": "2022-06",
+      "duration": "2021-06 – 2022-06",
+      "duration_months": 12,
+      "description": "Established GitOps workflows using YAML, improving deployment frequency by 17%\nBuilt CI/CD pipelines using Linkerd, reducing deployment time from 18s to 237ms\nBuilt disaster recovery solution using Linkerd, achieving RTO of 216ms\nEstablished GitOps workflows using GitOps, improving deployment frequency by 28%",
+      "technologies": [
+        "GitOps",
+        "YAML",
+        "Linkerd",
+        "Azure"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "EPFL",
+      "university": "EPFL",
+      "degree": "B.Eng.",
+      "field_of_study": "Information Technology",
+      "graduation_date": "2021",
+      "gpa": "3.72",
+      "activities": "Cloud Computing Club"
+    },
+    {
+      "institution": "UIUC",
+      "university": "UIUC",
+      "degree": "Ph.D.",
+      "field_of_study": "Electrical Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Rust",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "HCL",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Go",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Ansible",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CloudFormation",
+      "category": "infrastructure",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Envoy",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Skopeo",
+      "category": "container",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure DevOps",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitLab CI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Jenkins",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GitHub Actions",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CircleCI",
+      "category": "ci_cd",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ELK Stack",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PagerDuty",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prometheus",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Grafana",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "VictoriaMetrics",
+      "category": "monitoring",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Alibaba Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Oracle Cloud",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GCP",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": " Triton Inference Server",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TorchServe",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Kubeflow",
+      "category": "ml_ops",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SRE Practices",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Chaos Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Zero Trust",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Platform Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Linkerd",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SmartCache",
+      "description": "Built Chaos Engineering Framework with Rust and Python, serving 10,000+ daily active users",
+      "technologies": [
+        "Python",
+        "Go",
+        "Rust"
+      ],
+      "url": "https://github.com/nicholasburke/smartcache",
+      "date": "2023"
+    },
+    {
+      "name": "SmartCache",
+      "description": "Created Secrets Management leveraging HCL for core functionality and Python for optimization",
+      "technologies": [
+        "Rust",
+        "HCL",
+        "Python"
+      ],
+      "url": null,
+      "date": "2022"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "hobby",
+      "raw_text": "Teaching coding workshops",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Outstanding Contributor — IEEE 2019",
+      "structured": null
+    },
+    {
+      "label": "award",
+      "raw_text": "Employee of the Quarter — Google DevFest 2020",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Rust",
+    "Python",
+    "HCL",
+    "Go",
+    "Ansible",
+    "CloudFormation",
+    "Envoy",
+    "Skopeo",
+    "Azure DevOps",
+    "GitLab CI",
+    "Jenkins",
+    "GitHub Actions",
+    "CircleCI",
+    "ELK Stack",
+    "PagerDuty",
+    "Prometheus",
+    "Grafana",
+    "VictoriaMetrics",
+    "Alibaba Cloud",
+    "Oracle Cloud",
+    "GCP",
+    " Triton Inference Server",
+    "TorchServe",
+    "MLflow",
+    "Kubeflow",
+    "SRE Practices",
+    "Chaos Engineering",
+    "Zero Trust",
+    "Platform Engineering",
+    "MLOps"
+  ],
+  "companies": [
+    "Datadog",
+    "InfraCore",
+    "Quantum Edge"
+  ],
+  "job_titles": [
+    "DevOps Engineer",
+    "Release Engineer",
+    "Release Engineer"
+  ],
+  "universities": [
+    "EPFL",
+    "UIUC"
+  ],
+  "degrees": [
+    "B.Eng.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 2355,
+    "tier": "T1",
+    "domain": "devops",
+    "generated_at": "2026-03-18T12:56:57.404107",
+    "content_source": "template",
+    "template": "T1_academic"
+  }
+}

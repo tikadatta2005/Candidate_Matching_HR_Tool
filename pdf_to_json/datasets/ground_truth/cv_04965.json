@@ -1,0 +1,272 @@
+{
+  "full_name": "Leslie Thompson",
+  "email": "leslie.thompson@outlook.com",
+  "location": "Davidside, Singapore",
+  "years_of_experience": 5.4,
+  "seniority_level": "senior",
+  "primary_domain": "Data Science / ML / AI",
+  "has_github": true,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Leslie Thompson",
+    "email": "leslie.thompson@outlook.com",
+    "phone": "+1-404-519-2245x0644",
+    "location": "Davidside, Singapore",
+    "linkedin_url": "https://linkedin.com/in/leslie-thompson",
+    "github_url": "https://github.com/lesliethompson",
+    "portfolio_url": null
+  },
+  "summary": "Senior data science / ml / ai engineer with 5 years of experience architecting and delivering enterprise solutions. Expert in MATLAB, Scala, XGBoost with demonstrated leadership in cross-functional teams.",
+  "work_experience": [
+    {
+      "company": "Block",
+      "organization": "Block",
+      "job_title": "AI Product Engineer",
+      "title": "AI Product Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Implemented NLP solution using Claude API, processing 10000+ text documents daily\nEstablished MLOps practices using Claude API, reducing model deployment time by 27%\nDeveloped computer vision models using A/B Testing, achieving 54% accuracy\nImplemented A/B testing framework using Pinecone, running 10000+ experiments",
+      "technologies": [
+        "A/B Testing",
+        "SQL",
+        "Pinecone",
+        "PostgreSQL",
+        "Fine-tuning",
+        "Claude API"
+      ],
+      "is_remote": true,
+      "employment_type": "contract"
+    },
+    {
+      "company": "AgentForge",
+      "organization": "AgentForge",
+      "job_title": "Research Scientist",
+      "title": "Research Scientist",
+      "start_date": "2020-05",
+      "end_date": "2022-11",
+      "duration": "2020-05 – 2022-11",
+      "duration_months": 30,
+      "description": "Established MLOps practices using LangChain, reducing model deployment time by 29%\nDesigned data warehousing solution using LangChain, enabling analytics on 50000+ records",
+      "technologies": [
+        "LangChain",
+        "MLOps",
+        "Fine-tuning"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    }
+  ],
+  "education": [
+    {
+      "institution": "McGill University",
+      "university": "McGill University",
+      "degree": "Ph.D.",
+      "field_of_study": "Data Science",
+      "graduation_date": "2021",
+      "gpa": "3.80",
+      "activities": null
+    },
+    {
+      "institution": "TU Munich",
+      "university": "TU Munich",
+      "degree": "B.Eng.",
+      "field_of_study": "Cybersecurity",
+      "graduation_date": "2019",
+      "gpa": "3.23",
+      "activities": "Research Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "MATLAB",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Scala",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "XGBoost",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "JAX",
+      "category": "ai_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DVC",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NumPy",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pandas",
+      "category": "data_tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Weaviate",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ChromaDB",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Neo4j",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Qdrant",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "BigQuery",
+      "category": "data_warehouse",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "AWS SageMaker",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Hugging Face Endpoints",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Databricks",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Lambda Labs",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Bedrock",
+      "category": "cloud_ml",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Prompt Engineering",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Deep Learning",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Statistical Modeling",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MLOps",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "A/B Testing",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Pinecone",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vector Search API",
+      "description": "Designed and implemented NLP Text Analyzer with Scala, integrating with MATLAB for seamless data flow",
+      "technologies": [
+        "MATLAB",
+        "Scala",
+        "Weaviate"
+      ],
+      "url": "https://github.com/lesliethompson/vector-search-api",
+      "date": "2020"
+    }
+  ],
+  "certifications": [],
+  "misc_data": [
+    {
+      "label": "spoken_language",
+      "raw_text": "Turkish (Native)",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "MATLAB",
+    "Scala",
+    "XGBoost",
+    "JAX",
+    "DVC",
+    "NumPy",
+    "Pandas",
+    "Weaviate",
+    "ChromaDB",
+    "Neo4j",
+    "Qdrant",
+    "BigQuery",
+    "AWS SageMaker",
+    "Hugging Face Endpoints",
+    "Databricks",
+    "Lambda Labs",
+    "Bedrock",
+    "Prompt Engineering",
+    "Deep Learning",
+    "Statistical Modeling",
+    "MLOps",
+    "A/B Testing"
+  ],
+  "companies": [
+    "Block",
+    "AgentForge"
+  ],
+  "job_titles": [
+    "AI Product Engineer",
+    "Research Scientist"
+  ],
+  "universities": [
+    "McGill University",
+    "TU Munich"
+  ],
+  "degrees": [
+    "Ph.D.",
+    "B.Eng."
+  ],
+  "parsing_metadata": {
+    "cv_id": 4965,
+    "tier": "T2",
+    "domain": "data_science",
+    "generated_at": "2026-03-18T13:25:50.905289",
+    "content_source": "template",
+    "template": "T2_sidebar_photo"
+  }
+}

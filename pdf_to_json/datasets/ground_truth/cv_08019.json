@@ -1,0 +1,295 @@
+{
+  "full_name": "Andrew Nixon",
+  "email": "andrew.nixon@protonmail.com",
+  "location": "Davidberg, Japan",
+  "years_of_experience": 4.1,
+  "seniority_level": "mid",
+  "primary_domain": "Backend Engineering",
+  "has_github": false,
+  "has_linkedin": true,
+  "contact_info": {
+    "full_name": "Andrew Nixon",
+    "email": "andrew.nixon@protonmail.com",
+    "phone": "+1-478-993-3090x883",
+    "location": "Davidberg, Japan",
+    "linkedin_url": "https://linkedin.com/in/andrew-nixon",
+    "github_url": null,
+    "portfolio_url": null
+  },
+  "summary": "Results-driven backend engineering professional with 4 years of experience designing and implementing scalable solutions using Ruby, Python, TypeScript. Track record of delivering high-impact projects.",
+  "work_experience": [
+    {
+      "company": "Airbnb",
+      "organization": "Airbnb",
+      "job_title": "Platform Engineer",
+      "title": "Platform Engineer",
+      "start_date": "2023-04",
+      "end_date": "Present",
+      "duration": "2023-04 – Present",
+      "duration_months": 35,
+      "description": "Optimized database queries using ASP.NET, improving query performance by 31%\nOptimized database queries using PostgreSQL, improving query performance by 17%\nDesigned and implemented message queue system using PHP, processing 500+ messages/hour",
+      "technologies": [
+        "PostgreSQL",
+        "ASP.NET",
+        "PHP"
+      ],
+      "is_remote": false,
+      "employment_type": "full-time"
+    },
+    {
+      "company": "TechFlow AI",
+      "organization": "TechFlow AI",
+      "job_title": "LLM Engineer",
+      "title": "LLM Engineer",
+      "start_date": "2021-11",
+      "end_date": "2023-01",
+      "duration": "2021-11 – 2023-01",
+      "duration_months": 14,
+      "description": "Architected and built RESTful APIs serving 50000+ requests/day using AWS, reducing response time by 54%\nLed migration from monolithic to microservices using Gin, improving system scalability by 61%",
+      "technologies": [
+        "AWS",
+        "Gin",
+        "Claude API",
+        "Helm"
+      ],
+      "is_remote": false,
+      "employment_type": "internship"
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Bombay",
+      "university": "IIT Bombay",
+      "degree": "B.Tech.",
+      "field_of_study": "Mathematics",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": null
+    },
+    {
+      "institution": "University of Washington",
+      "university": "University of Washington",
+      "degree": "Ph.D.",
+      "field_of_study": "Software Engineering",
+      "graduation_date": "2019",
+      "gpa": null,
+      "activities": "Teaching Assistant"
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "Ruby",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Python",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TypeScript",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "C#",
+      "category": "programming_language",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "FastAPI",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "NestJS",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Actix",
+      "category": "framework",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "SQLite",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "DynamoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MySQL",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "MongoDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "CockroachDB",
+      "category": "database",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "ArgoCD",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Git",
+      "category": "tool",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Azure",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Render",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Heroku",
+      "category": "cloud",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Claude API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Replicate",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "OpenAI API",
+      "category": "ai_api",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "GraphQL",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "TDD",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "Event-Driven Architecture",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "LLM Integration",
+      "category": "methodology",
+      "source": "explicit"
+    },
+    {
+      "skill_name": "PostgreSQL",
+      "category": "other",
+      "source": "inferred"
+    },
+    {
+      "skill_name": "AWS",
+      "category": "other",
+      "source": "inferred"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Event Sourcing Engine",
+      "description": "Developed Message Queue System using Ruby, reducing processing time by 60% through algorithmic improvements",
+      "technologies": [
+        "FastAPI",
+        "Actix",
+        "Ruby"
+      ],
+      "url": null,
+      "date": "2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "date": "2023",
+      "credential_id": "AZ99XI93"
+    }
+  ],
+  "misc_data": [
+    {
+      "label": "award",
+      "raw_text": "Innovation Award — MLH 2023",
+      "structured": null
+    }
+  ],
+  "skills_flat": [
+    "Ruby",
+    "Python",
+    "TypeScript",
+    "C#",
+    "FastAPI",
+    "FastAPI",
+    "NestJS",
+    "Actix",
+    "SQLite",
+    "DynamoDB",
+    "MySQL",
+    "MongoDB",
+    "CockroachDB",
+    "ArgoCD",
+    "Git",
+    "Azure",
+    "Render",
+    "Heroku",
+    "Claude API",
+    "Replicate",
+    "OpenAI API",
+    "GraphQL",
+    "TDD",
+    "Event-Driven Architecture",
+    "LLM Integration"
+  ],
+  "companies": [
+    "Airbnb",
+    "TechFlow AI"
+  ],
+  "job_titles": [
+    "Platform Engineer",
+    "LLM Engineer"
+  ],
+  "universities": [
+    "IIT Bombay",
+    "University of Washington"
+  ],
+  "degrees": [
+    "B.Tech.",
+    "Ph.D."
+  ],
+  "parsing_metadata": {
+    "cv_id": 8019,
+    "tier": "T4",
+    "domain": "backend",
+    "generated_at": "2026-03-18T14:05:04.562624",
+    "content_source": "template",
+    "template": "T3_table"
+  }
+}
