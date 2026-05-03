@@ -1,6 +1,6 @@
 """
-2026.4.6
-2026.4.4
+2026.4.9
+2026.4.8
 5.5.0
 0.24.0
 __UNSLOTH_VERSIONING__
@@ -1151,8 +1151,8 @@ def Qwen3_5ForCausalLM_forward(
             torch_compiler_set_stance(stance = "eager_on_recompile", skip_guard_eval_unsafe = False)
             if UNSLOTH_ENABLE_LOGGING:
                 logger_compiler.info(
-                    f"Unsloth: Removing compiler guards after 1 inference run. " \
-                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} " \
+                    f"Unsloth: Removing compiler guards after 1 inference run. "\
+                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} "\
                     f"DYNAMO_STANCE.skip_guard_eval_unsafe = {torch_dynamo_eval_frame._stance.skip_guard_eval_unsafe}"
                 )
         elif old_stance == "eager_on_recompile":
@@ -1162,8 +1162,8 @@ def Qwen3_5ForCausalLM_forward(
             torch_compiler_set_stance(stance = "default", skip_guard_eval_unsafe = False)
             if UNSLOTH_ENABLE_LOGGING:
                 logger_compiler.info(
-                    f"Unsloth: Reseting guards. " \
-                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} " \
+                    f"Unsloth: Reseting guards. "\
+                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} "\
                     f"DYNAMO_STANCE.skip_guard_eval_unsafe = {torch_dynamo_eval_frame._stance.skip_guard_eval_unsafe}"
                 )
             INFERENCE_RUNS = 0
@@ -1386,8 +1386,8 @@ def Qwen3_5ForConditionalGeneration_forward(
             torch_compiler_set_stance(stance = "eager_on_recompile", skip_guard_eval_unsafe = False)
             if UNSLOTH_ENABLE_LOGGING:
                 logger_compiler.info(
-                    f"Unsloth: Removing compiler guards after 1 inference run. " \
-                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} " \
+                    f"Unsloth: Removing compiler guards after 1 inference run. "\
+                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} "\
                     f"DYNAMO_STANCE.skip_guard_eval_unsafe = {torch_dynamo_eval_frame._stance.skip_guard_eval_unsafe}"
                 )
         elif old_stance == "eager_on_recompile":
@@ -1397,8 +1397,8 @@ def Qwen3_5ForConditionalGeneration_forward(
             torch_compiler_set_stance(stance = "default", skip_guard_eval_unsafe = False)
             if UNSLOTH_ENABLE_LOGGING:
                 logger_compiler.info(
-                    f"Unsloth: Reseting guards. " \
-                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} " \
+                    f"Unsloth: Reseting guards. "\
+                    f"DYNAMO_STANCE.stance = {torch_dynamo_eval_frame._stance.stance} "\
                     f"DYNAMO_STANCE.skip_guard_eval_unsafe = {torch_dynamo_eval_frame._stance.skip_guard_eval_unsafe}"
                 )
             INFERENCE_RUNS = 0

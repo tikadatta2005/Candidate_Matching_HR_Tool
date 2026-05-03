@@ -3,89 +3,230 @@ from peft import PeftModel
 from pypdf import PdfReader
 import json
 import torch
+import re
 import os
 
 
-class PDFToJSON:
-    def __init__(self):
-        adapter_path = rf"{os.path.abspath(
-                os.path.join(os.path.dirname(__file__), "../../pdf_to_json/models/checkpoint-1000")
-            )}"
-        base_model_name = "Qwen/Qwen2.5-0.5B-Instruct"
-        
-        self.tokenizer = AutoTokenizer.from_pretrained(base_model_name)
-        model = AutoModelForCausalLM.from_pretrained(
-            base_model_name,
-            dtype=torch.float32,   # CPU safe
-            device_map="cpu"
+# =========================================================
+# ⚙️ CPU OPTIMIZATION
+# =========================================================
+torch.set_num_threads(max(1, os.cpu_count() - 1))
+
+
+# =========================================================
+# 🧼 TEXT CLEANING
+# =========================================================
+def clean_resume_text(text: str) -> str:
+    """
+    Removes PDF noise while preserving structure.
+    """
+
+    # Remove control characters (PDF artifacts)
+    text = re.sub(r"[\x00-\x1F\x7F]", " ", text)
+
+    # Normalize bullet points
+    text = text.replace("•", "-").replace("●", "-").replace("▪", "-")
+
+    # Normalize spacing (keep structure intact)
+    text = re.sub(r"[ \t]+", " ", text)
+
+    # Reduce excessive newlines
+    text = re.sub(r"\n{3,}", "\n\n", text)
+
+    return text.strip()
+
+
+# =========================================================
+# 🧠 STRUCTURE ENFORCEMENT
+# =========================================================
+def enforce_structure(text: str) -> str:
+    """
+    Adds clear section boundaries so LLM does NOT mix context.
+    """
+
+    sections = [
+        "ABOUT", "EXPERIENCE", "EDUCATION",
+        "SKILLS", "PROJECTS", "CERTIFICATIONS"
+    ]
+
+    for s in sections:
+        text = re.sub(
+            rf"\b{s}\b",
+            f"\n\n===== {s} =====\n",
+            text,
+            flags=re.I
         )
-        self.model = PeftModel.from_pretrained(model, adapter_path)
-        print("Model Initialized and ready!")
 
-    def extract_text(self, resume_pdfs):
-        self.resume_pdfs = resume_pdfs
-        all_resume_text = []
+    return text
 
-        for pdf in resume_pdfs:
-            pdf_text = []
-            reader = PdfReader(pdf)
 
-            for page in reader.pages:
-                text = page.extract_text()
-                if text:
-                    pdf_text.append(text.strip())
+# =========================================================
+# 🧾 PROMPT BUILDER
+# =========================================================
+def format_data(input_text):
+    """
+    Builds strict instruction prompt for JSON extraction.
+    """
 
-            all_resume_text.append("\n".join(pdf_text).strip())
+    schema = {
+        "name": None,
+        "email": None,
+        "location": None,
+        "phone": None,
+        "linkedin": None,
+        "github": None,
+        "work_experience": [],
+        "skills": [],
+        "projects": [],
+        "education": [],
+        "certifications": []
+    }
 
-        self.resumes = all_resume_text
+    return f"""<|im_start|>system
+You are a strict JSON extraction engine for resumes.
 
-    def generate_json(self):
-        responses = []
+CRITICAL RULES:
+- Output ONLY valid JSON
+- Follow schema exactly
+- Do NOT hallucinate missing data
+- If unsure, return null
+- Use [] for missing lists
+- No explanations or markdown
+<|im_end|>
 
-        for resume in self.resumes:
-            prompt = f"""You are a strict information extraction model.
-Return ONLY valid JSON.
+<|im_start|>user
+Extract structured resume data.
 
-Extract:
-- name
-- email
-- skills
-- experience
-- education
+Return JSON exactly like this:
 
-Resume:
-{resume}
+{json.dumps(schema, indent=2)}
+
+RESUME:
+{input_text}
+<|im_end|>
 """
 
-            inputs = self.tokenizer(prompt, return_tensors="pt")
 
+# =========================================================
+# 🤖 MAIN PIPELINE
+# =========================================================
+class PDFToJSON:
+
+    def __init__(self):
+        """
+        Load base model + LoRA adapter.
+        """
+
+        adapter_path = os.path.abspath(
+            os.path.join(os.path.dirname(__file__), "../models/qwen-2.5-v2/checkpoint-1010")
+        )
+
+        base_model_name = "Qwen/Qwen2.5-0.5B-Instruct"
+
+        # Load tokenizer
+        self.tokenizer = AutoTokenizer.from_pretrained(base_model_name)
+
+        # Load base model (CPU mode)
+        model = AutoModelForCausalLM.from_pretrained(
+            base_model_name,
+            torch_dtype=torch.float32,
+            device_map="cpu"
+        )
+
+        # Attach LoRA adapter
+        self.model = PeftModel.from_pretrained(model, adapter_path)
+
+        # Fix padding token issue
+        self.tokenizer.pad_token = self.tokenizer.eos_token
+
+        self.model.eval()
+
+        print("✅ Model Initialized and ready!")
+
+    # =====================================================
+    # 📄 PDF → TEXT → CLEAN → STRUCTURE
+    # =====================================================
+    def extract_text(self, resume_pdfs):
+        cleaned_resumes = []
+
+        for pdf in resume_pdfs:
+
+            reader = PdfReader(pdf)
+            raw_text = []
+
+            # Extract text page by page
+            for page in reader.pages:
+                text = page.extract_text() or ""
+                if text.strip():
+                    raw_text.append(text)
+
+            full_text = "\n".join(raw_text)
+
+            # STEP 1: clean noise
+            cleaned = clean_resume_text(full_text)
+
+            # STEP 2: enforce section structure
+            structured = enforce_structure(cleaned)
+
+            # Save final processed resume
+            cleaned_resumes.append(structured)
+
+        return cleaned_resumes
+
+    # =====================================================
+    # 🧠 TEXT → JSON EXTRACTION
+    # =====================================================
+    def generate_json(self, resumes):
+        responses = []
+
+        for resume in resumes:
+
+            # Build prompt
+            prompt = format_data(resume)
+
+            # Tokenize input
+            inputs = self.tokenizer(
+                prompt,
+                return_tensors="pt",
+                truncation=True,
+                max_length=1800,
+                padding=False,
+            )
+
+            # Generate output
             with torch.no_grad():
                 output = self.model.generate(
                     **inputs,
-                    max_new_tokens=512
+                    max_new_tokens=756,
+                    do_sample=False,
+                    eos_token_id=self.tokenizer.eos_token_id,
+                    repetition_penalty=1.05,
                 )
 
-            response = self.tokenizer.decode(output[0], skip_special_tokens=True)
+            # Remove prompt tokens
+            output = output[0][inputs["input_ids"].shape[1]:]
 
-            # Try extracting JSON safely
+            # Decode response
+            response = self.tokenizer.decode(output, skip_special_tokens=True)
+
+            # =================================================
+            # 🧾 SAFE JSON PARSING
+            # =================================================
             try:
-                json_start = response.find("{")
-                json_end = response.rfind("}") + 1
-                json_str = response[json_start:json_end]
+                match = re.search(r"\{.*\}", response, re.DOTALL)
 
-                parsed = json.loads(json_str)
+                if not match:
+                    raise ValueError("No JSON found")
+
+                parsed = json.loads(match.group())
                 responses.append(parsed)
 
-            except Exception:
-                responses.append({"error": "Invalid JSON", "raw": response})
+            except Exception as e:
+                print(f"❌ Failed parsing resume: {e}")
 
-        self.responses = responses
+                responses.append({
+                    "error": str(e),
+                    "raw": response[:500]
+                })
+
         return responses
-
-    def get_all_jsons(self):
-        return self.responses
-
-    def clean(self):
-        self.resume_pdfs = []
-        self.responses = []
-        self.resumes = []
